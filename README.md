@@ -1,9 +1,51 @@
 # Pāṇini in Lean 4
 
-This project studies the shortest way to encode 41 Sanskrit sound classes
-and what two declensions tell us about rule priority. Start with
-[the main theorems](Panini.lean), [reproduce the checks](#reproduce-the-verification)
-or [explore the open questions](#open-questions).
+**Our long-term goal is to formalize the entire Aṣṭādhyāyī as an executable
+grammar in Lean 4.** Given a starting form and its grammatical context, we
+want to derive the forms Pāṇini's rules permit and give a machine-checked
+justification for every step.
+
+We will make each interpretation explicit so that competing readings of a
+sūtra can be tested on the same inputs. Lean can prove what follows from
+each reading. Deciding which reading best fits the Sanskrit text and the
+linguistic evidence requires separate scholarly judgment.
+
+## Milestones
+
+### 27 December 2026 — First objective achieved
+
+We completed two machine-checked case studies in Lean 4.
+
+- **[Sound-class encoding](#what-counts-as-short).** For 41 Sanskrit sound
+  classes in our interval model, the traditional Śivasūtra arrangement
+  attains the minimum total cost of 57 positions (43 sounds and 14 cuts).
+  We also proved [why h must occur at least twice](#why-the-sound-h-occurs-twice).
+- **[Rule priority](#what-can-two-words-tell-us-about-rule-priority).**
+  In a three-rule model with fixed priorities, requiring *mantraiḥ* and
+  *mantrebhyaḥ* as the unique outputs forces the order
+  **7.1.9 > 7.3.103 > 7.3.102**. Two different explanations predict the
+  same outcomes throughout this model, so these examples cannot decide
+  between them.
+
+All 15 modules passed the proof audit at
+[commit `353139e`](https://github.com/joshi-rajat/panini-lean/commit/353139edc35b007b7fd5c4cddd428e2ab0c55117).
+[Read the main theorems](Panini.lean) or [reproduce the checks](#reproduce-the-verification).
+
+## Research questions for the full grammar
+
+- **Rule interaction.** Which rules apply at each step, what information
+  carries forward, and how do we resolve conflicts?
+- **Termination and confluence.** Do derivations always finish? When
+  different rules can apply first, can the paths rejoin? Which differences
+  reflect genuine grammatical alternatives?
+- **Consistency, soundness and completeness.** Can requirements contradict
+  each other? Against an independently specified reference for each fragment,
+  does the model generate all and only the permitted forms?
+- **Economy.** Which rules or symbols can we remove without changing what
+  the grammar generates?
+
+The [open questions from the first two studies](#open-questions) give
+concrete next steps toward these goals.
 
 ## Why the sound h occurs twice
 
