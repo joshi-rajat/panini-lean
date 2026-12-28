@@ -1,31 +1,63 @@
 # Pāṇini in Lean 4
 
-**Our long-term goal is to formalize the entire Aṣṭādhyāyī as an executable
-grammar in Lean 4.** Given a starting form and its grammatical context, we
-want to derive the forms Pāṇini's rules permit and give a machine-checked
-justification for every step.
+## Who was Pāṇini, and what is the Aṣṭādhyāyī?
 
-We will make each interpretation explicit so that competing readings of a
-sūtra can be tested on the same inputs. Lean can prove what follows from
-each reading. Deciding which reading best fits the Sanskrit text and the
-linguistic evidence requires separate scholarly judgment.
+**Pāṇini** was a scholar in ancient India. His book on Sanskrit grammar
+is known as the [**Aṣṭādhyāyī**](https://learnsanskrit.org/guide/vyakarana/introduction/)
+(अष्टाध्यायी). The title means **“The Eight Chapters.”** The book uses
+nearly 4,000 short rules, called *sūtras*, to explain how to build words
+and how their forms change in a sentence.
+
+## How do you say “two fruits” in Sanskrit?
+
+In English, we say “two fruits” and “three fruits.” The word *fruits*
+stays the same. In Sanskrit, the ending of the word can tell you that
+there are exactly two. Here is how [the word for fruit](https://learnsanskrit.org/guide/nominals/a-stems/)
+changes when it is the subject of a sentence.
+
+| How many? | Sanskrit | In Roman letters |
+|---|---|---|
+| One fruit | फलम् | *phalam* |
+| Exactly two fruits | फले | *phale* |
+| Three or more fruits | फलानि | *phalāni* |
+
+## What are we building?
+
+**Our goal is to turn all eight chapters into rules a computer can follow
+and check.** Imagine asking the computer to use *phala* (“fruit”) as the
+subject of a sentence about two fruits. We want it to give the answer
+*phale* and show which rule justifies each step along the way.
+
+We use [Lean 4](https://lean-lang.org/), a programming language that can
+check mathematical proofs. If scholars read a rule in two different ways,
+we can write down both versions and see where they give different answers.
+Lean checks what follows from each version. Sanskrit scholars still have
+to decide which reading best fits the text.
 
 ## Milestones
 
 ### 27 December 2026 — First objective achieved
 
-We completed two machine-checked case studies in Lean 4.
+The fruit example illustrates the long-term goal. So far, we have used
+Lean to check proofs about two smaller questions.
 
-- **[Sound-class encoding](#what-counts-as-short).** For 41 Sanskrit sound
-  classes in our interval model, the traditional Śivasūtra arrangement
-  attains the minimum total cost of 57 positions (43 sounds and 14 cuts).
-  We also proved [why h must occur at least twice](#why-the-sound-h-occurs-twice).
-- **[Rule priority](#what-can-two-words-tell-us-about-rule-priority).**
-  In a three-rule model with fixed priorities, requiring *mantraiḥ* and
-  *mantrebhyaḥ* as the unique outputs forces the order
-  **7.1.9 > 7.3.103 > 7.3.102**. Two different explanations predict the
-  same outcomes throughout this model, so these examples cannot decide
-  between them.
+**[Why does the sound h appear twice?](#why-the-sound-h-occurs-twice)**
+
+“Monday through Friday” names five days by giving just the start and end.
+Pāṇini uses a similar shortcut for groups of sounds in a list. We proved
+that any list using this shortcut for all 41 groups we studied must
+include *h* at least twice. Under [our counting rules](#what-counts-as-short),
+the traditional list is as short as possible. Its 43 sound positions
+and 14 end markers take up **57 places in total**.
+
+**[Which rule wins when several apply?](#what-can-two-words-tell-us-about-rule-priority)**
+
+We studied three rules that can change the ending of a word or the vowel
+just before it. We tested them on two forms of the word *mantra*.
+In our model, only one way of ranking the rules gives the right answer
+in both cases without also allowing unwanted forms. Two different
+explanations lead to that same ranking. To tell them apart, we need
+an example where their predictions differ.
 
 All 15 modules passed the proof audit at
 [commit `353139e`](https://github.com/joshi-rajat/panini-lean/commit/353139edc35b007b7fd5c4cddd428e2ab0c55117).
@@ -33,16 +65,15 @@ All 15 modules passed the proof audit at
 
 ## Research questions for the full grammar
 
-- **Rule interaction.** Which rules apply at each step, what information
-  carries forward, and how do we resolve conflicts?
-- **Termination and confluence.** Do derivations always finish? When
-  different rules can apply first, can the paths rejoin? Which differences
-  reflect genuine grammatical alternatives?
-- **Consistency, soundness and completeness.** Can requirements contradict
-  each other? Against an independently specified reference for each fragment,
-  does the model generate all and only the permitted forms?
-- **Economy.** Which rules or symbols can we remove without changing what
-  the grammar generates?
+- Which rules apply at each step? When several apply, how do we choose?
+- Can the rules send us around in circles, or do we always reach an answer?
+- If we start with different rules, can we still reach the same answer?
+  When does Sanskrit allow more than one answer?
+- Can two rules give contradictory instructions?
+- Using examples and rules checked independently by Sanskrit scholars,
+  how can we tell whether the computer misses a valid form or accepts
+  an invalid one?
+- Can we remove any rules or symbols without changing the results?
 
 The [open questions from the first two studies](#open-questions) give
 concrete next steps toward these goals.
@@ -54,12 +85,16 @@ be put in a single list without repeating a sound. Three is therefore the
 smallest possible example. The result holds even if the other sounds can
 repeat as often as desired.
 
-The proof assumes the interval notation used in the Śivasūtras.
+The proof uses the way Pāṇini groups sounds in the
+[Śivasūtras](https://learnsanskrit.org/panini/shivasutras/), a list of
+sounds arranged in 14 rows.
 
 ## The short proof
 
-Each sound group must be a continuous stretch of a list. Look at just
-four sounds. Ignoring the rest preserves contiguity.
+Each group must occupy an unbroken stretch of the list. To see the
+problem, keep only four sounds and cross out the rest. A stretch that
+was unbroken stays unbroken. A check mark means the group includes
+that sound.
 
 | Group | Example rule | a | h | ñ | ś |
 |---|---|:---:|:---:|:---:|:---:|
@@ -67,11 +102,13 @@ four sounds. Ignoring the rest preserves contiguity.
 | haŚ | 6.1.114 | | ✓ | ✓ | |
 | śaL | 3.1.45 | | ✓ | | ✓ |
 
-Suppose h occurs once. Each group must reach from that h to its own
-exclusive sound. There are three such sounds and only two directions.
-Two must be on the same side. The farther group would pick up the nearer
-sound, which it must exclude. This argument still works if we choose one
-witness from many copies of each exclusive sound.
+Suppose *h* appears just once. Each group must connect that *h* to one
+of *a*, *ñ* or *ś* without passing through either of the other two.
+There are three sounds to reach and only two directions to go. At least
+two sounds must lie on the same side of *h*. To reach the farther one,
+we would have to pass through the nearer one. That breaks the rule.
+Even if those three sounds repeat, we can pick one occurrence from
+each group and use the same argument.
 
 With both occurrences, the traditional order restricted to the four
 sounds is **a h ñ ś h**. Each required pair now sits together. For
