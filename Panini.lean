@@ -1,0 +1,79 @@
+import Panini.Total
+import Panini.Chains
+import Panini.Width
+import Panini.TwoClasses
+import Panini.Conflict
+
+/-!
+# Pāṇini's sound groups
+
+`Represents xs marks` requires a contiguous slice ending at a member of
+`marks` for each of the 41 target sets. Positions count occurrences. The
+targets do not stipulate the order or the starting label of a competitor.
+The separate declension example is in `Panini.Conflict`.
+-/
+
+namespace Panini
+
+/-- The traditional order attains both 43 sound positions and 14 markers. -/
+theorem shortest_layout :
+    Represents sounds ends ∧ sounds.length = 43 ∧ ends.length = 14 ∧
+    ∀ xs ms, Represents xs ms →
+      43 ≤ xs.length ∧ 57 ≤ xs.length + ms.length ∧
+      (xs.length = 43 → 14 ≤ ms.length) :=
+  ⟨traditional_represents, sounds_length, ends_length,
+    fun _ _ ok => ⟨(lexicographic_minimum ok).1, total_lower_bound ok,
+      (lexicographic_minimum ok).2⟩⟩
+
+/-- Put consonantal l before a, while keeping the sound count minimal. -/
+theorem reverse_minimum :
+    Represents reverseSounds reverseEnds ∧ reverseSounds.length = 43 ∧
+    reverseEnds.length = 17 ∧ reverseSounds.idxOf .l < reverseSounds.idxOf .a ∧
+    ∀ xs ms, Represents xs ms → xs.length = 43 →
+      xs.idxOf .l < xs.idxOf .a → 17 ≤ ms.length := by
+  obtain ⟨len, n, _, ord⟩ := reverse_sizes
+  exact ⟨reverse_realizes, len, n, ord, fun _ _ ok eq =>
+    reverse_markers_lower_bound (optimal_repeats_only_h ok.realizes (Nat.le_of_eq eq))
+      (covers_sounds ok.realizes) ok⟩
+
+/-- If only closing positions cost anything, eleven is both necessary
+and sufficient. No minimality claim is made for the 231 sound slots. -/
+theorem endpoint_minimum :
+    Represents chainSounds chainEnds ∧ chainEnds.length = 11 ∧
+    ∀ xs ms, Represents xs ms → 11 ≤ ms.length :=
+  ⟨chain_represents, chain_sizes.1, fun _ _ => unrestricted_markers⟩
+
+private def swapEO : Sound → Sound
+  | .e => .o
+  | .o => .e
+  | x => x
+
+/-- The 41 target *sets* cannot distinguish the traditional arrangement
+from one that exchanges e and o. An optimal order need not be unique. -/
+theorem another_optimum :
+    ∃ xs, xs ≠ sounds ∧ xs.length = 43 ∧ Represents xs ends := by
+  have symm : ∀ c ∈ inventory, ∀ x ∈ sounds, denote c (swapEO x) ↔ denote c x := by
+    decide +kernel
+  have inv (x) : swapEO (swapEO x) = x := by cases x <;> rfl
+  refine ⟨sounds.map swapEO, by decide, by rw [List.length_map, sounds_length], ?_⟩
+  intro c hc
+  obtain ⟨lo, hi, mem, spec⟩ := traditional_represents c hc
+  refine ⟨lo, hi, mem, fun x => ?_⟩
+  constructor
+  · intro yes
+    obtain ⟨i, li, ih, oi⟩ := (spec (swapEO x)).mp ((symm c hc x (mem_sounds x)).mpr yes)
+    refine ⟨i, li, ih, ?_⟩
+    unfold Occurs at *
+    rw [List.getElem?_map, oi]
+    exact congrArg some (inv x)
+  · rintro ⟨i, li, ih, oi⟩
+    unfold Occurs at oi
+    rw [List.getElem?_map] at oi
+    cases h : sounds[i]? with
+    | none => simp [h] at oi
+    | some z =>
+      have eq : swapEO z = x := by simpa [h] using oi
+      rw [← eq, symm c hc z (mem_sounds z)]
+      exact (spec z).mpr ⟨i, li, ih, h⟩
+
+end Panini
