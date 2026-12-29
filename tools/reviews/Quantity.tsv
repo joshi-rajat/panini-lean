@@ -1,0 +1,21 @@
+# sources aafa9a7c6f78cfd48ca6ccd2194b99e29f141999ad1d401bfe28d3cd7e67f593
+1.2.27	pass	The duration must match precisely and the single aC test blocks both clusters and equal-length vowel groups.
+1.2.28	pass	The named substitution event selects exactly a single vowel site. A literal replacement carries no such event.
+1.2.29	pass	Only a nonempty upper-register record on one vowel qualifies, matching Kāśikā's relative place criterion.
+1.2.30	pass	The nonempty lower-register requirement excludes empty evidence, mixtures and consonants.
+1.2.31	pass	Both qualities must occur within one vowel. Their timing belongs to the next rule.
+1.2.32	pass	Kāśikā explicitly gives a half-mātrā high onset for all three lengths. The code realizes its low-remainder reading throughout.
+1.2.33	pass	The distant call levels the complete address, including when the addressee is plural.
+1.2.34	pass	Only ritual use of a mantra triggers the default. All three named exceptions are excluded before the later qualifications.
+1.2.35	pass	Ritual vauṣaṭ has both raised and level delivery, with a distinct ordinary vaṣaṭ outside the rule.
+1.2.36	pass	The free Vedic reading permits preservation or leveling even in private study, before the formula prohibition.
+1.2.37	pass	No flat reading survives for the Subrahmaṇyā. The ordered accent transformation includes the following lexical exception.
+1.2.38	pass	The change to low is restricted to derived svaritas of deva and brahman in that formula, excluding existing lows.
+1.2.39	pass	The left scan precisely recognizes an unbroken low run after svarita and yields to 1.2.40 before a peak.
+1.2.40	pass	The next contiguous high or svarita triggers deeper lowering on a low, independently of the preceding accents.
+1.2.41	pass	Exactly one non-indicatory sound must remain in a delimited affix, excluding non-affixes of equal length.
+1.2.42	pass	The common-denotation test applies to all immediate members and excludes other compound types.
+1.2.43	pass	The relevant nominative is the one in the compounding prescription. The member's expansion case does not control the designation.
+1.2.44	pass	Tests fixed case against genuine variation of the partner and expressly excludes using this basis for initial placement.
+1.2.45	pass	The lexical test implements the Laghu's separate restrictions on roots, affixes and affix-final forms before the aggregate restriction.
+1.2.46	pass	The combined test covers kṛt and taddhita endings and restricts word aggregates to compounds, retaining meaningful prefixal and internal derivatives.

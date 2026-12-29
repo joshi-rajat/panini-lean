@@ -1,0 +1,56 @@
+# sources 4cae88ba2aceddf942e53ada50a83292628385eea9e3472007890872dbc89880
+6.4.23	pass	Restricts loss of the next n to śnam, with an actual stem reconstruction and a lexical na control.
+6.4.24	pass	Tests penultimate n, final consonant, anidit and effective marking separately before the supplementary cases.
+6.4.25	pass	All three underlying spellings lose n before śap without imposing a k or ṅ marker on it.
+6.4.26	pass	Adds rañj to śap deletion while rejecting ghañ on this ground.
+6.4.27	pass	Restricts ghañ deletion to action and instrument, allowing the locative contrast raṅga.
+6.4.28	pass	Requires speed and returns the complete fixed syada without n or vṛddhi.
+6.4.29	pass	The five noun stems check the required prior members and distinguish Uṇādi man from ghañ.
+6.4.30	pass	Reverential añc preserves n precisely at a site of the general deletion.
+6.4.31	pass	Both skand and syand retain n when deletion would be active, accommodating loss of kit with iṭ separately.
+6.4.32	pass	Treats arbitrary j-final stems and augmented naś, checking both nasal outcomes before effective ktvā.
+6.4.33	pass	Provides both retained and deleted n of bhañj under ciṇ independently of the ordinary marker condition.
+6.4.34	pass	The two śās entries are distinguished and both receive the stated kvip extension. The output precedes retroflexion.
+6.4.35	pass	Replaces the whole instructional root before hi without requiring ṅit, including pit hi.
+6.4.36	pass	Returns ja for lexical han before hi and excludes the intensive distinguished at the end of Nyāsa on 35.
+6.4.37	pass	Original accent, vanati or tanādi combines with nasal final, actual jhal onset and effective markers to give deletion.
+6.4.38	pass	Only final m admits retention under lyap, with obligatory loss for the other eligible nasals.
+6.4.39	pass	The unchanged stem protects both the nasal and preceding vowel before ktic, ahead of the special san rule.
+6.4.40	pass	The primary prescription deletes m of gam before kvip. Further gamādi supplements have separate status.
+6.4.41	pass	Reopens the nasal domain for viṭ and vanip and replaces just the final nasal by ā.
+6.4.42	pass	Requires a jhal onset on both branches including san, thus excluding intervening iṭ.
+6.4.43	pass	Allows both n and ā for all three roots under marked y onset, except jan with śyan.
+6.4.44	pass	Both outcomes apply to tanoti with the actual yak suffix, excluding other y onsets.
+6.4.45	pass	The three outcomes of san plus ktic correctly include loss of the root final, leaving the suffix intact.
+6.4.48	pass	Drops a before an ārdhadhātuka while preserving the distinction from long ā.
+6.4.49	pass	The aggregate reading deletes the entire postconsonantal ya only at a morpheme boundary.
+6.4.50	pass	For kyac and kyaṅ the program returns both full deletion and the y left after independent a loss.
+6.4.51	pass	Handles both ṇi affixes and excludes aniṭ niṣṭhā per the first reading of 52.
+6.4.52	pass	Identifies kta and ktavatu with actual iṭ, contrasting the unaugmented participle.
+6.4.53	pass	The fixed mantra outcome joins the shortened jan base with augmented tṛc to obtain janitṛ.
+6.4.54	pass	The parallel prescription for śam checks sacrificial use and produces the agent stem śamitṛ.
+6.4.55	pass	Tests all six affix identities from ām through iṣṇu and effects positive ay substitution.
+6.4.56	pass	Checks the short vowel one intervening sound before ṇi in the current stem, then replaces ṇi by ay before lyap.
+6.4.57	pass	Admits the two lexical āp roots with or without ay and excludes the apparent āp formed from iṅ.
+6.4.58	pass	Limits the Vedic lengthening before lyap to the yu and plu entries specified in Nyāsa.
+6.4.59	pass	Handles both unmarked kṣi entries before lyap outside the earlier register restriction and excludes the marked harm root.
+6.4.60	pass	Builds the long stem for niṣṭhā outside bhāva and karman under the stated ṇyat interpretation.
+6.4.61	pass	Both lengths in ākrośa or dainya retain the inherited restriction on niṣṭhā meaning.
+6.4.63	pass	Assigns yuṭ to the actual vowel-initial marked suffix after dīṅ, preserving the stem boundary.
+6.4.64	pass	Both marked and iṭ cases require a vowel-initial ārdhadhātuka, accounting for the negative sīyuṭ example.
+6.4.65	pass	Replaces final ā by ī before yat, giving the local form prior to guṇa.
+6.4.66	pass	Includes the stated mā and gā alternatives while distinguishing drinking pā and jahāti from their homonyms in the marked hal domain.
+6.4.67	pass	The marked liṅ override gives e and rejects the unmarked middle ending.
+6.4.68	pass	The two options require an initial cluster of the aṅga itself and a non-ghvādi entry.
+6.4.69	pass	The lyap prohibition preserves ā in the inherited domain before the meṅ qualification.
+6.4.70	pass	The meṅ option gives short i or ā before lyap without adding an unsupported apa restriction.
+6.4.71	pass	The default aṭ result includes initial udātta and all three lakāras.
+6.4.72	pass	The āṭ override inspects the actual vowel onset and supplies the accent on the new initial sound.
+6.4.74	pass	The syntactic māṅ condition blocks both augment types and any new accent even without adjacency.
+6.4.77	pass	Applies the appropriate iy or uv expansion under śnu, root and bhrū identities with actual vowel onset.
+6.4.78	pass	Abhyāsa expansion inspects the next sound and excludes both quantities of the same vowel class.
+6.4.79	pass	Requires lexical strī, accommodating shortened compounds and the effective onset after nuṭ.
+6.4.80	pass	Restricts the two pre-coalescence outcomes to am and śas with the lexical strī conditions.
+6.4.81	pass	Uses iṇ in the root reading and gives y without silently extending the rule to all ik or iṅ cases.
+6.4.82	pass	The independent cluster and prior-member tests allow un-nī but exclude yava-krī and unrelated prior members.
+6.4.83	pass	Carries the root-internal cluster and preceding-member restrictions into u-vowel stems and additionally requires sup.

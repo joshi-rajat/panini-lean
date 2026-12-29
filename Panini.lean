@@ -1,16 +1,70 @@
+import Panini.PluralTrace
+import Panini.LiveBhis
+import Panini.DeclensionPriority
+import Panini.GradeResolution
+import Panini.CertificateIndex
+import Panini.LocalCoverage
+import Panini.Forks
+import Panini.Certified
+import Panini.ReadingContrast
+import Panini.TextLookup
 import Panini.Total
 import Panini.Chains
 import Panini.Width
 import Panini.TwoClasses
 import Panini.Conflict
+import Panini.Catalog
+import Panini.Inheritance
+import Panini.Rounds
+import Panini.ReadingList
+import Panini.Reduction
+import Panini.Orientation
+import Panini.ElevenOrder
+import Panini.TwelveMinimum
+import Panini.Readback
+import Panini.Batches
+import Panini.Tradeoff
+import Panini.Frontier
+import Panini.Priority
+import Panini.Initial
+import Panini.Pragrhya
+import Panini.Labels
+import Panini.Pronouns
+import Panini.Indeclinables
+import Panini.Substitution
+import Panini.Elision
+import Panini.Context
+import Panini.Fruit
+import Panini.FruitAgreement
+import Panini.GradeAgreement
+import Panini.PriorityAgreement
+import Panini.Integrated
+import Panini.Words
+import Panini.Record
+import Panini.Grammar
+import Panini.Concordance
+import Panini.Nominal
+import Panini.Derivation
+import Panini.Pac
+import Panini.Bhavanti
+import Panini.Aja
+import Panini.Experiments
+import Panini.Nagari
+import Panini.Script
+import Panini.Identification
+import Panini.Starts
+import Panini.Forced
+import Panini.Recital
+import Panini.GradeNames
 
 /-!
-# Pāṇini's sound groups
+# Pāṇini's grammar and sound groups
 
 `Represents xs marks` requires a contiguous slice ending at a member of
 `marks` for each of the 41 target sets. Positions count occurrences. The
 targets do not stipulate the order or the starting label of a competitor.
-The separate declension example is in `Panini.Conflict`.
+See `Panini.Catalog` for numbering, `Panini.Conflict` and `Panini.PriorityStudy`
+for competing rules and `Panini.Fruit` for a derivation with a checked trace.
 -/
 
 namespace Panini

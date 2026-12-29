@@ -1,0 +1,39 @@
+# sources 7195ca46e32079d4308adfed89a5812fe6809a0e102c3cf6ce460da74dd6fb40
+7.4.49	pass	Reconstructs final s as t only at an s-initial ārdhadhātuka junction, preserving both surrounding sequences.
+7.4.50	pass	Deletion requires the s of tāsi or as and the next s. It correctly drops the ārdhadhātuka test.
+7.4.51	pass	Both antecedent identities remain in the r-onset deletion rule despite the practical predominance of tāsi.
+7.4.52	pass	The effective e ending of the cited middle forms selects h in place of final s of tāsi or as.
+7.4.53	pass	Only the final ī of dīdhī or vevī disappears before y or the i class.
+7.4.54	pass	The vowel edit gives is for both mi roots, all three mā entries, ghu, the five further roots and injury rādh. Effective s excludes intervening iṭ.
+7.4.55	pass	The āp, jñapi and ṛdh cases receive long ī in effective s-initial san, before the independent r continuation.
+7.4.56	pass	Both i and ī remain possible for dambh through the carried ca reading with s-initial san.
+7.4.57	pass	Muc with no intended syntactic object has both the o and retained-kit branches in the san context.
+7.4.58	pass	The four actual preceding changes license deletion of the whole copy. Retained kit and mere san-like treatment do not.
+7.4.59	pass	The copy site receives the corresponding short vowel, including the diphthong reductions, outside the specified ac context.
+7.4.60	pass	Ordinary retention leaves the first sound and exactly the later vowels, including in vowel-initial copies.
+7.4.61	pass	The first-pair test now excludes interior śc in vṛśc while retaining the ch after initial tuk in ucicchiṣati. Both controls agree with Kāśikā and Bālamanoramā at https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.4.61.htm.
+7.4.62	pass	All five velars and h receive the matching palatal at the intermediate stage. Bālamanoramā explicitly supports h to jh before deaspiration.
+7.4.63	pass	The present-stem key distinguishes kavate from kauti and kuvate and keeps k in the yaṅ copy.
+7.4.64	pass	The retained k requires both the kṛṣ lexical entry and Vedic yaṅ.
+7.4.66	pass	Final ṛ or ṝ yields ar including the r continuation prior to another consonant reduction, without a Vedic limit.
+7.4.67	pass	Dyut and the direct causative svāpi give the respective glide edits, excluding a further layer on svāpi.
+7.4.68	pass	Only liṭ of vyath substitutes i for copied y while preserving v.
+7.4.69	pass	The iṇ vowel lengthens only when the perfect ending has kit status, allowing yaṇ in the underlying base.
+7.4.70	pass	The initial liṭ a lengthens without a kit test. Nyāsa supports excluding a shortened original ā.
+7.4.71	pass	The preceding lengthening is checked and n prefixed to the two-consonant base, counting the r component of ṛ.
+7.4.72	pass	The exceptional n insertion distinguishes aśnoti from aśnāti and retains the prior lengthening without a two-consonant requirement.
+7.4.73	pass	The simple bhū perfect replaces copy-final u by a. Tattvabodhinī explicitly defends extending the citation to passive uses.
+7.4.75	pass	Ślu and the exact three entries ṇijir, vijir and viṣḷ condition the guṇa replacement.
+7.4.76	pass	The three specified ślu roots receive i, correctly distinguishing ohāṅ from the root of jahāti.
+7.4.77	pass	Arti and piparti preserve the ślu condition and take i at the adjusted copy vowel as in Nyāsa.
+7.4.79	pass	Only short copy-final a becomes i under san, excluding ā.
+7.4.80	pass	Both u quantities take i under san at the required immediate labial, glide or j followed by a or ā.
+7.4.81	pass	All six roots allow either retention or i with one intervening sound before the required glide and vowel in san.
+7.4.82	pass	The guṇa mapping covers the ik series with liquid continuations in yaṅ and specifically yaṅ-luk.
+7.4.83	pass	The vowel-in-copy construction and kit augment veto in both intensive settings match the conclusion of Bālamanoramā.
+7.4.84	pass	All eight entries append nī with k marker to the copy in either intensive history, preserving the current base.
+7.4.85	pass	Short a, original quantity and a nasal-final base condition nuk. The output preserves the anusvāra and word-edge treatment.
+7.4.86	pass	The six specified roots receive nuk and the daś citation also removes the nasal of daṃś when still present.
+7.4.87	pass	Car and both phal entries receive nuk, consistent with the two senses explicitly included by Nyāsa.
+7.4.88	pass	Only the postcopy root receives short u in the two intensive contexts, leaving later lengthening separate.
+7.4.89	pass	The same roots receive u before a t-initial suffix with no inherited intensive or postcopy restriction.

@@ -1,240 +1,98 @@
 # Pāṇini in Lean 4
 
-## Who was Pāṇini, and what is the Aṣṭādhyāyī?
+Pāṇini’s *Aṣṭādhyāyī* (“Eight Chapters”) describes how to build Sanskrit words
+using short rules called *sūtras*. Some rules repeat word for word. If all
+you have is the wording, can you tell which rule you are reading?
 
-**Pāṇini** was a scholar in ancient India. His book on Sanskrit grammar
-is known as the [**Aṣṭādhyāyī**](https://learnsanskrit.org/guide/vyakarana/introduction/)
-(अष्टाध्यायी). The title means **“The Eight Chapters.”** The book uses
-nearly 4,000 short rules, called *sūtras*, to explain how to build words
-and how their forms change in a sentence.
+This repository pairs **each of the 3,983 numbered entries** in
+[one edition](https://github.com/ashtadhyayi-com/data/blob/1ad4bfdf66bf73763e4be689d37382e46288bfe4/sutraani/data.txt)
+with an executable test, a written interpretation and a Lean proof that
+the two agree for every input in that model. The long-term goal is to
+connect these local proofs into a verified grammar of all eight chapters.
 
-## How do you say “two fruits” in Sanskrit?
+[Find a proof](reports/README.md) · [Browse the readings](reports/certificates.csv) · [Check the results](#reproduce-the-results)
 
-In English, we say “two fruits” and “three fruits.” The word *fruits*
-stays the same. In Sanskrit, the ending of the word can tell you that
-there are exactly two. Here is how [the word for fruit](https://learnsanskrit.org/guide/nominals/a-stems/)
-changes when it is the subject of a sentence.
+## Eleven rules with the same wording
 
-| How many? | Sanskrit | In Roman letters |
-|---|---|---|
-| One fruit | फलम् | *phalam* |
-| Exactly two fruits | फले | *phale* |
-| Three or more fruits | फलानि | *phalāni* |
+**बहुलं छन्दसि** (*bahulaṃ chandasi*) appears [eleven times](reports/repeated.md).
+At [7.3.97](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.97.htm)
+the question is whether to insert a long *ī* before an ending. At
+[7.4.78](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.4.78.htm)
+it is whether to use a short *i* in the repeated part of a verb.
+The [two Lean tests](Panini/Certified/VelarClass.lean) ask different
+questions of the supplied Vedic evidence.
 
-## What are we building?
+Give a lookup program one query per numbered entry and require a single
+answer. Here is the best it can do with each kind of information.
 
-**Our goal is to turn all eight chapters into rules a computer can follow
-and check.** Imagine asking the computer to use *phala* (“fruit”) as the
-subject of a sentence about two fruits. We want it to give the answer
-*phale* and show which rule justifies each step along the way.
+| What the program sees | Correct at best | Misses |
+|---|---:|---:|
+| Exact Sanskrit wording | 3,914 | 69 |
+| Wording plus chapter and quarter | 3,967 | 16 |
+| Wording plus the nearest source of inherited words | 3,983 | 0 |
+| Wording plus the immediately following text | 3,983 | 0 |
 
-We use [Lean 4](https://lean-lang.org/), a programming language that can
-check mathematical proofs. If scholars read a rule in two different ways,
-we can write down both versions and see where they give different answers.
-Lean checks what follows from each version. Sanskrit scholars still have
-to decide which reading best fits the text.
+**Why 69 misses?** The edition has 3,914 distinct wordings. For each
+wording, a program that always returns the same answer can get one
+occurrence right. Returning the first match achieves that limit.
+The [Lean proof](Panini/TextLookup.lean) also shows that the current
+wording paired with the text of the latest earlier source listed by
+the editors, or a marker for its absence, retrieves the same proof as
+a lookup by number.
 
-## Milestones
+**How much does perfect identification tell us?** Even the following
+text works. Shuffling the recorded source labels among the 116 entries
+with repeated wording still gives perfect identification in **76.42%**
+of assignments. A successful lookup alone therefore gives little
+evidence that a source supplies the right grammatical condition.
+The [control study](reports/context-controls.md) gives the exact counts
+and separates the Python calculations from the Lean theorems.
 
-### 27 December 2026 — First objective achieved
+## What has Lean verified?
 
-The fruit example illustrates the long-term goal. So far, we have used
-Lean to check proofs about two smaller questions.
+The [index](reports/CertifiedIndex.lean) covers every valid number in
+**32 sections across eight chapters**, once each. Each [local proof](Panini/RuleExact.lean)
+checks that the program accepts every answer allowed by its specification
+and rejects every other answer in its domain. Each also exhibits an
+accepted and a rejected input.
 
-**[Why does the sound h appear twice?](#why-the-sound-h-occurs-twice)**
+For example, [1.1.7](Panini/Certified/Opening.lean) tests whether an
+entire sequence forms a consonant cluster. *kr* passes, *k* is too short
+and *kar* contains a vowel. The theorem covers arbitrary sequences.
 
-“Monday through Friday” names five days by giving just the start and end.
-Pāṇini uses a similar shortcut for groups of sounds in a list. We proved
-that any list using this shortcut for all 41 groups we studied must
-include *h* at least twice. Under [our counting rules](#what-counts-as-short),
-the traditional list is as short as possible. Its 43 sound positions
-and 14 end markers take up **57 places in total**.
+The project used AI to write and review formalizations. A different AI
+agent reviewed each reading. The [review record](docs/certification.md)
+documents assumptions and [corrections](docs/2026-12-29-local-coverage.md).
+Independent Sanskrit scholarship is needed to evaluate the interpretations.
+Some rules assume an analyzed word or evidence from a particular passage.
+**A proof of the full grammar remains open.** It requires showing how
+the inputs arise, how competing rules interact, and which complete
+derivations are possible.
 
-**[Which rule wins when several apply?](#what-can-two-words-tell-us-about-rule-priority)**
+## Explore a disagreement
 
-We studied three rules that can change the ending of a word or the vowel
-just before it. We tested them on two forms of the word *mantra*.
-In our model, only one way of ranking the rules gives the right answer
-in both cases without also allowing unwanted forms. Two different
-explanations lead to that same ranking. To tell them apart, we need
-an example where their predictions differ.
+[Download the offline proof reader](https://raw.githubusercontent.com/joshi-rajat/panini-lean/main/reports/explorer.html)
+and open the saved HTML file in a browser. Search for **3.3.120**.
+Does a place where people cross a river have to be an established name
+for a particular suffix to apply? Change the two selections to compare
+the strict reading with a model that admits the Kāśikā’s river example.
+[Lean characterizes every disagreement](Panini/ReadingContrast.lean)
+between the two programs. [Read the assumptions](docs/interpretations.md).
 
-All 15 modules passed the proof audit at
-[commit `353139e`](https://github.com/joshi-rajat/panini-lean/commit/353139edc35b007b7fd5c4cddd428e2ab0c55117).
-[Read the main theorems](Panini.lean) or [reproduce the checks](#reproduce-the-verification).
+## Reproduce the results
 
-## Research questions for the full grammar
-
-- Which rules apply at each step? When several apply, how do we choose?
-- Can the rules send us around in circles, or do we always reach an answer?
-- If we start with different rules, can we still reach the same answer?
-  When does Sanskrit allow more than one answer?
-- Can two rules give contradictory instructions?
-- Using examples and rules checked independently by Sanskrit scholars,
-  how can we tell whether the computer misses a valid form or accepts
-  an invalid one?
-- Can we remove any rules or symbols without changing the results?
-
-The [open questions from the first two studies](#open-questions) give
-concrete next steps toward these goals.
-
-## Why the sound h occurs twice
-
-**Three sound classes force h to occur twice.** Any two classes can always
-be put in a single list without repeating a sound. Three is therefore the
-smallest possible example. The result holds even if the other sounds can
-repeat as often as desired.
-
-The proof uses the way Pāṇini groups sounds in the
-[Śivasūtras](https://learnsanskrit.org/panini/shivasutras/), a list of
-sounds arranged in 14 rows.
-
-## The short proof
-
-Each group must occupy an unbroken stretch of the list. To see the
-problem, keep only four sounds and cross out the rest. A stretch that
-was unbroken stays unbroken. A check mark means the group includes
-that sound.
-
-| Group | Example rule | a | h | ñ | ś |
-|---|---|:---:|:---:|:---:|:---:|
-| aṬ | 8.3.3 | ✓ | ✓ | | |
-| haŚ | 6.1.114 | | ✓ | ✓ | |
-| śaL | 3.1.45 | | ✓ | | ✓ |
-
-Suppose *h* appears just once. Each group must connect that *h* to one
-of *a*, *ñ* or *ś* without passing through either of the other two.
-There are three sounds to reach and only two directions to go. At least
-two sounds must lie on the same side of *h*. To reach the farther one,
-we would have to pass through the nearer one. That breaks the rule.
-Even if those three sounds repeat, we can pick one occurrence from
-each group and use the same argument.
-
-With both occurrences, the traditional order restricted to the four
-sounds is **a h ñ ś h**. Each required pair now sits together. For
-the converse, put any two sets P and Q into four blocks in this order
-— P only, both, Q only, neither. P and Q each occupy consecutive blocks.
-See [the proof for h](Panini/Minimum.lean) and [the two-set construction](Panini/TwoClasses.lean).
-
-## What counts as short?
-
-The target is [41 distinct sets](Panini/Inventory.lean) of 42 sound labels.
-A competitor may reorder the sounds, repeat any label, and choose a new
-start and end for every group. Each group has to be exactly the set of
-labels in one interval. All the intervals must end at designated cuts.
-Many groups may share one cut. We count cut positions, so the repeated
-marker letter Ṇ at rows 1 and 6 contributes two positions.
-
-| Question | Exact minimum | Checked witness |
-|---|---:|---|
-| How many sound positions are needed? | 43 | Traditional order |
-| With just 43 sounds, how many closing positions? | 14 | Traditional order |
-| How many positions in total, at equal cost per sound and cut? | 57 | 43 + 14 |
-| At 43 sounds, what if consonantal l comes before a? | 17 cuts | [Reordered sounds](Panini/Markers.lean) |
-| How few cuts if extra sounds are free? | 11 cuts | [11 nested families](Panini/Chains.lean) using 231 sound positions |
-
-The last construction proves 11 is attainable. The minimum number of
-sound positions at 11 cuts is a separate question. One cannot infer a
-unique order from optimality either. Exchanging e and o preserves every
-target set in this model.
-
-The proof of [the total of 57](Panini/Total.lean) counts extra copies and
-cuts together. A sound that occurs only once needs a cut after it. If
-two such sounds have groups separating them in both directions, their
-first following cuts must differ. We choose a list of sounds with this
-property, charging each either to its own cut or to its extra copy.
-The relative order of y and v accounts for the final unit of cost.
-For [the lower bound of 11](Panini/Width.lean), intervals that end
-together are nested, yet the inventory contains eleven groups that are
-pairwise incomparable under inclusion.
-
-## What can two words tell us about rule priority?
-
-[The second model](Panini/Conflict.lean) starts with a short-a stem and
-four case endings. It tests 7.1.9 (replace *bhis* with *ais*), 7.3.102
-(lengthen the stem vowel) and 7.3.103 (change it to *e*). Eligibility
-uses the actual decoded yaÑ and jhaL groups. The scores are fixed natural
-numbers, higher scores win and ties retain all top outcomes.
-
-Requiring *mantraiḥ* and *mantrebhyaḥ* as the unique outputs forces
-**7.1.9 > 7.3.103 > 7.3.102**. Either target alone leaves room for other
-orders. Always taking the later rule produces the erroneous *mantrebhiḥ*
-in this fragment. The traditional reading also considers relative strength.
-Our two simplified policies, favoring a suffix change or favoring a strict
-exception within the sample, agree on every modeled state.
-
-This is a conditional result about the specified rules, targets and
-rendering. The separate *ajābhiḥ* example illustrates how the stage of
-feminine stem formation affects eligibility. Which schedule Sanskrit
-licenses, and how 1.4.2 works throughout the grammar, remain open here.
-
-## Reproduce the verification
-
-Run from this directory.
+Use [Lean 4.19.0 and Lake](https://lean-lang.org/install/) with Python
+3.9 or later. Run these commands from the repository root.
 
 ```sh
 ./verify.sh
+python3 tools/context_controls.py
 ```
 
-Use [Elan](https://github.com/leanprover/elan) with the included
-`lean-toolchain`, or put Lean 4.19.0 and Lake on the path. The project
-uses the standard distribution only. The same checks can be run with
-`lake build` and `lake env lean Audit.lean`.
+The first command builds the library, [audits theorem dependencies](Audit.lean),
+checks the numbered index and regenerates the reports. The second
+prints just the context comparison using the included data.
 
-[Panini.lean](Panini.lean) collects the main statements. [Audit.lean](Audit.lean)
-walks the transitive dependencies of all imported project theorems, including
-private lemmas. It rejects any axiom beyond `propext`, `Classical.choice`
-and `Quot.sound`. This catches unfinished proofs. The code uses no
-`native_decide`. The finite certificates are checked by the Lean kernel.
-
-## Open questions
-
-- What is the minimum sound count for 11, 12 or 13 cuts? The current
-  11-cut witness gives an upper bound of 231 sounds.
-- Which orders attain the total cost of 57 with more than 43 sounds,
-  if any?
-- Which additional rules and attested forms could distinguish competing
-  readings of 1.4.2? The two policies currently agree on every state.
-
-## Updating the project
-
-Import new proof modules through [Panini.lean](Panini.lean) so the audit
-visits them. Run `./verify.sh` before pushing. For a change confined to
-the proof library and documentation, the following commands stage those
-files and show the proposed update.
-
-```sh
-git add -- Panini/ Panini.lean README.md
-git diff --cached
-```
-
-The [GitHub Actions template](ci/verify.yml) is inactive. A maintainer
-with workflow access can move it to `.github/workflows/verify.yml` to run
-the same checks on pushes and pull requests.
-
-## Sources and modeling choices
-
-- [The Śivasūtras](https://learnsanskrit.org/panini/shivasutras/) and
-  [the Sanskrit sound table](https://prakrit.info/vrddhi/grammar/chapter-1/)
-  give the [14 rows](Panini/Table.lean). We interpret literal membership
-  before extensions to related sounds. Written abbreviations and intervals
-  are distinct. The same written marker can identify two rows.
-- [Wiebke Petersen’s paper](https://user.phil.hhu.de/~petersen/paper/petersen_jolli_proof.pdf#page=6)
-  distinguishes minimizing sound repetitions first from minimizing total
-  length. The [combined bound](Panini/Total.lean) permits arbitrary repetitions
-  and counts one unit per sound position and per cut.
-- [Petersen’s dissertation](https://docserv.uni-duesseldorf.de/servlets/DerivateServlet/Derivate-16535/petersen_dissertation.pdf#page=40),
-  figure 2.7, pp. 32–34 and §6.1, motivates the inventory and the
-  sound-first optimization problem. We separate the two aṆ readings, use
-  the later Ṇ for iṆ, and omit the disputed *rĀ* entry. The
-  [sūtra index](https://sanskritdocuments.org/~sanskrit/learning_tools/ashtadhyayi/)
-  helps check the Sanskrit forms. No historical novelty is claimed.
-- [Rishi Rajpopat’s thesis](https://www.cam.ac.uk/system/files/rajpopat_phd_thesis_15_dec_2022.pdf#page=51)
-  discusses the competing operations. [Peter Scharf’s review](https://www.sanskritlibrary.org/pub/scharf-ReviewOfRajpopat-InPaniniWeTrust.pdf#page=4)
-  and [Rajpopat’s reply](https://list.indology.info/pipermail/indology/attachments/20230410/9738f590/attachment.pdf#page=1)
-  motivate the scheduling example.
-
-Lean verifies the consequences of these definitions. Textual interpretation,
-the choice of inventory, and the accuracy of transcription require separate
-scholarly judgment. Alternative layouts here may identify occurrences by
-position. We make no claim that each one gives unambiguous spoken codes.
+[Earlier work and scope](docs/research-contribution.md) ·
+[Milestones and worked examples](docs/project-history.md) ·
+[How rules combine in two plural forms](reports/plurals.md)

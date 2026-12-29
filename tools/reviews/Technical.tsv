@@ -1,0 +1,27 @@
+# sources 6e473eb30eb34173090e337762d9d687f1cc6761ecf66cf0e6cfd8f62859354a
+1.1.64	pass	The decomposition starts at the final vowel and includes the full coda. SilentCoda excludes an earlier vowel and the scan fails without any vowel.
+1.1.65	pass	The reverse index is equivalent to a two-segment tail decomposition. It selects a single penultimate sound, even with a final cluster.
+1.1.47	pass	Locating the last vowel works for both m-marked suffixes and augments. The lexical masj and specific num must coincide for the exceptional pre-j slot.
+1.1.60	pass	A nonempty expected occurrence and silence of every aligned output chunk distinguish loss from a vacant position. Non-affix losses are included.
+1.1.61	pass	The event requires disappearance of the whole affix. The prescription's actual word fixes which one of luk, ślu or lup applies.
+1.1.62	pass	The test carries whole-affix identity only. It excludes the partial sīyuṭ deletion, a purely sound-based condition and the named aṅga exceptions.
+1.1.63	pass	Comparing ordinary and locus-specific evidence restricts suppression to named losses affecting the aṅga. Other effects and simple lopa survive.
+1.1.49	pass	Unbound genitives are detected per occurrence in the supplied substitution frame. A fixed syntactic dependency such as a relation to upadhā excludes that occurrence.
+1.1.66	pass	Adjacent sequence decomposition proves the ordered operand immediately precedes the reference for a contextual locative. Intervening units fail.
+1.1.67	pass	The ablative reverses the context and operand while retaining adjacency. The structural proof rules out both gaps and the opposite order.
+1.1.52	pass	The default case replaces only the last sound and checks the entire preserved prefix. The ablative and competing whole-replacement scopes are separated.
+1.1.53	pass	Marked ṅ defeats mere multiplicity in the final-position frame, while the specifically identified tātaṅ has the other function described by Kāśikā.
+1.1.54	pass	The after-ablative frame restricts first-position replacement. The test preserves the actual tail and yields to whole substitution.
+1.1.55	pass	Counting only pronounced sounds permits anekāl and treating marked ś separately covers even one-sound śi. The special force of ṅ and tātaṅ exception are distinguished.
+1.1.56	pass	The combined grammatical evidence preserves independent properties of the substitute as warranted by vat. Segment-dependent tests cannot use this license.
+1.1.57	pass	The original must be a single vowel, the cause later and the operand earlier. The test gives the original view subject to the stated prohibitions.
+1.1.58	pass	All ten headings are accounted for. Varac is tested as the cause and the closing qualification restricts y-loss, accent and lengthening to zero replacements.
+1.1.59	pass	The triggering occurrence is checked by identity and vowel onset, with original form available only during reduplication and the actual replacement subsequently restored.
+1.1.69	pass	The second Ṇ, u markers, affix exclusion and t boundary are explicit. Place and effort, with the liquid convention and vowel-consonant divide, determine homogeneous candidates.
+1.1.70	pass	Both technical t positions are accepted and equal time is required independently of accent. The cited independent reading extends beyond aṇ.
+1.1.71	pass	The slice contains the opening and actual intervening items. Terminal markers on affixes count as endpoints while initial ṭ of ṭā fails as a closer.
+1.1.73	pass	The first vowel is independently localized and checked against the duration-qualified vṛddhi set. Separate name and compound supplements are outside this stated ground.
+1.1.74	pass	The two inventories agree for all twelve entries after restoring the u marker of honorific bhavatu. A bare participial bhavat and arbitrary extensions are excluded.
+1.1.75	pass	The geographical reading requires an eastern territory and initial vowel e or o. An eastern river and a western settlement are excluded on independent grounds.
+1.1.48	pass	Secondary articulatory place among short ik choices yields i for e and ai, u for o and au. The output and requested duration must both be short.
+1.1.68	pass	The mode-dependent relation distinguishes self-reference from technical bearers and all four supplementary marker patterns. Mātsya-related synonymy is limited to the mīna exception.

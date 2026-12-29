@@ -11,5 +11,49 @@ if ! command -v lake >/dev/null 2>&1; then
 fi
 export LEAN_NUM_THREADS="${LEAN_NUM_THREADS:-3}"
 lake env lean --version
+# Avoid launching all the independent compilers at once on a fresh checkout.
+# Lake will still check every dependency when it builds the library below.
+for group in Batch Integration Grammar Derivation Certified; do
+  set --
+  for src in Panini/"$group"/*.lean; do
+    [ -f "$src" ] || continue
+    name=${src##*/}
+    name=${name%.lean}
+    if [ "$src" -nt ".lake/build/lib/lean/Panini/$group/$name.olean" ]; then
+      set -- "$@" "Panini.$group.$name"
+      if [ "$#" -eq 3 ]; then
+        lake build "$@"
+        set --
+      fi
+    fi
+  done
+  if [ "$#" -gt 0 ]; then
+    lake build "$@"
+  fi
+done
 lake build Panini
-lake env lean Audit.lean
+PANINI_EXACT=.lake/exact.tsv PANINI_THEOREM_LOG=.lake/theorems.tsv PANINI_DEPENDENCIES=.lake/edges.tsv \
+  PANINI_MODULES=.lake/modules.txt lake env lean Audit.lean
+lake env lean --run tools/ExportCatalog.lean > .lake/catalog.tsv
+lake env lean --run tools/ExportScope.lean > .lake/scope.tsv
+python3 tools/scope_report.py
+lake env lean --run tools/ExportReduction.lean > .lake/kept.tsv
+python3 tools/reduction.py
+python3 tools/rounds.py
+lake env lean --run tools/Nagari.lean > .lake/readings.tsv
+lake env lean -DwarningAsError=true --run tools/CompareReadings.lean > .lake/contrast.tsv
+python3 tools/transcription.py
+python3 tools/test_context_controls.py
+python3 tools/context_controls.py > reports/context-controls.md
+lake env python3 tools/checks.py
+lake env lean --run tools/Layout.lean all > reports/layouts.md
+lake env lean --run tools/Layout.lean names > reports/abbreviations.md
+lake env lean --run tools/Grades.lean table > reports/grades.md
+lake env lean --run tools/Experiments.lean > reports/experiments.md
+lake env lean -DwarningAsError=true --run tools/Plurals.lean > reports/plurals.md
+python3 tools/connections.py --extensions
+python3 tools/coverage_report.py
+lake env lean -DwarningAsError=true tools/CheckIndex.lean
+python3 tools/certificate_index.py
+lake env lean -DwarningAsError=true reports/CertifiedIndex.lean
+python3 tools/explorer.py

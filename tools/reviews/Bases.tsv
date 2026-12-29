@@ -1,0 +1,23 @@
+# sources 2b69d93104f21317d0fb449a0f82e38e91920fb70a084b09fa6558621d5f2e6b
+1.4.3	pass	On normalized IAST the final ī and ū test is unambiguous and requires the lexical feminine of the operand.
+1.4.4	pass	The pre-qualification ban checks actual iyaṅ or uvaṅ sites matched to the corresponding long vowel and excludes strī.
+1.4.5	pass	Only genitive plural ām reopens the barred classes and both decisions are retained. Accusative am and the locative replacement stay out.
+1.4.6	pass	The revised shortEnd and lastIU both exclude final ai and au. Feminine nau before ṅe is now rejected while real short i and u and the exceptional glide class retain both options.
+1.4.7	pass	The revised residue excludes both nau and rai and accepts guru under normalized IAST. The untaken optional branch and the distinction between sakhi and a compound ending in it survive.
+1.4.8	pass	Pati is tested by lexical identity and compound membership. The short-ending ambiguity in 7 cannot affect this fixed key.
+1.4.9	pass	The option requires a blocked standalone pati, Vedic context and an actual linked genitive, not the case of pati itself.
+1.4.10	pass	On the supplied grammatical segment projection, laghu requires one mātrā and excludes the immediate two-hal context of 11.
+1.4.11	pass	The right context must start with two consonant representatives, so a single aspirated stop cannot suffice.
+1.4.12	pass	The two-mātrā vowel receives guru without any cluster test, with pluta correctly kept distinct.
+1.4.13	pass	The prescribed start and actual target yield the full nonempty span, preserving intervening material and rejecting elision as in Kāśikā.
+1.4.14	pass	The whole grouped expression is tested against every effective suP and tiṅ occurrence at its end, prior to the next restriction.
+1.4.15	pass	All three kya suffixes are included and only an n-final base retains the underlying pada status.
+1.4.16	pass	The marker scan uses dental s independently of the operative first sound, and the competing bha step honors this preemptive exception.
+1.4.17	pass	The full svādi class beginning with su and ending with kap is supplied by origin. Sarvanāmasthāna is excluded before the bha override.
+1.4.18	pass	The y or vowel test is restricted to the inherited svādi class and preserves the dental sit exception.
+1.4.19	pass	The final t or s and both senses of matup are checked without importing the y or vowel restriction.
+1.4.21	pass	The count-bearing interpretation gives the plural for every count from three upward in all thirteen nominal and verbal rows.
+1.4.22	pass	All rows select the dual for two and singular for one, with no imposition of a number on a missing count.
+1.4.25	pass	Both predicate classes select the source of the linked threat rather than another participant or a location.
+1.4.26	pass	The parā plus ji test requires an experience beyond endurance and rejects a defeated adversary.
+1.4.28	pass	Only concealment with an intended avoided observer gives the role. Actual success of concealment does not affect the result.

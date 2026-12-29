@@ -1,0 +1,34 @@
+# sources f70f431094ca04fe11f62847b057a0c320412f55bfd8ab413d0224c667367919
+8.3.16	pass	The locative plural suP is explicit and the output keeps non-ru r while changing ru to visarga.
+8.3.17	pass	The final r needs ru provenance, one of the three o contexts or an a vowel and an aś follower. The output is y.
+8.3.18	pass	The lighter consonant is chosen by place for each final glide with both eligible left contexts. Deferral is available.
+8.3.19	pass	Both retention and deletion of ordinary v or y are licensed only in the a-vowel branch before aś.
+8.3.20	pass	The inherited particle context fits the Nyāsa reading. Ordinary y disappears and the distinct light pronunciation survives at this step.
+8.3.21	pass	The obligatory deletion needs the following word uñ and an a-vowel before the glide. A mere u from veñ cannot trigger it.
+8.3.22	pass	Intersecting aś with hal correctly removes final y including light y before voiced consonants while keeping v outside the rule.
+8.3.23	pass	Only final m changes to anusvāra before the full hal inventory in saṃhitā.
+8.3.24	pass	Both m and dental n are accepted internally before jhal, and word-final targets are excluded.
+8.3.25	pass	Retaining m is an explicit output requiring sam, rāj and kvip at the contact, excluding other suffixes.
+8.3.26	pass	The hm environment offers precisely m or anusvāra. The separate y-v-l supplement is not attributed to this sūtra.
+8.3.27	pass	The inherited optional treatment before hn gives n or anusvāra and rules out plain m.
+8.3.28	pass	Both nasal-to-stop correspondences are correct and the optional consonant is attached to the left before śar.
+8.3.29	pass	The optional dh belongs to the following s-initial word and requires final ḍ. Devoicing is later.
+8.3.30	pass	The same right-side dhuṭ remains optional after n without retroactive ru, using the word-initial reading inherited from the preceding rule.
+8.3.31	pass	Only final n before palatal ś can receive the optional left-side t in this step.
+8.3.32	pass	Short vowel quantity, three corresponding nasals and the vowel-initial word are enforced. The copy belongs to the right and is obligatory.
+8.3.33	pass	The full may class is checked, uñ is identified grammatically and a further vowel is required. The v option leaves the preceding consonant intact.
+8.3.34	pass	The general visarga operation yields dental s in khar before the later place adjustments.
+8.3.35	pass	Checking the second following sound for śar gives mandatory visarga preservation including in kṣ.
+8.3.36	pass	The sibilant alternative is visarga or s at this local step. The separate proposed deletion before a cluster is left separate.
+8.3.37	pass	The two breath sounds are distinguished by stop class, with visarga available and the śar-parā block enforced.
+8.3.38	pass	The four possible noninitial suffix contexts agree with the Kāśikā reading. Both indeclinables and non-ru before kāmyac are excluded.
+8.3.39	pass	The iṇ override uses the later marker and preserves the non-pada-initial suffix restrictions including the kāmya proviso.
+8.3.40	pass	Both namas and puras require gati status for dental s before the admitted ku or pu stop.
+8.3.41	pass	The analysis distinguishes short i and u from long vowels and rules out affix and joint sources, pum and muhus.
+8.3.42	pass	Only gati tiras qualifies, and the two alternatives leave visarga or substitute s.
+8.3.43	pass	The three lexemes and the repetition sense control optional ṣ, avoiding the cardinal catur example.
+8.3.44	pass	At a vyapekṣā junction the is or us must be an affix. The left word itself may already be complex.
+8.3.45	pass	The mandatory compound substitution respects the nested latter-member exclusion and has no fallback to the dependency option.
+8.3.46	pass	The full seven families are tested together with short a, declinability and both compound constraints. Gender derivatives are included in base identity.
+8.3.47	pass	Adhas and śiras are both accepted before the pada family in the required compound, including indeclinable adhas.
+8.3.48	pass	The open gaṇa is upstream lexical information keyed to the actual junction. The operation independently chooses ṣ after iṇ and s elsewhere.

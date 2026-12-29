@@ -1,0 +1,28 @@
+# sources 9ca97e2bc529ae26ef487c7811b88e3c41c76028cde2c1a74395da9990c03cf7
+6.1.73	pass	Tests all short vowels, joined contact and ch, with t inserted while both sources survive even in an abhyāsa.
+6.1.74	pass	The four āṅ meanings and prohibitive māṅ receive compulsory t, distinguishing an unmarked ā with the same sound.
+6.1.75	pass	Long vowels including ec receive t at the positive step. Pluta is distinct and the pada-end choice belongs to 76.
+6.1.76	pass	Both unchanged and t-augmented contacts are licensed only after a final long outside the two compulsory cases.
+6.1.77	pass	All ik families map to their corresponding glides and the next vowel survives. The default step precedes homogeneous-vowel and hiatus rules.
+6.1.78	pass	The entire ec table gives ay, av, āy, āv in order at a vowel junction, preserving the following vowel and its quantity.
+6.1.79	pass	Filters to the two v-final expansions before suffixal y, enforces 80 for roots and recognizes an independent nominal o or au.
+6.1.80	pass	Compares actual suffix and cause identities, with explicit retention on a mismatch and no restriction on a nominal.
+6.1.81	pass	Tests both kṣi and ji with yat, śakya sense and actual e before y. Output has the two y sounds.
+6.1.82	pass	The for-sale meaning separates krayya goods from an ordinary purchase and the joined e-y junction becomes ayy.
+6.1.83	pass	Tests Vedic usage, bhī with the source of fear and feminine vī immediately preceded by pra, yielding the full ayy span.
+6.1.87	pass	Residual guṇa covers all four ik classes after a-vowels including al for ḷ. The ec and homogeneous a cases have explicitly separate rules.
+6.1.88	pass	Joint vṛddhi of a-vowel with ec gives ai or au by the contact class, before morphological exceptions.
+6.1.89	pass	The revised edh branch includes ai beside e. The upaidhata theorem checks the actual 90-to-89 contact while preserving 95 priority for āṅ, resolving the earlier counterexample.
+6.1.90	pass	The āṭ label and actual ā are both required. All following vowels participate including the two liquid families, without a pararūpa veto.
+6.1.91	pass	Confirms the preverb governs that verb, includes both short liquid vowels and excludes long ṝ as required by t.
+6.1.92	pass	The subanta-derived verb with the same dependency and short vowels permits both grades under the stated Āpiśali analysis.
+6.1.93	pass	The o and a junction becomes ā for am or śas only as nominal affixes, excluding the homophonous verbal am.
+6.1.94	pass	The preverb must govern the e- or o-initial verb and 89 blocks iṇ and edh. The stated main reading leaves the denominative option separate.
+6.1.95	pass	Recognizes om and even earlier joint vowels representing āṅ, retains the right sound and respects the āṭ override.
+6.1.96	pass	Tests literal us, matching the Nyāsa conclusion including derived us, and excludes pada-final a and āṭ while retaining u.
+6.1.97	pass	Requires internal short a and the next guṇa vowel, retaining that vowel exactly before the case-specific rule of 102.
+6.1.101	pass	All homogeneous ak families contract, including ṝ in the mixed ṛ and ḷ family. The supplementary short-liquid options are separate.
+6.1.107	pass	Nominal am after ak preserves the precise first vowel and the Vedic option withholds this contraction.
+6.1.108	pass	Matches the former glide with its vocalized family, excludes a subsequently formed contact and includes the Vedic option.
+6.1.109	pass	Requires a pada-final e or o followed by short a and returns exactly the first vowel as the default prior to special recitation rules.
+6.1.110	pass	Requires ṅasi or ṅas with actual initial short a, including internal contacts, and retains e or o without affecting final s.

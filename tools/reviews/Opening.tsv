@@ -1,0 +1,16 @@
+# sources 2c4e50921b59e26a241ce275233d86ee1dd535567cfeb682fa2d5b38cf2f261b
+1.1.1	pass	The test covers exactly the individual two-mātrā ā, ai and au. It blocks overlong aiC and makes no demand on the origin of the sound.
+1.1.2	pass	Short a and two-mātrā e and o are selected separately, with the duration restriction applied on both sides of t.
+1.1.7	pass	The proposed group must comprise at least two consecutive hal sounds. A vowel anywhere in the group defeats the designation.
+1.1.8	pass	Independent tests of oral and nasal use select joint production and exclude nose-only anusvāra.
+1.1.9	pass	All five rows and vowel classes are checked after the mixed exclusion. Padamañjarī explicitly permits same-kind comparison for r and spirants, and the ṛ–ḷ addition is separable.
+1.1.10	pass	The exclusion treats both orders uniformly and the computed savarṇa relation actually enforces it.
+1.1.11	pass	The Tattvabodhinī reports Kaiyaṭa's rejection of the additional ban. Both kinds of dual endings qualify independently of what follows. The separate test contrasts iva and va on maṇī, dampatī, jampatī and rodasī.
+1.1.12	pass	The adas test requires immediate m before the final vowel, retaining e as in Kāśikā even without an attested example.
+1.1.13	pass	The morphological śe tag and audible final e together exclude endings that merely sound like the Vedic substitution.
+1.1.14	pass	The entire particle must be one vowel, so pra fails. Lexical āṅ and unmarked ā remain distinct.
+1.1.15	pass	The classifier retains particle identity and tests final o independently of the length of the preceding sequence.
+1.1.16	pass	Only o conditioned by the singular vocative before non-Vedic iti receives this two-way option.
+1.1.17	pass	The lexical uñ before non-Vedic iti permits ordinary and marked readings, with ordinary treatment surviving the general single-vowel test.
+1.1.18	pass	The separate nasal option produces long nasal ū with the designation. The three outcomes together agree with the Kāśikā gloss printed alongside 1.1.17.
+1.1.19	pass	The current form itself must carry the locative function and end in ī or ū. This includes an elided ending and drops the preceding iti restriction.

@@ -1,0 +1,49 @@
+# sources 8cc950b26eb5bd9461bc2b0e2b61db0244a72a904d4a360a79b861a484c2f336
+6.3.84	pass	The Vedic substitution tests the three excluded members separately and is independent of the split-rule supplement.
+6.3.85	pass	The twelve heads match the Kāśikā list, without an inherited chandas restriction.
+6.3.86	pass	The common study vow with brahmacārin distinguishes the caraṇa reading from bare lexical juxtaposition.
+6.3.87	pass	The tīrtha member and outer yat are both required, as in pinned 4.4.107.
+6.3.88	pass	Both first forms are available before udara specifically with the outer yat of 4.4.108.
+6.3.89	pass	All three likeness forms are supported including supplementary dṛkṣa. Kāśikā reserves vatu for the subsequent rules.
+6.3.90	pass	The correct whole ī and kī replacements are matched in both the member and vatup environments.
+6.3.91	pass	The remaining pronouns lose just the last sound in favor of ā before coalescence, respecting the two special entries.
+6.3.93	pass	The analysis of apratyaye as intrinsically silent is applied to añc and gives sami even before residual c.
+6.3.94	pass	Tiras gives tiri in that same environment only while the a of añc survives.
+6.3.95	pass	Saha gives final-accented sadhrí in both a histories, as distinguished under 6.3.92.
+6.3.96	pass	Only the Vedic māda and stha contexts license sadha.
+6.3.97	pass	The filtered prādi set, dvi and antar target ap, excluding the sacrificial samāpa and locality reading of anu.
+6.3.98	pass	Locality with anu gives the explicitly long ū in the ap component before vowel sandhi.
+6.3.99	pass	The seven restricted lexical heads are distinguished from kāraka and the affix cha, for which both case barriers lapse.
+6.3.100	pass	Both anya and anyad are allowed before artha under the pinned continuation of the two case exclusions.
+6.3.101	pass	Tatpuruṣa, actual vowel onset and the additional tri context are checked before final voicing.
+6.3.102	pass	The two heads and the tatpuruṣa restriction match Bālamanoramā's explicit continuation.
+6.3.103	pass	The Kāśikā species reading of tṛṇa excludes a merely derogatory compound.
+6.3.104	pass	Both pathin and akṣa give kā, including the bahuvrīhi akṣa case before Vedic qualification.
+6.3.105	pass	The slight-degree sense licenses kā without excluding vowel-initial second members.
+6.3.106	pass	The puruṣa option permits ku only outside the preceding obligatory slight-degree prescription.
+6.3.108	pass	The three Vedic pathin outcomes include the unaltered ku expressly cited by Kāśikā.
+6.3.110	pass	With ṅi a numeral, vi or sāya licenses ahan alongside the unchanged ahna at this step.
+6.3.111	pass	The previous aṇ vowel lengthens on matching ḍh or r loss and conditioning survivor, even outside compounds.
+6.3.112	pass	The full a class of sah or vah gives o under the same loss condition and vocalized u is excluded.
+6.3.113	pass	The analysis supplies the three Vedic forms of sah under the cited ktvā and tṛc readings.
+6.3.115	pass	The stated owner mark on an animal is an upstream sense. All nine exclusions and karṇa control the lengthened output.
+6.3.116	pass	The right member requires both one of seven lexical roots and kvip, with actual vowel lengthening in saṃhitā.
+6.3.117	pass	The ordered vana and giri groups match the five and six Puṣpā entries and require naming use.
+6.3.118	pass	The Puṣpā valac reading excludes nominal vala and all three exceptions, without adding a name requirement to its statement.
+6.3.119	pass	The vowel count exceeds two and the naming matup analysis uses the five Puṣpā exceptions, treating haṃsakāraṇḍava together as cited.
+6.3.120	pass	All nine śarādi entries take naming matup length without the preceding three-vowel threshold.
+6.3.123	pass	The preverb must end in ik and the kāśa member derives by ac, distinguishing ghañ.
+6.3.124	pass	The preverb and ik conditions are retained, with the t-initial dā replacement assessed at its visible stage.
+6.3.125	pass	Naming use and a following member control lengthening of the a exposed in aṣṭan.
+6.3.126	pass	The Vedic extension and the separate harnessed go context match the two stated grounds.
+6.3.127	pass	The terminal citi is lengthened before kap, including in a complex first constituent.
+6.3.128	pass	Vasu and pada-final rāj are separated from non-final rāj as in viśvarājau.
+6.3.129	pass	Only viśva before nara in the naming use triggers the length.
+6.3.130	pass	The sage referent is required before mitra, preventing a mere name from sufficing.
+6.3.131	pass	The four a-final lexemes, mantra register and direct matup identity are all enforced.
+6.3.132	pass	A non-first case ending in a mantra is required after oṣadhi, excluding an ordinary next word.
+6.3.134	pass	The explicit mantraviṣaye wording is honored with an ik final before the particle suñ.
+6.3.135	pass	The finite word is counted in full, with exactly two vowels, final short a and ṛc context.
+6.3.136	pass	The ṛc condition is kept for a nipāta independently of the finite-word and syllable tests.
+6.3.138	pass	The remaining c, both losses from añc and the Laghu aṇ restriction are checked together.
+6.3.139	pass	An actual yaṇ to ik correspondence at the end of a member is required for length before another member.
