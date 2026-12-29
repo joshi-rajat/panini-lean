@@ -1,13 +1,16 @@
 # Pāṇini in Lean 4
 
+[Read the three-page paper (PDF)](output/pdf/panini-lookup.pdf) · [Read online](docs/paper.md)
+
 Pāṇini’s *Aṣṭādhyāyī* (“Eight Chapters”) describes how to build Sanskrit words
 using short rules called *sūtras*. Some rules repeat word for word. If all
 you have is the wording, can you tell which rule you are reading?
 
 This repository pairs **each of the 3,983 numbered entries** in
 [one edition](https://github.com/ashtadhyayi-com/data/blob/1ad4bfdf66bf73763e4be689d37382e46288bfe4/sutraani/data.txt)
-with an executable test, a written interpretation and a Lean proof that
-the two agree for every input in that model. The long-term goal is to
+with a written interpretation, a program and a formal statement of what
+the program should accept. Lean checks a proof that the program agrees
+with that statement for every input in the model. The long-term goal is to
 connect these local proofs into a verified grammar of all eight chapters.
 
 [Find a proof](reports/README.md) · [Browse the readings](reports/certificates.csv) · [Check the results](#reproduce-the-results)
@@ -73,8 +76,8 @@ derivations are possible.
 
 [Download the offline proof reader](https://raw.githubusercontent.com/joshi-rajat/panini-lean/main/reports/explorer.html)
 and open the saved HTML file in a browser. Search for **3.3.120**.
-Does a place where people cross a river have to be an established name
-for a particular suffix to apply? Change the two selections to compare
+Must a river crossing have an established name for the suffix *ghañ*
+to apply? Change the two selections to compare
 the strict reading with a model that admits the Kāśikā’s river example.
 [Lean characterizes every disagreement](Panini/ReadingContrast.lean)
 between the two programs. [Read the assumptions](docs/interpretations.md).
