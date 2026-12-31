@@ -1,3 +1,4 @@
+import Panini.Whole.UniqueRow
 import Panini.Whole.Conjugate
 
 /-!
@@ -27,24 +28,12 @@ def worker (a : Event) (k : Nat) : Noun :=
 def foodItem (a : Event) (k : Nat) : Noun :=
   ⟨argument (marks a) ⟨a.token,a.food,.karman⟩,"phala",.neuter,k⟩
 
-private theorem single {l : List Case} {c : Case} (u : l.Nodup)
-    (h : ∀ x, x ∈ l ↔ x = c) : l = [c] := by
-  cases l with
-  | nil => exact False.elim (List.not_mem_nil ((h c).mpr rfl))
-  | cons b xs =>
-    have e := (h b).mp List.mem_cons_self
-    cases xs with
-    | nil => rw [e]
-    | cons y ys =>
-      have f := (h y).mp (by simp)
-      exact False.elim ((List.nodup_cons.mp u).1 (by simp [e,f]))
-
 def localCase (ms : List B024.Mark) (t : B024.Slot) : Case :=
   if B024.expressed ms t then .nom else row (role t.role)
 
 theorem one_case (ms : List B024.Mark) (t : B024.Slot) (b : B026.Count) :
     simple.plan.rows (argument ms t) b = [localCase ms t] := by
-  apply single (simple.nodup _ _)
+  apply UniqueRow.singleton (simple.nodup _ _)
   intro x
   simp only [Cases.Test.plan]
   rw [List.mem_filter,and_iff_right (Cases.all _)]

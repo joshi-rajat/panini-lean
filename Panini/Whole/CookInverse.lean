@@ -35,21 +35,7 @@ theorem filter_iff (w : String) (r : Reading) : r ∈ analyze w ↔ w ∈ refere
   simp [analyze,listed]
 
 theorem inverse (w : String) (r : Reading) : analyze w = [r] ↔ w ∈ reference r := by
-  rw [← filter_iff]
-  have hp := (List.pairwise_flatMap.mp size_and_unique.2.2).2.filter
-    (fun q => (reference q).contains w)
-  change List.Pairwise _ (analyze w) at hp
-  have h := filter_iff w
-  cases e : analyze w with
-  | nil => simp
-  | cons x xs =>
-    cases xs with
-    | nil => simp [eq_comm]
-    | cons y ys =>
-      rw [e,List.pairwise_cons] at hp
-      have a := (h x).mp (by simp [e])
-      have b := (h y).mp (by simp [e])
-      exact False.elim (hp.1 y (by simp) w a w b rfl)
+  exact UniqueRow.recover all reference size_and_unique.2.2 w r (listed r)
 
 theorem recover (s : Bool) (x : Input) (w : String) :
     w ∈ (clause s).outputs x ↔ ∃ r, Reads x r ∧ analyze w = [r] := by

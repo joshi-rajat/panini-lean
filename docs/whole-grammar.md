@@ -518,6 +518,41 @@ interactions. The reader checks the proposed source and inflects the
 object. It does not generate the finished participle or infer its meaning
 from an unannotated sentence.
 
+## Can both dependents take the genitive?
+
+Consider an agent and object that both depend on one kṛt head and have
+no earlier expression. The [joint test](../Panini/Whole/Coarguments.lean)
+consults the same list of dependent occurrences for each. Under the
+readings used here, the ordinary priority rule 2.3.66 lets the object
+keep its claim and blocks the agent. The independent present and locus
+*kta* grants are outside that restriction. Exactly those two routes
+permit the two genitives together. For *kṛtya* with both claims live,
+the reading of 2.3.71 used here excludes both genitives.
+
+The [place of eating example](../Panini/Whole/Meal.lean) checks a
+past event, an independent eater, the intended food and a registered
+place linked to at least one of them. The particular *kta* head denotes
+that place. The [two dependent nouns](../Panini/Whole/MealDependents.lean)
+are *devadatta* and *odana*. With all three singular the phrase is
+*devadattasya odanasya bhuktam* before the word junctions. The joined
+spelling is *devadattasyaudanasyabhuktam*.
+
+* The [head derivation](../Panini/Whole/MealHead.lean) checks *bhuj*
+  before *t*, including the inapplicability of the competing *ṣ*
+  replacement. The result *bhukta* takes neuter nominative inflection.
+* The [joined derivation](../Panini/Whole/MealPhrase.lean) checks both
+  noun histories and the inflected head. It treats *m* before *o*
+  differently from *m* before *bh*. The latter has two outputs.
+* The [inverse](../Panini/Whole/MealInverse.lean) recovers each of the
+  27 number triples from 36 distinct spellings. It cannot distinguish
+  the two ways of establishing the place, or the exact plural counts.
+
+This is a test of the locus reading with both dependents overt, a fixed
+word order and an unaccented spelling convention. The earlier
+[kṛt phrase examples](../Panini/Derivation/KrtRoles.lean) leave the
+object implicit for the locus reading. The broader linguistic question
+of which readings are acceptable in a text remains open.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 30 selected theorems have paths to 102 distinct local rule proofs among 3,983 catalog entries.
+The 33 selected theorems have paths to 113 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -36,6 +36,9 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | When the finite alternative survives | [`Participle.stay_iff`](../Panini/Whole/SatChoice.lean) | 3 |
 | The origin of sat and the case of its object | [`Participle.certified`](../Panini/Whole/SatObject.lean) | 37 |
 | Replay an object analysis at every compatible count | [`Participle.every_count`](../Panini/Whole/SatReader.lean) | 37 |
+| Exactly when two live dependents can both take genitive | [`Dependent.attainable`](../Panini/Whole/Coarguments.lean) | 24 |
+| Past ingestion event, two genitives and the inflected place head | [`Meal.certified`](../Panini/Whole/MealPhrase.lean) | 40 |
+| Three recoverable numbers in the joined place phrase | [`Meal.shared`](../Panini/Whole/MealInverse.lean) | 31 |
 
 ## What the numbers mean
 

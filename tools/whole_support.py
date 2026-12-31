@@ -68,6 +68,13 @@ ROOTS = (
      "2.3.2 2.3.65 2.3.69 3.2.124 3.2.125 3.2.126 3.2.127 3.2.131 4.1.2"),
     ("Participle.every_count", "Replay an object analysis at every compatible count",
      "1.4.103 1.4.104 2.3.69 3.2.127 3.2.131"),
+    ("Dependent.attainable", "Exactly when two live dependents can both take genitive",
+     "2.3.65 2.3.66 2.3.67 2.3.68 2.3.69 2.3.70 2.3.71"),
+    ("Meal.certified", "Past ingestion event, two genitives and the inflected place head",
+     "1.1.26 1.2.46 1.4.23 1.4.45 1.4.49 1.4.54 2.3.66 2.3.68 2.3.69 "
+     "3.1.93 3.2.102 3.4.76 4.1.2 6.1.88 8.2.30 8.2.36 8.2.66 8.3.15 8.3.23 8.4.55 8.4.59"),
+    ("Meal.shared", "Three recoverable numbers in the joined place phrase",
+     "1.4.45 1.4.49 1.4.54 2.3.68 3.2.102 3.4.76"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

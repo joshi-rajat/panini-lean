@@ -1,3 +1,4 @@
+import Panini.Whole.MealInverse
 import Panini.Whole.SatBound
 import Panini.Whole.CookInverse
 import Panini.Whole.Separation

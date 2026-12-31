@@ -1,6 +1,6 @@
 # Connections between models
 
-2847 theorems link 449 modules, including 200 numbered modules. The list has 3555 checked pairs of dependencies, counting each theorem separately.
+2855 theorems link 457 modules, including 200 numbered modules. The list has 3563 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18084,6 +18084,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.Causee.distinguish` → `Panini.Whole.Causee.InputData` → `Panini.Whole.Causee.InputData.mk` → `Panini.Certified.Relations.Addition`
 - [Panini.Whole.Ambiguity](../Panini/Whole/Ambiguity.lean)  `Panini.Whole.Causee.distinguish` → `Panini.Whole.CaseSets.separates`
 
+## [Coarguments](../Panini/Whole/Coarguments.lean)
+
+**`double_forms`**  Under the same governor two genitives are derivable precisely through the independent kta restorations and the two concrete nominal analyses.
+
+- [Panini.Whole.Dependent](../Panini/Whole/Dependent.lean)  `Panini.Whole.Dependent.double_forms` → `Panini.Whole.Dependent.Genitive`
+- [Panini.Whole.Parallel](../Panini/Whole/Parallel.lean)  `Panini.Whole.Dependent.double_forms` → `Panini.Whole.Dependent.both` → `Panini.Whole.Pass.both`
+
 ## [Collision](../Panini/Whole/Collision.lean)
 
 **`collision_iff`**  Across different ordinary short-a stems the sole possible collision in the inverse is the masculine first singular versus fourth or fifth plural, with the specified displacement of the stem boundary.
@@ -18311,6 +18318,51 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.Promotion.place` → `Panini.Whole.Promotion.Ground` → `Panini.Certified.Relations.Principal`
 - [Panini.Whole.Designation](../Panini/Whole/Designation.lean)  `Panini.Whole.Promotion.place` → `Panini.Whole.Designation.CaseFor`
+
+## [Meal](../Panini/Whole/Meal.lean)
+
+**`heading_iff`**  Test the past kta proposal, kṛt and niṣṭhā status, locus reading of an ingestion verb and nominal status of its product.
+
+- [Panini.Certified.Absolutives](../Panini/Certified/Absolutives.lean)  `Panini.Whole.Meal.heading_iff` → `Panini.Certified.Absolutives.Affix`
+- [Panini.Certified.Tense](../Panini/Certified/Tense.lean)  `Panini.Whole.Meal.heading_iff` → `Panini.Certified.Tense.Base`
+
+**`parties_iff`**  Require a registered site with a location edge to the actual agent or intended food in the frame.
+
+- [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.Meal.parties_iff` → `Panini.Certified.Relations.Aim`
+- [Panini.Derivation.KrtRoles](../Panini/Derivation/KrtRoles.lean)  `Panini.Whole.Meal.parties_iff` → `Panini.Derivation.KrtRoles.Head.eat`
+
+## [MealHead](../Panini/Whole/MealHead.lean)
+
+**`derived`**  Check bhuj to bhug before t, exclude ṣ and harden to bhuk on the selected kta route.
+
+- [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.Meal.derived` → `Panini.Certified.ConsonantChoice.Contact`
+- [Panini.Derivation.KrtRoles](../Panini/Derivation/KrtRoles.lean)  `Panini.Whole.Meal.derived` → `Panini.Derivation.KrtRoles.eaten`
+
+## [MealInverse](../Panini/Whole/MealInverse.lean)
+
+**`shared`**  Recover all three nonzero number classes, with the exact remaining ambiguity over event evidence.
+
+- [Panini.Whole.Counts](../Panini/Whole/Counts.lean)  `Panini.Whole.Meal.shared` → `Panini.Whole.Frame.Same`
+- [Panini.Whole.MealPhrase](../Panini/Whole/MealPhrase.lean)  `Panini.Whole.Meal.shared` → `Panini.Whole.Meal.Input`
+
+## [MealJoin](../Panini/Whole/MealJoin.lean)
+
+**`nasal_iff`**  The m before o cannot become anusvāra. Before bh both allowed nasal spellings are generated.
+
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.Meal.nasal_iff` → `Panini.Certified.Consonants.NasalSite`
+- [Panini.Certified.Sibilants](../Panini/Certified/Sibilants.lean)  `Panini.Whole.Meal.nasal_iff` → `Panini.Certified.Sibilants.Contact`
+
+## [MealPhrase](../Panini/Whole/MealPhrase.lean)
+
+**`replay_iff`**  Replay both supplied prefixes and the inflected past head before testing all three boundaries.
+
+- [Panini.Whole.MealDependents](../Panini/Whole/MealDependents.lean)  `Panini.Whole.Meal.replay_iff` → `Panini.Whole.Meal.Limb`
+- [Panini.Whole.MealHead](../Panini/Whole/MealHead.lean)  `Panini.Whole.Meal.replay_iff` → `Panini.Whole.Meal.HeadHistory`
+
+**`certified`**  Check the two simultaneous genitives, their different word contacts, and the place head in one history.
+
+- [Panini.Whole.Coarguments](../Panini/Whole/Coarguments.lean)  `Panini.Whole.Meal.certified` → `Panini.Whole.Meal.Legal` → `Panini.Whole.Meal.person` → `Panini.Whole.Dependent.focus`
+- [Panini.Whole.MealJoin](../Panini/Whole/MealJoin.lean)  `Panini.Whole.Meal.certified` → `Panini.Whole.Meal.Kept`
 
 ## [Means](../Panini/Whole/Means.lean)
 
