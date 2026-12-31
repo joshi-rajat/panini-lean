@@ -1,3 +1,6 @@
+import Panini.Whole.Separation
+import Panini.Whole.Joint
+import Panini.Whole.CausativePair
 import Panini.Whole.Causee
 import Panini.Whole.CompetingRoles
 import Panini.Whole.Entering

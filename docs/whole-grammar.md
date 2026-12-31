@@ -144,9 +144,43 @@ each candidate and no competing special case construction.
   recipient under 1.4.44. The readings coincide only in the dual.
   For the analyzed causee of *hṛ* or *kṛ* the two cases instead stay
   distinguishable even with unknown noun and count. Both comparisons
-  assume no earlier expression. The simultaneous names in the separate
-  reading of *div* are checked at designation only. Realizing joint
-  names is still open.
+  assume no earlier expression. For [the joint designation of *div*](../Panini/Whole/Joint.lean)
+  the two individual case tests have disjoint outputs. Requiring a
+  single spelling to pass both would erase all results. Choosing which
+  relation to express is left explicit in this experiment.
+
+### Did the two participants separate?
+
+The [source procedure](../Panini/Whole/Source.lean) checks the dependency
+on the action before testing loss of contact, fear or protection, an
+unbearable experience, prevention, or an attempt to hide. In the last
+reading an observer can actually see the person trying to hide.
+
+The [motion comparison](../Panini/Whole/Separation.lean) lets both endpoints
+move. They must start together and finish apart. Given the number,
+earlier expressions and final spelling, the comparison with the older
+coordinate test isolates two extra requirements. The reference must be
+distinct from the mover, and the nominal must contribute to this action.
+A mere dependency on a noun with the same numeric identifier fails.
+The controls check both *grāmāt* and *grāmād*.
+
+### Who prompted whom?
+
+[The paired construction](../Panini/Whole/Instigation.lean) checks that
+the person prompted was a principal in the simple action, that the
+instigator influenced this very person and that both participate in
+the new action. A test with two earlier principals passes the instigator
+test on its own but fails the combined test because the prompt was
+directed at the other principal. A supplied active finite expression
+marks the instigator as agent. The two names *hetu* and *kartṛ* stay
+together. The alternative causee roles remain separate.
+
+[The result](../Panini/Whole/CausativePair.lean) gives two forms at pause.
+It covers all licensed pairs, with independent counts, and can recover
+the causee role from the second word across the supported families.
+The active example gives (*devaḥ*, *rāmeṇa*) and (*devaḥ*, *rāmam*).
+These are pairs of isolated forms. Deriving the causative verb and
+resolving the junctions would be needed for a complete sentence.
 
 ### Comparing roles for a fixed noun
 

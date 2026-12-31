@@ -1,6 +1,6 @@
 # Connections between models
 
-2821 theorems link 420 modules, including 200 numbered modules. The list has 3529 checked pairs of dependencies, counting each theorem separately.
+2826 theorems link 425 modules, including 200 numbered modules. The list has 3534 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18051,6 +18051,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Grammar.Scheduler](../Panini/Grammar/Scheduler.lean)  `Panini.Whole.Boundary.winner_iff` → `Panini.Whole.Boundary.Wins` → `Panini.Grammar.Scheduler.source`
 - [Panini.LiveBhis](../Panini/LiveBhis.lean)  `Panini.Whole.Boundary.winner_iff` → `Panini.Whole.Boundary.unique` → `Panini.Conflict.Transfer.Live.liveChoices`
 
+## [CausativePair](../Panini/Whole/CausativePair.lean)
+
+**`outputs`**  Characterize both spellings at once for arbitrary cardinalities, projecting away the role names only at the very end.
+
+- [Panini.Whole.Instigation](../Panini/Whole/Instigation.lean)  `Panini.Whole.Instigation.outputs` → `Panini.Whole.Instigation.Branch`
+- [Panini.Whole.Parallel](../Panini/Whole/Parallel.lean)  `Panini.Whole.Instigation.outputs` → `Panini.Whole.Pass.both`
+
 ## [Causee](../Panini/Whole/Causee.lean)
 
 **`distinguish`**  The two unexpressed role branches cannot share a spelling even if the underlying nouns and raw counts are unknown.
@@ -18161,6 +18168,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.Hire.hidden_iff` → `Panini.Whole.Hire.Contract` → `Panini.Certified.Relations.Duration.fixed`
 - [Panini.Whole.RoleContrast](../Panini/Whole/RoleContrast.lean)  `Panini.Whole.Hire.hidden_iff` → `Panini.Whole.Designation.Shares`
+
+## [Instigation](../Panini/Whole/Instigation.lean)
+
+**`finished`**  Project the same event, its directed inducement and the actual finite expression mark to both case histories.
+
+- [Panini.Certified.Designations](../Panini/Certified/Designations.lean)  `Panini.Whole.Instigation.finished` → `Panini.Whole.Instigation.Relates` → `Panini.Certified.Designations.Head`
+- [Panini.Whole.Causee](../Panini/Whole/Causee.lean)  `Panini.Whole.Instigation.finished` → `Panini.Whole.Causee.InputData`
+
+## [Joint](../Panini/Whole/Joint.lean)
+
+**`no_intersection`**  A simultaneous bundle cannot be implemented by intersecting the two ordinary unexpressed surface languages.
+
+- [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.Joint.no_intersection` → `Panini.Certified.Relations.Lexeme`
+- [Panini.Whole.Ambiguity](../Panini/Whole/Ambiguity.lean)  `Panini.Whole.Joint.no_intersection` → `Panini.Whole.CaseSets.separates`
 
 ## [Lexical](../Panini/Whole/Lexical.lean)
 
@@ -18293,6 +18314,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Clause](../Panini/Clause.lean)  `Panini.Whole.Frame.projected` → `Panini.Clause.Reading`
 - [Panini.Whole.Frame](../Panini/Whole/Frame.lean)  `Panini.Whole.Frame.projected` → `Panini.Whole.Frame.Limb`
+
+## [Separation](../Panini/Whole/Separation.lean)
+
+**`aligned`**  The distance computation and the source-role path to an actual ablative agree exactly after checking dependency and distinct participant identity.
+
+- [Panini.Derivation.CaseDomains](../Panini/Derivation/CaseDomains.lean)  `Panini.Whole.Separation.aligned` → `Panini.Derivation.CaseDomains.Free`
+- [Panini.Whole.Source](../Panini/Whole/Source.lean)  `Panini.Whole.Separation.aligned` → `Panini.Whole.Source.Data`
+
+## [Source](../Panini/Whole/Source.lean)
+
+**`form`**  Check all five source constructions, then prior expression, grammatical number, case and every pause form across both noun families.
+
+- [Panini.Certified.Bases](../Panini/Certified/Bases.lean)  `Panini.Whole.Source.form` → `Panini.Whole.Source.plan` → `Panini.Whole.Source.test` → `Panini.Certified.Bases.concealing`
+- [Panini.Certified.Designations](../Panini/Certified/Designations.lean)  `Panini.Whole.Source.form` → `Panini.Whole.Source.Supports` → `Panini.Certified.Designations.Focus`
 
 ## [Surface](../Panini/Whole/Surface.lean)
 

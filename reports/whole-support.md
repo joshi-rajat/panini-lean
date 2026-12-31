@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 20 selected theorems have paths to 69 distinct local rule proofs among 3,983 catalog entries.
+The 24 selected theorems have paths to 77 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -25,6 +25,10 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | From ranked goals and effects to object cases | [`ObjectsFromEvents.complete`](../Panini/Whole/ObjectsFromEvents.lean) | 17 |
 | Alternative roles in a fixed-term exchange | [`Hire.hidden_iff`](../Panini/Whole/Hire.lean) | 27 |
 | Agent and object in the causative | [`Causee.distinguish`](../Panini/Whole/Causee.lean) | 28 |
+| Five source readings under the dependency heading | [`Source.form`](../Panini/Whole/Source.lean) | 31 |
+| Relative motion and the source endpoint | [`Separation.aligned`](../Panini/Whole/Separation.lean) | 31 |
+| Two case projections from a simultaneous designation | [`Joint.no_intersection`](../Panini/Whole/Joint.lean) | 27 |
+| Both members of a causative event | [`Instigation.outputs`](../Panini/Whole/CausativePair.lean) | 30 |
 | Two nouns and a verb in a joined clause | [`Frame.certified`](../Panini/Whole/EndToEnd.lean) | 25 |
 
 ## What the numbers mean
