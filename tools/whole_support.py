@@ -276,6 +276,18 @@ ROOTS = (
      "5.4.68 5.4.71 5.4.72 5.4.88 5.4.89 5.4.90 5.4.103 8.1.67"),
     ("Samasanta.praise_effect", "Direct praise by su or ati gives a bare compound and low pitch",
      "5.4.69 5.4.91 8.1.67"),
+    ("Echo.derivation", "Whole-form doubling of a vocative and both expressive length rules",
+     "2.3.47 6.1.198 8.1.1 8.1.2 8.1.3 8.1.8 8.2.95 8.2.103"),
+    ("Echo.cause", "Ordinary sentence accent cannot account for the second low copy",
+     "8.1.3 8.1.19 8.1.72 8.1.73 8.1.74"),
+    ("Echo.sentence", "Exactly when the pair follows the inherited sentence-final rule",
+     "8.1.8 8.2.82 8.2.95 8.2.103"),
+    ("Echo.duration", "At most one protraction of exactly three morae per repeated call",
+     "1.2.27 8.1.8 8.2.95 8.2.103 8.2.106"),
+    ("Echo.compare", "Overlap of length and pitch readings for differing attitudes",
+     "8.1.1 8.1.2 8.1.3 8.1.8 8.2.95 8.2.103"),
+    ("Echo.complete_reader", "Recover phone spelling, stem, number and attitude with one replay",
+     "2.3.47 6.1.198 8.1.1 8.1.2 8.1.3 8.1.8 8.2.95 8.2.103"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

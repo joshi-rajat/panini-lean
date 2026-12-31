@@ -1698,6 +1698,58 @@ semantic analysis, and treats priority as a parameter. It omits fixed
 lexical prescriptions, later realization of the affixes and independent
 validation of the readings and precedence.
 
+## What does repeating a call tell us about the speaker?
+
+[Echo](../Panini/Whole/EchoCalls.lean) starts with a direct address to
+a masculine short-*a* noun at the beginning of a sentence. It checks
+the speech act and number, derives the citation form and initial high
+accent, copies the whole result once (8.1.1 and 8.1.8), designates
+only the second copy (8.1.2), and lowers all its vowels (8.1.3).
+The two copies cannot select different variants. The first identical
+call is invisible to the ordinary sentence accent rule of 8.1.19 in
+this context, even in the plural. [Echo.cause](../Panini/Whole/EchoAddress.lean)
+checks that this rule by itself cannot supply the second low contour.
+
+For each accepted input there are exactly two distinct pronunciations.
+We interpret reproach at 8.1.8 as disparagement at 8.2.103. We apply
+only the stated options for lengthening. The following constructed
+example uses *caura caura*. H means high, L low, S svarita and 3 indicates
+a vowel of three mātrās.
+
+| Use | One option | Other option |
+| --- | --- | --- |
+| Threat (8.2.95) | HH3 / LL | HL / LH3 |
+| Envy, approval, anger or reproach (8.2.103) | HS3 / LL | HL / LL |
+
+If the pair is the entire sentence, only the second threat option
+matches the inherited sentence-final high protraction of 8.2.82.
+[Echo.compare](../Panini/Whole/EchoPitch.lean) proves three results for
+the same underlying noun. Observing which copy was prolonged leaves
+both readings possible exactly when it was the first. Ignoring duration,
+the pitch patterns can overlap exactly when the word has one vowel.
+Keeping pitch and duration always separates a threat from the other
+four uses. Those four have identical possibilities here.
+
+[The reader](../Panini/Whole/EchoAmbiguity.lean) takes two citation
+spellings and two tracks of vowels, pitches and protraction flags.
+It rejects unequal spellings. It filters the possible SLP1 parses
+by the vowel sequence and the compatible attitudes, then replays
+at most one candidate in full. Lean proves the result recovers
+exactly the allowed combinations of stem, SLP1 code, number category
+and attitude under the stated speech-act and position conditions.
+For constructed *aika* the vowel track distinguishes *ai* from
+*a* plus *i*. For *akha* it cannot tell aspirated *kh* from *k*
+followed by *h*. A plural reading accommodates any count of at least
+three. Inference operates on structured observations, preserving
+citation spellings at pause and omitting cross-word sandhi.
+
+Run `lake env lean --run tools/Echo.lean` for examples. The
+`--check-all` comparison against full replay covers 240 generated
+calls and 1,440 altered observations. Sixty generated calls in this
+deliberately ambiguous grid have more than one SLP1 parse. These
+are tests of the interpretation and decoder, with no assertion
+that each parse is a lexical entry or an attested utterance.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

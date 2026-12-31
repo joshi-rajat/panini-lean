@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 129 selected theorems have paths to 358 distinct local rule proofs among 3,983 catalog entries.
+The 135 selected theorems have paths to 364 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -135,6 +135,12 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Exactly when source priority affects the compound | [`Samasanta.distinction`](../Panini/Whole/EndingOverlap.lean) | 31 |
 | Two fixed rankings detect every change in the accented compound set | [`Samasanta.probe`](../Panini/Whole/EndingJoint.lean) | 38 |
 | Direct praise by su or ati gives a bare compound and low pitch | [`Samasanta.praise_effect`](../Panini/Whole/EndingExamples.lean) | 38 |
+| Whole-form doubling of a vocative and both expressive length rules | [`Echo.derivation`](../Panini/Whole/EchoCalls.lean) | 16 |
+| Ordinary sentence accent cannot account for the second low copy | [`Echo.cause`](../Panini/Whole/EchoAddress.lean) | 16 |
+| Exactly when the pair follows the inherited sentence-final rule | [`Echo.sentence`](../Panini/Whole/EchoDefault.lean) | 17 |
+| At most one protraction of exactly three morae per repeated call | [`Echo.duration`](../Panini/Whole/EchoDuration.lean) | 21 |
+| Overlap of length and pitch readings for differing attitudes | [`Echo.compare`](../Panini/Whole/EchoPitch.lean) | 19 |
+| Recover phone spelling, stem, number and attitude with one replay | [`Echo.complete_reader`](../Panini/Whole/EchoAmbiguity.lean) | 19 |
 
 ## What the numbers mean
 
