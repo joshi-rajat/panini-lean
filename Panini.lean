@@ -1,3 +1,5 @@
+import Panini.Whole.CommandPair
+import Panini.Whole.CommandReplay
 import Panini.Whole.CitationControls
 import Panini.Whole.ScoreErrors
 import Panini.Whole.DemoBank

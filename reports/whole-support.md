@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 64 selected theorems have paths to 144 distinct local rule proofs among 3,983 catalog entries.
+The 70 selected theorems have paths to 160 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -70,6 +70,12 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Replaying a role and transmitted reading through noun inflection | [`Citation.checks`](../Panini/Whole/CitedRun.lean) | 16 |
 | Recovering a cited case slot and number without a raw count | [`Citation.readback`](../Panini/Whole/CitedRead.lean) | 10 |
 | Exactly when one more witness adds a spelling | [`Citation.gained`](../Panini/Whole/NewCitation.lean) | 10 |
+| Marked second singular imperative | [`Directive.marked`](../Panini/Whole/HiMarks.lean) | 16 |
+| When marking changes the imperative slot | [`Directive.exposes`](../Panini/Whole/MarkerEffect.lean) | 10 |
+| Three ordinary imperative forms and prefix contact | [`Directive.spells_iff`](../Panini/Whole/CommandVerb.lean) | 12 |
+| Oblation and default object in isolation | [`Oblation.isolated`](../Panini/Whole/CommandPair.lean) | 27 |
+| Recover the stem, object case, number and command | [`Oblation.roundtrip`](../Panini/Whole/CommandRead.lean) | 31 |
+| Check the imperative history and retain the other mood | [`Oblation.evidence`](../Panini/Whole/CommandReplay.lean) | 35 |
 
 ## What the numbers mean
 

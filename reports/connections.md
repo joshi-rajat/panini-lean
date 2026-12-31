@@ -1,6 +1,6 @@
 # Connections between models
 
-2909 theorems link 509 modules, including 200 numbered modules. The list has 3617 checked pairs of dependencies, counting each theorem separately.
+2920 theorems link 518 modules, including 200 numbered modules. The list has 3628 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18143,6 +18143,60 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Nouns](../Panini/Whole/Nouns.lean)  `Panini.Whole.Collision.known_count` → `Panini.Whole.Nouns.Entry`
 - [Panini.Whole.Unknown](../Panini/Whole/Unknown.lean)  `Panini.Whole.Collision.known_count` → `Panini.Whole.Unknown.Reading`
 
+## [Command](../Panini/Whole/Command.lean)
+
+**`trace_iff`**  Replay the noun history on the same input as the imperative, without interpreting the noun as a pause form.
+
+- [Panini.Whole.CommandVerb](../Panini/Whole/CommandVerb.lean)  `Panini.Whole.Oblation.trace_iff` → `Panini.Whole.Directive.Eligible`
+- [Panini.Whole.EndToEnd](../Panini/Whole/EndToEnd.lean)  `Panini.Whole.Oblation.trace_iff` → `Panini.Whole.Evidence.prefixOK`
+
+**`complete`**  Characterize the continuous command, including rejection of invalid contexts, zero counts and unsupported stems.
+
+- [Panini.Whole.CommandEdge](../Panini/Whole/CommandEdge.lean)  `Panini.Whole.Oblation.complete` → `Panini.Whole.Oblation.Role`
+- [Panini.Whole.Oblation](../Panini/Whole/Oblation.lean)  `Panini.Whole.Oblation.complete` → `Panini.Whole.Oblation.Event`
+
+## [CommandEdge](../Panini/Whole/CommandEdge.lean)
+
+**`protect`**  The designated dual e retains its position before the initial a of anubrūhi.
+
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.Oblation.protect` → `Panini.Certified.Hiatus.AtTrigger`
+- [Panini.Certified.Opening](../Panini/Certified/Opening.lean)  `Panini.Whole.Oblation.protect` → `Panini.Certified.Opening.DualQuery`
+
+## [CommandPair](../Panini/Whole/CommandPair.lean)
+
+**`isolated`**  Settle both words in isolation for all ordinary and alternating entries at every raw object count.
+
+- [Panini.Whole.Context](../Panini/Whole/Context.lean)  `Panini.Whole.Oblation.isolated` → `Panini.Whole.Cases.Test.Realizes` → `Panini.Whole.Nouns.Context`
+- [Panini.Whole.Oblation](../Panini/Whole/Oblation.lean)  `Panini.Whole.Oblation.isolated` → `Panini.Whole.Oblation.CaseFor`
+
+## [CommandRead](../Panini/Whole/CommandRead.lean)
+
+**`roundtrip`**  The whole command can be read without stem, number or verb, then tested against the original event.
+
+- [Panini.Whole.Command](../Panini/Whole/Command.lean)  `Panini.Whole.Oblation.roundtrip` → `Panini.Whole.Oblation.Input`
+- [Panini.Whole.Unknown](../Panini/Whole/Unknown.lean)  `Panini.Whole.Oblation.roundtrip` → `Panini.Whole.Oblation.parse` → `Panini.Whole.Unknown.restore`
+
+## [CommandReplay](../Panini/Whole/CommandReplay.lean)
+
+**`evidence`**  A replayed path has the right pre-deletion markers and supports the independent liṅ choice for the same speech.
+
+- [Panini.Whole.Command](../Panini/Whole/Command.lean)  `Panini.Whole.Oblation.evidence` → `Panini.Whole.Oblation.Input`
+- [Panini.Whole.HiMarks](../Panini/Whole/HiMarks.lean)  `Panini.Whole.Oblation.evidence` → `Panini.Whole.Directive.marked`
+
+## [CommandSamples](../Panini/Whole/CommandSamples.lean)
+
+**`realizes`**  Recover a generating event from every positive reading using a representative count, with no validity assumption on the spelling.
+
+- [Panini.Whole.CommandRead](../Panini/Whole/CommandRead.lean)  `Panini.Whole.Oblation.realizes` → `Panini.Whole.Oblation.Analysis`
+- [Panini.Whole.Oblation](../Panini/Whole/Oblation.lean)  `Panini.Whole.Oblation.realizes` → `Panini.Whole.Oblation.Event.verb`
+
+## [CommandVerb](../Panini/Whole/CommandVerb.lean)
+
+**`spells_iff`**  From a directive and counted addressee to three ordinary endings and the prefix junction, with the same result in both orders.
+
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.Directive.spells_iff` → `Panini.Whole.Directive.join` → `Panini.Certified.Sandhi.basicGuna`
+- [Panini.Whole.HiChoice](../Panini/Whole/HiChoice.lean)  `Panini.Whole.Directive.spells_iff` → `Panini.Whole.Directive.productive`
+
 ## [CompetingRoles](../Panini/Whole/CompetingRoles.lean)
 
 **`hidden`**  The two candidate roles in a flagged record share a word precisely in the dual or plural with no earlier expressions.
@@ -18368,6 +18422,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Forest](../Panini/Whole/Forest.lean)  `Panini.Whole.Nested.exact_outputs` → `Panini.Whole.Nested.Spans`
 - [Panini.Whole.Nested](../Panini/Whole/Nested.lean)  `Panini.Whole.Nested.exact_outputs` → `Panini.Whole.Nested.Context`
 
+## [HiChoice](../Panini/Whole/HiChoice.lean)
+
+**`run_iff`**  Follow every permitted marking of the addressed imperative to its eventual visible, replaced or deleted slot under either specified priority.
+
+- [Panini.Whole.Directive](../Panini/Whole/Directive.lean)  `Panini.Whole.Directive.run_iff` → `Panini.Whole.Directive.Addresses`
+- [Panini.Whole.HiSite](../Panini/Whole/HiSite.lean)  `Panini.Whole.Directive.run_iff` → `Panini.Whole.Directive.Site`
+
+## [HiMarks](../Panini/Whole/HiMarks.lean)
+
+**`marked`**  Keep the same addressed singular occurrence through assignment, hi substitution and the effective marker test.
+
+- [Panini.Certified.Retention](../Panini/Certified/Retention.lean)  `Panini.Whole.Directive.marked` → `Panini.Whole.Directive.following` → `Panini.Whole.Directive.ng` → `Panini.Certified.Retention.fromClass`
+- [Panini.Whole.Directive](../Panini/Whole/Directive.lean)  `Panini.Whole.Directive.marked` → `Panini.Whole.Directive.Addresses`
+
 ## [HiddenNumber](../Panini/Whole/HiddenNumber.lean)
 
 **`same_reading`**  For each parse, every change of nonfinal numbers preserving the lexical checks gives the same word with the same external use and case.
@@ -18440,6 +18508,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.Evidence.validates` → `Panini.Whole.Evidence.replay` → `Panini.Whole.Evidence.edge` → `Panini.Whole.Evidence.dental` → `Panini.Certified.ConsonantChoice.Contact.mk`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Evidence.validates` → `Panini.Whole.Nominal.History`
+
+## [MarkerEffect](../Panini/Whole/MarkerEffect.lean)
+
+**`exposes`**  Detect exactly when the metrical alternative alters the available slots at the same supplied stem.
+
+- [Panini.Whole.HiChoice](../Panini/Whole/HiChoice.lean)  `Panini.Whole.Directive.exposes` → `Panini.Whole.Directive.Permitted`
+- [Panini.Whole.HiMarks](../Panini/Whole/HiMarks.lean)  `Panini.Whole.Directive.exposes` → `Panini.Whole.Directive.different` → `Panini.Whole.Directive.drop_iff` → `Panini.Whole.Directive.following`
 
 ## [Marks](../Panini/Whole/Marks.lean)
 

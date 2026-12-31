@@ -139,6 +139,18 @@ ROOTS = (
      "2.3.1 2.3.13 2.3.18 2.3.62 2.3.63"),
     ("Citation.gained", "Exactly when one more witness adds a spelling",
      "2.3.62 2.3.63"),
+    ("Directive.marked", "Marked second singular imperative",
+     "3.3.162 3.4.78 3.4.87 3.4.88 3.4.113 1.2.4"),
+    ("Directive.exposes", "When marking changes the imperative slot",
+     "6.4.101 6.4.102 6.4.103 6.4.105 6.4.106"),
+    ("Directive.spells_iff", "Three ordinary imperative forms and prefix contact",
+     "3.3.162 3.4.78 3.4.87 6.1.87"),
+    ("Oblation.isolated", "Oblation and default object in isolation",
+     "1.4.23 1.4.49 1.4.54 2.3.2 2.3.61 3.3.162"),
+    ("Oblation.roundtrip", "Recover the stem, object case, number and command",
+     "1.1.11 1.4.23 1.4.49 1.4.54 2.3.2 2.3.61 3.3.162 3.4.87 6.1.77 6.1.87 6.1.101 6.1.125 6.1.127"),
+    ("Oblation.evidence", "Check the imperative history and retain the other mood",
+     "1.2.4 3.3.161 3.3.162 3.4.78 3.4.87 3.4.113 6.4.101 6.4.105"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

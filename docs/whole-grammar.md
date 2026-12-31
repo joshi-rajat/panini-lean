@@ -950,6 +950,48 @@ with external junctions undone. These proofs do not establish the
 authenticity of a witness, completeness of a recension, accent or
 a general Vedic inflection system.
 
+## A command and its object
+
+[Directive](../Panini/Whole/Directive.lean) takes one addressee, linked
+to a spoken or understood second-person pronoun. The command branch
+of 3.3.162 coexists with the liṅ choice of 3.3.161. The substitution
+of hi for sip can change the effective markers before the ending
+changes again. [MarkerEffect](../Panini/Whole/MarkerEffect.lean) proves
+exactly when the metrical option affects the available slots.
+For the supplied śṛṇu stage in the metrical setting, testing substitution
+first gives dhi. Testing loss first gives deletion or retention.
+The comparison concerns this slot, before any later stem operations.
+
+[Oblation](../Panini/Whole/Oblation.lean) links the principal actor and
+a foremost object to a single event. In this interpretation of 2.3.61,
+the edible object takes the genitive if a deity receives it in this event
+and *prasthita* does not modify the object. Otherwise the ordinary
+accusative applies. Prior expression of this object excludes both rows.
+The [isolated words](../Panini/Whole/CommandPair.lean) allow the full
+noun inventory. The [continuous command](../Panini/Whole/Command.lean)
+uses the neuter short-a paradigm with brūhi, anubrūhi or preṣya.
+For example the same example stem gives ghṛtasyapreṣya for the offering
+and ghṛtaṃpreṣya or ghṛtampreṣya on the ordinary reading. The tests
+also distinguish protected dual e before a from plural i, where both
+the glide and the optional hiatus are present.
+
+The [reader](../Panini/Whole/CommandRead.lean) can start from an unbroken
+spelling. Across two cases, three numbers and three verbs there are 18
+analyses for a given stem and 24 distinct ending strings after the stem
+scan. Pooling both scan results gives 33 possible endings with the verb
+attached. Lean proves that none is a proper suffix of another and no
+ending names two analyses. The reader therefore recovers a unique stem,
+case, number and verb on accepted text. [Witnesses](../Panini/Whole/CommandSamples.lean)
+build a generating context for every accepted reading. Plural counts,
+participant identities and the actual ritual setting remain unknown.
+
+These are unaccented model forms. The lexical and event facts, preverbs,
+active series and current stems brū and iṣya are supplied. The proofs
+do not derive those stems, decide every possible imperative replacement,
+or establish that the constructed utterances occur in a text. The
+[replay check](../Panini/Whole/CommandReplay.lean) compares the same
+noun history and the same command before and after the boundary.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
