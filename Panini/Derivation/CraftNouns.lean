@@ -313,8 +313,14 @@ theorem grah_inverse (u : Reading) (c : Case) (n : Count) (w : String) :
 For the craft, performance and blessing inputs only. These are
 principal simple stems, with no independent lexical feminine exception.
 Ṭ and ṣ tests use the markers from the original analysis. For a direct
-ṭāp extension, apply the simple pre-k rule to the new suffix material.
-The feminine output is a stem, before case inflection.
+ṭāp extension, the default pre-k change is blocked by the Kāśikā
+supplement under 7.3.45 for vun in a blessing. The Tattvabodhinī
+on 3.1.150 also explicitly gives jīvakā. The Kāśikā gives nandakā
+as well. We extend this condition to the other five wish roots as
+model predictions. The feminine output is a stem, before inflection.
+
+* https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.45.htm
+* https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.150.htm
 
 * https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.1.41.htm
 * https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.1.15.htm
@@ -332,6 +338,7 @@ def route (t : Trace) : B064.Route :=
     B064.fromSuffix (label t.suffix) (retroT ∈ markers t.suffix)
   else .ngis
 
+/-- Ordinary treatment before consulting the semantic context. -/
 def female (t : Trace) : List String :=
   let left := t.stem.dropRight 1
   match route t with
@@ -344,9 +351,17 @@ def female (t : Trace) : List String :=
     | _ => []
   | _ => []
 
+/-- A wish retains the a before k in a direct ṭāp extension of vun.
+The same suffix in the performance reading follows the ordinary rule. -/
+def wishFemale (t : Trace) : List String :=
+  match t.suffix,route t,t.joined.reverse with
+  | .vun,.tap,'a' :: 'k' :: 'a' :: rest => [iast (rest.reverse ++ ['a','k','A'])]
+  | _,_,_ => female t
+
 def partner (u : Reading) (t : Trace) : List String :=
   match u with
-  | .artisan | .blessing | .performance .. => female t
+  | .blessing => wishFemale t
+  | .artisan | .performance .. => female t
   | _ => []
 
 def feminine (r : SimpleRoot) (u : Reading) : List String :=
@@ -420,6 +435,22 @@ independent of the grammatical number of the agents.
 -- coverage: 7.3.84 | wish_stems | Final u, ṛ and ū in the vun inputs give guṇa before the junction.
 theorem wish_stems (r : SimpleRoot) :
     (stems r .blessing,feminine r .blessing) = match r with
+    | .pru => (["pravaka"],["pravakā"])
+    | .sr => (["saraka"],["sarakā"])
+    | .lu => (["lavaka"],["lavakā"])
+    | .jiv => (["jīvaka"],["jīvakā"])
+    | .nand => (["nandaka"],["nandakā"])
+    | .nrt => (["nartaka"],["nartakā"])
+    | .khan => (["khanaka"],["khanakā"])
+    | _ => ([],[]) := by
+  cases r <;> rfl
+
+/-- Counterfactual baseline with only the ordinary 7.3.44 operation.
+It cannot distinguish the two readings of vun. -/
+def regularWish (r : SimpleRoot) := (generate r .blessing).flatMap female
+
+theorem regular_wish_stems (r : SimpleRoot) :
+    (stems r .blessing,regularWish r) = match r with
     | .pru => (["pravaka"],["pravikā"])
     | .sr => (["saraka"],["sarikā"])
     | .lu => (["lavaka"],["lavikā"])
@@ -429,6 +460,10 @@ theorem wish_stems (r : SimpleRoot) :
     | .khan => (["khanaka"],["khanikā"])
     | _ => ([],[]) := by
   cases r <;> rfl
+
+theorem corrected (r : SimpleRoot) :
+    regularWish r ≠ feminine r .blessing ↔ r ∈ wishes := by
+  cases r <;> first | decide +kernel | simp [regularWish,feminine,generate,choices,wishes]
 
 -- connects: Panini.Batch.B039 | Panini.Batch.B159 | performance | Even the full suffix and phonology traces agree for the two uses of vun on the overlap.
 -- coverage: 3.1.149 | performance | Successful performance even once admits vun on pru, sṛ and lū. Any number of unsuccessful repetitions leaves the branch empty.
@@ -601,7 +636,8 @@ theorem paired_evidence (w f : String) (r : SimpleRoot) (u : Reading)
 theorem hidden_suffix :
     analyse "nartaka" = [(.nrt,.artisan),(.nrt,.blessing)] ∧
     analyse "nartaka" (some "nartakī") = [(.nrt,.artisan)] ∧
-    analyse "nartaka" (some "nartikā") = [(.nrt,.blessing)] := by decide
+    analyse "nartaka" (some "nartakā") = [(.nrt,.blessing)] ∧
+    analyse "nartaka" (some "nartikā") = [] := by decide
 
 theorem singer_correlation :
     analyse "gāthaka" (some "gāthikā") = [(.sing,.artisan)] ∧
@@ -609,8 +645,16 @@ theorem singer_correlation :
     analyse "gāthaka" (some "gāyanī") = [] ∧
     analyse "gāyana" (some "gāthikā") = [] := by decide
 
+theorem distinguishing_pair :
+    analyse "jīvaka" (some "jīvakā") = [(.jiv,.blessing)] ∧
+    analyse "nandaka" (some "nandakā") = [(.nand,.blessing)] ∧
+    analyse "jīvaka" (some "jīvikā") = [] ∧
+    analyse "nandaka" (some "nandikā") = [] ∧
+    analyse "pravaka" (some "pravikā") = [(.pru,.performance true 0)] ∧
+    analyse "pravaka" (some "pravakā") = [(.pru,.blessing)] := by decide +kernel
+
 theorem irreducible :
-    analyse "pravaka" (some "pravikā") = [(.pru,.performance true 0),(.pru,.blessing)] ∧
+    analyse "pravaka" = [(.pru,.performance true 0),(.pru,.blessing)] ∧
     analyse "hāyana" = [(.haLeave,.rice),(.haGo,.year)] := by decide
 
 example : words .grah .ordinary .nom .sg = ["grāhaḥ","grahaḥ"] ∧

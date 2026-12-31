@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 476 selected theorems have paths to 2118 distinct local rule proofs among 3,983 catalog entries.
+The 526 selected theorems have paths to 2282 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,15 +10,15 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 223 | 351 | 63.53% | 128 |
-| 2 | 130 | 268 | 48.51% | 138 |
-| 3 | 128 | 631 | 20.29% | 503 |
+| 1 | 227 | 351 | 64.67% | 124 |
+| 2 | 132 | 268 | 49.25% | 136 |
+| 3 | 248 | 631 | 39.30% | 383 |
 | 4 | 628 | 635 | 98.90% | 7 |
-| 5 | 393 | 555 | 70.81% | 162 |
-| 6 | 275 | 736 | 37.36% | 461 |
-| 7 | 161 | 438 | 36.76% | 277 |
-| 8 | 180 | 369 | 48.78% | 189 |
-| **All** | **2,118** | **3,983** | **53.18%** | **1,865** |
+| 5 | 394 | 555 | 70.99% | 161 |
+| 6 | 285 | 736 | 38.72% | 451 |
+| 7 | 186 | 438 | 42.47% | 252 |
+| 8 | 182 | 369 | 49.32% | 187 |
+| **All** | **2,282** | **3,983** | **57.29%** | **1,701** |
 
 ### Milestones for dependency paths
 
@@ -29,8 +29,8 @@ Count each sūtra number once, even if several results use it. These percentages
 | 30% | 1,195 | 0 |
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
-| 75% | 2,988 | 870 |
-| 100% | 3,983 | 1,865 |
+| 75% | 2,988 | 706 |
+| 100% | 3,983 | 1,701 |
 
 ## Selected theorems
 
@@ -512,6 +512,56 @@ Count each sūtra number once, even if several results use it. These percentages
 | Third plural aorists through ending replacement and augment choice | [`SignLoss.run_iff`](../Panini/Whole/SignLoss.lean) | 16 |
 | Retaining the outer ending on two indeclinable compound types | [`EndingLoss.complete`](../Panini/Whole/EndingLoss.lean) | 17 |
 | Third-person middle forms of adhi with iṅ and a linked prohibition | [`StudyStem.output_iff`](../Panini/Whole/StudyStem.lean) | 16 |
+| All lexical and role choices compatible with the three words | [`Hearing.recover`](../Panini/Whole/HearingParse.lean) | 36 |
+| Exact inverse with no fixed dictionary or count bound | [`Hearing.complete`](../Panini/Whole/HearingReplay.lean) | 36 |
+| Each possible pair of population sizes and its agent | [`Hearing.numbers`](../Panini/Whole/HearingReplay.lean) | 36 |
+| Lexical restriction preserves precisely the intended analyses | [`Hearing.vocabulary`](../Panini/Whole/HearingDictionary.lean) | 36 |
+| Which groups can be the agent in a given dictionary | [`Hearing.agents_iff`](../Panini/Whole/HearingDictionary.lean) | 36 |
+| Testing the earlier feminine stem against independent evidence of skill or blessing | [`WishCompare.licenses`](../Panini/Whole/WishCompare.lean) | 17 |
+| When the ordinary feminine survives alongside the exceptional one | [`WishCompare.separates`](../Panini/Whole/WishCompare.lean) | 17 |
+| Lexical san and designation on gup and mān | [`AffixScope.sound_complete`](../Panini/Whole/AffixScope.lean) | 23 |
+| Nominal wishes and object comparisons on short-a stems | [`DesireBase.outputs_iff`](../Panini/Whole/DesireBase.lean) | 6 |
+| Five senses of taking and causative grah in the present | [`MakerBase.exact`](../Panini/Whole/MakerBase.lean) | 9 |
+| Intensive designation through changes in the copy | [`IntenseBase.sound_complete`](../Panini/Whole/IntenseBase.lean) | 18 |
+| Choosing the auxiliary in a third-person perfect | [`PerfectAux.exact`](../Panini/Whole/PerfectAux.lean) | 11 |
+| Aorist priority for lip and sic | [`AoristStem.run_iff`](../Panini/Whole/AoristStem.lean) | 14 |
+| Aorist endings for kṛñ and dṛ | [`AoristVeda.forms_iff`](../Panini/Whole/AoristVeda.lean) | 8 |
+| Class choices on akṣū and takṣū in the present | [`DivStem.words_iff`](../Panini/Whole/DivStem.lean) | 43 |
+| Thematic nasal choices in singular and dual forms | [`TanStem.forms_iff`](../Panini/Whole/TanStem.lean) | 21 |
+| Object and instrument evidence in vah and sah | [`DutyStem.complete`](../Panini/Whole/DutyStem.lean) | 9 |
+| Special environments and ordinary yat after vi-nī | [`DigStem.complete`](../Panini/Whole/DigStem.lean) | 6 |
+| Object and conveyance readings of yuj and duh | [`FixedKrt.complete`](../Panini/Whole/FixedKrt.lean) | 8 |
+| Loss of ā and insertion of yuk | [`AgentKrt.sound_complete`](../Panini/Whole/AgentKrt.lean) | 6 |
+| Performance and wishes through the feminine vowel and four inflectional cells | [`WishKrt.sound_complete`](../Panini/Whole/WishKrt.lean) | 17 |
+| The object of ā-hṛ through compound and vowel contact | [`GatherKrt.words_iff`](../Panini/Whole/GatherKrt.lean) | 11 |
+| Seventeen object heads to a feminine stem | [`MakeKrt.sound_complete`](../Panini/Whole/MakeKrt.lean) | 13 |
+| Fifteen noun and root pairs with subsequent shortening | [`BodyKrt.sound_complete`](../Panini/Whole/BodyKrt.lean) | 14 |
+| Name and descriptive readings with gam | [`GoingKrt.complete`](../Panini/Whole/GoingKrt.lean) | 10 |
+| Vedic vah through object evidence and grade | [`OfferingKrt.words_iff`](../Panini/Whole/OfferingKrt.lean) | 6 |
+| Long ā before kvanip and vanip to the feminine form | [`LongKrt.sound_complete`](../Panini/Whole/LongKrt.lean) | 16 |
+| Calls to soma sacrificers and sellers | [`PastKrt.sound_complete`](../Panini/Whole/PastKrt.lean) | 15 |
+| Vedic past readings through contraction, insertion and length | [`HymnPast.sound_complete`](../Panini/Whole/HymnPast.lean) | 10 |
+| Alternatives for past gam in a question | [`NearPast.surface_iff`](../Panini/Whole/NearPast.lean) | 20 |
+| Direct present readings and participial outcomes | [`LivingKrt.derive_iff`](../Panini/Whole/LivingKrt.lean) | 9 |
+| Habitual activity and competing stem choices | [`HabitKrt.sound_complete`](../Panini/Whole/HabitKrt.lean) | 5 |
+| Seven present agent roots through insertion and pitch | [`FamiliarKrt.run_iff`](../Panini/Whole/FamiliarKrt.lean) | 8 |
+| Markers to grade and pitch in bhī, īś and pis | [`MarkKrt.sound_complete`](../Panini/Whole/MarkKrt.lean) | 8 |
+| Past and current states to case of the actor | [`StateKrt.sound_complete`](../Panini/Whole/StateKrt.lean) | 27 |
+| Alternatives for a prospective arrival | [`FutureTime.complete`](../Panini/Whole/FutureTime.lean) | 19 |
+| Five roots with optional preverbs through surface selection | [`ActionGhan.sound_complete`](../Panini/Whole/ActionGhan.lean) | 17 |
+| Lexical competition in five masculine nominal analyses | [`JoinedGhan.sound_complete`](../Panini/Whole/JoinedGhan.lean) | 9 |
+| Instrumental singular on four prefixed grah inputs | [`ActionName.sound_complete`](../Panini/Whole/ActionName.lean) | 29 |
+| Instrument readings of gad, paṭh and kvaṇ | [`InstrumentName.sound_complete`](../Panini/Whole/InstrumentName.lean) | 25 |
+| Genitive support and collection through inflection | [`MassName.sound_complete`](../Panini/Whole/MassName.lean) | 4 |
+| Action and instrument contrasts on iṣu and yaj | [`DesireName.sound_complete`](../Panini/Whole/DesireName.lean) | 30 |
+| Nine names and rāma through grade and case | [`QuestionName.sound_complete`](../Panini/Whole/QuestionName.lean) | 8 |
+| Two nasal positions after su or dur | [`YucName.sound_complete`](../Panini/Whole/YucName.lean) | 12 |
+| Objections to forecasts with middle labh | [`NearTime.sound_complete`](../Panini/Whole/NearTime.lean) | 16 |
+| Linked sma and plural endings | [`RespectTime.trace_iff`](../Panini/Whole/RespectTime.lean) | 11 |
+| Coordinated events through segmented stem and suffix | [`LinkedTime.trace_iff`](../Panini/Whole/LinkedTime.lean) | 10 |
+| Yaj through voice and the Vedic endings | [`MoodEnding.complete`](../Panini/Whole/MoodEnding.lean) | 21 |
+| Two active liṅ readings with counted controllers | [`MoodAugment.sound_complete`](../Panini/Whole/MoodAugment.lean) | 24 |
+| An earlier replacement of khan rules out an optional later vowel | [`DigStem.displaced`](../Panini/Whole/DigStem.lean) | 4 |
 
 ## What the numbers mean
 

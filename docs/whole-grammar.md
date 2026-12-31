@@ -2930,6 +2930,57 @@ follows the source relation through retention or deletion in a compound.
 to the actual surviving family stem. The examples use separate scopes
 and exclude other lexical and contextual alternatives.
 
+## What an earlier proof missed
+
+The [case study on agent nouns](../Panini/Derivation/CraftNouns.lean)
+used to give *jīvikā* and *nandikā* for feminine forms expressing a
+blessing. Its Lean checks passed. They faithfully implemented the
+ordinary change of *a* to *i* before *k* and missed a restriction on
+when to apply it.
+
+The [Kāśikā under 7.3.45](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.45.htm)
+adds a prohibition in the blessing reading and illustrates *jīvakā*,
+*nandakā* and *bhavakā*. See also the [Tattvabodhinī under 3.1.150](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.150.htm).
+We now use that interpretation and retain the old computation as a
+control. This does not rule out unrelated uses of *jīvikā*. The extra
+condition comes from the commentary. The original local certificates
+are unchanged.
+
+[WishKrt](../Panini/Whole/WishKrt.lean) checks evidence about the
+speaker, actor and act through four inflectional choices.
+[WishCompare](../Panini/Whole/WishCompare.lean) compares the two
+calculations on the five shared roots in the subject singular.
+For example, the model predicts that *pravaka* can describe skill
+or express a wish. Its feminine partner distinguishes the two
+readings, *pravikā* for skill and *pravakā* for the wish. We have
+not independently attested those predictions for every root.
+
+Other chapter 3 cases include the [choice of auxiliary](../Panini/Whole/PerfectAux.lean),
+[the case of an actor](../Panini/Whole/StateKrt.lean) and
+[an objection to a forecast](../Panini/Whole/NearTime.lean).
+Their lexical and contextual limits are given separately in each file.
+
+## Starting from the words alone
+
+The [reader](../Panini/Whole/HearingParse.lean) takes three citation
+words with no supplied noun entries, group sizes or role assignment.
+It lists candidate entries, grammatical numbers, agent and predicate.
+[Replay](../Panini/Whole/HearingReplay.lean) proves that each reading
+can generate the input again for **any** two counts in the indicated
+number categories. Conversely every admitted input has a reading.
+The [dictionary restriction](../Panini/Whole/HearingDictionary.lean)
+keeps precisely the readings using its entries.
+
+For *rājānau bālau paśyataḥ*, spelling alone admits four readings.
+It treats *rājāna* as a possible regular stem as well as recognizing
+the alternating *rājan*. This is a mechanical candidate, with no
+lexical claim. A dictionary containing just *rājan* and *bāla*
+leaves the two role assignments in the earlier example.
+
+Run `lake env lean --run tools/Hearing.lean` for both results.
+The input is still three separate words at pause. Word segmentation,
+continuous pronunciation and semantic plausibility remain open here.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

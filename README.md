@@ -191,6 +191,11 @@ boys, the [three-word reader](Panini/Whole/SightExamples.lean) permits
 either group as the subject. With one king and one boy the noun
 endings settle it. [See the criterion and examples](docs/whole-grammar.md#who-sees-whom).
 
+The [blessing example](docs/whole-grammar.md#what-an-earlier-proof-missed)
+shows why checking the interpretation matters. An earlier version passed
+Lean but missed an exception in the commentary. We corrected the
+derivation and kept the earlier prediction for comparison.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.
