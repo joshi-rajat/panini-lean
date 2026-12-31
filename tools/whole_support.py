@@ -267,6 +267,15 @@ ROOTS = (
      "8.1.27 8.1.57 8.1.69"),
     ("AfterVerb.languages", "When the pitch sets match across two kinds of criticism",
      "8.1.27 8.1.57 8.1.69"),
+    ("Samasanta.derivation", "From 26 compound endings through vetoes and stem change to pitch",
+     "5.4.68 5.4.69 5.4.70 5.4.71 5.4.72 5.4.74 5.4.75 5.4.76 5.4.78 5.4.79 5.4.80 5.4.81 5.4.82 5.4.85 5.4.86 5.4.87 5.4.91 5.4.92 5.4.93 5.4.94 5.4.95 5.4.96 5.4.97 5.4.98 5.4.99 5.4.100 5.4.101 5.4.102 5.4.103 5.4.104 5.4.105 "
+     "5.4.88 5.4.89 5.4.90 8.1.16 8.1.17 8.1.18 8.1.67"),
+    ("Samasanta.distinction", "Exactly when source priority affects the compound",
+     "5.4.69 5.4.70 5.4.71 5.4.72 5.4.74 5.4.82 5.4.91 5.4.103"),
+    ("Samasanta.probe", "Two fixed rankings detect every change in the accented compound set",
+     "5.4.68 5.4.71 5.4.72 5.4.88 5.4.89 5.4.90 5.4.103 8.1.67"),
+    ("Samasanta.praise_effect", "Direct praise by su or ati gives a bare compound and low pitch",
+     "5.4.69 5.4.91 8.1.67"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

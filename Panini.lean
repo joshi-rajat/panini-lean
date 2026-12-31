@@ -1,3 +1,12 @@
+import Panini.Whole.EndingSources
+import Panini.Whole.EndingVeto
+import Panini.Whole.EndingOrder
+import Panini.Whole.EndingContrast
+import Panini.Whole.EndingOverlap
+import Panini.Whole.EndingDay
+import Panini.Whole.EndingAccent
+import Panini.Whole.EndingJoint
+import Panini.Whole.EndingExamples
 import Panini.Whole.GotraNoun
 import Panini.Whole.GotraPair
 import Panini.Whole.GotraScope

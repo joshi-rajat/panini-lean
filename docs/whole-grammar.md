@@ -1648,6 +1648,56 @@ in the *gotra* case gives H + LLL + LL. Starting a new verse at the noun
 instead gives HLL + HL. These tests supply word identities, senses and
 incoming pitches. They make no claim of attestation or of phonetic sandhi.
 
+## Can two rankings detect every effect of changing priority?
+
+For [26 ordinary sources](../Panini/Whole/EndingSources.lean) of compound
+endings, yes. Compare a ranking that puts all mandatory sources first
+with one that puts all optional sources first. **Can the bare compound
+occur only in the second run?** Lean proves that the answer is yes exactly
+when some choice of priority can change the set of morphological outputs.
+The proof covers arbitrary natural-number ranks, including ties. It also
+covers inputs that produce no analysis in this fragment.
+
+The input is an analysed tatpuruṣa, including dvigu. The lookup considers
+5.4.74–76, 78–82, 85–87 and 91–105. The scheduler keeps every applicable
+source tied at the highest rank. The [veto stage](../Panini/Whole/EndingVeto.lean)
+applies 5.4.68–72 to each proposed extension. An optional omission and
+a blocked insertion have different histories. The *nañ + pathin* exception
+can restore an insertion. [The day rule](../Panini/Whole/EndingDay.lean)
+requires actual *ṭac* after these decisions before changing *ahan* to
+*ahna*, with both inhibitions of 5.4.89–90 checked on that same state.
+[The pitch step](../Panini/Whole/EndingAccent.lean) checks the 11 lexical
+identities for 8.1.67 before transliteration to avoid ambiguous spelling.
+It takes the incoming tone of the whole right-hand nominal for each
+morphological result as an input.
+
+Why do two runs suffice? [EndingOverlap](../Panini/Whole/EndingOverlap.lean)
+proves the mandatory sources cannot disagree on the ending. Every optional
+one supplies *ṭac*. A veto renders the choice of source immaterial, since
+the *pathin* restoration has no competitor here. Thus priority matters
+exactly when an optional and a mandatory source both apply and no veto
+intervenes. [EndingJoint](../Panini/Whole/EndingJoint.lean) proves that
+the later stem and pitch stages preserve every difference between sets
+of morphological outputs. Observing the pitch alone with a constant
+incoming contour erases all such differences.
+
+[Constructed examples](../Panini/Whole/EndingExamples.lean) use the Vedic
+neuter flags for *sarva + ahan*. 5.4.91 requires *ṭac* and gives *ahna*
+before it. 5.4.103 also permits bare *ahan*. For locative *prati + uras*
+with these flags, 5.4.82 gives *ac*, while 5.4.103 allows *ṭac* or no
+ending. With directly laudatory *su* or *ati* before *rājan* internally,
+the ending is blocked and the pitch lowered. *Parama* lowers the pitch
+while leaving *ṭac* in place.
+
+Run `lake env lean --run tools/Endings.lean` for the examples. The
+`--check-all` grid uses 1,224 synthetic feature combinations. It exercises
+all 26 sources, finds 244 whose result sets change and 468 with no analysis
+in scope. These counts describe a regression test. Some combinations are
+deliberate controls. The model presupposes the compound, lexical and
+semantic analysis, and treats priority as a parameter. It omits fixed
+lexical prescriptions, later realization of the affixes and independent
+validation of the readings and precedence.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

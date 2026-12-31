@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 125 selected theorems have paths to 323 distinct local rule proofs among 3,983 catalog entries.
+The 129 selected theorems have paths to 358 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -131,6 +131,10 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Pitch pairs for a finite group and its following noun | [`AfterVerb.outputs`](../Panini/Whole/GotraPair.lean) | 87 |
 | A shared contour pair under two analyses of criticism | [`AfterVerb.recognition`](../Panini/Whole/GotraCensure.lean) | 87 |
 | When the pitch sets match across two kinds of criticism | [`AfterVerb.languages`](../Panini/Whole/GotraCensure.lean) | 87 |
+| From 26 compound endings through vetoes and stem change to pitch | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) | 38 |
+| Exactly when source priority affects the compound | [`Samasanta.distinction`](../Panini/Whole/EndingOverlap.lean) | 31 |
+| Two fixed rankings detect every change in the accented compound set | [`Samasanta.probe`](../Panini/Whole/EndingJoint.lean) | 38 |
+| Direct praise by su or ati gives a bare compound and low pitch | [`Samasanta.praise_effect`](../Panini/Whole/EndingExamples.lean) | 38 |
 
 ## What the numbers mean
 
