@@ -2464,6 +2464,47 @@ separate spelling table, tests 1,885 readings and rejects their 1,885
 extra-letter variants plus 36 controls. It also checks a supplied text
 with 100 repeated blocks by direct reading.
 
+## When the grouping is unknown
+
+Suppose we hear *bhuktvā bhuktvā bhuktvā pītvā pītvā vrajati*,
+with one printed gerund per underlying episode. Which adjacent
+episodes were grouped together? In the preceding fragment the
+three eating episodes have three groupings. Leave them separate,
+pair the first two, or pair the last two. Drinking has two, for six
+combinations. The same joined text occurs in every case.
+
+`Group.bound` counts the letter t in any completed derivation. The
+finite word contributes one, each ktvā contributes one per copy and
+each ṇamul contributes zero. A block has at most as many copies as
+episodes. The maximum, one plus the number of episodes, is attained
+exactly when every block uses ktvā and contains one or two episodes.
+This argument uses the actual spellings of this vocabulary. It would
+need reconsideration for stems containing t.
+
+`Group.Full` asks for some accepted timed scene reaching that maximum
+and records only the ordered roots and group sizes. The parser needs
+only the text. `Group.index_iff` proves that the possible groupings
+are exactly those available by rank, each at one rank. `Group.replays`
+constructs a timed input for each answer. The construction allows
+two successive ordinary modifiers to refer to independent episodes
+of the same root. That is an assumption of this interpretation.
+The count measures ambiguity within this family, with no judgment
+on how a listener would group a natural utterance. Scenes with more
+episodes than printed gerunds can also yield the same text.
+
+The minimum is one grouping, exactly when adjacent actions always
+differ. The maximum on n episodes is the sequence 1, 1, 2, 3, 5, 8,
+… starting with n = 0, with equality precisely for a constant action.
+Counts multiply across changes of action. See `Group.minimum`,
+`Group.maximum` and `Group.separate`. The counting procedure retains
+two adjacent values. A table of suffix counts supports direct access.
+
+Run `lake env lean --run tools/Gerunds.lean` for the six groupings
+or append a joined text and a zero-based rank. Check mode replays
+all 517 groupings for the 127 sequences of at most six episodes and
+retrieves the last of 573,147,844,013,817,084,101 groupings on 100
+identical episodes without enumerating them.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

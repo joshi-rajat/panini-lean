@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 197 selected theorems have paths to 437 distinct local rule proofs among 3,983 catalog entries.
+The 199 selected theorems have paths to 437 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -203,6 +203,8 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Same-agent prior actions with recurrence, veto and all joined boundaries | [`Bhuj.exact`](../Panini/Whole/BhujGrammar.lean) | 51 |
 | Distinct spellings as a power of five for fixed modifier chains | [`Bhuj.number`](../Panini/Whole/BhujCount.lean) | 51 |
 | Recover the suffix and nasal choices directly from the joined string | [`Bhuj.reader`](../Panini/Whole/BhujRead.lean) | 51 |
+| Recover every prior-action grouping at a unique rank from continuous text at the episode bound | [`Group.index_iff`](../Panini/Whole/GroupReplay.lean) | 51 |
+| Construct a timed request for the selected grouping and verify its spelling | [`Group.replays`](../Panini/Whole/GroupReplay.lean) | 51 |
 
 ## What the numbers mean
 

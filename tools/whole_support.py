@@ -413,6 +413,10 @@ ROOTS = (
      "3.2.123 3.4.21 3.4.22 3.4.23 8.1.4 8.4.59"),
     ("Bhuj.reader", "Recover the suffix and nasal choices directly from the joined string",
      "3.4.22 6.4.66 7.3.33 7.3.86 8.2.30 8.4.55 8.4.59"),
+    ("Group.index_iff", "Recover every prior-action grouping at a unique rank from continuous text at the episode bound",
+     "1.1.39 1.1.40 3.4.21 3.4.22 3.4.23 6.4.66 7.3.33 7.3.86 8.1.4 8.2.30 8.4.59"),
+    ("Group.replays", "Construct a timed request for the selected grouping and verify its spelling",
+     "1.3.78 3.2.123 3.4.21 3.4.23 7.2.10 8.1.4 8.4.55"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
