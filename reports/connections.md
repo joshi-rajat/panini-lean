@@ -1,6 +1,6 @@
 # Connections between models
 
-4858 theorems link 988 modules, including 200 numbered modules. The list has 5823 checked pairs of dependencies, counting each theorem separately.
+4864 theorems link 993 modules, including 200 numbered modules. The list has 5829 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -23449,6 +23449,46 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.NasalPositions](../Panini/Certified/NasalPositions.lean)  `Panini.Whole.HymnPast.sound_complete` → `Panini.Whole.HymnPast.expand` → `Panini.Whole.HymnPast.nominative` → `Panini.Certified.NasalPositions.markerN`
 - [Panini.Certified.Tense](../Panini/Certified/Tense.lean)  `Panini.Whole.HymnPast.sound_complete` → `Panini.Whole.HymnPast.Admitted` → `Panini.Certified.Tense.Past`
+
+## [IkChainCount](../Panini/Whole/IkChainCount.lean)
+
+**`upper`**  The exact drop in vowel count bounds the number of distinct maximal histories across all scheduling choices.
+
+- [Panini.Whole.IkChainDistinct](../Panini/Whole/IkChainDistinct.lean)  `Panini.Whole.IkChain.upper` → `Panini.Whole.IkChain.count_bound`
+- [Panini.Whole.LineFactorial](../Panini/Whole/LineFactorial.lean)  `Panini.Whole.IkChain.upper` → `Panini.Whole.Line.factorial`
+
+**`maximal`**  An arbitrary string containing only i and ī realizes every branch of the factorial bound.
+
+- [Panini.Whole.IkChainDistinct](../Panini/Whole/IkChainDistinct.lean)  `Panini.Whole.IkChain.maximal` → `Panini.Whole.IkChain.unfold_run`
+- [Panini.Whole.LineFactorial](../Panini/Whole/LineFactorial.lean)  `Panini.Whole.IkChain.maximal` → `Panini.Whole.Line.factorial`
+
+## [IkChainOrder](../Panini/Whole/IkChainOrder.lean)
+
+**`decrease`**  One less vowel at every step, including a glide that preserves the number of phones.
+
+- [Panini.Whole.IkChainSites](../Panini/Whole/IkChainSites.lean)  `Panini.Whole.IkChain.decrease` → `Panini.Whole.IkChain.Proposal`
+- [Panini.Whole.TimedIkChoice](../Panini/Whole/TimedIkChoice.lean)  `Panini.Whole.IkChain.decrease` → `Panini.Whole.IkChain.output_count` → `Panini.Whole.TimedIk.Cause`
+
+## [IkChainReplay](../Panini/Whole/IkChainReplay.lean)
+
+**`check_search`**  A single proposed schedule passes exactly when exhaustive search includes that schedule and output.
+
+- [Panini.Whole.IkChainSearch](../Panini/Whole/IkChainSearch.lean)  `Panini.Whole.IkChain.check_search` → `Panini.Whole.IkChain.Derivation`
+- [Panini.Whole.IkChainSites](../Panini/Whole/IkChainSites.lean)  `Panini.Whole.IkChain.check_search` → `Panini.Whole.IkChain.check` → `Panini.Whole.IkChain.offer?`
+
+## [IkChainSearch](../Panini/Whole/IkChainSearch.lean)
+
+**`sound_complete`**  Every generated schedule is legal and finished, and every legal complete schedule occurs.
+
+- [Panini.Whole.IkChainOrder](../Panini/Whole/IkChainOrder.lean)  `Panini.Whole.IkChain.sound_complete` → `Panini.Whole.IkChain.Follows`
+- [Panini.Whole.IkChainSites](../Panini/Whole/IkChainSites.lean)  `Panini.Whole.IkChain.sound_complete` → `Panini.Whole.IkChain.Step` → `Panini.Whole.IkChain.Proposal`
+
+## [IkChainSites](../Panini/Whole/IkChainSites.lean)
+
+**`offer_iff`**  A pair permits this history for some timing exactly when replay at a canonical half-mātrā gap produces it.
+
+- [Panini.Whole.TimedIkContact](../Panini/Whole/TimedIkContact.lean)  `Panini.Whole.IkChain.offer_iff` → `Panini.Whole.TimedIk.Left`
+- [Panini.Whole.TimedIkReplay](../Panini/Whole/TimedIkReplay.lean)  `Panini.Whole.IkChain.offer_iff` → `Panini.Whole.TimedIk.History`
 
 ## [ImperativeEnd](../Panini/Whole/ImperativeEnd.lean)
 

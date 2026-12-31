@@ -3483,6 +3483,38 @@ liquid outcomes. They are not tests on recorded speech.
 Run `lake env lean --run tools/TimedIk.lean` for the four examples or
 add `--check-all` to compare all 91 pairs and 182 changes of timing.
 
+## Does repeated vowel substitution always stop?
+
+Take one uninterrupted block of ordinary sounds. At [each adjacent pair](../Panini/Whole/IkChainSites.lean)
+apply the previous two-rule decision, including the priority of 6.1.101
+over 6.1.77 at the same site. Recompute close contact after each change.
+We allow any eligible site to go next. This is an experiment with the
+order of sites, with no additional rule for choosing between them.
+The exclusions in the preceding section still apply.
+
+**Every order stops.** A glide can leave the number of sounds unchanged,
+but [each edit removes exactly one vowel](../Panini/Whole/IkChainOrder.lean).
+The [search](../Panini/Whole/IkChainSearch.lean) takes any finite input
+and produces precisely the legal histories that end with no move left.
+It [counts each history once](../Panini/Whole/IkChainDistinct.lean).
+For a supplied history, the [checker](../Panini/Whole/IkChainReplay.lean)
+inspects the claimed site at each step and checks the stopping condition.
+Lean proves this gives the same answer as membership in the full search.
+
+**The order can still matter.** For the test input *i + i + a*, merging
+the first pair gives *ī + a*, then *ya*. Starting with the last pair
+gives *iya* in one step. These are [all the possibilities](../Panini/Whole/IkChainExamples.lean)
+in this experiment. Deciding which site Sanskrit grammar licenses first
+requires information outside these two rules.
+
+For a positive number *v* of vowels, there are [at most (v − 1)! histories](../Panini/Whole/IkChainCount.lean).
+A string made of *i* and *ī* attains this bound. For length at least two,
+every order gives one *ī*. Six such vowels give 120 histories and one answer.
+
+Run `lake env lean --run tools/IkChain.lean` for the examples. Add
+`--check-all` to test the counts and check a 99-step history, a wrong
+output, a premature stop and a reversed history.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

@@ -230,6 +230,11 @@ The shorter table cannot answer a query that separates the two.
 In a two-rule test, *ṛ + a* gives *ra*, while *ḷ + a* gives *la*.
 The two vowels agree on every group membership question above.
 
+In a [two-rule experiment](docs/whole-grammar.md#does-repeated-vowel-substitution-always-stop),
+every order of vowel edits stops. Six *i* vowels give 120 orders and one
+answer, *ī*. For *i + i + a*, the choice of which adjacent pair to edit
+first changes the answer from *ya* to *iya*.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.

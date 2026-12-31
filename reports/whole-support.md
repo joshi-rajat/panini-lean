@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 834 selected theorems have paths to 2672 distinct local rule proofs among 3,983 catalog entries.
+The 849 selected theorems have paths to 2672 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -936,6 +936,21 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Why one timing probe cannot recover every source phone | [`TimedIk.one_test`](../Panini/Whole/TimedIkCompare.lean) | 3 |
 | Recovering a displaced glide along with the actual output | [`TimedIk.replay_iff`](../Panini/Whole/TimedIkReplay.lean) | 8 |
 | A single pronounced replacement at two constituent edges | [`TimedIk.shared_iff`](../Panini/Whole/TimedIkSides.lean) | 10 |
+| Every legal history at an adjacent vowel site has a canonical replay | [`IkChain.offer_iff`](../Panini/Whole/IkChainSites.lean) | 8 |
+| Generating every possible next junction with both contexts | [`IkChain.step_iff`](../Panini/Whole/IkChainOrder.lean) | 8 |
+| Loss of exactly one vowel at each edit | [`IkChain.decrease`](../Panini/Whole/IkChainOrder.lean) | 3 |
+| Termination of vowel rewriting under arbitrary schedules | [`IkChain.termination`](../Panini/Whole/IkChainOrder.lean) | 3 |
+| Enumerating precisely the finished histories on arbitrary finite phone sequences | [`IkChain.sound_complete`](../Panini/Whole/IkChainSearch.lean) | 8 |
+| Existence of a finished history from every input | [`IkChain.progress`](../Panini/Whole/IkChainSearch.lean) | 8 |
+| A length equation for all finished histories | [`IkChain.accounting`](../Panini/Whole/IkChainSearch.lean) | 3 |
+| Two different final outputs on three vowels | [`IkChain.different`](../Panini/Whole/IkChainExamples.lean) | 8 |
+| No other output or derivation length on the three-vowel test | [`IkChain.exhaustive`](../Panini/Whole/IkChainExamples.lean) | 8 |
+| Each history appears once even when pronunciations coincide | [`IkChain.no_duplicates`](../Panini/Whole/IkChainDistinct.lean) | 8 |
+| A factorial bound for the number of histories | [`IkChain.upper`](../Panini/Whole/IkChainCount.lean) | 8 |
+| Arbitrary strings of short and long i attain the bound | [`IkChain.maximal`](../Panini/Whole/IkChainCount.lean) | 8 |
+| All contraction schedules on two or more i vowels end in one long ī | [`IkChain.common_end`](../Panini/Whole/IkChainCount.lean) | 8 |
+| Checking one full history against the legal steps and stopping condition | [`IkChain.check_iff`](../Panini/Whole/IkChainReplay.lean) | 8 |
+| Single-history validation agrees with exhaustive search | [`IkChain.check_search`](../Panini/Whole/IkChainReplay.lean) | 8 |
 
 ## What the numbers mean
 

@@ -1,3 +1,10 @@
+import Panini.Whole.IkChainSites
+import Panini.Whole.IkChainOrder
+import Panini.Whole.IkChainSearch
+import Panini.Whole.IkChainExamples
+import Panini.Whole.IkChainDistinct
+import Panini.Whole.IkChainCount
+import Panini.Whole.IkChainReplay
 import Panini.Whole.TimedIkPlace
 import Panini.Whole.TimedIkContact
 import Panini.Whole.TimedIkLaws
