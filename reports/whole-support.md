@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 35 selected theorems have paths to 113 distinct local rule proofs among 3,983 catalog entries.
+The 40 selected theorems have paths to 123 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -41,6 +41,11 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Three recoverable numbers in the joined place phrase | [`Meal.shared`](../Panini/Whole/MealInverse.lean) | 31 |
 | From an unlabelled joined expression to a compatible replay | [`Phrases.complete`](../Panini/Whole/PhraseReplay.lean) | 45 |
 | All noun schedules for the three phrase families | [`Phrases.inventory_iff`](../Panini/Whole/ReaderOrder.lean) | 60 |
+| Genitive compound permissions, bans and restorations | [`GenitiveJoin.plans_iff`](../Panini/Whole/GenitiveJoin.lean) | 10 |
+| Compounds after competition under a shared governor | [`GovernedJoin.coarguments`](../Panini/Whole/GovernedJoin.lean) | 24 |
+| Both structural decisions for a joined place spelling | [`Meal.read_structure`](../Panini/Whole/MealStructure.lean) | 47 |
+| A recovered participial object remains separate | [`Participle.structure_iff`](../Panini/Whole/SatStructure.lean) | 44 |
+| Agent expression, lexical restoration and special use of aka | [`Aka.compound_iff`](../Panini/Whole/Aka.lean) | 24 |
 
 ## What the numbers mean
 

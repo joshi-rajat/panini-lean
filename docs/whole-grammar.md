@@ -618,6 +618,44 @@ step stays fixed. The [general interleaving theorem](../Panini/Whole/Interleave.
 works for independently ranked transition systems. It makes no claim
 that competing grammatical rules on the same state commute.
 
+## Is a continuous spelling a compound?
+
+In *devadattasyaudanasyabhuktam* the word boundaries have affected
+the sounds. Yet the two genitives remain separate words in the analysis.
+The [structural replay](../Panini/Whole/MealStructure.lean) checks this
+for all 36 spellings of the place construction. Each genitive meets
+the general condition of 2.2.8. Since the head denotes the place of
+eating, 2.2.13 blocks both proposed genitive compounds with that head.
+
+The [general decision](../Panini/Whole/GenitiveJoin.lean) tests ten
+local rules, 2.2.8–17, on the same pair of occurrences. The two special
+uses in 17 follow the narrower examples of [B022](../Panini/Batch/B022.lean).
+Neither the lexical exception in 9 nor the special use in 17 defeats
+an independent restriction in 10–15 here. This priority convention
+and the linguistic inputs still need independent review.
+
+* [Two live claims](../Panini/Whole/GovernedJoin.lean) require a common
+  predicate and matching labels. If the ordinary object wins under
+  2.3.66, 2.2.14 prevents the compound. When the genitive comes
+  independently from the three modeled present or three location
+  readings of *kta*, 2.2.12 or 13 applies instead.
+* [The participle reader](../Panini/Whole/SatStructure.lean) checks that
+  a recovered genitive object of direct *śatṛ* stays separate by 2.2.11.
+* For [derivatives in *aka*](../Panini/Whole/Aka.lean), the ordinary
+  agent noun *lekhaka* blocks the compound. A livelihood reading
+  requires it. The listed agent noun *pūjaka* allows both forms.
+  The future veto removes the underlying genitive even in the
+  livelihood example. Marking an agent of a different event has no
+  effect on the competition.
+
+These decisions concern only the genitive *tatpuruṣa* route. They end
+at the structural plan. A plan with separate words retains the original
+expression. An empty list means there was no eligible input to that
+route. The adapter assumes an analyzed nominative head, its lexical
+key, referent and meaning. Its unclassified formation slot is for
+ordinary unlisted heads outside further restrictions. It cannot
+classify arbitrary Sanskrit derivatives from their spelling.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

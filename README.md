@@ -117,6 +117,10 @@ also checks every way of interleaving two stages on the dependent nouns.
 lake env lean --run tools/Phrase.lean -- devobālenaphalaṃpācayate
 ```
 
+An uninterrupted spelling can still contain separate words.
+[See why the two genitives stay separate](docs/whole-grammar.md#is-a-continuous-spelling-a-compound)
+in all 36 spellings of the place construction.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.

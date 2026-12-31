@@ -1,3 +1,6 @@
+import Panini.Whole.Aka
+import Panini.Whole.SatStructure
+import Panini.Whole.MealStructure
 import Panini.Whole.ReaderOrder
 import Panini.Whole.PhraseReplay
 import Panini.Whole.MealInverse

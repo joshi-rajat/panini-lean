@@ -79,6 +79,16 @@ ROOTS = (
      "1.3.74 1.4.45 1.4.55 2.3.68 3.1.26 3.2.102 3.4.76 4.1.2 8.2.30"),
     ("Phrases.inventory_iff", "All noun schedules for the three phrase families",
      "1.3.74 1.4.45 1.4.55 2.3.68 3.1.26 3.2.102 3.4.76 4.1.2 8.2.30"),
+    ("GenitiveJoin.plans_iff", "Genitive compound permissions, bans and restorations",
+     "2.2.8 2.2.9 2.2.10 2.2.11 2.2.12 2.2.13 2.2.14 2.2.15 2.2.16 2.2.17"),
+    ("GovernedJoin.coarguments", "Compounds after competition under a shared governor",
+     "2.2.8 2.2.12 2.2.13 2.2.14 2.3.1 2.3.65 2.3.66 2.3.67 2.3.68"),
+    ("Meal.read_structure", "Both structural decisions for a joined place spelling",
+     "2.2.8 2.2.13 2.3.68 3.2.102 3.4.76 4.1.2 8.2.30"),
+    ("Participle.structure_iff", "A recovered participial object remains separate",
+     "2.2.8 2.2.11 2.3.69 3.2.127 3.2.131"),
+    ("Aka.compound_iff", "Agent expression, lexical restoration and special use of aka",
+     "2.2.8 2.2.9 2.2.14 2.2.16 2.2.17 2.3.1 2.3.65 2.3.66 2.3.70"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

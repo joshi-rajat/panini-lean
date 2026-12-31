@@ -1,6 +1,6 @@
 # Connections between models
 
-2870 theorems link 467 modules, including 200 numbered modules. The list has 3578 checked pairs of dependencies, counting each theorem separately.
+2874 theorems link 470 modules, including 200 numbered modules. The list has 3582 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -17983,6 +17983,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.AgreementEndings](../Panini/Certified/AgreementEndings.lean)  `Panini.Whole.Agreement.controls` → `Panini.Whole.Agreement.OrdinaryChoice` → `Panini.Whole.Agreement.Valid` → `Panini.Certified.AgreementEndings.Ask.mk`
 - [Panini.Certified.Bases](../Panini/Certified/Bases.lean)  `Panini.Whole.Agreement.controls` → `Panini.Whole.Agreement.count_iff` → `Panini.Certified.Bases.Counting`
 
+## [Aka](../Panini/Whole/Aka.lean)
+
+**`compound_iff`**  Earlier expression, 2.3.70, the live agent and lexical and use exceptions jointly determine whether an aka object may compound.
+
+- [Panini.Certified.CompoundLimits](../Panini/Certified/CompoundLimits.lean)  `Panini.Whole.Aka.compound_iff` → `Panini.Certified.CompoundLimits.Source`
+- [Panini.Whole.GovernedJoin](../Panini/Whole/GovernedJoin.lean)  `Panini.Whole.Aka.compound_iff` → `Panini.Whole.GovernedJoin.Declined`
+
 ## [Alternating](../Panini/Whole/Alternating.lean)
 
 **`visibility`**  In 28 cells the independent derivation with visibility agrees with the six-stem analysis for every count in the selected column.
@@ -18279,6 +18286,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Clause](../Panini/Clause.lean)  `Panini.Whole.Frame.actors` → `Panini.Clause.Reading`
 - [Panini.Whole.PrePause](../Panini/Whole/PrePause.lean)  `Panini.Whole.Frame.actors` → `Panini.Whole.Construction.Before`
 
+## [GovernedJoin](../Panini/Whole/GovernedJoin.lean)
+
+**`rows_iff`**  A supported genitive and its surviving structural alternatives are computed for the very same slot, head, noun and number.
+
+- [Panini.Whole.Coarguments](../Panini/Whole/Coarguments.lean)  `Panini.Whole.GovernedJoin.rows_iff` → `Panini.Whole.GovernedJoin.Fits` → `Panini.Whole.Dependent.Group.slots`
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.GovernedJoin.rows_iff` → `Panini.Whole.GenitiveJoin.Allows`
+
 ## [Hire](../Panini/Whole/Hire.lean)
 
 **`hidden_iff`**  Combine the positive ranking and fixed-term checks with the full surface comparison on any available entry.
@@ -18387,6 +18401,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Coarguments](../Panini/Whole/Coarguments.lean)  `Panini.Whole.Meal.certified` → `Panini.Whole.Meal.Legal` → `Panini.Whole.Meal.person` → `Panini.Whole.Dependent.focus`
 - [Panini.Whole.MealJoin](../Panini/Whole/MealJoin.lean)  `Panini.Whole.Meal.certified` → `Panini.Whole.Meal.Kept`
+
+## [MealStructure](../Panini/Whole/MealStructure.lean)
+
+**`structural_iff`**  Both genitives undergo sound changes while 2.2.13 rules out either attachment as a genitive compound with the locus head.
+
+- [Panini.Whole.GovernedJoin](../Panini/Whole/GovernedJoin.lean)  `Panini.Whole.Meal.structural_iff` → `Panini.Whole.GovernedJoin.rows`
+- [Panini.Whole.MealPhrase](../Panini/Whole/MealPhrase.lean)  `Panini.Whole.Meal.structural_iff` → `Panini.Whole.Meal.Input`
 
 ## [Means](../Panini/Whole/Means.lean)
 
@@ -18562,6 +18583,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Lexical](../Panini/Whole/Lexical.lean)  `Panini.Whole.Participle.every_count` → `Panini.Whole.Lexical.Explanation`
 - [Panini.Whole.SatObject](../Panini/Whole/SatObject.lean)  `Panini.Whole.Participle.every_count` → `Panini.Whole.Participle.Object`
+
+## [SatStructure](../Panini/Whole/SatStructure.lean)
+
+**`structure_iff`**  The source that permits a recovered genitive also identifies the śatṛ exclusion for the same occurrence pair.
+
+- [Panini.Whole.GovernedJoin](../Panini/Whole/GovernedJoin.lean)  `Panini.Whole.Participle.structure_iff` → `Panini.Whole.Participle.request` → `Panini.Whole.GovernedJoin.query`
+- [Panini.Whole.SatReader](../Panini/Whole/SatReader.lean)  `Panini.Whole.Participle.structure_iff` → `Panini.Whole.Participle.every_count`
 
 ## [Schedules](../Panini/Whole/Schedules.lean)
 
