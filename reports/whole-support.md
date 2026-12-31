@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 190 selected theorems have paths to 419 distinct local rule proofs among 3,983 catalog entries.
+The 194 selected theorems have paths to 421 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -196,6 +196,10 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Both endings of the second singular command of ṇīñ with four linked preverbs | [`Naya.exact`](../Panini/Whole/NayaGrammar.lean) | 42 |
 | All compatible rule answers behind a written command | [`Naya.reading`](../Panini/Whole/NayaReader.lean) | 42 |
 | Necessity of three isolated evidence tests even with adaptive observation | [`Naya.optimal`](../Panini/Whole/NayaAdaptive.lean) | 42 |
+| Distributive commands with degree and singular case inside both copies | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) | 75 |
+| Distinct alternatives from degree, voice and both nasal contacts | [`Adhya.number`](../Panini/Whole/AdhyaCount.lean) | 75 |
+| All 72 joined texts, with an input witness for every spelling | [`Adhya.language_iff`](../Panini/Whole/AdhyaVocabulary.lean) | 75 |
+| A short list of blocking targets for each impossible degree | [`Adhya.explains`](../Panini/Whole/AdhyaReport.lean) | 75 |
 
 ## What the numbers mean
 

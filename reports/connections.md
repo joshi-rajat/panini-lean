@@ -1,6 +1,6 @@
 # Connections between models
 
-2987 theorems link 600 modules, including 200 numbered modules. The list has 3695 checked pairs of dependencies, counting each theorem separately.
+2988 theorems link 602 modules, including 200 numbered modules. The list has 3696 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18012,6 +18012,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.AddressAccent](../Panini/Whole/AddressAccent.lean)  `Panini.Whole.Calls.certified` → `Panini.Whole.Address.accent`
 - [Panini.Whole.AddressPaths](../Panini/Whole/AddressPaths.lean)  `Panini.Whole.Calls.certified` → `Panini.Whole.Calls.Valid`
+
+## [AdhyaDerive](../Panini/Whole/AdhyaDerive.lean)
+
+**`exact`**  Realize each shared degree on both object copies and condition both junctions on the selected command and quality.
+
+- [Panini.Whole.AdhyaWitness](../Panini/Whole/AdhyaWitness.lean)  `Panini.Whole.Adhya.exact` → `Panini.Whole.Adhya.Analysis` → `Panini.Whole.Adhya.Witness`
+- [Panini.Whole.NayaGrammar](../Panini/Whole/NayaGrammar.lean)  `Panini.Whole.Adhya.exact` → `Panini.Whole.Adhya.Analysis` → `Panini.Whole.Naya.Evidence`
 
 ## [Agreement](../Panini/Whole/Agreement.lean)
 

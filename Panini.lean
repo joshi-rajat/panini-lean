@@ -1,3 +1,4 @@
+import Panini.Whole.AdhyaReport
 import Panini.Whole.NayaAdaptive
 import Panini.Whole.NityaDuration
 import Panini.Whole.LineWitness

@@ -2348,6 +2348,61 @@ Check mode compares 384 selections producing 420 forms, 36 selections
 with both endings. It also tests event identity, initiation, object
 location, missing dependencies, agreement and altered spellings.
 
+## Comparison inside both copies
+
+[8.1.4](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.1.4.htm)
+contrasts *pacati pacatitarām* with *āḍhyataram āḍhyataram ānaya*,
+roughly “bring each of the wealthier ones.” The latter is the sole
+output of `Adhya.cited`. Two different comparison frames yield the
+same *tarap*. The noun takes it before the case ending in **each**
+copy. The finite comparison adds its degree **once**, outside the pair.
+
+[AdhyaDerive](../Panini/Whole/AdhyaDerive.lean) connects the preceding
+command fragment with a set of distinct target people. Supply
+*āḍhya* or *sukumāra* as a lexical quality, both illustrated in
+[5.3.57](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.3.57.htm).
+Check the lexicon for denotation and exclusion of a root, then the
+additional stem status of a taddhita formation. The study takes the
+masculine singular for each person, and the bare, *tarap* and *tamap*
+readings. Other affixes such as *īyasun* are outside it. A target can
+have several alternative descriptions. Ranks, comparison frames and
+the interpretation of each person as patient are supplied. Every
+patient must belong to the same action and still need case marking.
+
+* [6.1.107](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.107.htm)
+  keeps the vowel short before accusative *am* where 6.1.101 alone
+  would give *ā*. The one pronounced vowel belongs to both constituents.
+  The two ordinary visibility tests under 6.1.86 see the earlier pair.
+  The copied material includes the case and degree. Its supplied contour
+  must match the number of vowel nuclei. We check the second copy’s
+  lowering before the contacts. Sentence accent of the command is open.
+* The first *m* stays before *ā* or becomes *ṃ* before *s*. The second
+  stays before *ā* or *u*, and can be *ṃ* or *m* before *p*.
+  [AdhyaCount](../Panini/Whole/AdhyaCount.lean) proves that one request
+  yields 0, 1, 2, 4 or 8 distinct strings. Eight requires both degrees,
+  both personal series and a *p*-initial preverb. Some of these are
+  alternative input readings. Only the last choice concerns the nasal.
+  [AdhyaVocabulary](../Panini/Whole/AdhyaVocabulary.lean) gives an
+  input for each of 72 distinct unspaced texts and proves exact inversion.
+  The eight-choice witness is synthetic. Only the cited case is taken
+  from the 8.1.4 example.
+* With the background conditions met, a common degree exists exactly
+  when every pair of people has a permitted degree in common **at the
+  supplied contour length**. At most two levels fit that length. If
+  one can choose a common contour, triples suffice. Pairs then fail
+  on three people allowing respectively {comparative, superlative},
+  {bare, superlative} and {bare, comparative}. Each pair shares a
+  level. All three together share none.
+  [AdhyaReport](../Panini/Whole/AdhyaReport.lean) finds a blocking
+  target for each failed level by scanning a finite list, without
+  enumerating pairs or triples. The size bounds concern the three
+  readings in this fragment.
+
+`lake env lean --run tools/Adhya.lean` shows the cited expression,
+the eight-choice input and the three blocking targets. Check mode
+compares both conflict procedures on 72 requests and 240 traces,
+recovers all 72 texts and rejects 504 modified inputs.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

@@ -399,6 +399,14 @@ ROOTS = (
      "1.3.36 1.3.37 1.3.72 1.3.77 1.3.78 3.3.162 8.4.14"),
     ("Naya.optimal", "Necessity of three isolated evidence tests even with adaptive observation",
      "1.3.36 1.3.37 1.3.72 1.3.77 1.3.78 3.3.162"),
+    ("Adhya.exact", "Distributive commands with degree and singular case inside both copies",
+     "1.1.22 1.2.45 1.2.46 1.3.36 1.3.72 3.3.162 3.4.87 5.3.55 5.3.57 5.3.58 5.4.11 6.1.84 6.1.85 6.1.86 6.1.101 6.1.107 8.1.1 8.1.2 8.1.3 8.1.4 8.3.23 8.4.14 8.4.59"),
+    ("Adhya.number", "Distinct alternatives from degree, voice and both nasal contacts",
+     "5.3.57 6.1.107 8.1.4 8.3.23 8.4.59"),
+    ("Adhya.language_iff", "All 72 joined texts, with an input witness for every spelling",
+     "1.2.45 3.3.162 6.1.107 8.1.4 8.3.23"),
+    ("Adhya.explains", "A short list of blocking targets for each impossible degree",
+     "3.3.162 5.3.57 8.1.4"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
