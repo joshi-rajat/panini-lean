@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 229 selected theorems have paths to 528 distinct local rule proofs among 3,983 catalog entries.
+The 261 selected theorems have paths to 967 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,27 +10,27 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 125 | 351 | 35.61% | 226 |
-| 2 | 68 | 268 | 25.37% | 200 |
-| 3 | 82 | 631 | 13.00% | 549 |
-| 4 | 1 | 635 | 0.16% | 634 |
-| 5 | 48 | 555 | 8.65% | 507 |
-| 6 | 58 | 736 | 7.88% | 678 |
-| 7 | 35 | 438 | 7.99% | 403 |
+| 1 | 131 | 351 | 37.32% | 220 |
+| 2 | 71 | 268 | 26.49% | 197 |
+| 3 | 83 | 631 | 13.15% | 548 |
+| 4 | 415 | 635 | 65.35% | 220 |
+| 5 | 53 | 555 | 9.55% | 502 |
+| 6 | 66 | 736 | 8.97% | 670 |
+| 7 | 37 | 438 | 8.45% | 401 |
 | 8 | 111 | 369 | 30.08% | 258 |
-| **All** | **528** | **3,983** | **13.26%** | **3,455** |
+| **All** | **967** | **3,983** | **24.28%** | **3,016** |
 
 ### Milestones for dependency paths
 
 | Share | Distinct entries needed | Additional entries needed |
 | ---: | ---: | ---: |
 | 10% | 399 | 0 |
-| 20% | 797 | 269 |
-| 30% | 1,195 | 667 |
-| 40% | 1,594 | 1,066 |
-| 50% | 1,992 | 1,464 |
-| 75% | 2,988 | 2,460 |
-| 100% | 3,983 | 3,455 |
+| 20% | 797 | 0 |
+| 30% | 1,195 | 228 |
+| 40% | 1,594 | 627 |
+| 50% | 1,992 | 1,025 |
+| 75% | 2,988 | 2,021 |
+| 100% | 3,983 | 3,016 |
 
 ## Selected theorems
 
@@ -265,6 +265,38 @@ Count each sūtra number once, even if several results use it. These percentages
 | Identify the finite bearer and the number of accent positions on the joined string | [`YadAccent.bearer`](../Panini/Whole/YadAccent.lean) | 82 |
 | Build the compound site from actual particle and verb occurrences | [`GatiLyap.exact_run`](../Panini/Whole/GatiLyap.lean) | 43 |
 | Predict precisely which pra and kṛ sequences survive through vrajati | [`Prakrtya.exact`](../Panini/Whole/Prakrtya.lean) | 73 |
+| Check inherited nominal, feminine and principal conditions at any catalog location | [`Striya.site_iff`](../Panini/Whole/StriyaScope.lean) | 3 |
+| Find the source of each initial feminine proposal and the correct underlying case slot | [`Striya.exact`](../Panini/Whole/StriyaSlot.lean) | 7 |
+| Attach the case ending to each remaining body after a veto or a restoration | [`Striya.resolved`](../Panini/Whole/StriyaResolved.lean) | 12 |
+| Follow the final affix of the age and lineage alternatives into the case inventory | [`Striya.age`](../Panini/Whole/StriyaResolved.lean) | 15 |
+| Settle competing ṅīp, replacement and suppression histories on a single stem | [`VanStem.results`](../Panini/Whole/VanStem.lean) | 8 |
+| Recover all and only the audible affix chains for a given age or descent reading | [`AgeStem.outcomes`](../Panini/Whole/AgeStem.lean) | 11 |
+| Characterize the disagreements between the two school readings | [`AgeStem.school_split`](../Panini/Whole/AgeStem.lean) | 11 |
+| Choose a feminine form after compound analysis, suppression and weak stem changes | [`DviguStem.complete`](../Panini/Whole/DviguStem.lean) | 20 |
+| Connect a possession or wife reading to the licensed operation and resulting stem | [`WifeStem.complete`](../Panini/Whole/WifeStem.lean) | 14 |
+| Trace ordinary and Vedic colour expressions to their vowel junctions | [`ColorStem.complete`](../Panini/Whole/ColorStem.lean) | 12 |
+| Resolve the compound reading and realize the surviving feminine suffix | [`ClassStem.complete`](../Panini/Whole/ClassStem.lean) | 21 |
+| Resolve the competing named and ordinary feminine endings for selected patronymics | [`NamedStem.complete`](../Panini/Whole/NamedStem.lean) | 10 |
+| Choose the default or an exception and distinguish earlier loss from new loss | [`DefaultAn.derive_iff`](../Panini/Whole/DefaultAn.lean) | 11 |
+| Identify exactly which gotra results can give both treatments in the next generation | [`Descendant.transmitted_iff`](../Panini/Whole/Descendant.lean) | 15 |
+| Derive the licensed descendant stems and their recorded lineage histories | [`FamilyWomen.complete`](../Panini/Whole/FamilyWomen.lean) | 21 |
+| Derive a kinship term after displacement of the ordinary suffix | [`KinName.exact`](../Panini/Whole/KinName.lean) | 10 |
+| Derive the retained or elided constituents of the supported territorial names | [`RegionClan.forms`](../Panini/Whole/RegionClan.lean) | 7 |
+| Select and treat a suffix in the readings for colour and time | [`DyeCalendar.complete`](../Panini/Whole/DyeCalendar.lean) | 24 |
+| Keep each winning proposal for a grounded deity or collective reading | [`DeityGroup.effective`](../Panini/Whole/DeityGroup.lean) | 31 |
+| Classify derivative outcomes under the study and title readings | [`SchoolStudy.effect_iff`](../Panini/Whole/SchoolStudy.lean) | 8 |
+| Resolve the inherited and regional alternatives for locality and school | [`SchoolPlace.complete`](../Panini/Whole/SchoolPlace.lean) | 26 |
+| Select regional suffixes from the lexical evidence for a place name | [`PlaceNames.derive_iff`](../Panini/Whole/PlaceNames.lean) | 12 |
+| Resolve pronoun and time treatments on a shared analysis | [`TimeRegion.complete`](../Panini/Whole/TimeRegion.lean) | 17 |
+| Choose the eligible suffix, replacement or loss for a source or birth reading | [`BirthPlace.complete`](../Panini/Whole/BirthPlace.lean) | 32 |
+| Rank competing suffix sources for place of origin, residence or topic | [`Residence.complete`](../Panini/Whole/Residence.lean) | 38 |
+| Derive transferred and title readings through lineage and loss | [`TransferName.sound_complete`](../Panini/Whole/TransferName.lean) | 19 |
+| Select the effective derivative or loss for a food plant | [`Substances.complete`](../Panini/Whole/Substances.lean) | 12 |
+| Carry fruit agreement into a proposed modifier path | [`Substances.adjective`](../Panini/Whole/Substances.lean) | 13 |
+| Check a case expression and apply the work-related suffix or its deletion | [`SpecialWork.complete`](../Panini/Whole/SpecialWork.lean) | 48 |
+| Realize the suffix of a supported occupation or habit | [`DutyName.complete`](../Panini/Whole/DutyName.lean) | 38 |
+| Trace suitable and Vedic readings to their stem treatments | [`Worthy.complete`](../Panini/Whole/Worthy.lean) | 17 |
+| Resolve the selected Vedic readings against ordinary alternatives and spell the stem | [`VedicName.complete`](../Panini/Whole/VedicName.lean) | 9 |
 
 ## What the numbers mean
 

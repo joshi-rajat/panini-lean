@@ -2607,6 +2607,53 @@ These are finite programs on the indicated domains. Their composition
 outside those domains and a termination argument for unrestricted rule
 interaction remain open.
 
+## When several derivations lead to the same case ending
+
+The same technical ending *bhyām* occurs in three dual slots. After
+choosing the case and number, the program introduces that ending once per
+surviving history. [The preservation proof](../Panini/Whole/StriyaLift.lean)
+works for any finite list whose members supply a licensed nominal base.
+It does not merge different histories that happen to look alike.
+
+For instance, *bahudhīvan* with the specified compound and suffix history
+has three paths in the [4.1.7–13 reading](../Panini/Whole/VanStem.lean).
+Two retain the body. The third restores *ṅīp* together with the change
+of final *n* to *r*. Each of the 21 case and number slots therefore has
+three underlying histories. The
+[case assignment theorem](../Panini/Whole/StriyaResolved.lean) also covers
+the different treatment of a prohibited form and the two school readings
+for age and descent. It uses the last affix of the actual chain, including
+*ṅīṣ* after *ṣpha*. These are records before final phonology.
+
+[Scope](../Panini/Whole/StriyaScope.lean) checks membership in the
+catalog and the inherited nominal, feminine and principal requirements.
+The [initial proposals](../Panini/Whole/StriyaGround.lean) for 4.1.4–6
+retain their reasons. They do not decide later exceptions by themselves.
+
+### Limits of the chapter 4 studies
+
+* The first quarter also treats selected numerical compounds, wife and
+  colour readings, naming, and descendant terms. In
+  [Descendant](../Panini/Whole/Descendant.lean) the actual first result
+  supplies the affix history in a second generation. The proof specifies
+  when both treatments of *phak* are available. The new genitive relation
+  and following context must still be given. The kinship study has four
+  terms. Large parts of 4.1.121–167 are outside these tests.
+* In 4.2 the calendar, deity and group studies compare proposals within
+  each reading. The school and place studies handle selected prior title
+  histories and geographical entries. In 4.3, birth, location and textual
+  transmission use separate vocabularies. The fruit study follows twenty
+  food plants and requires supplied lexical and pitch evidence.
+* In 4.4 the work study follows a case expression through suffix choice
+  and possible elision. Other studies include occupations and habits,
+  fitness and selected Vedic uses. The Vedic comparison with ordinary
+  suffixes is limited to *madhu*, *ojas*, *soma* and *vasu*.
+
+See the [individual theorem links](../reports/whole-support.md) for the
+exact domains. These programs still use different representations for
+meanings and lexical entries. Their separate priority proofs leave the
+competition between families open.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
