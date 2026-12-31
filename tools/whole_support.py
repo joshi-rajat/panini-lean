@@ -169,6 +169,10 @@ ROOTS = (
      "2.3.5 2.3.6 2.3.7"),
     ("Between.exact_cube", "Recover eight combinations at two independent causative events",
      "1.4.52 1.4.53 1.4.54 2.3.7"),
+    ("Particles.base", "Check designation and case prediction for a dependent on the base side",
+     "1.4.83 1.4.84 1.4.85 1.4.86 1.4.87 1.4.88 1.4.89 1.4.90 1.4.91 1.4.92 1.4.93 1.4.94 1.4.95 1.4.96 1.4.97 1.4.98 2.3.8 2.3.9 2.3.10 2.3.11"),
+    ("Particles.detects", "Exactly when pooling possible particle dependencies loses a word",
+     "1.4.83 2.3.8 2.3.9 2.3.10 2.3.11"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

@@ -1076,6 +1076,37 @@ three forms. The example with two months gives eight distinct triples.
 With a singular measure it gives twelve spellings for the same eight
 combinations.
 
+## Particle meanings and the case of a dependent
+
+[Individual prescriptions](../Panini/Whole/Particles.lean) 1.4.84–98
+are checked against the heading 1.4.83. The input gives a particle,
+a sense analysis and the orientation of its link to a noun. The
+[case procedure](../Panini/Whole/ParticleCase.lean) first checks this
+designation and the presence of an external nominal. It applies the
+exceptions 2.3.9–11 before the accusative in 2.3.8. The case on the
+base side agrees with the earlier predictions in B017. When the other
+side is also supplied as a dependent, it gets the locative in
+independent lordship, the default accusative in excess and exchange.
+This treatment of the two sides needs independent review. No later
+replacement of the ablative by *tasi* is included.
+
+Each edge in the [graph of possibilities](../Panini/Whole/ParticlePriority.lean)
+is an alternative analysis. Consider one *pari* interpreted either
+as exclusion or as marking a landmark. At an input *vṛkṣa* in the
+singular, exclusion gives *vṛkṣāt* or *vṛkṣād*. The landmark reading
+adds *vṛkṣam*. Merging the two analyses before resolving priority
+would lose that last word. For any available entry and positive
+count, [a spelling is lost](../Panini/Whole/ParticleWords.lean) exactly
+when the target has both a default and an exceptional reading. An edge
+to another noun cannot create that conflict.
+
+The [comparison lemma](../Panini/Whole/Observation.lean) works across
+any two case procedures at the same entry and grammatical number.
+One language of isolated forms is included in the other exactly
+when each allowed case has a counterpart with the same inflected
+forms. This compares sets of spellings. Multiple histories for one
+spelling can still differ.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

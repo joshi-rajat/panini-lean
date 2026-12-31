@@ -1,6 +1,6 @@
 # Connections between models
 
-2937 theorems link 537 modules, including 200 numbered modules. The list has 3645 checked pairs of dependencies, counting each theorem separately.
+2940 theorems link 541 modules, including 200 numbered modules. The list has 3648 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18709,6 +18709,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.ObjectsFromEvents.complete` → `Panini.Whole.ObjectsFromEvents.Supported` → `Panini.Certified.Relations.Appropriate`
 - [Panini.Whole.Object](../Panini/Whole/Object.lean)  `Panini.Whole.ObjectsFromEvents.complete` → `Panini.Whole.Objects.Allowed`
 
+## [Observation](../Panini/Whole/Observation.lean)
+
+**`subset_iff`**  Spellings are included exactly when every permitted case has a match in the same group of identical forms.
+
+- [Panini.Whole.CommandPair](../Panini/Whole/CommandPair.lean)  `Panini.Whole.Cases.Test.subset_iff` → `Panini.Whole.Cases.Test.fixed` → `Panini.Whole.Cases.Test.Realizes`
+- [Panini.Whole.Contrast](../Panini/Whole/Contrast.lean)  `Panini.Whole.Cases.Test.subset_iff` → `Panini.Whole.Contrast.analyze`
+
 ## [Order](../Panini/Whole/Order.lean)
 
 **`ordinary`**  All six relative orders preserve each concrete simple clause, including passive and optional junctions.
@@ -18774,6 +18781,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.Participants.generated` → `Panini.Whole.Participants.Data` → `Panini.Whole.Participants.Data.mk` → `Panini.Certified.Relations.Cue`
 - [Panini.Whole.Designation](../Panini/Whole/Designation.lean)  `Panini.Whole.Participants.generated` → `Panini.Whole.Designation.CaseFor`
+
+## [ParticleCase](../Panini/Whole/ParticleCase.lean)
+
+**`base`**  For a linked base the individual designation rules and directed overrides agree with the earlier shared case prediction.
+
+- [Panini.Certified.CaseOptions](../Panini/Certified/CaseOptions.lean)  `Panini.Whole.Particles.base` → `Panini.Certified.CaseOptions.Side.base`
+- [Panini.Whole.Particles](../Panini/Whole/Particles.lean)  `Panini.Whole.Particles.base` → `Panini.Whole.Particles.Named`
+
+## [ParticleWords](../Panini/Whole/ParticleWords.lean)
+
+**`detects`**  Merging possible dependencies loses a spelling precisely when the target has a default and an exceptional reading.
+
+- [Panini.Whole.Observation](../Panini/Whole/Observation.lean)  `Panini.Whole.Particles.detects` → `Panini.Whole.Cases.Test.Simulates`
+- [Panini.Whole.ParticlePriority](../Panini/Whole/ParticlePriority.lean)  `Panini.Whole.Particles.detects` → `Panini.Whole.Particles.Exception`
 
 ## [PhraseReplay](../Panini/Whole/PhraseReplay.lean)
 
