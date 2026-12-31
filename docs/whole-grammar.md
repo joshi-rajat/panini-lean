@@ -812,6 +812,56 @@ input is the number of full groupings, doubled in the singular ablative.
 
 Run the grouping command above to see both kinds of ambiguity.
 
+## What if the word boundaries are missing?
+
+The [inverse](../Panini/Whole/Unpack.lean) takes the unbroken
+spelling and three resources. These are a bank of possible entries
+with occurrence IDs, the context of dependencies and span meanings,
+and a list of external uses. The entries need not be in word order.
+The input does not identify the intended entries, their boundaries,
+the grouping, the gender, the outer case or the number.
+
+First find candidate noun stems by the earlier inverse. For each
+ordinary stem, [compute the possible splits](../Panini/Whole/Chart.lean)
+once per suffix, including the empty suffix. Each split consumes at
+least two characters per entry. Lean proves that this table agrees
+with the [recursive search](../Panini/Whole/Segment.lean) and that
+the final answers correspond in both directions to completed compound
+derivations for **every compatible raw count**. The search removes
+duplicate answers. Its output size can still be large.
+
+### How much number information was lost?
+
+Fix one reading, keeping its tree, lexical identities, external use,
+case and head number. For each nonfinal entry count how many of its
+singular, dual and plural variants the bank accepts. **Multiply these
+counts** to get the [exact number of returned readings](../Panini/Whole/Pool.lean)
+in this class. When every choice is supported the count is
+**3ⁿ⁻¹** for *n* entries. The [proof](../Panini/Whole/HiddenNumber.lean)
+uses the fact that these dependent numbers are absent from the lexical
+and connection facts in this interpretation. A richer representation
+of meaning could distinguish them.
+
+For *devalokagajābhyām*, [three test vocabularies](../Panini/Whole/DemoBank.lean)
+give the following results. Each also has the supporting meanings.
+
+| Supplied analyses | Number of readings | Calculation |
+| --- | ---: | --- |
+| Two internal entries fixed as singular | 6 | 3 cases × 2 trees |
+| Allow all numbers on both entries | 54 | 3 cases × 2 trees × 9 assignments |
+| Also allow *devaloka* and *lokagaja* as single entries | 72 | 54 plus 3 cases × 2 further trees × 3 assignments |
+
+These are annotated derivations of a test spelling. They need not
+represent distinct real-world meanings. Lean checks all three complete
+answer lists for this spelling. The executable also compares the 968
+rows returned across the three vocabularies on the 17 test spellings
+against separately specified combinations, with five rejection tests
+per vocabulary. The multiplier displayed below counts hidden choices.
+
+```sh
+lake env lean --run tools/Grouping.lean -- --analyze devalokagajābhyām devalokagajaḥ
+```
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

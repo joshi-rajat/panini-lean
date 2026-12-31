@@ -1,4 +1,4 @@
-import Panini.Whole.CompoundCells
+import Panini.Whole.DemoBank
 import Panini.Whole.Probes
 
 /-!
@@ -62,7 +62,38 @@ private def inflected (quiet : Bool) : IO Unit := do
       for (t,(c,n),_) in rows do
         IO.println s!"  {display t}  {caseName c} {numberName n}"
 
+open Panini.Whole.CompoundText in
+private def verifyWords : IO Unit := do
+  let ws := (Demo.inventory.map fun z => z.2.2).eraseDups
+  let mut total := 0
+  for (r,ns,extended) in [(Demo.baseline,[Panini.Batch.B063.Count.sg],false),
+      (Demo.small,Demo.numbers,false),(Demo.large,Demo.numbers,true)] do
+    for w in ws do
+      let found := parse r w
+      let expected := Demo.reference ns extended w
+      unless found == expected do
+        throw (IO.userError s!"Mismatch for {w} in the word-boundary test")
+      total := total + found.length
+    for w in ["","devaḥ","gajalokadevaḥ","devalokagaja","devalokagajātā"] do
+      unless (parse r w).isEmpty do throw (IO.userError s!"Unexpected parse of {w}")
+  unless total == 968 do throw (IO.userError s!"Expected 968 test rows, got {total}")
+  IO.println "Compared 968 returned rows on 17 spellings across three vocabularies. Rejected five controls per vocabulary."
+
+open Panini.Whole.CompoundText in
+private def inspectWord (w : String) : IO Unit := do
+  let result := parse Demo.large w
+  let keys := (result.map fun z => (forget z.1,z.2)).eraseDups
+  IO.println s!"{w} · {result.length} readings in the expanded test vocabulary"
+  for (t,_,c,n) in keys do
+    let choices := product Demo.large.bank t.front
+    IO.println s!"  {display t}  {caseName c} {numberName n}  × {choices}"
+
 def main (args : List String) : IO Unit := do
+  if args.contains "--analyze" then
+    let ws := args.filter (fun w => w != "--" && w != "--analyze")
+    for w in (if ws.isEmpty then [Panini.Whole.CompoundText.Demo.dual] else ws) do
+      inspectWord w
+    return
   let quiet := args.contains "--check-all"
   unless quiet do IO.println "Test inputs for three nominal entries. Parentheses give structure only."
   check "Two complete meanings" ambiguous input 2 quiet
@@ -76,3 +107,4 @@ def main (args : List String) : IO Unit := do
   check "Duplicate occurrence number" ambiguous [king,king] 0 quiet
   if quiet then IO.println "Checked exhaustive and meaning-based search on nine structural inputs."
   inflected quiet
+  if quiet then verifyWords

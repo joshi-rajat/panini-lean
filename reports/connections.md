@@ -1,6 +1,6 @@
 # Connections between models
 
-2893 theorems link 495 modules, including 200 numbered modules. The list has 3601 checked pairs of dependencies, counting each theorem separately.
+2896 theorems link 499 modules, including 200 numbered modules. The list has 3604 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18335,6 +18335,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Forest](../Panini/Whole/Forest.lean)  `Panini.Whole.Nested.exact_outputs` → `Panini.Whole.Nested.Spans`
 - [Panini.Whole.Nested](../Panini/Whole/Nested.lean)  `Panini.Whole.Nested.exact_outputs` → `Panini.Whole.Nested.Context`
 
+## [HiddenNumber](../Panini/Whole/HiddenNumber.lean)
+
+**`same_reading`**  For each parse, every change of nonfinal numbers preserving the lexical checks gives the same word with the same external use and case.
+
+- [Panini.Whole.Unpack](../Panini/Whole/Unpack.lean)  `Panini.Whole.CompoundText.same_reading` → `Panini.Whole.CompoundText.Admitted`
+- [Panini.Whole.Variants](../Panini/Whole/Variants.lean)  `Panini.Whole.CompoundText.same_reading` → `Panini.Whole.CompoundText.forget`
+
 ## [Hire](../Panini/Whole/Hire.lean)
 
 **`hidden_iff`**  Combine the positive ranking and fixed-term checks with the full surface comparison on any available entry.
@@ -18618,6 +18625,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Counts](../Panini/Whole/Counts.lean)  `Panini.Whole.Phrases.unified` → `Panini.Whole.Frame.Counts`
 - [Panini.Whole.MealInverse](../Panini/Whole/MealInverse.lean)  `Panini.Whole.Phrases.unified` → `Panini.Whole.Meal.Reading`
 
+## [Pool](../Panini/Whole/Pool.lean)
+
+**`how_many`**  The exact size of a fixed structural reading class of the inverse is the product of the lexical number choices at the nonfinal positions.
+
+- [Panini.Whole.HiddenNumber](../Panini/Whole/HiddenNumber.lean)  `Panini.Whole.CompoundText.how_many` → `Panini.Whole.CompoundText.Available`
+- [Panini.Whole.Segment](../Panini/Whole/Segment.lean)  `Panini.Whole.CompoundText.how_many` → `Panini.Whole.CompoundText.Bank.lexicon`
+
 ## [Predicate](../Panini/Whole/Predicate.lean)
 
 **`controls`**  Recover the controller's number, series, person and verb class sign from the same complete finite record.
@@ -18784,6 +18798,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Unknown.all_analyses` → `Panini.Grammar.Paradigm.Cell`
 - [Panini.Whole.Context](../Panini/Whole/Context.lean)  `Panini.Whole.Unknown.all_analyses` → `Panini.Whole.Nouns.Context`
+
+## [Unpack](../Panini/Whole/Unpack.lean)
+
+**`parse_generate`**  Reverse lookup of an arbitrary spelling recovers exactly the compound trees and external uses with a completed forward path at any compatible count.
+
+- [Panini.Whole.Bracketings](../Panini/Whole/Bracketings.lean)  `Panini.Whole.CompoundText.parse_generate` → `Panini.Whole.CompoundText.end_to_end`
+- [Panini.Whole.Segment](../Panini/Whole/Segment.lean)  `Panini.Whole.CompoundText.parse_generate` → `Panini.Whole.CompoundText.Bank.lexicon`
 
 ## [Visibility](../Panini/Whole/Visibility.lean)
 

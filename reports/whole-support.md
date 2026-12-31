@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 52 selected theorems have paths to 139 distinct local rule proofs among 3,983 catalog entries.
+The 55 selected theorems have paths to 139 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -58,6 +58,9 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Checking a grouping, case assignment and inflection together | [`CompoundText.checks`](../Panini/Whole/Bracketings.lean) | 44 |
 | Recovering every licensed grouping with the same final history | [`CompoundText.exact_ambiguity`](../Panini/Whole/Bracketings.lean) | 44 |
 | Counting inflected paths in terms of bracketings and pause alternatives | [`CompoundText.multiply`](../Panini/Whole/Multiplicity.lean) | 38 |
+| Recovering lexical boundaries, grouping, case and number from a word | [`CompoundText.parse_generate`](../Panini/Whole/Unpack.lean) | 38 |
+| Witnessing each unsegmented reading by a replayable inflection | [`CompoundText.parse_check`](../Panini/Whole/Unpack.lean) | 44 |
+| Counting precisely the hidden number choices for each reading | [`CompoundText.how_many`](../Panini/Whole/Pool.lean) | 24 |
 
 ## What the numbers mean
 
