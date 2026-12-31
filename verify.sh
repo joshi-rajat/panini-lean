@@ -80,6 +80,7 @@ lake env lean -DwarningAsError=true --run tools/Recital.lean -- --check-all
 lake env lean -DwarningAsError=true --run tools/TimedIk.lean -- --check-all
 lake env lean -DwarningAsError=true --run tools/IkChain.lean -- --check-all
 lake env lean -DwarningAsError=true --run tools/WordContact.lean -- --check-all
+lake env lean -DwarningAsError=true --run tools/CheckContinueO.lean
 PANINI_EXACT=.lake/exact.tsv PANINI_THEOREM_LOG=.lake/theorems.tsv PANINI_DEPENDENCIES=.lake/edges.tsv \
   PANINI_MODULES=.lake/modules.txt lake env lean Audit.lean
 lake env lean --run tools/ExportCatalog.lean > .lake/catalog.tsv

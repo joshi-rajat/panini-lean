@@ -3565,6 +3565,13 @@ procedure. This covers *iti*, *idam* and *atra*, before any later
 loss of *v*. Other kinds of pending boundary still need their own
 continuations.
 
+The [order check](../tools/CheckContinueO.lean) proves that one
+procedure returns exactly the reverse of the other for every request.
+Displaying only the first spelling changes the answer precisely in the
+two-spelling case. Run `lake env lean --run tools/CheckContinueO.lean`
+for 192 comparison tests including wrong addressees and disconnected
+words.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
