@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 171 selected theorems have paths to 393 distinct local rule proofs among 3,983 catalog entries.
+The 175 selected theorems have paths to 398 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -177,6 +177,10 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Forty combined behaviors at final as with four ranked visarga treatments | [`Khar.Edge.classes`](../Panini/Whole/KharBehavior.lean) | 30 |
 | A minimal separating panel of six complete output lists across both stages | [`Khar.Edge.six`](../Panini/Whole/KharSix.lean) | 30 |
 | Exactly sixteen combined behaviors can be forced by positive observations | [`Khar.Edge.exact_count`](../Panini/Whole/KharFive.lean) | 30 |
+| The supplied adādi entry, live middle grounds, time and personal controller jointly select the active singular | [`Eti.eligible`](../Panini/Whole/EtiRequest.lean) | 14 |
+| Grade of iṇ after śap has disappeared and the marked tip remains available | [`Eti.grade`](../Panini/Whole/EtiCore.lean) | 7 |
+| All joint spans at short a and e for a governed motion root or an ordinary root | [`Eti.unique`](../Panini/Whole/EtiJunction.lean) | 2 |
+| Recover the preverb from a complete prefixed eti word and check the entire path | [`Eti.inverse`](../Panini/Whole/EtiRead.lean) | 25 |
 
 ## What the numbers mean
 

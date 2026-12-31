@@ -2101,6 +2101,39 @@ It also checks 256 numerical rank vectors and the six tests on all 40
 representatives. The Lean theorems quantify over arbitrary ranks, left
 bodies and remaining right material.
 
+## The verb in the distributive action example
+
+The [Kāśikā on 8.1.4](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.1.4.htm)
+ends its example about each person with *upaiti*. Start with the motion
+entry [iṇ in adādi](https://ashtadhyayi.github.io/suutra/6.4/6.4.81/).
+The input supplies a dictionary row, action occurrence, dependencies,
+time intervals, prior middle-voice grounds and controller. We test
+3.2.123 directly on those intervals. An ongoing reading is a modeling
+choice here. No analysis of the generic present is assumed to follow.
+
+* `Eti.eligible` checks the entry, time, residual active grant and
+  third singular agreement. A qualifying middle ground blocks this
+  route until withdrawn. Selecting the adādi row and supplying all
+  prior grounds remain external responsibilities.
+* `Eti.grade` checks both final markers in *iṇ + tip*, the assignment
+  of *tip*, its classification, introduction and [luk of śap](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.72.htm),
+  and [guṇa](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.84.htm)
+  before the surviving ending. The only permitted grade is *e*.
+* At the same *a + e* contact, [6.1.89](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.89.htm)
+  gives *ai* for iṇ, while [6.1.94](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.94.htm)
+  gives *e* for an ordinary governed e-initial root. `Eti.unique` and
+  `Eti.exclusive` quantify over every proposed joint span.
+* `Eti.grammar` proves exactness and progress of this finite chain.
+  `Eti.inverse` compares the four independent spellings *praiti*,
+  *apaiti*, *avaiti*, *upaiti* with the full paths. Inside this family
+  each output fixes the preverb even across different admissible inputs.
+  Other persons, tenses, prefixes and meanings are outside this claim.
+
+Run `lake env lean --run tools/Eti.lean` for the four derivations.
+The check mode tests 1,248 input combinations, including a wrong
+homonym, expired event, wrong target, live and withdrawn blockers,
+and a controller supplied by an understood pronoun.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

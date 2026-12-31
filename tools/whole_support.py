@@ -361,6 +361,14 @@ ROOTS = (
      "8.2.66 8.3.34 8.3.35 8.3.36 8.3.37"),
     ("Khar.Edge.exact_count", "Exactly sixteen combined behaviors can be forced by positive observations",
      "8.2.66 8.3.34 8.3.35 8.3.36 8.3.37"),
+    ("Eti.eligible", "The supplied adādi entry, live middle grounds, time and personal controller jointly select the active singular",
+     "1.3.1 1.3.78 3.2.123"),
+    ("Eti.grade", "Grade of iṇ after śap has disappeared and the marked tip remains available",
+     "1.3.3 1.3.9 2.4.72 3.1.68 3.4.78 3.4.113 7.3.84"),
+    ("Eti.unique", "All joint spans at short a and e for a governed motion root or an ordinary root",
+     "6.1.89 6.1.94"),
+    ("Eti.inverse", "Recover the preverb from a complete prefixed eti word and check the entire path",
+     "1.3.3 1.3.9 1.4.59 1.4.60 1.4.80 2.4.72 3.1.68 3.4.78 3.4.113 6.1.89 6.1.94 7.3.84"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

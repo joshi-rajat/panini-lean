@@ -1,6 +1,6 @@
 # Connections between models
 
-2978 theorems link 590 modules, including 200 numbered modules. The list has 3686 checked pairs of dependencies, counting each theorem separately.
+2980 theorems link 591 modules, including 200 numbered modules. The list has 3688 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18489,6 +18489,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.UsageLimits](../Panini/Certified/UsageLimits.lean)  `Panini.Whole.Entering.forms` → `Panini.Whole.Entering.Data` → `Panini.Whole.Entering.Data.mk` → `Panini.Certified.UsageLimits.Action`
 - [Panini.Whole.Designation](../Panini/Whole/Designation.lean)  `Panini.Whole.Entering.forms` → `Panini.Whole.Designation.CaseFor`
+
+## [EtiCore](../Panini/Whole/EtiCore.lean)
+
+**`form`**  Prove the śap insertion and luk history on the same root and the only permitted grade before tip.
+
+- [Panini.Certified.RootChanges](../Panini/Certified/RootChanges.lean)  `Panini.Whole.Eti.form` → `Panini.Whole.Eti.Forms` → `Panini.Certified.RootChanges.adSpec`
+- [Panini.Certified.VerbAlternation](../Panini/Certified/VerbAlternation.lean)  `Panini.Whole.Eti.form` → `Panini.Whole.Eti.Forms` → `Panini.Certified.VerbAlternation.Regular`
+
+## [EtiRequest](../Panini/Whole/EtiRequest.lean)
+
+**`citation`**  Carry both final markers through deletion on the assigned teaching strings of iṇ and tip.
+
+- [Panini.Certified.ItMarkers](../Panini/Certified/ItMarkers.lean)  `Panini.Whole.Eti.citation` → `Panini.Certified.ItMarkers.Deletion`
+- [Panini.Derivation.Markers](../Panini/Derivation/Markers.lean)  `Panini.Whole.Eti.citation` → `Panini.Derivation.Markers.Reading.rootLog`
 
 ## [EvidenceRow](../Panini/Whole/EvidenceRow.lean)
 
