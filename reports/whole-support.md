@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 375 selected theorems have paths to 1814 distinct local rule proofs among 3,983 catalog entries.
+The 430 selected theorems have paths to 1986 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,15 +10,15 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 147 | 351 | 41.88% | 204 |
-| 2 | 93 | 268 | 34.70% | 175 |
-| 3 | 105 | 631 | 16.64% | 526 |
+| 1 | 156 | 351 | 44.44% | 195 |
+| 2 | 94 | 268 | 35.07% | 174 |
+| 3 | 118 | 631 | 18.70% | 513 |
 | 4 | 628 | 635 | 98.90% | 7 |
 | 5 | 392 | 555 | 70.63% | 163 |
-| 6 | 257 | 736 | 34.92% | 479 |
-| 7 | 65 | 438 | 14.84% | 373 |
-| 8 | 127 | 369 | 34.42% | 242 |
-| **All** | **1,814** | **3,983** | **45.54%** | **2,169** |
+| 6 | 266 | 736 | 36.14% | 470 |
+| 7 | 154 | 438 | 35.16% | 284 |
+| 8 | 178 | 369 | 48.24% | 191 |
+| **All** | **1,986** | **3,983** | **49.86%** | **1,997** |
 
 ### Milestones for dependency paths
 
@@ -28,9 +28,9 @@ Count each sūtra number once, even if several results use it. These percentages
 | 20% | 797 | 0 |
 | 30% | 1,195 | 0 |
 | 40% | 1,594 | 0 |
-| 50% | 1,992 | 178 |
-| 75% | 2,988 | 1,174 |
-| 100% | 3,983 | 2,169 |
+| 50% | 1,992 | 6 |
+| 75% | 2,988 | 1,002 |
+| 100% | 3,983 | 1,997 |
 
 ## Selected theorems
 
@@ -411,6 +411,61 @@ Count each sūtra number once, even if several results use it. These percentages
 | Prohibition and sma in the choice of past augment | [`PastContext.result_iff`](../Panini/Whole/PastContext.lean) | 8 |
 | Twelve present cells through optional stem changes | [`RootLoss.word_iff`](../Panini/Whole/RootLoss.lean) | 49 |
 | Weak -an stems and eligibility of the actual following ending | [`WeakStem.derive_iff`](../Panini/Whole/WeakStem.lean) | 11 |
+| Reading the actual neighbor or predicting the same initial sound | [`Agenda.visible`](../Panini/Whole/AgendaState.lean) | 44 |
+| Each permitted edit leaves a complete reading possible | [`Agenda.progress`](../Panini/Whole/AgendaStrategy.lean) | 36 |
+| Generation in every adaptive order agrees with the recursive grammar | [`Agenda.exact`](../Panini/Whole/AgendaRun.lean) | 51 |
+| No repeated history even with an adaptive schedule | [`Agenda.once`](../Panini/Whole/AgendaUnique.lean) | 49 |
+| The sentence and trace lists agree up to a permutation for every policy | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) | 102 |
+| Same multiplicity and distinct sentences under every policy | [`Agenda.number`](../Panini/Whole/AgendaSentence.lean) | 126 |
+| Exactly one step per block with immediate termination at the last | [`Agenda.steps`](../Panini/Whole/AgendaSentence.lean) | 36 |
+| Agent and action suffixes through grade and vowel contact | [`YuVuStem.sound_complete`](../Panini/Whole/YuVuStem.lean) | 7 |
+| Instrumentals of idam with and without the internal affix | [`CaseChoice.complete`](../Panini/Whole/CaseChoice.lean) | 35 |
+| Neuter endings through actual final contact | [`NeuterEnd.sound_complete`](../Panini/Whole/NeuterEnd.lean) | 15 |
+| Active plural directives for śru and su | [`VedicEnd.exact_run`](../Panini/Whole/VedicEnd.lean) | 10 |
+| Masculine numeral genitives through accent, length and retroflexion | [`CountNum.words_iff`](../Panini/Whole/CountNum.lean) | 7 |
+| Augment placement and nasal realization in labh | [`NasalPlace.paths_iff`](../Panini/Whole/NasalPlace.lean) | 22 |
+| Participial theme and gender through nasal insertion and accent | [`PartNasal.derive_iff`](../Panini/Whole/PartNasal.lean) | 19 |
+| Strong and oblique cells of sakhi and go | [`FriendStem.complete`](../Panini/Whole/FriendStem.lean) | 16 |
+| Final long ṝ through contact with niṣṭhā | [`FinalR.exact_run`](../Panini/Whole/FinalR.lean) | 7 |
+| Aorist substitution through iṭ and vowel grade | [`AccentIt.run_iff`](../Panini/Whole/AccentIt.lean) | 8 |
+| Lexical blocking of iṭ followed by grade and contact | [`NisthaBlock.sound_complete`](../Panini/Whole/NisthaBlock.lean) | 14 |
+| Direct kta and ktavatu with optional and blocked iṭ | [`SuffixIt.exact_output`](../Panini/Whole/SuffixIt.lean) | 10 |
+| Desiderative iṭ and the fate of the repeated portion | [`SanIt.sound_complete`](../Panini/Whole/SanIt.lean) | 19 |
+| Perfect second singular iṭ and word accent | [`ThalIt.complete`](../Panini/Whole/ThalIt.lean) | 9 |
+| Middle endings for second-person īś and īḍ | [`VerbIt.forms_iff`](../Panini/Whole/VerbIt.lean) | 22 |
+| Genitive and locative pronoun stems before their actual endings | [`DeicticStem.complete`](../Panini/Whole/DeicticStem.lean) | 15 |
+| Descent and affix loss through initial strengthening | [`VrddhiStem.sound_complete`](../Panini/Whole/VrddhiStem.lean) | 20 |
+| Geographic readings through strengthening and internal contact | [`EasternBase.run_iff`](../Panini/Whole/EasternBase.lean) | 36 |
+| Joint deity names through member order and vowel junction | [`CompoundGrade.exact_join`](../Panini/Whole/CompoundGrade.lean) | 7 |
+| Causatives of sphāy, śad and ruh in the third singular | [`FeminineGrade.exact`](../Panini/Whole/FeminineGrade.lean) | 4 |
+| Motion and bending senses of vañc before ṇyat or anīyar | [`StopChange.complete`](../Panini/Whole/StopChange.lean) | 11 |
+| Six present readings through stem changes and personal endings | [`PresentGrade.surface_iff`](../Panini/Whole/PresentGrade.lean) | 21 |
+| Present and imperfect grade for yu and ūrṇu | [`WeakGrade.run_iff`](../Panini/Whole/WeakGrade.lean) | 20 |
+| Short i and u stems in the dative and locative | [`ObliqueGrade.complete`](../Panini/Whole/ObliqueGrade.lean) | 13 |
+| Third-person perfect grade and glide formation for seven roots | [`PerfectGrade.exact`](../Panini/Whole/PerfectGrade.lean) | 8 |
+| Shortening of final ā and dental hardening | [`ShortContact.sound_complete`](../Panini/Whole/ShortContact.lean) | 13 |
+| Consonant, grade and length exceptions on a derived copy | [`CopyChanges.sound_complete`](../Panini/Whole/CopyChanges.lean) | 19 |
+| Comparing visibility of later operations in earlier accent decisions | [`EarlyPitch.derive_iff`](../Panini/Whole/EarlyPitch.lean) | 9 |
+| Two final consonants with deletion and subsequent treatment | [`FinalCluster.exact`](../Panini/Whole/FinalCluster.lean) | 5 |
+| Final consonants of dah, duh and druh at pause or before a stop | [`HardenStem.complete`](../Panini/Whole/HardenStem.lean) | 7 |
+| Direct kta and ktavatu after chid, nud and mad | [`LostStop.exact_run`](../Panini/Whole/LostStop.lean) | 9 |
+| Meanings of debt through the effective kta stem | [`DebtStem.sound_complete`](../Panini/Whole/DebtStem.lean) | 13 |
+| Length in inflections of dhur and two bearer stems | [`LongFinal.exact_run`](../Panini/Whole/LongFinal.lean) | 45 |
+| Final hi in replies and challenges | [`ReplyLength.complete`](../Panini/Whole/ReplyLength.lean) | 4 |
+| Length for two linked singular imperatives | [`CallLength.complete`](../Panini/Whole/CallLength.lean) | 14 |
+| Nasal treatments through visarga and subsequent contact | [`EarlyRu.sound_complete`](../Panini/Whole/EarlyRu.lean) | 11 |
+| Nasal contact and optional augments across a boundary | [`JoinNasal.complete`](../Panini/Whole/JoinNasal.lean) | 7 |
+| Lexical visarga before absolutives of kṛñ | [`LexVisarga.exact`](../Panini/Whole/LexVisarga.lean) | 62 |
+| Intervening sounds in retroflexion before the locative plural | [`NamedRetro.history_iff`](../Panini/Whole/NamedRetro.lean) | 4 |
+| Prefix and exception before skand | [`RootRetro.output_iff`](../Panini/Whole/RootRetro.lean) | 15 |
+| Kinship and word contact in a genitive construction | [`WordRetro.readings_iff`](../Panini/Whole/WordRetro.lean) | 23 |
+| Retroflexion vetoes on prefixed and repeated roots | [`VetoRetro.sound_complete`](../Panini/Whole/VetoRetro.lean) | 24 |
+| Named nāsikā compounds and blocking sounds | [`NameN.exact_run`](../Panini/Whole/NameN.lean) | 19 |
+| Four present cells of han with preverbs | [`VerbN.complete`](../Panini/Whole/VerbN.lean) | 33 |
+| Retroflexion of n in prefixed anīyar forms | [`CompoundN.surface_iff`](../Panini/Whole/CompoundN.lean) | 7 |
+| Consonant repetition after a vowel with school-specific choices | [`CopyStop.complete`](../Panini/Whole/CopyStop.lean) | 6 |
+| Dental alternatives in ud with sthā or stambh | [`LastContact.sound_complete`](../Panini/Whole/LastContact.lean) | 6 |
+| Inflecting ṣaṣ before a noun and resolving the dental contact | [`DentalJoin.complete`](../Panini/Whole/DentalJoin.lean) | 16 |
 
 ## What the numbers mean
 

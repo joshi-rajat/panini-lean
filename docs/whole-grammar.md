@@ -2819,6 +2819,62 @@ Each construction declares which analyses it assumes. They use
 different input records. Their union does not yet define a single
 procedure for choosing among all possible constructions.
 
+## Can the program change direction halfway through a sentence?
+
+Choose an unfinished block of eating or drinking in the preceding
+construction. Its pronunciation can depend on what comes next. If the
+neighbor is finished, read its sound. Otherwise predict the sound from
+the lexical entry. A mistaken prediction could allow an impossible
+pronunciation or rule out one that should have survived.
+
+[AgendaState](../Panini/Whole/AgendaState.lean) proves that the
+predicted sound agrees with every admissible completion. In this
+lexicon both suffixes preserve the onset of the action. Then the
+following holds for every strategy that chooses an unfinished block
+whenever one remains.
+
+1. Any licensed decision leaves a valid completion available. Conversely,
+   for any desired valid completion, there is a decision at the chosen
+   position that preserves it. See [AgendaEdit](../Panini/Whole/AgendaEdit.lean)
+   and [AgendaStrategy](../Panini/Whole/AgendaStrategy.lean).
+2. Each step fills exactly one position. Every full run from an admitted
+   input takes exactly as many steps as there are blocks. Every permitted
+   history is reachable. See [AgendaRun](../Panini/Whole/AgendaRun.lean).
+3. Each history occurs once. A strategy may inspect preceding decisions
+   and may itself be chosen from the initial suffix. Even then the list
+   of sentence histories and spellings is a permutation of the original
+   list. See [AgendaUnique](../Panini/Whole/AgendaUnique.lean) and
+   [AgendaSentence](../Panini/Whole/AgendaSentence.lean).
+
+With three recurrent blocks and both earlier suffixes available, all
+the strategies below produce the same 250 sentences. Positions start
+at zero. Run `lake env lean --run tools/Agenda.lean`.
+
+| Strategy | Orders it used |
+| --- | --- |
+| Left first | 0, 1, 2 |
+| Right first | 2, 1, 0 |
+| Switch to the right after a gerund | 0, 1, 2 and 0, 2, 1 |
+
+This is an evaluation-order theorem. The schedule selects **which
+position** to work on. Each position still applies the same eligibility
+tests and the same conflict decisions. The result does not settle the
+priority of competing sūtras. The step count treats a local derivation
+as one move and says nothing about the cost of listing every sentence.
+
+### How later decisions use earlier ones
+
+Additional chapter 7 and 8 constructions now preserve intermediate
+information that could have been lost in a spelling-only calculation.
+For example [PartNasal](../Panini/Whole/PartNasal.lean) uses the selected
+theme and ending to admit a nasal and then checks what happens to the
+accent. [SanIt](../Panini/Whole/SanIt.lean) passes its actual augment
+decision through the earlier copying rules. [EarlyPitch](../Panini/Whole/EarlyPitch.lean)
+compares access to the same later operation under different visibility
+conditions. [DentalJoin](../Panini/Whole/DentalJoin.lean) first generates
+the neighboring noun and then checks the dental contact. Each of these
+proofs specifies a restricted set of roots, meanings or environments.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
