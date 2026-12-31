@@ -82,6 +82,38 @@ who is involved, and the relevant facts about them. The negative controls
 in [Examples](../Panini/Whole/Examples.lean) change event identifiers,
 purpose links, path membership and expression records one at a time.
 
+## From counts to a joined sentence
+
+The [cooking example](../Panini/Clause.lean) fixes a present-tense
+event with boys cooking fruit for someone else. It fixes the vocabulary,
+word order and participants. Its earlier proof identified 40 spellings
+from 18 combinations of voice and number. The new proof verifies a
+route through the actual noun histories and the finite verb record.
+
+1. [Counts](../Panini/Whole/Counts.lean) accepts arbitrary positive
+   counts for both parties. Zero on either side produces no derivation.
+2. The finite reading supplies the expression record for
+   [both nouns](../Panini/Whole/Frame.lean). In the passive the boys
+   take the instrumental and the fruit takes the nominative. The
+   [verb record](../Panini/Whole/Predicate.lean) now shows the number
+   of the fruit in its ending. In the active it shows the boys' number.
+3. The [pre-pause state](../Panini/Whole/PrePause.lean) still has its
+   final consonant. The [sentence calculation](../Panini/Whole/Sentence.lean)
+   feeds those actual sounds into the boundary rules. It retains both
+   noun histories and the verb record with each joined spelling.
+
+For example, *bālenaphalānipacyante* has a singular agent and a plural
+patient in this frame. The theorem `Frame.shared` characterizes the
+information lost in the spelling. Two requests can share a sentence
+exactly when the voices match and the two counts agree separately in
+grammatical number. A count of three and a count of four are
+indistinguishable. No choice among singular, dual and plural is lost.
+
+The derivation records cover the noun and verb decisions described
+above. The last boundary operations are checked by the resulting list
+of utterances. This does not assign a separate proof to every
+intermediate sound change in a general sentence.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

@@ -1,3 +1,4 @@
+import Panini.Whole.Counts
 import Panini.Whole.Examples
 import Panini.Whole.Nominal
 import Panini.PluralTrace

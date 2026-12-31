@@ -1,6 +1,6 @@
 # Connections between models
 
-2778 theorems link 383 modules, including 200 numbered modules. The list has 3483 checked pairs of dependencies, counting each theorem separately.
+2782 theorems link 386 modules, including 200 numbered modules. The list has 3487 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -17999,6 +17999,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Derivation.CaseRealization](../Panini/Derivation/CaseRealization.lean)  `Panini.Whole.Construction.crosscheck` → `Panini.Derivation.CaseRealization.analyze`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Construction.crosscheck` → `Panini.Whole.Nominal.History`
 
+## [Counts](../Panini/Whole/Counts.lean)
+
+**`full`**  The complete noun and verb histories use the reading selected by both arbitrary raw counts and the choice of voice.
+
+- [Panini.Integration.NumberCase](../Panini/Integration/NumberCase.lean)  `Panini.Whole.Frame.full` → `Panini.Whole.Frame.joined` → `Panini.Whole.Frame.reading` → `Panini.Whole.Frame.parse` → `Panini.Clause.parse` → `Panini.Integration.NumberCase.number?`
+- [Panini.Whole.Sentence](../Panini/Whole/Sentence.lean)  `Panini.Whole.Frame.full` → `Panini.Whole.Frame.Licensed`
+
+## [Frame](../Panini/Whole/Frame.lean)
+
+**`actors`**  The new branch uses the affix being edited before pause. It agrees with the earlier reconstruction by case and number at all six actor cells.
+
+- [Panini.Clause](../Panini/Clause.lean)  `Panini.Whole.Frame.actors` → `Panini.Clause.Reading`
+- [Panini.Whole.PrePause](../Panini/Whole/PrePause.lean)  `Panini.Whole.Frame.actors` → `Panini.Whole.Construction.Before`
+
 ## [Nominal](../Panini/Whole/Nominal.lean)
 
 **`agreement`**  All words agree in order and multiplicity, even when either the spelling or the count is rejected.
@@ -18013,12 +18027,26 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Objects.complete` → `Panini.Certified.CaseAssignment.Clause`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Objects.complete` → `Panini.Whole.Nominal.History`
 
+## [Predicate](../Panini/Whole/Predicate.lean)
+
+**`controls`**  Recover the controller's number, series, person and verb class sign from the same complete finite record.
+
+- [Panini.Derivation.VerbalStem](../Panini/Derivation/VerbalStem.lean)  `Panini.Whole.Frame.controls` → `Panini.Derivation.VerbalStem.Branch`
+- [Panini.Grammar.Personal](../Panini/Grammar/Personal.lean)  `Panini.Whole.Frame.controls` → `Panini.Grammar.Personal.Result.assigned`
+
 ## [Resolution](../Panini/Whole/Resolution.lean)
 
 **`resolve_exact`**  Compare all live edits and the remaining nominal contacts to a separate 42-cell specification before pause.
 
 - [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Nominal.resolve_exact` → `Panini.Whole.Nominal.Affixed.gender` → `Panini.Grammar.Paradigm.Gender`
 - [Panini.Whole.Boundary](../Panini/Whole/Boundary.lean)  `Panini.Whole.Nominal.resolve_exact` → `Panini.Whole.Boundary.Slot`
+
+## [Sentence](../Panini/Whole/Sentence.lean)
+
+**`projected`**  Projecting actual pre-pause paths recovers all earlier utterances in the same order with the same multiplicities.
+
+- [Panini.Clause](../Panini/Clause.lean)  `Panini.Whole.Frame.projected` → `Panini.Clause.Reading`
+- [Panini.Whole.Frame](../Panini/Whole/Frame.lean)  `Panini.Whole.Frame.projected` → `Panini.Whole.Frame.Limb`
 
 ## [Surface](../Panini/Whole/Surface.lean)
 
