@@ -1710,8 +1710,10 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 2.3.61,B027,Panini.Derivation.GenitiveVerbs,Panini.Derivation.GenitiveVerbs.pairing,"Two imperatives, deity recipient and an offering awaiting presentation jointly select genitive instead of accusative.",yes,B024 B026 B027 B063
 2.3.62,B027,Panini.Certified.UsageConditions,Panini.Certified.UsageConditions.exactRecipient,For a Vedic dative sense admit the cited genitive or dative reading without freely interchanging them.,no,
 2.3.62,B027,Panini.Derivation.KrtCases,Panini.Derivation.KrtCases.allocation_exact,Separate the candramas singular and vanaspati plural options from the two dative-only controls.,yes,B027 B063
+2.3.62,B027,Panini.Whole.EvidenceRow,Panini.Whole.Citation.permission,Only the same recipient and matched evidence license a dative or genitive realization.,no,B024 B063 B197
 2.3.63,B027,Panini.Certified.UsageConditions,Panini.Certified.UsageConditions.exactOffering,Select the attested genitive or instrumental for the unexpressed means of Vedic sacrificial yaj.,no,
 2.3.63,B027,Panini.Derivation.KrtCases,Panini.Derivation.KrtCases.ghee,Compare the two attested ghṛta forms by projecting the selected cases through the ordinary singular table.,yes,B027 B063 B126 B127 B128 B151 B160 B162 B175 B176 B187 B188 B191 B194 B197 B200
+2.3.63,B027,Panini.Whole.EvidenceRow,Panini.Whole.Citation.permission,Only an instrumental participant in the designated yaj construction receives the cited third or sixth row.,no,B024 B063 B197
 2.3.64,B027,Panini.Certified.Genitives,Panini.Certified.Genitives.exactFrequency,An explicitly counted repetition licenses a specific genitive of the related time locus.,no,B024 B063
 2.3.64,B027,Panini.Derivation.KrtCases,Panini.Derivation.KrtCases.time_cases,"The computed adverb must be overt, and the dependent a residual temporal locus rather than a duration or place.",yes,B027 B115
 2.3.65,B027,Panini.Certified.Genitives,Panini.Certified.Genitives.exactKrt,An unexpressed agent or object dependent on kṛt receives the initial genitive.,no,B024 B063

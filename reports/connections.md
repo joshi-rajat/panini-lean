@@ -1,6 +1,6 @@
 # Connections between models
 
-2903 theorems link 504 modules, including 200 numbered modules. The list has 3611 checked pairs of dependencies, counting each theorem separately.
+2909 theorems link 509 modules, including 200 numbered modules. The list has 3617 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18098,6 +18098,32 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.Causee.distinguish` → `Panini.Whole.Causee.InputData` → `Panini.Whole.Causee.InputData.mk` → `Panini.Certified.Relations.Addition`
 - [Panini.Whole.Ambiguity](../Panini/Whole/Ambiguity.lean)  `Panini.Whole.Causee.distinguish` → `Panini.Whole.CaseSets.separates`
 
+## [Citation](../Panini/Whole/Citation.lean)
+
+**`equivalent`**  Three generated SLP1 rows with the final visarga flag decode to precisely the actual inflected words at every grammatical number.
+
+- [Panini.Grammar.Phonemes](../Panini/Grammar/Phonemes.lean)  `Panini.Whole.Citation.equivalent` → `Panini.Grammar.Phonemes.slpToIAST?`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Citation.equivalent` → `Panini.Whole.Nominal.History`
+
+## [CitedRead](../Panini/Whole/CitedRead.lean)
+
+**`readback`**  Each recognized word of the specified lexeme and event uniquely recovers its supported case and number over every compatible raw count.
+
+- [Panini.Whole.CitedRun](../Panini/Whole/CitedRun.lean)  `Panini.Whole.Citation.readback` → `Panini.Whole.Citation.Input`
+- [Panini.Whole.CitedWord](../Panini/Whole/CitedWord.lean)  `Panini.Whole.Citation.readback` → `Panini.Whole.Citation.form`
+
+## [CitedRun](../Panini/Whole/CitedRun.lean)
+
+**`checks`**  Check a complete noun history including the transmitted SLP1 evidence for the role, case and number actually selected.
+
+- [Panini.Whole.EvidenceRow](../Panini/Whole/EvidenceRow.lean)  `Panini.Whole.Citation.checks` → `Panini.Whole.Citation.Allowed`
+- [Panini.Whole.LocalWitness](../Panini/Whole/LocalWitness.lean)  `Panini.Whole.Citation.checks` → `Panini.Whole.Evidence.replay`
+
+**`transmitted`**  At any count a generated spelling is precisely the rendering of its own cited SLP1 form in the keyed context.
+
+- [Panini.Whole.Citation](../Panini/Whole/Citation.lean)  `Panini.Whole.Citation.transmitted` → `Panini.Whole.Citation.Form.read`
+- [Panini.Whole.EvidenceRow](../Panini/Whole/EvidenceRow.lean)  `Panini.Whole.Citation.transmitted` → `Panini.Whole.Citation.Allowed`
+
 ## [Coarguments](../Panini/Whole/Coarguments.lean)
 
 **`double_forms`**  Under the same governor two genitives are derivable precisely through the independent kta restorations and the two concrete nominal analyses.
@@ -18292,6 +18318,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.UsageLimits](../Panini/Certified/UsageLimits.lean)  `Panini.Whole.Entering.forms` → `Panini.Whole.Entering.Data` → `Panini.Whole.Entering.Data.mk` → `Panini.Certified.UsageLimits.Action`
 - [Panini.Whole.Designation](../Panini/Whole/Designation.lean)  `Panini.Whole.Entering.forms` → `Panini.Whole.Designation.CaseFor`
+
+## [EvidenceRow](../Panini/Whole/EvidenceRow.lean)
+
+**`permission`**  Validate the role and expression at one occurrence before checking a complete transmitted text in its keyed frame.
+
+- [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Citation.permission` → `Panini.Certified.CaseAssignment.Argument`
+- [Panini.Certified.UsageConditions](../Panini/Certified/UsageConditions.lean)  `Panini.Whole.Citation.permission` → `Panini.Certified.UsageConditions.Cited`
 
 ## [Extent](../Panini/Whole/Extent.lean)
 
@@ -18506,6 +18539,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.CompoundScope](../Panini/Certified/CompoundScope.lean)  `Panini.Whole.Nested.eligible_iff` → `Panini.Certified.CompoundScope.Pair.members`
 - [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.Nested.eligible_iff` → `Panini.Whole.Nested.creates` → `Panini.Whole.GenitiveJoin.joined`
+
+## [NewCitation](../Panini/Whole/NewCitation.lean)
+
+**`gained`**  A new spelling appears precisely when the added witness gives its first exact keyed citation for an admitted slot.
+
+- [Panini.Whole.CitedRun](../Panini/Whole/CitedRun.lean)  `Panini.Whole.Citation.gained` → `Panini.Whole.Citation.Input`
+- [Panini.Whole.CitedWord](../Panini/Whole/CitedWord.lean)  `Panini.Whole.Citation.gained` → `Panini.Whole.Citation.form`
 
 ## [Nominal](../Panini/Whole/Nominal.lean)
 

@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 61 selected theorems have paths to 142 distinct local rule proofs among 3,983 catalog entries.
+The 64 selected theorems have paths to 144 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -67,6 +67,9 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | No two verbal frames determine agreement for all inputs | [`Stake.insufficient`](../Panini/Whole/TooFew.lean) | 14 |
 | All priority scores that exclude extra spellings | [`Stake.safe`](../Panini/Whole/ScoreErrors.lean) | 14 |
 | All priority scores that preserve every expected spelling | [`Stake.covers`](../Panini/Whole/ScoreErrors.lean) | 14 |
+| Replaying a role and transmitted reading through noun inflection | [`Citation.checks`](../Panini/Whole/CitedRun.lean) | 16 |
+| Recovering a cited case slot and number without a raw count | [`Citation.readback`](../Panini/Whole/CitedRead.lean) | 10 |
+| Exactly when one more witness adds a spelling | [`Citation.gained`](../Panini/Whole/NewCitation.lean) | 10 |
 
 ## What the numbers mean
 

@@ -916,6 +916,40 @@ lake env lean --run tools/Div.lean
 lake env lean --run tools/Div.lean -- 0 2 4 3
 ```
 
+## When can a citation change the result?
+
+For 2.3.62 and 2.3.63 the [local interpretation](../Panini/Certified/UsageConditions.lean)
+compares forms actually supplied for a construction. For example,
+its test data give both *ghṛtena yajate* and *ghṛtasya yajate*.
+With only the second witness left in this collection, only *ghṛtasya*
+survives. An empty result indicates a lack of matching evidence in
+the supplied collection.
+
+The [new derivation](../Panini/Whole/CitedRun.lean) uses the same
+argument and its previous means of expression for the ordinary
+recipient or instrument test and for the genitive comparison.
+The [three candidate rows](../Panini/Whole/Citation.lean) are computed
+from one ordinary masculine or neuter short-*a* noun, at the same
+number. A check relates the SLP1 citation strings to the complete
+IAST derivations, including retroflexion and final visarga.
+
+* [Adding one witness](../Panini/Whole/NewCitation.lean) adds a spelling
+  exactly when its key, surrounding text and case form all match an
+  eligible, previously unwitnessed reading. Repeating an existing record
+  preserves the full list of histories. At most two forms are returned
+  for one input, with no repeats.
+* For this fixed entry and argument analysis, a [recognized spelling](../Panini/Whole/CitedRead.lean)
+  identifies a single case and grammatical number even without a raw
+  count. In a [synthetic control](../Panini/Whole/CitationControls.lean)
+  *devābhyām* is dative dual with the recipient role and instrumental
+  dual with the instrument role. The word alone cannot decide the role.
+
+The record includes the lexical and textual key, normalized SLP1 context
+and independent witnesses. The comparison assumes isolated spellings
+with external junctions undone. These proofs do not establish the
+authenticity of a witness, completeness of a recension, accent or
+a general Vedic inflection system.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

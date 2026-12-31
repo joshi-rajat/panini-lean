@@ -133,6 +133,12 @@ ROOTS = (
      "2.3.2 2.3.58 2.3.59 2.3.60"),
     ("Stake.covers", "All priority scores that preserve every expected spelling",
      "2.3.2 2.3.58 2.3.59 2.3.60"),
+    ("Citation.checks", "Replaying a role and transmitted reading through noun inflection",
+     "2.3.1 2.3.13 2.3.18 2.3.62 2.3.63 4.1.2 8.2.66 8.3.15"),
+    ("Citation.readback", "Recovering a cited case slot and number without a raw count",
+     "2.3.1 2.3.13 2.3.18 2.3.62 2.3.63"),
+    ("Citation.gained", "Exactly when one more witness adds a spelling",
+     "2.3.62 2.3.63"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
