@@ -2981,6 +2981,77 @@ Run `lake env lean --run tools/Hearing.lean` for both results.
 The input is still three separate words at pause. Word segmentation,
 continuous pronunciation and semantic plausibility remain open here.
 
+## How much can a second sentence tell us?
+
+Read *rājā bālam paśyati* and *rājānam bālaḥ paśyati* as two
+observations about the same groups, always mentioned in the same
+order. No dictionary is given. Sight's spelling test allows either a
+masculine or a neuter *bāla* in the first. In the second, *bālaḥ*
+requires the masculine entry but *rājānam* has three candidates.
+The two observations together leave just one combination, the
+alternating *rājan* and masculine *bāla*. The king sees the boy
+and the boy sees the king.
+
+For any nonempty list of these clauses, [SeriesRead](../Panini/Whole/SeriesRead.lean)
+finds the shared pairs of noun entries and grammatical numbers.
+[SeriesHistory](../Panini/Whole/SeriesHistory.lean) proves both directions
+against the forward grammar with the same two participants and counts.
+Each verb identifies its own predicate. Within a surviving pair,
+[agent assignments](../Panini/Whole/SeriesCount.lean) are forced
+throughout or freely reversible throughout. So a pair contributes
+one history or two raised to the number of clauses.
+[The count](../Panini/Whole/SeriesTotal.lean) distinguishes lexical
+candidates but ignores variations in exact plural counts, times and IDs.
+
+A [clue](../Panini/Whole/SeriesClue.lean) consists of the two noun
+forms and the grammatical number identified by the verb. For a given
+pair, each direction of action fixes one clue. Thus **at most two
+representative clauses** give the full list of pairs when the sequence
+is consistent. Three different clues rule out every pair. Even on
+rejected inputs, [the short test](../Panini/Whole/SeriesShort.lean)
+recovers the exact count from the original length and at most three
+representatives. It still scans the input to find them. Repeated
+observations need their own agent positions.
+
+Run `lake env lean --run tools/Series.lean` to see the readings.
+This is a controlled co-reference test. It assumes the noun positions
+remain fixed, overt and separately pronounced. It does not infer
+co-reference or cover ordinary discourse with omitted nouns.
+
+### A connected verb and adverb
+
+The reader also accepts a restricted kind of continuous pronunciation.
+[QuenchRun](../Panini/Whole/QuenchRun.lean) applies the choice of
+agent to case, agreement and the contact of *pā* ‘drink’ in the present
+with *atra* ‘here’ or *adhunā* ‘now’. For two agents, the underlying
+*pibatas* and *atra* give *pibatotra* in this spelling convention.
+Simply appending *atra* to the pause form *pibataḥ* fails.
+[The inverse](../Panini/Whole/QuenchRead.lean) recovers the adverb
+and the number expressed on the verb without a supplied split.
+[QuenchSeries](../Panini/Whole/QuenchSeries.lean) preserves the shared
+participants and the exact count in any mixture of bare and joined
+predicates. The two nouns still appear separately. Lexical and semantic
+plausibility of particular pairings is outside the test.
+
+## Comparing earlier results with their sources
+
+The [twenty source comparisons](source-comparisons.md) distinguish
+forms given in the commentary from predictions of the extended model.
+One issue affected how a part of speech was represented.
+[PartNasal](../Panini/Whole/PartNasal.lean) now keeps *sat*, a label
+for two verbal affixes, separate from *ṣaṭ*, a numeral designation.
+The old input would have lost the feminine suffix if passed to the
+veto in 4.1.10. The new calculation checks the veto before proceeding.
+It preserves the previous examples, including *tudatī* and *tudantī*.
+
+Another limit emerged when composing models of the desiderative.
+[VoicePrefix](../Panini/Whole/VoicePrefix.lean) proves that the two
+inventories in SanVoice and KitSan share no root. The derivation for
+*śru* instead uses compatible copy and prefix rules to reach a finite
+verb. Other links bring [the end of a stem](../Panini/Whole/LastWord.lean)
+up to a following word and carry [the number of a plant group](../Panini/Whole/GroupRole.lean)
+through case selection and pronunciation.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

@@ -1,3 +1,4 @@
+import Panini.Certified.PronounScope
 import Panini.Whole.SatChoice
 import Panini.Whole.StriyaGround
 import Panini.Whole.Pass
@@ -29,7 +30,16 @@ contracted stem before num. Its length is checked, its lexical origin is
 supplied. An absent accent result means *no proposal by this accent rule*.
 No further accent resolution, inflection of the feminine or external sandhi.
 
+The verbal designation sat of 3.2.127 and the numeral designation
+ṣaṭ of 1.1.24–25 have different tests. Apply the veto in 4.1.10 to
+the numeral flag only. We assume the participle has no lexical entry
+among the seven svasrādi nouns.
+
 Readings and examples from the Kāśikā and Nyāsa
+* https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.24.htm
+* https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.25.htm
+* https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.2.127.htm
+* https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.1.10.htm
 * https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.77.htm
 * https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.1.6.htm
 * https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.3.htm
@@ -132,16 +142,40 @@ theorem theme_eq (i : Input) : themeOf (verbal i) = some i.group.theme := by
 /-- The long ī of the feminine is the residue of ṅīp. -/
 def ngip : B003.Script := [.it "ṅ",.sound "ī",.it "p"]
 
+/-- Right-edge projection for the numeral test. Only the final
+t of śatṛ is retained. The lexical analysis is nonnumeral. -/
+def edge : Labels.Stem := .other .t []
+
 def feminine (w : Stem) (g : B063.Gender) : Feminines.Stem :=
   {word := spell w, gender := g, terminal := [⟨.affix,marks⟩],
-   sat := true, suffixName := "śatṛ"}
+   sat := Labels.sat edge, suffixName := "śatṛ"}
+
+def veto (s : Feminines.Stem) :=
+  Feminines.run Feminines.suppress ⟨s,s.word,.vetoAll⟩
+
+theorem separate :
+    Tense.sat .shatr = true ∧ Labels.sat edge = false := by
+  refine ⟨(Tense.exactSat.iff_spec _).mpr .first,Bool.eq_false_iff.mpr ?_⟩
+  simp [Labels.sat,PronounScope.exactFinalSat.iff_spec,PronounScope.exactDatiSat.iff_spec,
+    PronounScope.finalSat,PronounScope.datiSat,PronounScope.numeral,PronounScope.additional,edge]
+
+-- connects: Panini.Certified.PronounScope | Panini.Certified.Feminines | unblocked | The nonnumeral participle fails both routes to ṣaṭ and keeps its feminine proposal.
+theorem unblocked (w : Stem) (g : B063.Gender) : veto (feminine w g) = false := by
+  apply Bool.eq_false_iff.mpr
+  simp [veto,Feminines.exactSuppression.iff_spec,Feminines.suppressionSpec,
+    feminine,separate.2,Feminines.Svasradi]
+
+/-- A control reproducing the failure when sat is copied into the ṣaṭ field. -/
+theorem conflated (w : Stem) :
+    veto {(feminine w .feminine) with sat := Tense.sat .shatr} = true :=
+  (Feminines.exactSuppression.iff_spec _).mpr ⟨⟨rfl,rfl⟩,.inl separate.1,rfl⟩
 
 def river (w : Stem) : Bases.Stem :=
   {key := spell w ++ String.join (B003.audible ngip), gender := .fixedFem,
    propose := .grantNadi}
 
 def canForm (w : Stem) (g : B063.Gender) :=
-  Striya.introduce (feminine w g) .marked &&
+  Tense.sat .shatr && !veto (feminine w g) && Striya.introduce (feminine w g) .marked &&
     Bases.submit Bases.initialNadi [.grantNadi] (river w) && !Bases.barred (river w)
 
 -- connects: Panini.Whole.StriyaGround | Panini.Certified.Bases | form_iff | The licensed ṅīp supplies the long ī for the intrinsic feminine nadī designation on this very participle.
@@ -154,7 +188,8 @@ theorem form_iff (w : Stem) (g : B063.Gender) :
   have clear : Bases.barred (river w) = false := by
     apply Bool.eq_false_iff.mpr
     simp [Bases.barred_iff,Bases.classFour,river]
-  simp [canForm,Striya.introduction,Striya.Grounded,Feminines.Feminine,
+  rw [canForm,unblocked,separate.1]
+  simp [Striya.introduction,Striya.Grounded,Feminines.Feminine,
     Feminines.UGives,feminine,marks,Bases.exactNadi.iff_spec,designation,clear]
 
 def genderOf : B063.Gender → Declension.Gender

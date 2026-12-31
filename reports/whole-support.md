@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 526 selected theorems have paths to 2282 distinct local rule proofs among 3,983 catalog entries.
+The 590 selected theorems have paths to 2308 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,15 +10,15 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 227 | 351 | 64.67% | 124 |
-| 2 | 132 | 268 | 49.25% | 136 |
-| 3 | 248 | 631 | 39.30% | 383 |
+| 1 | 229 | 351 | 65.24% | 122 |
+| 2 | 136 | 268 | 50.75% | 132 |
+| 3 | 257 | 631 | 40.73% | 374 |
 | 4 | 628 | 635 | 98.90% | 7 |
 | 5 | 394 | 555 | 70.99% | 161 |
-| 6 | 285 | 736 | 38.72% | 451 |
-| 7 | 186 | 438 | 42.47% | 252 |
-| 8 | 182 | 369 | 49.32% | 187 |
-| **All** | **2,282** | **3,983** | **57.29%** | **1,701** |
+| 6 | 288 | 736 | 39.13% | 448 |
+| 7 | 188 | 438 | 42.92% | 250 |
+| 8 | 188 | 369 | 50.95% | 181 |
+| **All** | **2,308** | **3,983** | **57.95%** | **1,675** |
 
 ### Milestones for dependency paths
 
@@ -29,8 +29,8 @@ Count each sūtra number once, even if several results use it. These percentages
 | 30% | 1,195 | 0 |
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
-| 75% | 2,988 | 706 |
-| 100% | 3,983 | 1,701 |
+| 75% | 2,988 | 680 |
+| 100% | 3,983 | 1,675 |
 
 ## Selected theorems
 
@@ -424,7 +424,7 @@ Count each sūtra number once, even if several results use it. These percentages
 | Active plural directives for śru and su | [`VedicEnd.exact_run`](../Panini/Whole/VedicEnd.lean) | 10 |
 | Masculine numeral genitives through accent, length and retroflexion | [`CountNum.words_iff`](../Panini/Whole/CountNum.lean) | 7 |
 | Augment placement and nasal realization in labh | [`NasalPlace.paths_iff`](../Panini/Whole/NasalPlace.lean) | 22 |
-| Participial theme and gender through nasal insertion and accent | [`PartNasal.derive_iff`](../Panini/Whole/PartNasal.lean) | 19 |
+| Participial theme and gender through nasal insertion and accent | [`PartNasal.derive_iff`](../Panini/Whole/PartNasal.lean) | 22 |
 | Strong and oblique cells of sakhi and go | [`FriendStem.complete`](../Panini/Whole/FriendStem.lean) | 16 |
 | Final long ṝ through contact with niṣṭhā | [`FinalR.exact_run`](../Panini/Whole/FinalR.lean) | 7 |
 | Aorist substitution through iṭ and vowel grade | [`AccentIt.run_iff`](../Panini/Whole/AccentIt.lean) | 8 |
@@ -562,6 +562,70 @@ Count each sūtra number once, even if several results use it. These percentages
 | Yaj through voice and the Vedic endings | [`MoodEnding.complete`](../Panini/Whole/MoodEnding.lean) | 21 |
 | Two active liṅ readings with counted controllers | [`MoodAugment.sound_complete`](../Panini/Whole/MoodAugment.lean) | 24 |
 | An earlier replacement of khan rules out an optional later vowel | [`DigStem.displaced`](../Panini/Whole/DigStem.lean) | 4 |
+| Agent choice from a sentence with two fixed referents | [`Series.clause`](../Panini/Whole/SeriesRead.lean) | 36 |
+| All shared lexical pairs in a sequence of arbitrary length | [`Series.readings`](../Panini/Whole/SeriesRead.lean) | 36 |
+| Exact sequences of agent positions with unknown nouns and populations | [`Series.complete`](../Panini/Whole/SeriesHistory.lean) | 36 |
+| A shared pair exists exactly when the entire sequence can replay | [`Series.progress`](../Panini/Whole/SeriesHistory.lean) | 36 |
+| Every lexical and directional explanation has concrete witnesses | [`Series.exact`](../Panini/Whole/SeriesTotal.lean) | 36 |
+| Either forced or reversible at every position | [`Series.width`](../Panini/Whole/SeriesCount.lean) | 36 |
+| The number of histories without enumerating the agent assignments | [`Series.fast`](../Panini/Whole/SeriesTotal.lean) | 36 |
+| Inconsistent sequences have a witness of at most three clauses | [`Series.refute`](../Panini/Whole/SeriesShort.lean) | 36 |
+| Exact count from the length and at most three observations | [`Series.count_all`](../Panini/Whole/SeriesShort.lean) | 36 |
+| Honorific group and plural loss to four case histories | [`LineageHome.complete`](../Panini/Whole/LineageHome.lean) | 36 |
+| Family evidence to accent and nominative agreement | [`FamilyPitch.sound_complete`](../Panini/Whole/FamilyPitch.lean) | 24 |
+| Local adjective and gender inflection on village names | [`PlaceRead.sound_complete`](../Panini/Whole/PlaceRead.lean) | 41 |
+| Territory readings of Pañcāla and Madra | [`RegionWord.complete`](../Panini/Whole/RegionWord.lean) | 43 |
+| Shortening before bhāryā through nominative agreement | [`WomanStem.sound_complete`](../Panini/Whole/WomanStem.lean) | 60 |
+| Actor evidence for past ās through two plural forms of strī | [`TwoWomen.sound_complete`](../Panini/Whole/TwoWomen.lean) | 40 |
+| Family pair and the accusative demonstrative | [`BloodPair.exact`](../Panini/Whole/BloodPair.lean) | 12 |
+| Plant group counts and case through word contact | [`GroupRole.sound_complete`](../Panini/Whole/GroupRole.lean) | 63 |
+| The measured limit through the neuter ending | [`BoundRole.sound_complete`](../Panini/Whole/BoundRole.lean) | 33 |
+| Past nud from the object to a compound | [`ObjectWord.sound_complete`](../Panini/Whole/ObjectWord.lean) | 37 |
+| Cluster reduction at the boundary of two generated words | [`LastWord.sound_complete`](../Panini/Whole/LastWord.lean) | 27 |
+| Drinking pā in nine cells before a neighbor | [`DrinkGrade.sound_complete`](../Panini/Whole/DrinkGrade.lean) | 74 |
+| Prefix evidence and the voice of krīḍ through pause | [`StrideContact.exact`](../Panini/Whole/StrideContact.lean) | 51 |
+| Deriving pratiśuśrūṣati when the first two root inventories are disjoint | [`VoicePrefix.sound_complete`](../Panini/Whole/VoicePrefix.lean) | 59 |
+| Singular commands with a counted object | [`ImperativeEnd.words_iff`](../Panini/Whole/ImperativeEnd.lean) | 42 |
+| Past context and the quotation boundary | [`PastReading.output_iff`](../Panini/Whole/PastReading.lean) | 23 |
+| Actor case from the lexical choice of kṣita or kṣīṇa | [`LoanRole.sound_complete`](../Panini/Whole/LoanRole.lean) | 34 |
+| Qualifier order and a name in the instrumental | [`NamedPair.sound_complete`](../Panini/Whole/NamedPair.lean) | 26 |
+| Retroflexion after vi or pari with past skand | [`PrefixBlock.sound_complete`](../Panini/Whole/PrefixBlock.lean) | 37 |
+| Vocative and particle boundaries before vowel-initial words | [`AddressEdge.checked`](../Panini/Whole/AddressEdge.lean) | 14 |
+| The numeral prohibition cannot suppress a present participle | [`PartNasal.unblocked`](../Panini/Whole/PartNasal.lean) | 4 |
+| The actual case of a herder in a construction about a cow | [`PassiveWitness.complete`](../Panini/Whole/PassiveWitness.lean) | 16 |
+| An ordinary present or borrowed ending versus the perfect of vid | [`VidWitness.surface_iff`](../Panini/Whole/VidWitness.lean) | 4 |
+| Allocation and recipient number through case realization | [`RecipientWitness.sound_complete`](../Panini/Whole/RecipientWitness.lean) | 7 |
+| Four infinitives and their Vedic interpretation | [`VedaWitness.sound_complete`](../Panini/Whole/VedaWitness.lean) | 3 |
+| Order in fire compounds and the resulting contact | [`OrderWitness.sound_complete`](../Panini/Whole/OrderWitness.lean) | 24 |
+| Two ways to describe a female student and the evidence for effort | [`PresentWitness.derive_iff`](../Panini/Whole/PresentWitness.lean) | 18 |
+| Three readings of sṛ with the form of a dependent | [`QuantityWitness.sound_complete`](../Panini/Whole/QuantityWitness.lean) | 24 |
+| Measured products and material substitution on sahasra | [`MatterWitness.sound_complete`](../Panini/Whole/MatterWitness.lean) | 30 |
+| A defect of a limb and attribution to its bearer | [`DativeWitness.complete`](../Panini/Whole/DativeWitness.lean) | 7 |
+| An action repeated on four objects through nasal retroflexion | [`HabitWitness.sound_complete`](../Panini/Whole/HabitWitness.lean) | 17 |
+| Vedic dāti and dhāti and the status of the sign | [`SignWitness.sound_complete`](../Panini/Whole/SignWitness.lean) | 45 |
+| Forecasts for pac with a mixed calendar | [`ForecastWitness.complete`](../Panini/Whole/ForecastWitness.lean) | 2 |
+| A single faulty recitation and repeated recitation | [`BenefitWitness.sound_complete`](../Panini/Whole/BenefitWitness.lean) | 13 |
+| Worship and the case of its target | [`NounVerbWitness.sound_complete`](../Panini/Whole/NounVerbWitness.lean) | 13 |
+| The disappearing affix in two Vedic uses of vah | [`EmptyWitness.run_iff`](../Panini/Whole/EmptyWitness.lean) | 5 |
+| Spouse or deity in six direct cells | [`YaWitness.complete`](../Panini/Whole/YaWitness.lean) | 3 |
+| Two sources of i in the middle aorist | [`AoristWitness.output_iff`](../Panini/Whole/AoristWitness.lean) | 4 |
+| Lexical pitch before tatra or kva | [`PitchWitness.sound_complete`](../Panini/Whole/PitchWitness.lean) | 26 |
+| An account of weaving after tantre | [`WeaveWitness.output_iff`](../Panini/Whole/WeaveWitness.lean) | 21 |
+| A blessing and the form śatruhaḥ | [`SlayWitness.words_iff`](../Panini/Whole/SlayWitness.lean) | 7 |
+| Case and connected pronunciation from the same counted controller | [`Quench.exact`](../Panini/Whole/QuenchRun.lean) | 84 |
+| Which inputs have a joined predicate | [`Quench.progress`](../Panini/Whole/QuenchRun.lean) | 84 |
+| Recovering a joined predicate and its two possible cues | [`Quench.restores`](../Panini/Whole/QuenchRead.lean) | 84 |
+| All analyses of the joined unit and the two overt nouns | [`Quench.hear`](../Panini/Whole/QuenchRead.lean) | 84 |
+| Every nonempty parse can be generated | [`Quench.complete`](../Panini/Whole/QuenchRead.lean) | 84 |
+| Mixed histories with bare and joined predicates | [`Quench.transfer`](../Panini/Whole/QuenchSeries.lean) | 84 |
+| Exact pairing without a pause flag or dictionary | [`Quench.all_pairs`](../Panini/Whole/QuenchSeries.lean) | 84 |
+| When a sequence has any shared reading | [`Quench.recover`](../Panini/Whole/QuenchSeries.lean) | 84 |
+| Exact count for mixtures of bare and joined words | [`Quench.fast`](../Panini/Whole/QuenchSeries.lean) | 36 |
+| Identifying which affected part permits the instrumental | [`DativeWitness.recover_iff`](../Panini/Whole/DativeWitness.lean) | 8 |
+| The action and enduring agent interpretations in the earlier test | [`QuantityWitness.agreement`](../Panini/Whole/QuantityWitness.lean) | 2 |
+| Feminine ending and loss in the two readings of sūrya | [`YaWitness.losses`](../Panini/Whole/YaWitness.lean) | 2 |
+| When recitation counts as doing something wrong again | [`BenefitWitness.ledger_agrees`](../Panini/Whole/BenefitWitness.lean) | 1 |
+| When a stem vowel is lost while an augment survives | [`AoristWitness.loss_iff`](../Panini/Whole/AoristWitness.lean) | 1 |
 
 ## What the numbers mean
 
