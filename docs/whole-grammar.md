@@ -1107,6 +1107,54 @@ when each allowed case has a counterpart with the same inflected
 forms. This compares sets of spellings. Multiple histories for one
 spelling can still differ.
 
+## From words around a verb to the preverb test
+
+[PrefixStack](../Panini/Whole/PrefixStack.lean) takes normalized
+lexical keys, references, disambiguated senses and lists of linked
+action IDs. The scope here is one verb with prādi expressions.
+Other sources of gati are excluded. The words outside that inventory
+act as interruptions. The model reads the kṛñ condition on authority
+*adhi* as requiring a position before kṛñ and a link to that very
+action. The root identity and direction override the contextual flag
+inside the supplied authority sense. This interpretation needs review.
+
+[StackOrder](../Panini/Whole/StackOrder.lean) checks 1.4.80–82 from
+each verbal particle to its own root, using the actual order of all
+intervening designations. For the placement test only, each word is
+represented by a bit indicating a verbal designation. Reading out from
+the verb, the ordinary register permits a single initial run of verbal
+particles on the left and none on the right. Vedic placement permits
+either direction and arbitrary interveners.
+
+On a side with *n* tokens and *k* optional designations, the
+[verified count](../Panini/Whole/StackCount.lean) in the Vedic register
+is 2^k. For ordinary placement the maximum on the left is *n* + 1,
+attained exactly when every position is optional. A bound on the right
+is one. The [index](../Panini/Whole/StackIndex.lean) retrieves any
+classification by its zero-based position without enumerating the
+other readings. The following command uses a synthetic string of
+optional occurrences as a stress test. It measures permitted patterns
+of designations, without claiming that the sentence is meaningful.
+
+```sh
+lake env lean --run tools/Orders.lean -- 80 1208925819614629174706174
+```
+
+In [DivSpan](../Panini/Whole/DivSpan.lean), the words surrounding
+*div* arrive in reading order. The program derives its preverbs and
+checks the position of every one. It treats both mantra and Brāhmaṇa
+as Vedic for placement. It then computes the ordinary unaccented
+noun in isolation. The [priority tests](../Panini/Whole/DivTests.lean)
+use the same word *prati* in all three contexts. With the ordinary
+trade reading, *prati* as a landmark marker gives only *dhanasya*.
+As a verbal prefix it allows both *dhanam* and *dhanasya*. In the
+Brāhmaṇa test with the landmark marker only *dhanam* remains.
+The same three spelling questions suffice to certify the score
+inequalities for every scene. No two fixed scenes suffice, even
+with all noun histories. This is specific to the four-rule contest.
+The [examples](../Panini/Whole/ParticleSamples.lean) also check
+interruption, following a verb and a mismatched action ID.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

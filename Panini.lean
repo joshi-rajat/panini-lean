@@ -1,3 +1,4 @@
+import Panini.Whole.ParticleSamples
 import Panini.Whole.ParticleWords
 import Panini.Whole.IntervalSamples
 import Panini.Whole.TimeExamples

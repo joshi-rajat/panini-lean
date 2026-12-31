@@ -173,6 +173,12 @@ ROOTS = (
      "1.4.83 1.4.84 1.4.85 1.4.86 1.4.87 1.4.88 1.4.89 1.4.90 1.4.91 1.4.92 1.4.93 1.4.94 1.4.95 1.4.96 1.4.97 1.4.98 2.3.8 2.3.9 2.3.10 2.3.11"),
     ("Particles.detects", "Exactly when pooling possible particle dependencies loses a word",
      "1.4.83 2.3.8 2.3.9 2.3.10 2.3.11"),
+    ("Stack.bijective", "Index each legal placement reading exactly once around a root",
+     "1.4.58 1.4.59 1.4.60 1.4.80 1.4.81 1.4.82 1.4.83 1.4.98"),
+    ("DivSpan.words", "Infer the preverbs of div before selecting the object form",
+     "1.4.58 1.4.59 1.4.60 1.4.80 1.4.81 1.4.82 1.4.83 2.3.2 2.3.58 2.3.59 2.3.60"),
+    ("DivSpan.two_fail", "Two positioned contexts cannot certify all four scores",
+     "1.4.60 1.4.80 1.4.83 2.3.2 2.3.58 2.3.59 2.3.60"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

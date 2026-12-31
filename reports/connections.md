@@ -1,6 +1,6 @@
 # Connections between models
 
-2940 theorems link 541 modules, including 200 numbered modules. The list has 3648 checked pairs of dependencies, counting each theorem separately.
+2944 theorems link 547 modules, including 200 numbered modules. The list has 3652 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18370,6 +18370,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Ambiguity](../Panini/Whole/Ambiguity.lean)  `Panini.Whole.Distinguish.Policy.shared` → `Panini.Whole.CaseSets.coexist`
 - [Panini.Whole.Context](../Panini/Whole/Context.lean)  `Panini.Whole.Distinguish.Policy.shared` → `Panini.Whole.Distinguish.Policy.Spells` → `Panini.Whole.Nouns.Context`
 
+## [DivSpan](../Panini/Whole/DivSpan.lean)
+
+**`scored`**  With preverbs inferred from positioned tokens the same comparison of scores implements the case choices.
+
+- [Panini.Whole.StackForced](../Panini/Whole/StackForced.lean)  `Panini.Whole.DivSpan.scored` → `Panini.Whole.DivSpan.Aligned` → `Panini.Whole.Stack.bit`
+- [Panini.Whole.StakeContest](../Panini/Whole/StakeContest.lean)  `Panini.Whole.DivSpan.scored` → `Panini.Whole.Stake.Faithful`
+
+## [DivTests](../Panini/Whole/DivTests.lean)
+
+**`exhaustive_tests`**  Any inclusion between score policies holds on all placed tokens exactly when it holds for both case probes at all three test readings.
+
+- [Panini.Whole.DivSpan](../Panini/Whole/DivSpan.lean)  `Panini.Whole.DivSpan.exhaustive_tests` → `Panini.Whole.DivSpan.Scene`
+- [Panini.Whole.ScoreErrors](../Panini/Whole/ScoreErrors.lean)  `Panini.Whole.DivSpan.exhaustive_tests` → `Panini.Whole.Stake.Subset`
+
 ## [EndToEnd](../Panini/Whole/EndToEnd.lean)
 
 **`certified`**  Tie third plural, the actual raw count and pronoun, the marked jhi and the class sign to each path on the visible pieces.
@@ -18993,6 +19007,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Bases](../Panini/Certified/Bases.lean)  `Panini.Whole.Source.form` → `Panini.Whole.Source.plan` → `Panini.Whole.Source.test` → `Panini.Certified.Bases.concealing`
 - [Panini.Certified.Designations](../Panini/Certified/Designations.lean)  `Panini.Whole.Source.form` → `Panini.Whole.Source.Supports` → `Panini.Certified.Designations.Focus`
+
+## [StackIndex](../Panini/Whole/StackIndex.lean)
+
+**`bijective`**  Each classification satisfying all local scopes and placements has one index, with access independent of the size of the output list.
+
+- [Panini.Whole.StackOrder](../Panini/Whole/StackOrder.lean)  `Panini.Whole.Stack.bijective` → `Panini.Whole.Stack.Valid` → `Panini.Whole.Stack.Spans`
+- [Panini.Whole.StackSearch](../Panini/Whole/StackSearch.lean)  `Panini.Whole.Stack.bijective` → `Panini.Whole.Stack.Valid`
+
+## [StackSearch](../Panini/Whole/StackSearch.lean)
+
+**`exact`**  Enumerate all readings for one side of a root, checking the position of every verbal particle.
+
+- [Panini.Whole.PrefixStack](../Panini/Whole/PrefixStack.lean)  `Panini.Whole.Stack.exact` → `Panini.Whole.Stack.Token`
+- [Panini.Whole.StackOrder](../Panini/Whole/StackOrder.lean)  `Panini.Whole.Stack.exact` → `Panini.Whole.Stack.Ordered`
 
 ## [Stake](../Panini/Whole/Stake.lean)
 

@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 81 selected theorems have paths to 198 distinct local rule proofs among 3,983 catalog entries.
+The 84 selected theorems have paths to 204 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -87,6 +87,9 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Recover eight combinations at two independent causative events | [`Between.exact_cube`](../Panini/Whole/CauseInterval.lean) | 29 |
 | Check designation and case prediction for a dependent on the base side | [`Particles.base`](../Panini/Whole/ParticleCase.lean) | 20 |
 | Exactly when pooling possible particle dependencies loses a word | [`Particles.detects`](../Panini/Whole/ParticleWords.lean) | 30 |
+| Index each legal placement reading exactly once around a root | [`Stack.bijective`](../Panini/Whole/StackIndex.lean) | 22 |
+| Infer the preverbs of div before selecting the object form | [`DivSpan.words`](../Panini/Whole/DivTests.lean) | 36 |
+| Two positioned contexts cannot certify all four scores | [`DivSpan.two_fail`](../Panini/Whole/DivTests.lean) | 36 |
 
 ## What the numbers mean
 
