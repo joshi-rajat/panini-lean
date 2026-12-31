@@ -1,6 +1,6 @@
 # Additional checks by chapter
 
-**3,983 different sūtras** have additional checks in **6,515 distinct indexed theorems** in the integration modules.
+**3,983 different sūtras** have additional checks in **6,520 distinct indexed theorems** in the integration modules.
 
 The [detailed table](extensions.csv) lists each sūtra, the new theorem, its assumptions and the numbered modules it uses. It excludes the first 232 modules, which include the 200 numbered groups and the initial studies. The [full index](coverage.csv) includes both generations.
 
@@ -8,15 +8,15 @@ Each count of sūtras below counts a reference once per column. A sūtra can hav
 
 | Chapter | Sūtras in edition | Additional check | Distinct theorems | Uses original group | Uses two or more groups |
 |---:|---:|---:|---:|---:|---:|
-| 1 | 351 | 351 | 900 | 324 | 329 |
+| 1 | 351 | 351 | 902 | 324 | 329 |
 | 2 | 268 | 268 | 620 | 268 | 266 |
 | 3 | 631 | 631 | 1226 | 631 | 625 |
-| 4 | 635 | 635 | 1177 | 634 | 624 |
+| 4 | 635 | 635 | 1178 | 634 | 624 |
 | 5 | 555 | 555 | 655 | 369 | 257 |
 | 6 | 736 | 736 | 1174 | 380 | 326 |
-| 7 | 438 | 438 | 763 | 284 | 209 |
-| 8 | 369 | 369 | 578 | 175 | 142 |
-| Total | 3,983 | 3,983 | 6,515 | 3,065 | 2,778 |
+| 7 | 438 | 438 | 764 | 284 | 209 |
+| 8 | 369 | 369 | 579 | 175 | 142 |
+| Total | 3,983 | 3,983 | 6,520 | 3,065 | 2,778 |
 
 A dependency can be a type, a definition or a lemma used in the statement or the proof. The original group can cover up to twenty sūtras, so reaching that group does not by itself establish a particular grammatical dependency. An independent treatment can be useful even when it uses no earlier group. For specific relationships see the [checked paths](connections.md).
 

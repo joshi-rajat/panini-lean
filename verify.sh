@@ -13,7 +13,7 @@ export LEAN_NUM_THREADS="${LEAN_NUM_THREADS:-3}"
 lake env lean --version
 # Avoid launching all the independent compilers at once on a fresh checkout.
 # Lake will still check every dependency when it builds the library below.
-for group in Batch Integration Grammar Derivation Certified; do
+for group in Batch Integration Grammar Derivation Certified Whole; do
   set --
   for src in Panini/"$group"/*.lean; do
     [ -f "$src" ] || continue

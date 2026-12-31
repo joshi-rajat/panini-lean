@@ -72,6 +72,14 @@ Some rules assume an analyzed word or evidence from a particular passage.
 the inputs arise, how competing rules interact, and which complete
 derivations are possible.
 
+### How far can we follow a word?
+
+For ordinary masculine and neuter short-*a* nouns, Lean now checks the
+complete path from a case and count to every spelling at a pause. For
+example, the ablative singular of *rāma* allows *rāmāt* and *rāmād*.
+Returning just one, or the same spelling twice, fails the proof.
+[See a worked example, the exact scope and the remaining gaps](docs/whole-grammar.md).
+
 ## Explore a disagreement
 
 [Download the offline proof reader](https://raw.githubusercontent.com/joshi-rajat/panini-lean/main/reports/explorer.html)

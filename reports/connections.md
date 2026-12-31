@@ -1,6 +1,6 @@
 # Connections between models
 
-2768 theorems link 377 modules, including 200 numbered modules. The list has 3473 checked pairs of dependencies, counting each theorem separately.
+2773 theorems link 380 modules, including 200 numbered modules. The list has 3478 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -17958,6 +17958,41 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Derivation.TwelveLower](../Panini/Derivation/TwelveLower.lean)  `Panini.TwelveMinimum.eleven` → `Panini.Derivation.TwelveLower.reverse_eleven`
 - [Panini.ElevenOrder](../Panini/ElevenOrder.lean)  `Panini.TwelveMinimum.eleven` → `Panini.ElevenOrder.dichotomy`
+
+## [Attachment](../Panini/Whole/Attachment.lean)
+
+**`recitations`**  Compare the triplet table and grammatical ordering at each individual position.
+
+- [Panini.Batch.B018](../Panini/Batch/B018.lean)  `Panini.Whole.Nominal.recitations` → `Panini.Whole.Nominal.cellIndex` → `Panini.Batch.B018.Vacana`
+- [Panini.Certified.Feminines](../Panini/Certified/Feminines.lean)  `Panini.Whole.Nominal.recitations` → `Panini.Certified.Feminines.index`
+
+## [Boundary](../Panini/Whole/Boundary.lean)
+
+**`winner_iff`**  Compare the live winner, retaining its identity, with the separate order on valid citations.
+
+- [Panini.Grammar.Scheduler](../Panini/Grammar/Scheduler.lean)  `Panini.Whole.Boundary.winner_iff` → `Panini.Whole.Boundary.Wins` → `Panini.Grammar.Scheduler.source`
+- [Panini.LiveBhis](../Panini/LiveBhis.lean)  `Panini.Whole.Boundary.winner_iff` → `Panini.Whole.Boundary.unique` → `Panini.Conflict.Transfer.Live.liveChoices`
+
+## [Nominal](../Panini/Whole/Nominal.lean)
+
+**`agreement`**  All words agree in order and multiplicity, even when either the spelling or the count is rejected.
+
+- [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Nominal.agreement` → `Panini.Grammar.Paradigm.derive?`
+- [Panini.Whole.Pass](../Panini/Whole/Pass.lean)  `Panini.Whole.Nominal.agreement` → `Panini.Whole.Pass`
+
+## [Resolution](../Panini/Whole/Resolution.lean)
+
+**`resolve_exact`**  Compare all live edits and the remaining nominal contacts to a separate 42-cell specification before pause.
+
+- [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Nominal.resolve_exact` → `Panini.Whole.Nominal.Affixed.gender` → `Panini.Grammar.Paradigm.Gender`
+- [Panini.Whole.Boundary](../Panini/Whole/Boundary.lean)  `Panini.Whole.Nominal.resolve_exact` → `Panini.Whole.Boundary.Slot`
+
+## [Surface](../Panini/Whole/Surface.lean)
+
+**`edges_agree`**  The ru path and dental alternatives agree with the previous table on arbitrary tails.
+
+- [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Nominal.edges_agree` → `Panini.Grammar.Paradigm.pause`
+- [Panini.PluralTrace](../Panini/PluralTrace.lean)  `Panini.Whole.Nominal.edges_agree` → `Panini.Conflict.Transfer.Trace.final_s`
 
 ## [Words](../Panini/Words.lean)
 

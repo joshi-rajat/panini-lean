@@ -859,6 +859,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 1.4.2,B013,Panini.LiveBhis,Panini.Conflict.Transfer.Live.stable,No finite collection of extra live bhis analyses can give 7.1.9 a new opportunity independent of 7.3.103 at this stage.,no,B160 B161 B164
 1.4.2,B013,Panini.PluralTrace,Panini.Conflict.Transfer.Trace.decisions,Both placements of the stem and suffix yield one winning edit in each of the three relevant plural slots.,no,B014 B018 B063 B160 B161 B164
 1.4.2,B013,Panini.Readback,Panini.Readback.identification,For this three-rule subsystem the two supplied mantra targets impose exactly the same strict ranking on every representing layout.,no,
+1.4.2,B013,Panini.Whole.Boundary,Panini.Whole.Boundary.winner_iff,For any ordinary stem prefix the live tests and two-site decision give exactly the rule licensed by the domain comparison and catalog order at all four endings.,no,B160 B161 B164
 1.4.3,B013,Panini.Certified.Bases,Panini.Certified.Bases.exactNadi,At the initial proposal stage a lexically feminine operand ending in ī or ū receives nadī.,yes,B013 B018
 1.4.3,B013,Panini.Derivation.DesignationConflict,Panini.Derivation.DesignationConflict.nadi_exact,The long feminine proposal is restricted to inherent feminine gender and the ī or ū ending.,yes,B013
 1.4.3,B013,Panini.Derivation.FeminineStems,Panini.Derivation.FeminineStems.branch_agreement,Both derived long feminines have only nadī in the four ṅit singulars.,yes,B013 B126 B127 B128 B176
@@ -919,6 +920,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 1.4.21,B014,Panini.Integration.Nasal,Panini.Integration.Nasal.counted_iff,"For every short-a input passing Fruit's guard, exactly counts at least three realize the reconstructed plural.",no,B163
 1.4.21,B014,Panini.Integration.NumberCase,Panini.Integration.NumberCase.count_iff,At least three selects the plural column of the nominal table.,yes,B014 B063
 1.4.21,B014,Panini.PluralTrace,Panini.Conflict.Transfer.Trace.admission,"At every supplied case, the count selects a plural cell exactly from three onwards, and the suffix must match that case.",yes,B014 B018 B063
+1.4.21,B014,Panini.Whole.Attachment,Panini.Whole.Nominal.number_iff,The chosen index passes the plural test exactly at counts of three and above.,yes,B014 B018 B063
 1.4.21,B014,Panini.Words,Panini.Words.forms,Every positive count above two generates just the plural on the guarded direct domain.,yes,B014 B063 B160
 1.4.22,B014,Panini.Certified.Bases,Panini.Certified.Bases.exactFew,In every suP or tiṅ triplet two licenses only the dual occurrence and one only the singular.,yes,B014 B018
 1.4.22,B014,Panini.Derivation.CaseDomains,Panini.Derivation.CaseDomains.by_count,"With the same source and no prior expression, exactly one and two give the singular and dual cells. Zero is excluded.",yes,B014 B024 B063 B126 B127 B128 B151 B160 B162 B175 B176 B187 B188 B191 B194 B197 B200
@@ -926,6 +928,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 1.4.22,B014,Panini.Grammar.Personal,Panini.Grammar.Personal.controller_iff,"One and two select singular and dual, with zero excluded.",yes,B014 B018
 1.4.22,B014,Panini.Integration.Direct,Panini.Integration.Direct.count_readings,"In each direct case, one and two respectively characterize the singular and dual surfaces.",no,B160
 1.4.22,B014,Panini.Integration.NumberCase,Panini.Integration.NumberCase.count_iff,One and two select singular and dual. Zero is outside the exercise.,yes,B014 B063
+1.4.22,B014,Panini.Whole.Attachment,Panini.Whole.Nominal.number_iff,The singular and dual certificates apply to the first and second columns at positive counts one and two respectively.,yes,B014 B018 B063
 1.4.22,B014,Panini.Words,Panini.Words.forms,Counts one and two respectively yield just the singular and dual after full direct case search.,yes,B014 B063 B160
 1.4.23,B014,Panini.Certified.Designations,Panini.Certified.Designations.exactDomain,Restrict the entire kāraka section to participants contributing to the action being analyzed.,no,
 1.4.23,B014,Panini.Derivation.CaseDomains,Panini.Derivation.CaseDomains.evidence_iff,Every surviving fact is attached to this action token with the correct pivot and direction. Noun links and unrelated actions are excluded.,yes,B014 B024 B063
@@ -3667,6 +3670,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 4.1.2,B063,Panini.Integration.PronounEnding,Panini.Integration.PronounEnding.attachCell_iff,"Recognizes jas, ṅe, ṅasi and ṅi in the supplied case and number grid, excluding the other cells.",yes,B063 B160
 4.1.2,B063,Panini.PluralTrace,Panini.Conflict.Transfer.Trace.admission,"Match the twenty-one-position recitation against independent plural case assignments, for any ending offered.",yes,B014 B018 B063
 4.1.2,B063,Panini.PluralTrace,Panini.Conflict.Transfer.Trace.two_readings,"With the ordinary mantra analysis at pause, the second spelling is common to the dative and ablative plural and the first is instrumental plural.",yes,B014 B018 B063 B126 B160 B161 B164 B188 B191
+4.1.2,B063,Panini.Whole.Attachment,Panini.Whole.Nominal.recitations,Match all 21 case-number positions with the two normalized citation spellings and retain duplicate technical forms at different indices.,yes,B018 B063
 4.1.2,B063,Panini.Words,Panini.Words.distinct_histories,"Nominative and accusative records cannot coincide, including the dual where au and auṭ have the same surface.",yes,B014 B063 B160
 4.1.3,B063,Panini.Certified.Feminines,Panini.Certified.Feminines.exactFeminine,Require the feminine use of a prātipadika at the clauses following this heading through 4.1.81.,yes,B063
 4.1.3,B063,Panini.Derivation.FeminineChoice,Panini.Derivation.FeminineChoice.choice_eq,Across this sample a nonempty proposal requires and suffices for feminine input.,yes,B008 B035 B063 B106 B107 B126 B127 B128 B129 B163 B165 B175 B185
@@ -7453,6 +7457,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 7.1.9,B160,Panini.Integration.Competition,Panini.Integration.Competition.fitting_bhis_differs,"For a fitting priority on an ordinary short-a stem, the ais outcome excludes the unreplaced bhis calculation.",no,B175
 7.1.9,B160,Panini.LiveBhis,Panini.Conflict.Transfer.Live.faithful,Compare actual suffix replacement and both stem changes with the small ordinary model for all its states and arbitrary stem prefixes.,yes,B160 B161 B164
 7.1.9,B160,Panini.Readback,Panini.Readback.predict_eq,"With bhis replacement competing against the two vowel changes, every re-encoding preserves the entire ordered list of predictions for every scoring policy, including ties.",no,
+7.1.9,B160,Panini.Whole.Resolution,Panini.Whole.Nominal.resolve_exact,Replace bhis only for the instrumental plural in this paradigm and preserve the winning rule before vowel coalescence.,yes,B063 B126 B127 B128 B151 B160 B161 B162 B164 B175 B176 B194
 7.1.10,B160,Panini.Certified.EndingUsage,Panini.Certified.EndingUsage.exactInstrument,"Resolve Vedic ais and retained bhis by usage, including non-a extension and short-a retention, respecting plain idam and adas.",yes,B160 B161 B164
 7.1.10,B160,Panini.Derivation.VedicRelations,Panini.Derivation.VedicRelations.retained_bhis,"In the pūrviṇa example bhis survives, unlike the ordinary treatment of this stem.",yes,B063 B126 B127 B128 B151 B160 B162 B163 B165 B175 B176 B187 B188 B191 B194 B197 B200
 7.1.11,B160,Panini.Certified.EndingChanges,Panini.Certified.EndingChanges.exactBhis,Retain bhis against ais with idam or adas when no k has been inserted.,yes,B160 B161 B164
@@ -8118,6 +8123,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 7.3.102,B175,Panini.Integration.Competition,Panini.Integration.Competition.common_words_iff,Comparing whole words preserves lengthening on bhyām while testing its competition on bhyas.,yes,B013 B175
 7.3.102,B175,Panini.LiveBhis,Panini.Conflict.Transfer.Live.overlap,Both stem edits are available exactly on a short-a input with unchanged bhis in this comparison.,no,B160 B161 B164
 7.3.102,B175,Panini.Readback,Panini.Readback.allowed_eq,Testing the yaÑ onset against a reassigned interval preserves lengthening eligibility on every modeled state.,no,
+7.3.102,B175,Panini.Whole.Resolution,Panini.Whole.Nominal.resolve_exact,The three dual bhyām slots each select lengthening at the common short-a boundary.,yes,B063 B126 B127 B128 B151 B160 B161 B162 B164 B175 B176 B194
 7.3.103,B175,Panini.Certified.VowelStrength,Panini.Certified.VowelStrength.exactPlural,Replace short final a by e precisely before a jhaL-initial plural sup.,no,
 7.3.103,B175,Panini.Derivation.PronounPractice,Panini.Derivation.PronounPractice.genitive_branches,The s of sām gives e for final a in the plural.,yes,B063 B126 B127 B128 B151 B160 B162 B175 B176 B187 B188 B191 B194 B197 B200
 7.3.103,B175,Panini.Derivation.TechnicalNames,Panini.Derivation.TechnicalNames.idam_lengths,"Plural obliques instead give e, including before bh where the two onset classes overlap.",yes,B170 B175
@@ -8129,6 +8135,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 7.3.103,B175,Panini.Integration.Competition,Panini.Integration.Competition.common_words_iff,The plural changes on bhyas and su match exactly for priorities with raising above lengthening.,yes,B013 B175
 7.3.103,B175,Panini.LiveBhis,Panini.Conflict.Transfer.Live.overlap,Use the shared-initial theorem to characterize the intersection before either edit.,no,B160 B161 B164
 7.3.103,B175,Panini.Readback,Panini.Readback.allowed_eq,Testing the jhaL onset against a reassigned interval preserves the plural raising condition on every modeled state.,no,
+7.3.103,B175,Panini.Whole.Resolution,Panini.Whole.Nominal.resolve_exact,"Establish the shared plural and locative edits before pause, including the locative ṣatva result.",yes,B063 B126 B127 B128 B151 B160 B161 B162 B164 B175 B176 B194
 7.3.104,B176,Panini.Certified.VowelStrength,Panini.Certified.VowelStrength.exactDual,Replace short final a by e before either genitive or locative dual os.,no,
 7.3.104,B176,Panini.Grammar.Obliques,Panini.Grammar.Obliques.os_agreement,Both dual os slots change stem-final a to e before vowel sandhi.,yes,B063 B175 B176
 7.3.104,B176,Panini.Grammar.Paradigm,Panini.Grammar.Paradigm.os_path,Both oblique os duals supply e in place of thematic a.,yes,B063 B126 B127 B128 B151 B160 B162 B175 B176 B187 B188 B191 B194 B200
@@ -8512,6 +8519,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 8.2.39,B187,Panini.Derivation.WordBoundaries,Panini.Derivation.WordBoundaries.t_matup,At a bha boundary the pada-final voicing of t to d is absent in both alternatives.,yes,B013 B165 B185 B187
 8.2.39,B187,Panini.Grammar.Obliques,Panini.Grammar.Obliques.ablative_chain,The dental stop of the isolated ablative singular voices to d before the optional pause step.,yes,B063 B128 B160 B175 B187 B200
 8.2.39,B187,Panini.Grammar.Paradigm,Panini.Grammar.Paradigm.ablative_pause,The final t resulting from the ablative rewrite is voiced at a pada end.,yes,B063 B126 B127 B128 B151 B160 B162 B175 B176 B187 B188 B191 B194 B200
+8.2.39,B187,Panini.Whole.Surface,Panini.Whole.Nominal.dental_exact,The voiced dental from the ablative is the input to the optional pause operation.,no,B200
 8.2.40,B187,Panini.Certified.FinalConsonants,Panini.Certified.FinalConsonants.exactDental,Substitute dh for the following t or th after any jhaṣ except where the root is dadhāti.,yes,B187
 8.2.40,B187,Panini.Derivation.AoristFormation,Panini.Derivation.AoristFormation.milk_contact,"The t of exposed ta after duh becomes dh with subsequent voicing, unlike overt sa plus ta.",yes,B034 B062 B123 B175 B187 B194 B200
 8.2.40,B187,Panini.Derivation.PassiveStems,Panini.Derivation.PassiveStems.rudh_contact,The newly adjacent root-final dh changes ending-initial t into dh.,yes,B005 B156 B170 B175 B186 B187 B200
@@ -8961,6 +8969,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 8.4.56,B200,Panini.Derivation.ZeroNouns,Panini.Derivation.ZeroNouns.food_words,"A final dental stop at pause gives voiced and unvoiced spellings, preserving the same object analysis.",yes,B006 B014 B042 B063 B126 B127 B128 B148 B151 B153 B159 B160 B162 B170 B175 B176 B187 B188 B191 B194 B197 B200
 8.4.56,B200,Panini.Grammar.Obliques,Panini.Grammar.Obliques.ablative_chain,Both unaspirated dental stops survive as pause options for the ablative singular.,yes,B063 B128 B160 B175 B187 B200
 8.4.56,B200,Panini.Grammar.Paradigm,Panini.Grammar.Paradigm.ablative_pause,Both t and d are retained as alternative outputs for the ablative at pause.,yes,B063 B126 B127 B128 B151 B160 B162 B175 B176 B187 B188 B191 B194 B200
+8.4.56,B200,Panini.Whole.Surface,Panini.Whole.Nominal.dental_exact,"Exhaust both permitted dental outputs and exclude every other proposal, including another place of articulation.",yes,B200
 8.4.57,B200,Panini.Certified.FinalAlternations,Panini.Certified.FinalAlternations.exactNasalPause,"At pause optionally nasalize non-pragṛhya a, i and u, preserving base vowel, quantity and tone.",yes,B200
 8.4.57,B200,Panini.Derivation.Homogeneity,Panini.Derivation.Homogeneity.pause_choice,Only unprotected pause permits a new nasal variant on the first-aṇ vowel families in the short and long domain.,yes,B200
 8.4.58,B200,Panini.Certified.Consonants,Panini.Certified.Consonants.exactAnusvara,Homorganic substitution before each eligible yay with the final option of 59 and no nasal r.,yes,B200
