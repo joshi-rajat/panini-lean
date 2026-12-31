@@ -2654,6 +2654,51 @@ exact domains. These programs still use different representations for
 meanings and lexical entries. Their separate priority proofs leave the
 competition between families open.
 
+## What a deleted sound can still tell us
+
+In [the possession example](../Panini/Whole/GomatiWord.lean), require
+an observation about the right bearer, lexical item and sense. The
+[5.2.94 interpretation](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.2.94.htm)
+supplies *matup* in the specified abundance reading. Its audible part
+is *mat*. The [marker record](../Panini/Whole/GomatiMarks.lean)
+also retains *u* and *p*. The former licenses the next step under
+[4.1.6](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.1.6.htm).
+
+What would go wrong if we kept the spelling and forgot just *u*?
+The intermediate word would be unchanged, but this route to the feminine
+would fail on **every** request. The theorem compares the two histories
+on the same input. It makes no claim about other ways of forming a
+feminine. The trace with the marker intact yields *gomatī*,
+*vṛkṣavatī* and *yavamatī*. The latter two test the change to *v* and
+the exclusion of *yava* under
+[8.2.9](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.9.htm).
+The model takes the three lexical entries, the case relation and a list
+of observations as input. These are predictions in a fixed reading.
+
+### Reading the case ending back
+
+For the short-*a* branch on which *ṭāp* survives, the
+[reader](../Panini/Whole/StriyaRead.lean) distinguishes four slots.
+For instance *mālā* and *mālayā* identify the nominative and instrumental
+singular respectively. *Mālayoḥ* can be either genitive or locative dual.
+The proof classifies all collisions **within those four slots** at a
+fixed base. It uses the [vowel treatment of āp](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.105.htm)
+and the pause rule. A [separate ṛ-final path](../Panini/Whole/StriyaAgent.lean)
+produces *kartrī* and *hartrī* and checks the family-term prohibition.
+Losing that path does not make the bare nominal invalid.
+
+### Other chapter 5 inputs
+
+The [individual proofs](../reports/whole-support.md) include price and
+measure, age and duration, field and road terms, ordinals, possession,
+pronouns, degrees, comparisons and final compound members. Their endpoints
+vary. Some end at a marked suffix. Others follow the chosen analysis into
+a word or an inverse reading. In particular the ordinal specialization
+covers ten, selected decades and one hundred. The common possession example
+does not handle every possessive formation. Extending those vocabularies,
+testing overlapping grounds between programs and obtaining independent
+review of the readings remain open.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

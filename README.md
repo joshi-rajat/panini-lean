@@ -72,6 +72,21 @@ Some rules assume an analyzed word or evidence from a particular passage.
 the inputs arise, how competing rules interact, and which complete
 derivations are possible.
 
+### What the two counts measure
+
+All **3,983 individual rule proofs** are in the local index. The
+[derivation report](reports/whole-support.md) counts how many of those
+same proofs the selected combined theorems refer to, directly or through
+other results. A rule used by ten derivations still counts once.
+The percentage describes reuse. There is no known percentage for the
+correctness of the entire grammar.
+
+For example, [one combined proof](Panini/Whole/GomatiWord.lean) follows
+a possession claim into the word *gomatī*. An intermediate spelling
+hides a marker needed by a later rule. If the program forgets that
+marker, the spelling is unchanged but this derivation fails.
+[See the test and its limits](docs/whole-grammar.md#what-a-deleted-sound-can-still-tell-us).
+
 ### How far can we follow a word?
 
 For ordinary masculine and neuter short-*a* nouns, Lean now checks the

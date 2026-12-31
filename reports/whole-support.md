@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 261 selected theorems have paths to 967 distinct local rule proofs among 3,983 catalog entries.
+The 294 selected theorems have paths to 1338 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,15 +10,15 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 131 | 351 | 37.32% | 220 |
-| 2 | 71 | 268 | 26.49% | 197 |
+| 1 | 135 | 351 | 38.46% | 216 |
+| 2 | 75 | 268 | 27.99% | 193 |
 | 3 | 83 | 631 | 13.15% | 548 |
 | 4 | 415 | 635 | 65.35% | 220 |
-| 5 | 53 | 555 | 9.55% | 502 |
-| 6 | 66 | 736 | 8.97% | 670 |
-| 7 | 37 | 438 | 8.45% | 401 |
-| 8 | 111 | 369 | 30.08% | 258 |
-| **All** | **967** | **3,983** | **24.28%** | **3,016** |
+| 5 | 391 | 555 | 70.45% | 164 |
+| 6 | 76 | 736 | 10.33% | 660 |
+| 7 | 48 | 438 | 10.96% | 390 |
+| 8 | 115 | 369 | 31.17% | 254 |
+| **All** | **1,338** | **3,983** | **33.59%** | **2,645** |
 
 ### Milestones for dependency paths
 
@@ -26,11 +26,11 @@ Count each sūtra number once, even if several results use it. These percentages
 | ---: | ---: | ---: |
 | 10% | 399 | 0 |
 | 20% | 797 | 0 |
-| 30% | 1,195 | 228 |
-| 40% | 1,594 | 627 |
-| 50% | 1,992 | 1,025 |
-| 75% | 2,988 | 2,021 |
-| 100% | 3,983 | 3,016 |
+| 30% | 1,195 | 0 |
+| 40% | 1,594 | 256 |
+| 50% | 1,992 | 654 |
+| 75% | 2,988 | 1,650 |
+| 100% | 3,983 | 2,645 |
 
 ## Selected theorems
 
@@ -297,6 +297,39 @@ Count each sūtra number once, even if several results use it. These percentages
 | Realize the suffix of a supported occupation or habit | [`DutyName.complete`](../Panini/Whole/DutyName.lean) | 38 |
 | Trace suitable and Vedic readings to their stem treatments | [`Worthy.complete`](../Panini/Whole/Worthy.lean) | 17 |
 | Resolve the selected Vedic readings against ordinary alternatives and spell the stem | [`VedicName.complete`](../Panini/Whole/VedicName.lean) | 9 |
+| Inherit the competing suffixes for benefit and resolve special lexical readings | [`BenefitName.complete`](../Panini/Whole/BenefitName.lean) | 17 |
+| Retain exact price, unit, augment and loss histories | [`CoinPrice.complete`](../Panini/Whole/CoinPrice.lean) | 20 |
+| Resolve a field, payment or measure through inherited price instructions | [`FieldPrice.outcomes_iff`](../Panini/Whole/FieldPrice.lean) | 16 |
+| Distinguish reward, distance and fee readings on the same source | [`DistanceFee.complete`](../Panini/Whole/DistanceFee.lean) | 23 |
+| Resolve age and duration readings with their time units | [`TimeUnit.sound_complete`](../Panini/Whole/TimeUnit.lean) | 12 |
+| Determine what the governing event authorizes and realize the suffix | [`Occasion.complete`](../Panini/Whole/Occasion.lean) | 20 |
+| Resolve qualities and offices through the final suffix choice | [`AbstractName.complete`](../Panini/Whole/AbstractName.lean) | 14 |
+| Characterize simultaneous alternatives in the abstract use | [`AbstractName.pair_iff`](../Panini/Whole/AbstractName.lean) | 10 |
+| Derive suffixes from field, road and related uses with selected edits | [`FieldUse.derivation_iff`](../Panini/Whole/FieldUse.lean) | 21 |
+| Apply indeclinability and case loss after the selected terrain treatments | [`Terrain.outcomes`](../Panini/Whole/Terrain.lean) | 10 |
+| Carry the quantity reading through designation and the first plural ending | [`Quantifier.complete`](../Panini/Whole/Quantifier.lean) | 16 |
+| Recover exactly the ordinal stems allowed by the supplied analysis | [`Ordinal.stems_iff`](../Panini/Whole/Ordinal.lean) | 10 |
+| Generate the surviving stems with their desire and related readings | [`Appetite.complete`](../Panini/Whole/Appetite.lean) | 21 |
+| Trace an observation about a bearer to the suffix and the edited base | [`Possess.complete`](../Panini/Whole/Possess.lean) | 9 |
+| Derive class and material alternatives with regional loss | [`TraitName.derive_iff`](../Panini/Whole/TraitName.lean) | 12 |
+| Resolve selected ini alternatives and obligatory readings | [`ViniName.run_iff`](../Panini/Whole/ViniName.lean) | 12 |
+| Recover the licensed isolated words from the pronoun and context | [`TimeWord.complete`](../Panini/Whole/TimeWord.lean) | 26 |
+| Use spatial readings to derive case and number slots | [`DirectionWord.sound_complete`](../Panini/Whole/DirectionWord.lean) | 14 |
+| Derive numerical shares and resolve distributive affixes | [`Shares.complete`](../Panini/Whole/Shares.lean) | 11 |
+| Realize the exceptional bases of vowel-initial degree formations | [`BetterBase.forms_iff`](../Panini/Whole/BetterBase.lean) | 13 |
+| Derive short names and evaluative alternatives on one base | [`ShortName.derive_iff`](../Panini/Whole/ShortName.lean) | 21 |
+| Trace a selected comparison through the realized stem | [`Replica.answers`](../Panini/Whole/Replica.lean) | 19 |
+| Derive the surviving group name with plural loss | [`Replica.collectives`](../Panini/Whole/Replica.lean) | 9 |
+| Derive the specified partial or animal readings through actual noun inflection | [`DerivativeKa.words`](../Panini/Whole/DerivativeKa.lean) | 13 |
+| Realize the selected manner treatments and changes of state | [`Manner.sound_complete`](../Panini/Whole/Manner.lean) | 6 |
+| Resolve and realize compound endings under competing grounds | [`CompoundEnd.complete`](../Panini/Whole/CompoundEnd.lean) | 18 |
+| Resolve the selected compound body terms and the contact within the last member | [`BodyEnd.results`](../Panini/Whole/BodyEnd.lean) | 7 |
+| Determine when a compound takes the residual suffix or a prior treatment | [`FinalKap.complete`](../Panini/Whole/FinalKap.lean) | 21 |
+| Realize four slots at pause after a surviving ṭāp | [`Striya.spell`](../Panini/Whole/StriyaRead.lean) | 21 |
+| Prove the only collision of distinct slots in the four-form feminine reader | [`Striya.ambiguity`](../Panini/Whole/StriyaRead.lean) | 21 |
+| Derive the nominative in rī on the unblocked ṛ-final branch | [`Striya.agentWords`](../Panini/Whole/StriyaAgent.lean) | 15 |
+| Follow observed possession into feminine formation and the distinction between mat and vat | [`Gomati.exact`](../Panini/Whole/GomatiWord.lean) | 23 |
+| Removing the u marker erases every reading along this derivation | [`Gomati.erasure`](../Panini/Whole/GomatiWord.lean) | 23 |
 
 ## What the numbers mean
 
