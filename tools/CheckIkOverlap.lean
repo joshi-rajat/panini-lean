@@ -1,4 +1,5 @@
 import Panini.Whole.IkChainExamples
+import Panini.Whole.TimedIkSides
 
 /-!
 # When does an overlap of two vowel contacts have two answers?
@@ -135,14 +136,31 @@ end Panini.Whole.IkChain
 
 open Panini.Whole.IkChain
 
-def main : IO Unit := do
+open Panini.Whole.TimedIk (longName writeVowel)
+
+def displayPhone (p : Panini.Batch.B126.Phone) : String :=
+  match vowel? p with
+  | some z => writeVowel z
+  | none => longName p
+
+def main (args : List String) : IO Unit := do
+  let mut table := #["first,middle,last,left_edits,left_output,right_edits,right_output,agree"]
   let mut differences := 0
   for (x,y,z) in triples do
-    let rs := summaries (triple x y z)
-    let [a,b] := rs | throw <| IO.userError "Expected exactly two histories."
+    let [a,b] := search (triple x y z) | throw <| IO.userError "Expected exactly two histories."
+    let l :: _ := a.1 | throw <| IO.userError "Missing first edit."
+    let r :: _ := b.1 | throw <| IO.userError "Missing second path."
+    unless l.site.1.isEmpty && r.site.1.length == 1 do
+      throw <| IO.userError "Wrong initial positions."
+    table := table.push <| String.intercalate "," [
+      writeVowel x.vowel,writeVowel y.vowel,writeVowel z,
+      toString a.1.length,String.join (a.2.map displayPhone),
+      toString b.1.length,String.join (b.2.map displayPhone),toString (a.2 == b.2)]
     if a.2 != b.2 then differences := differences + 1
     unless (a.2 != b.2) == diverging (x,y,z) do
       throw <| IO.userError "Family classification disagrees with search."
   unless triples.length == 637 && differences == 518 do
     throw <| IO.userError "Unexpected overlap totals."
+  if args.contains "--report" then
+    IO.FS.writeFile "reports/ik-overlap.csv" (String.intercalate "\n" table.toList ++ "\n")
   IO.println s!"Checked {triples.length} overlapping triples. In {differences} the outputs differ, in {triples.length - differences} they agree."

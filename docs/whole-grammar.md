@@ -3534,8 +3534,12 @@ numbers alone do not decide which pair goes first in this experiment.
 The counts describe the two-rule search on triples, without the word
 boundary exceptions below.
 
-Run `lake env lean --run tools/CheckIkOverlap.lean` to check the
-classification and compare it to exhaustive search.
+[Inspect all 637 triples](../reports/ik-overlap.csv). Each row gives both
+final spellings and both edit counts. Run
+`lake env lean --run tools/CheckIkOverlap.lean -- --report` to check the
+classification and regenerate the table. A [second calculation](../tools/test_ik_overlap.py)
+uses Romanized vowels to check all 1,274 outputs and their edit counts.
+Both calculations use the same grammatical assumptions.
 
 ## When must two vowels stay separate?
 
