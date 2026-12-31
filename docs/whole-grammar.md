@@ -2233,6 +2233,61 @@ successive traces. Check mode replays 965 exhaustive histories over
 86 lines, checks failed requests and addresses three readings of a
 100-position example with 2⁹⁹ possible outputs.
 
+## A repeated action and its degree
+
+[The Kāśikā on 8.1.4](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.1.4.htm)
+gives *pacati pacati*, *jalpati jalpati* and *pacati pacatitarām*.
+The last example puts the comparison after both copies. The noun
+example in the same passage places comparison inside each copy.
+
+* [NityaGrammar](../Panini/Whole/NityaGrammar.lean) covers the
+  ordinary present third singular agent of two unprefixed bhvādi
+  entries. The supplied [lexicon](https://thevyasa.in/dhatupatha/)
+  and [accented root list](https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_svara.pdf#page=18)
+  motivate the citation phones. Check the actor, pronoun, number,
+  teaching markers, principal beneficiary, personal ending and śap.
+  No unrelated earlier grounds for the middle are assumed.
+  [1.3.72](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.72.htm)
+  and [1.3.77](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.77.htm)
+  allow both cooking forms when a separate word specifies the same
+  principal benefit to the agent. An incidental payment fails this test.
+  The cue is discourse evidence outside the printed fragment.
+* Select the ending once, then copy the complete verb. The second
+  occurrence is āmreḍita and low. The default under
+  [8.1.28](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.1.28.htm)
+  cannot license this lowering after a finite word. The original
+  three-vowel contour is supplied. We check the copy stage only.
+* On a degree request the rank must exceed the standard. Select
+  [tamap](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.3.56.htm)
+  or [tarap](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.3.57.htm)
+  by the frame. The gha suffix loses its final marker. Before
+  [āmu](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.11.htm)
+  the bha edge loses short *a* under
+  [6.4.148](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.148.htm).
+  We take *ām* as the audible input at that step. The output is
+  unaccented, with the two vowel changes of 6.1.77–78 excluded at
+  the consonant contacts. The nine spellings in the resulting
+  vocabulary include predictions beyond the three cited examples.
+* [NityaDuration](../Panini/Whole/NityaDuration.lean) makes one
+  interpretation of continuity explicit. Require at least two
+  consecutive primary episodes with the same actor and action.
+  A clock scan agrees with a specification over all positions.
+  The present tick must lie inside exactly one episode. For a fixed
+  interval of D ticks containing that tick, each of the nine spellings
+  allows **every episode count from 2 to D**, and no other count.
+  This follows from positive discrete lengths in this model.
+  [The reader](../Panini/Whole/NityaReader.lean) recovers the root,
+  ending series and degree level. It cannot distinguish the two
+  comparative frames. With a fixed request the stored trace is unique.
+  Structural recursion over the inputs and finite choices terminates
+  without a cutoff. Interrupted or secondary actions, other tenses,
+  ordinary nonrepeated readings, and full accent derivation remain open.
+
+`lake env lean --run tools/Nitya.lean` displays the nine spellings.
+Check mode compares 3,780 requests with independent expected forms,
+including 336 admitted and 24 with two choices. It also checks
+thousand-episode histories, malformed inputs and mixed copies.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

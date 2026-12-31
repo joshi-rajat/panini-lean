@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 185 selected theorems have paths to 399 distinct local rule proofs among 3,983 catalog entries.
+The 187 selected theorems have paths to 410 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -191,6 +191,8 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Check a schedule and text from proposed stems through case selection and all boundary moves | [`Line.exact`](../Panini/Whole/LineCheck.lean) | 34 |
 | Direct access by output index and edit order without exhaustive derivation search | [`Line.arbitrary`](../Panini/Whole/LineIndex.lean) | 30 |
 | Arbitrarily many unchanged printed lines before the final change at pause | [`Line.invisible_run`](../Panini/Whole/LineWitness.lean) | 30 |
+| Continuous primary actions with third singular endings, pitch and exterior degree | [`Nitya.exact`](../Panini/Whole/NityaGrammar.lean) | 40 |
+| Exact range of episode counts for every compatible spelling and interval | [`Nitya.compatible`](../Panini/Whole/NityaDuration.lean) | 40 |
 
 ## What the numbers mean
 

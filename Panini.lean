@@ -1,3 +1,4 @@
+import Panini.Whole.NityaDuration
 import Panini.Whole.LineWitness
 import Panini.Whole.ApproachExamples
 import Panini.Whole.EtiRead

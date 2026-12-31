@@ -1,6 +1,6 @@
 # Connections between models
 
-2980 theorems link 591 modules, including 200 numbered modules. The list has 3688 checked pairs of dependencies, counting each theorem separately.
+2983 theorems link 595 modules, including 200 numbered modules. The list has 3691 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18832,6 +18832,27 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.CitedRun](../Panini/Whole/CitedRun.lean)  `Panini.Whole.Citation.gained` → `Panini.Whole.Citation.Input`
 - [Panini.Whole.CitedWord](../Panini/Whole/CitedWord.lean)  `Panini.Whole.Citation.gained` → `Panini.Whole.Citation.form`
+
+## [NityaCopy](../Panini/Whole/NityaCopy.lean)
+
+**`accent`**  Lower the second finite occurrence under 8.1.3 while ruling out the ordinary tiṅ mechanism on both words.
+
+- [Panini.Certified.Repetition](../Panini/Certified/Repetition.lean)  `Panini.Whole.Nitya.accent` → `Panini.Certified.Repetition.AccentQuery`
+- [Panini.Certified.SentenceAccent](../Panini/Certified/SentenceAccent.lean)  `Panini.Whole.Nitya.accent` → `Panini.Certified.SentenceAccent.DefaultAccent`
+
+## [NityaFinite](../Panini/Whole/NityaFinite.lean)
+
+**`finite`**  Match the independent śap selector to the marked stem sign and the two third singular endings.
+
+- [Panini.Batch.B035](../Panini/Batch/B035.lean)  `Panini.Whole.Nitya.finite` → `Panini.Batch.B035.Affix.shap`
+- [Panini.Certified.PastStems](../Panini/Certified/PastStems.lean)  `Panini.Whole.Nitya.finite` → `Panini.Certified.PastStems.Marker.sap`
+
+## [NityaGrammar](../Panini/Whole/NityaGrammar.lean)
+
+**`exact`**  Each proposed trace and surface are accepted exactly when the continuous present, ending, two occurrences and suffix all agree.
+
+- [Panini.Whole.NityaCopy](../Panini/Whole/NityaCopy.lean)  `Panini.Whole.Nitya.exact` → `Panini.Whole.Nitya.Evidence` → `Panini.Whole.Nitya.Accent`
+- [Panini.Whole.NityaFinite](../Panini/Whole/NityaFinite.lean)  `Panini.Whole.Nitya.exact` → `Panini.Whole.Nitya.Evidence` → `Panini.Whole.Nitya.Steps`
 
 ## [Nominal](../Panini/Whole/Nominal.lean)
 
