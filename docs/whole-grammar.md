@@ -3515,6 +3515,28 @@ Run `lake env lean --run tools/IkChain.lean` for the examples. Add
 `--check-all` to test the counts and check a 99-step history, a wrong
 output, a premature stop and a reversed history.
 
+### Which overlaps change the answer?
+
+Take three ordinary vowels where both pairs permit an edit. There
+are seven choices for each of the first two and thirteen for the last.
+The [overlap proof](../tools/CheckIkOverlap.lean) checks all 637 inputs
+once each. There are two histories for each input.
+
+| Last two vowels | Inputs | Left pair first | Right pair first | Final spellings |
+| --- | ---: | ---: | ---: | --- |
+| Same family | 119 | 2 edits | 2 edits | Agree |
+| Different families | 518 | 2 edits | 1 edit | Differ |
+
+The right pair contracts in the first row. In the second, the right
+edit puts a consonant after the first vowel and blocks another change.
+For *i + i + a*, this gives *iya* instead of *ya*. The published rule
+numbers alone do not decide which pair goes first in this experiment.
+The counts describe the two-rule search on triples, without the word
+boundary exceptions below.
+
+Run `lake env lean --run tools/CheckIkOverlap.lean` to check the
+classification and compare it to exhaustive search.
+
 ## When must two vowels stay separate?
 
 The [word boundary proof](../Panini/Whole/WordContact.lean) adds a

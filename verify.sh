@@ -107,3 +107,4 @@ lake env lean -DwarningAsError=true tools/CheckIndex.lean
 python3 tools/certificate_index.py
 lake env lean -DwarningAsError=true reports/CertifiedIndex.lean
 python3 tools/explorer.py
+lake env lean -DwarningAsError=true --run tools/CheckIkOverlap.lean
