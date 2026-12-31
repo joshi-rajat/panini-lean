@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 782 selected theorems have paths to 2625 distinct local rule proofs among 3,983 catalog entries.
+The 797 selected theorems have paths to 2656 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -11,16 +11,16 @@ Count each sūtra number once, even if several results use it. These percentages
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
 | 1 | 251 | 351 | 71.51% | 100 |
-| 2 | 145 | 268 | 54.10% | 123 |
+| 2 | 175 | 268 | 65.30% | 93 |
 | 3 | 338 | 631 | 53.57% | 293 |
 | 4 | 628 | 635 | 98.90% | 7 |
 | 5 | 396 | 555 | 71.35% | 159 |
-| 6 | 391 | 736 | 53.12% | 345 |
+| 6 | 392 | 736 | 53.26% | 344 |
 | 7 | 242 | 438 | 55.25% | 196 |
 | 8 | 234 | 369 | 63.41% | 135 |
-| **All** | **2,625** | **3,983** | **65.91%** | **1,358** |
+| **All** | **2,656** | **3,983** | **66.68%** | **1,327** |
 
-The [remaining 1,358 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
+The [remaining 1,327 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -32,11 +32,11 @@ The [remaining 1,358 entries](whole-gaps.csv) already have local proofs. Each ro
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
-| 70% | 2,789 | 164 |
-| 75% | 2,988 | 363 |
-| 80% | 3,187 | 562 |
-| 90% | 3,585 | 960 |
-| 100% | 3,983 | 1,358 |
+| 70% | 2,789 | 133 |
+| 75% | 2,988 | 332 |
+| 80% | 3,187 | 531 |
+| 90% | 3,585 | 929 |
+| 100% | 3,983 | 1,327 |
 
 ## Which individual results draw on all eight chapters?
 
@@ -839,6 +839,21 @@ The table groups theorems with exactly the same set of local dependencies and li
 | A deleted intensive suffix and the site of a later grade | [`BasisLoss.sound_complete`](../Panini/Whole/BasisLoss.lean) | 26 |
 | An absent affix and a deleted affix in a copying construction | [`BasisAbsent.sound_complete`](../Panini/Whole/BasisAbsent.lean) | 19 |
 | Which t is adjacent to d in a past formation with ktavatu | [`BasisWindow.sound_complete`](../Panini/Whole/BasisWindow.lean) | 13 |
+| From selected case grounds to nominal histories with a known count | [`CellEvidence.recovered`](../Panini/Whole/CellEvidenceGate.lean) | 28 |
+| Inferring case and number from a headword and its observed spelling | [`CellEvidence.exact`](../Panini/Whole/CellEvidenceRead.lean) | 28 |
+| The four possible pairs of readings after applying the context | [`CellEvidence.four`](../Panini/Whole/CellEvidenceRead.lean) | 18 |
+| Two surviving cells at most | [`CellEvidence.bound`](../Panini/Whole/CellEvidenceRead.lean) | 18 |
+| The lexical exception to recovering the number uniquely | [`CellEvidence.number`](../Panini/Whole/CellEvidenceNumber.lean) | 28 |
+| A distance reference narrows the readings of pathaḥ | [`CellEvidence.focused`](../Panini/Whole/CellEvidenceExamples.lean) | 18 |
+| The two nouns of a causal apposition take matched cases | [`CellEvidence.matched`](../Panini/Whole/CellEvidenceExamples.lean) | 18 |
+| How an earlier action and lyap govern the substitution in vijagdhya | [`AdChange.sound_complete`](../Panini/Whole/AdChange.lean) | 14 |
+| From event evidence for ad to perfect or aorist in the third dual | [`AdPerfect.sound_complete`](../Panini/Whole/AdPerfect.lean) | 20 |
+| Distinct losses of s in first-person wishes with han | [`HanWish.sound_complete`](../Panini/Whole/HanWish.lean) | 12 |
+| What gets copied in a desiderative after root replacement and augmentation | [`MotionSan.sound_complete`](../Panini/Whole/MotionSan.lean) | 17 |
+| Voice and copy length in the desiderative of adhi with iṅ | [`StudySan.sound_complete`](../Panini/Whole/StudySan.lean) | 21 |
+| When auxiliary status protects as from replacement | [`BeingRoot.run_iff`](../Panini/Whole/BeingRoot.lean) | 14 |
+| The two readings of ācakṣ in the middle perfect | [`TellRoot.sound_complete`](../Panini/Whole/TellRoot.lean) | 16 |
+| From a role for aj to the nominative singular | [`AjRoot.sound_complete`](../Panini/Whole/AjRoot.lean) | 33 |
 
 ## What the numbers mean
 

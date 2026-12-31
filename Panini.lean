@@ -1,3 +1,17 @@
+import Panini.Whole.CellEvidenceGate
+import Panini.Whole.CellEvidenceRange
+import Panini.Whole.CellEvidencePairs
+import Panini.Whole.CellEvidenceRead
+import Panini.Whole.CellEvidenceNumber
+import Panini.Whole.CellEvidenceExamples
+import Panini.Whole.AdChange
+import Panini.Whole.AdPerfect
+import Panini.Whole.HanWish
+import Panini.Whole.MotionSan
+import Panini.Whole.StudySan
+import Panini.Whole.BeingRoot
+import Panini.Whole.TellRoot
+import Panini.Whole.AjRoot
 import Panini.Whole.OverlayChange
 import Panini.Whole.OverlayHistory
 import Panini.Whole.OverlayContact

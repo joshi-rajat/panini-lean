@@ -3292,6 +3292,51 @@ checks positions in the earlier sound substitution before a later
 contraction and feminine inflection. Each proof states which lexical
 and contextual facts it still takes as input.
 
+## How much can case context tell us?
+
+Take *pathaḥ* from *pathin* ‘road’. In the noun table it could mean
+several roads in the accusative, or one road in the ablative or genitive.
+When the road is the reference point for ‘near’ (2.3.34), both singular
+readings survive. Linking ‘near’ to a different noun leaves no reading
+licensed by this particular source of case evidence.
+
+The [reader](../Panini/Whole/CellEvidenceRead.lean) takes a known headword,
+its gender, the observed word and one of [15 kinds of case evidence](../Panini/Whole/CellEvidenceGate.lean).
+It asks which case and number combinations have a complete nominal
+history for some population size. Lean proves the answer exact for the
+supported short-*a* stems and six alternating stems. At most two readings
+survive. [Four pairs](../Panini/Whole/CellEvidencePairs.lean) exhaust
+the possibilities in this compatibility test.
+
+| Form used in the test | First reading | Second reading |
+| --- | --- | --- |
+| *śuklatvābhyām* | instrumental dual | ablative dual |
+| *devayoḥ* | genitive dual | locative dual |
+| *pathaḥ* as a reference point | ablative singular | genitive singular |
+| *pathaḥ* with an artificial input | accusative plural | ablative singular |
+
+The [last test](../Panini/Whole/CellEvidenceExamples.lean) gives ‘road’
+the role of a bare property of distance such as ‘far’ (2.3.35). It is a
+deliberate mismatch. Excluding the combination of that context with an
+alternating stem [makes number unique](../Panini/Whole/CellEvidenceNumber.lean)
+whenever a reading exists. The caller still supplies the lexical link.
+The test neither parses the context nor settles competition with other
+grounds for case. A pronominal case condition does not supply a pronoun
+declension.
+
+## Which root survives a substitution?
+
+The [perfect of being](../Panini/Whole/BeingRoot.lean) distinguishes
+independent *as* from the protected auxiliary *as* and the auxiliary
+*bhū*. [Telling](../Panini/Whole/TellRoot.lean) examines the voice
+conditions for keeping or replacing *cakṣ*. [Study](../Panini/Whole/StudySan.lean)
+and [motion](../Panini/Whole/MotionSan.lean) trace which material is
+copied after a change of root. Other tests follow *ad* into a
+[gerund](../Panini/Whole/AdChange.lean) or a [past form](../Panini/Whole/AdPerfect.lean),
+*han* into a [wish](../Panini/Whole/HanWish.lean) and *aj* into a
+[noun](../Panini/Whole/AjRoot.lean). The files separate examples in the
+commentaries from predictions such as the first-person forms of the wish.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
