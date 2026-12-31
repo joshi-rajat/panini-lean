@@ -187,6 +187,18 @@ ROOTS = (
      "1.4.56 1.4.61 1.4.62 1.4.74 1.4.82"),
     ("Gati.Div.both_forms", "Separate a gati-only intervener from the prefix that licenses two cases",
      "1.4.56 1.4.57 1.4.58 1.4.59 1.4.60 1.4.61 1.4.62 1.4.63 1.4.64 1.4.65 1.4.66 1.4.67 1.4.68 1.4.69 1.4.70 1.4.71 1.4.72 1.4.73 1.4.74 1.4.75 1.4.76 1.4.77 1.4.78 1.4.79 1.4.80 1.4.81 1.4.82 1.4.83 1.4.84 1.4.85 1.4.86 1.4.87 1.4.88 1.4.89 1.4.90 1.4.91 1.4.92 1.4.93 1.4.94 1.4.95 1.4.96 1.4.97 1.4.98 2.3.2 2.3.58 2.3.59 2.3.60"),
+    ("Address.inverse", "Recover all formal readings of a short-a address",
+     "1.3.2 1.3.9 2.3.47 2.3.48 2.3.49 6.1.69"),
+    ("Address.accent", "Initial high tone at all three numbers",
+     "2.3.47 2.3.48 6.1.198"),
+    ("Calls.certified", "From calling a referent to a word with sentence accent",
+     "1.3.2 1.3.9 2.3.47 2.3.48 2.3.49 6.1.69 6.1.198 8.1.19 8.1.55 8.1.72 8.1.73 8.1.74"),
+    ("Calls.bound", "Sharp limit on effective-context histories",
+     "8.1.72 8.1.73 8.1.74"),
+    ("Calls.quick_iff", "Every possible pitch from two tests of the left context",
+     "6.1.198 8.1.19 8.1.55 8.1.72 8.1.73 8.1.74"),
+    ("Calls.contrast", "When the visibility choice changes what is heard",
+     "6.1.198 8.1.19 8.1.55 8.1.72 8.1.73 8.1.74"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

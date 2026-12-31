@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 88 selected theorems have paths to 225 distinct local rule proofs among 3,983 catalog entries.
+The 94 selected theorems have paths to 235 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -94,6 +94,12 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Find all structural reasons for rejecting an ordinary placement | [`Gati.obstruction`](../Panini/Whole/GatiErrors.lean) | 43 |
 | Enumerate Vedic spans with the same lexical restrictions | [`Gati.vedic_iff`](../Panini/Whole/GatiVedic.lean) | 43 |
 | Separate a gati-only intervener from the prefix that licenses two cases | [`Gati.Div.both_forms`](../Panini/Whole/GatiDiv.lean) | 57 |
+| Recover all formal readings of a short-a address | [`Address.inverse`](../Panini/Whole/AddressReader.lean) | 9 |
+| Initial high tone at all three numbers | [`Address.accent`](../Panini/Whole/AddressAccent.lean) | 10 |
+| From calling a referent to a word with sentence accent | [`Calls.certified`](../Panini/Whole/AddressSentence.lean) | 15 |
+| Sharp limit on effective-context histories | [`Calls.bound`](../Panini/Whole/AddressPaths.lean) | 3 |
+| Every possible pitch from two tests of the left context | [`Calls.quick_iff`](../Panini/Whole/AddressQuick.lean) | 15 |
+| When the visibility choice changes what is heard | [`Calls.contrast`](../Panini/Whole/AddressDifference.lean) | 15 |
 
 ## What the numbers mean
 

@@ -145,6 +145,11 @@ the same spelling. The [reader](tools/Expressions.lean) checks this
 distinction for three counting adverbs and also reads a separate
 family of commands.
 
+Calling someone by name can give the same spelling two different
+pitches. The [vocative proof](docs/whole-grammar.md#calling-someone-by-name)
+shows exactly when earlier words make that difference in the selected
+reading. Try `lake env lean --run tools/Address.lean -- rāma rāmau rāmāḥ`.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.

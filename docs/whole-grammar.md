@@ -1201,6 +1201,63 @@ placement. These are controlled tests of an object form. The verb
 itself, lexical plausibility of the combination, accent and phonological
 contact across the full utterance have not been verified.
 
+## Calling someone by name
+
+Compare *rāma*, *rāmau* and *rāmāḥ* at pause. These are addresses
+to one, two and at least three people. The [word derivation](../Panini/Whole/AddressWord.lean)
+starts from an act of calling the same referent, a positive count and
+a masculine short-*a* stem with a matching SLP1 base. The singular
+loses the marker of *su* and then the remaining *s*. In each number
+the [initial high pitch](../Panini/Whole/AddressAccent.lean) belongs
+to the first vowel. The dual *au* contributes one vowel.
+
+The [inverse proof](../Panini/Whole/AddressReader.lean) recovers the
+stem spelling and grammatical number from any generated spelling. Run
+`lake env lean --run tools/Address.lean -- rāma rāmau rāmāḥ maitra`
+to see every formal SLP1 reading with sentence-initial pitch. The
+transliteration relation also allows *ai* to split into *a* and *i*.
+The two scans of *maitra* differ in length. This is a limitation of
+reading a spelling without a lexicon, morphological segmentation or
+phonotactic constraints. It says nothing about which scans are attested.
+
+For [sentence accent](../Panini/Whole/AddressSentence.lean) the input
+supplies earlier words in the same sentence, metrical boundaries,
+referents, descriptive restrictions and near or intermediate distance.
+Read from nearest to farthest. Under 8.1.72 an internal vocative usually
+does not count for the later word. Under 8.1.73 a general address to
+the same referent counts just before a more specific one. Under 8.1.74
+a plural general address can do either. We test adjacency after ignoring
+transparent words. The earlier words remain in the utterance. This
+order of evaluation for longer sequences needs independent review.
+
+There are [at most n + 1 histories](../Panini/Whole/AddressPaths.lean)
+for n earlier words. Equality holds exactly when each earlier word is
+an internal plural address with the required general description and
+referent. Once a word counts, a farther internal address can no longer
+be adjacent. The effective list therefore consists of all the fixed
+words, possibly preceded by one restored address. Its identity cannot
+affect these two pitch tests. Lean proves that checking just these
+[two shapes](../Panini/Whole/AddressQuick.lean) gives every attainable
+spelling and pitch, ignoring order and multiplicity.
+
+[Two different pitches](../Panini/Whole/AddressDifference.lean) require
+both shapes, an internal target and either of the following conditions.
+
+* The fixed list is empty. Restoring an address makes the target
+  noninitial and lowers it under 8.1.19.
+* The call is at intermediate distance and exactly one of the first
+  two fixed positions holds the particle *ām*. Restoring an address
+  changes which word has one intervening word before the target.
+  The exception under 8.1.55 applies on exactly one reading.
+
+[Constructed controls](../Panini/Whole/AddressSamples.lean) include
+a change of referent, equally specific addresses, a metrical opening
+and two histories with the same pitch. The command with `--check-all`
+compares the two methods on 2,400 contexts and checks a synthetic
+200-word case. These checks exclude distant calls with pluta, the
+independent derivations of the prior words, connected phonetics and
+any other competing accent grounds.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

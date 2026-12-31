@@ -1,6 +1,6 @@
 # Connections between models
 
-2949 theorems link 551 modules, including 200 numbered modules. The list has 3657 checked pairs of dependencies, counting each theorem separately.
+2955 theorems link 558 modules, including 200 numbered modules. The list has 3663 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -17970,6 +17970,48 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Bound](../Panini/Whole/Bound.lean)  `Panini.Whole.Dependent.six_words` → `Panini.Whole.Dependent.six_only` → `Panini.Whole.Dependent.exact_clashes` → `Panini.Whole.Capacity.alternating`
 - [Panini.Whole.DependentInverse](../Panini/Whole/DependentInverse.lean)  `Panini.Whole.Dependent.six_words` → `Panini.Whole.Dependent.Ambiguous`
+
+## [AddressAccent](../Panini/Whole/AddressAccent.lean)
+
+**`accent`**  An actual address at every number earns exactly the word-initial high contour, even with elided singular su.
+
+- [Panini.Certified.AccentBases](../Panini/Certified/AccentBases.lean)  `Panini.Whole.Address.accent` → `Panini.Certified.AccentBases.Ask`
+- [Panini.Whole.AddressWord](../Panini/Whole/AddressWord.lean)  `Panini.Whole.Address.accent` → `Panini.Whole.Address.All`
+
+## [AddressDifference](../Panini/Whole/AddressDifference.lean)
+
+**`contrast`**  Determine exactly when optional visibility changes the pitch of the same derived form.
+
+- [Panini.Whole.AddressSentence](../Panini/Whole/AddressSentence.lean)  `Panini.Whole.Calls.contrast` → `Panini.Whole.Calls.Record`
+- [Panini.Whole.AddressShape](../Panini/Whole/AddressShape.lean)  `Panini.Whole.Calls.contrast` → `Panini.Whole.Calls.possibilities`
+
+## [AddressPaths](../Panini/Whole/AddressPaths.lean)
+
+**`exhaustive`**  Enumerate all visibility histories against the three full-context tests.
+
+- [Panini.Whole.AddressView](../Panini/Whole/AddressView.lean)  `Panini.Whole.Calls.exhaustive` → `Panini.Whole.Calls.Prior`
+- [Panini.Whole.StackSearch](../Panini/Whole/StackSearch.lean)  `Panini.Whole.Calls.exhaustive` → `Panini.Whole.Stack.extend`
+
+## [AddressQuick](../Panini/Whole/AddressQuick.lean)
+
+**`quick_iff`**  Recover the full set of spellings with sentence accent using only two shapes of left context.
+
+- [Panini.Whole.AddressSentence](../Panini/Whole/AddressSentence.lean)  `Panini.Whole.Calls.quick_iff` → `Panini.Whole.Calls.Intonation`
+- [Panini.Whole.AddressShape](../Panini/Whole/AddressShape.lean)  `Panini.Whole.Calls.quick_iff` → `Panini.Whole.Calls.prediction` → `Panini.Whole.Calls.Shape`
+
+## [AddressReader](../Panini/Whole/AddressReader.lean)
+
+**`inverse`**  Invert the address spelling and recover all SLP1 readings with their common stem spelling and grammatical number.
+
+- [Panini.Grammar.Phonemes](../Panini/Grammar/Phonemes.lean)  `Panini.Whole.Address.inverse` → `Panini.Whole.Address.decode` → `Panini.Grammar.Phonemes.iastToSLP`
+- [Panini.Whole.AddressWord](../Panini/Whole/AddressWord.lean)  `Panini.Whole.Address.inverse` → `Panini.Whole.Address.History`
+
+## [AddressSentence](../Panini/Whole/AddressSentence.lean)
+
+**`certified`**  Check a call from the selected affix through initial pitch, visibility, lowering and its intermediate-distance exception.
+
+- [Panini.Whole.AddressAccent](../Panini/Whole/AddressAccent.lean)  `Panini.Whole.Calls.certified` → `Panini.Whole.Address.accent`
+- [Panini.Whole.AddressPaths](../Panini/Whole/AddressPaths.lean)  `Panini.Whole.Calls.certified` → `Panini.Whole.Calls.Valid`
 
 ## [Agreement](../Panini/Whole/Agreement.lean)
 
