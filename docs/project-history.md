@@ -1,6 +1,6 @@
 # Project history and worked examples
 
-These notes preserve the milestones of 27–29 December 2026. The
+These notes preserve the milestones of 27–31 December 2026. The
 counts under each date describe that checkpoint. See the [project
 overview](../README.md) for the current results and the
 [comparison with earlier work](research-contribution.md) for attribution.
@@ -91,6 +91,35 @@ commentary. See [the interpretations and assumptions](interpretations.md)
 and [what the project adds to prior work](research-contribution.md).
 
 ## Milestones
+
+### 31 December 2026 — When does the order of edits change the answer?
+
+For the test input *i + i + a*, editing the first pair gives *ī + a*
+and then *ya*. Editing the second pair first gives *iya* and stops.
+In the [two-rule experiment](whole-grammar.md#does-repeated-vowel-substitution-always-stop),
+Lean proves that these are the only two histories. Every finite input
+terminates because each edit removes one vowel. Many histories can
+still agree. Six *i* vowels have 120 histories, all ending in *ī*.
+
+The [word boundary derivation](whole-grammar.md#when-must-two-vowels-stay-separate)
+also checks when a vowel must stay separate. On a related example,
+two procedures accept the same pair of readings for *vāyo* before
+non-Vedic *iti*. The [comparison](../tools/CheckContinueO.lean) proves
+that taking the first answer alone makes the result depend on which
+procedure ran.
+
+At the checkpoint `7fbe400`, the [dependency table](../reports/whole-support.csv)
+traced 869 selected theorems to 2,678 of the existing 3,983 individual
+proofs (67.24%). The other 1,305 already had proofs. Of the selected
+theorems, 57 used at least one proof from every chapter. Their combined
+paths reached 213 entries, and the largest individual set reached 126,
+as in [Trip.exact](../Panini/Whole/TripClause.lean).
+
+A dependency can occur in a branch that a given input never takes.
+These counts measure reuse. The [whole grammar goal](whole-grammar.md#open-obligations)
+still needs a common input model, coverage of competing rules and
+exceptions, termination across rule families, and independent review
+of the Sanskrit interpretations.
 
 ### 29 December 2026 — A local proof for every number in all eight chapters
 
