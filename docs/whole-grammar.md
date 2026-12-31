@@ -992,6 +992,58 @@ or establish that the constructed utterances occur in a text. The
 [replay check](../Panini/Whole/CommandReplay.lean) compares the same
 noun history and the same command before and after the boundary.
 
+## Relations, repetitions and two different counts
+
+The [eight relational rules](../Panini/Whole/Relational.lean) take
+the underlying participant and the intended relation separately.
+They apply only to open, unincorporated occurrences. Direct construal
+uses the role case, subject to the transactional div rules. Failure
+of a specific relational rule leaves any separate dependency under
+2.3.50 undecided. [ReasonPair](../Panini/Whole/ReasonPair.lean)
+classifies the only possible double trigger in the input type. It
+requires a day or īś root with the pain sense and a state or event
+as agent. The two reasons still produce just one case row. Lexical
+evidence for such a combination has not been established.
+
+[RoleReading](../Panini/Whole/RoleReading.lean) checks which of these
+differences survive inflection, even with unknown noun entries.
+A genitive and instrumental cannot coincide in this vocabulary.
+A genitive and accusative coincide only at the six earlier crossings
+of a singular and a plural. A genitive and locative can coincide
+exactly in the dual, with the same stem. The converse includes both
+ordinary genders and all six alternating entries.
+
+[Repetition](../Panini/Whole/Repetition.lean) counts occurrence tokens.
+A repeated agent and action with equal timestamps still gives two
+tokens. For bahu, two linear scans of the times suffice to decide
+the same proximity condition as the pairwise check. The [affix
+history](../Panini/Whole/CountAdverb.lean) identifies the outer
+issuer before deletion of a following sup. The [time case](../Panini/Whole/TimeCase.lean)
+requires an overt modifier linked to the predicate when licensing
+the special genitive. Two policies for sakṛt give different outputs
+only for a linked, spoken singleton on a relational time reading,
+provided the other checks pass. The proof leaves that choice open.
+
+[TimeReader](../Panini/Whole/TimeReader.lean) handles an ordinary
+masculine short-a time noun followed by dviḥ, triḥ or pañcakṛtvaḥ.
+It tests the marked affix, the noun before pause, the contact between
+them and the final spelling. The experiment fixes this word order and
+uses unaccented forms. A recognized spelling determines the stem,
+the number of occurrences and the grammatical number of time units.
+The only ambiguity is between genitive and locative for a dual noun.
+For example māsayordviḥ has both readings. A plural need not disclose
+the exact count. The actor and the times are input data.
+
+Run the two readers with precomposed IAST, for example
+
+```sh
+lake env lean --run tools/Expressions.lean -- māsayordviḥ ghṛtasyapreṣya
+```
+
+The four-stem regression test compares 94 readings across 86 spellings
+and six rejected controls. Its examples are constructed checks on the
+stated interpretations. They are not a corpus evaluation.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

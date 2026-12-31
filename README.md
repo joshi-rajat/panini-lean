@@ -138,6 +138,13 @@ three questions about *dhanam* and *dhanasya* decide whether a scoring
 agrees with the chosen interpretation on every noun input. Lean also
 shows why two contexts cannot give that guarantee.
 
+Can a word tell us which rule was used? In a test with time
+expressions, *māsayordviḥ* has two readings. The action occurs twice
+in both. The noun is dual, and either a genitive or a locative produces
+the same spelling. The [reader](tools/Expressions.lean) checks this
+distinction for three counting adverbs and also reads a separate
+family of commands.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.

@@ -1,3 +1,5 @@
+import Panini.Whole.TimeExamples
+import Panini.Whole.ReasonPair
 import Panini.Whole.CommandPair
 import Panini.Whole.CommandReplay
 import Panini.Whole.CitationControls

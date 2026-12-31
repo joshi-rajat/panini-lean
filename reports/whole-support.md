@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 70 selected theorems have paths to 160 distinct local rule proofs among 3,983 catalog entries.
+The 76 selected theorems have paths to 177 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -76,6 +76,12 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Oblation and default object in isolation | [`Oblation.isolated`](../Panini/Whole/CommandPair.lean) | 27 |
 | Recover the stem, object case, number and command | [`Oblation.roundtrip`](../Panini/Whole/CommandRead.lean) | 31 |
 | Check the imperative history and retain the other mood | [`Oblation.evidence`](../Panini/Whole/CommandReplay.lean) | 35 |
+| When a role and its relation give the same word | [`Related.common`](../Panini/Whole/RoleReading.lean) | 28 |
+| Overlapping reasons for a specific genitive | [`Related.simultaneous`](../Panini/Whole/ReasonPair.lean) | 8 |
+| When counting an action gives two possible affix edits | [`Repetition.two`](../Panini/Whole/Repetition.lean) | 4 |
+| Pre-sandhi agreement on dvis, tris and pañcakṛtvas | [`Repetition.agrees`](../Panini/Whole/CountCompare.lean) | 9 |
+| Every counted adverb can extend to a noun reading | [`Repetition.every_branch`](../Panini/Whole/TimeCase.lean) | 34 |
+| Exactly when the two time expressions coincide | [`Repetition.both_iff`](../Panini/Whole/TimeReader.lean) | 32 |
 
 ## What the numbers mean
 

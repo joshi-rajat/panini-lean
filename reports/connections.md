@@ -1,6 +1,6 @@
 # Connections between models
 
-2920 theorems link 518 modules, including 200 numbered modules. The list has 3628 checked pairs of dependencies, counting each theorem separately.
+2931 theorems link 532 modules, including 200 numbered modules. The list has 3639 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18306,6 +18306,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.RootFormation](../Panini/Certified/RootFormation.lean)  `Panini.Whole.Cooking.admitted` → `Panini.Whole.Cooking.ni` → `Panini.Certified.RootFormation.Affix.nic`
 - [Panini.Whole.Instigation](../Panini/Whole/Instigation.lean)  `Panini.Whole.Cooking.admitted` → `Panini.Whole.Instigation.Event.base`
 
+## [CountAdverb](../Panini/Whole/CountAdverb.lean)
+
+**`lost`**  An actual repetition edit at the outer layer removes every immediately following sup in the ordinary avyaya branch.
+
+- [Panini.Certified.Interpretation](../Panini/Certified/Interpretation.lean)  `Panini.Whole.Repetition.lost` → `Panini.Certified.Interpretation.Layer`
+- [Panini.Certified.RootChanges](../Panini/Certified/RootChanges.lean)  `Panini.Whole.Repetition.lost` → `Panini.Certified.RootChanges.Boundary`
+
+## [CountCompare](../Panini/Whole/CountCompare.lean)
+
+**`agrees`**  The independently marked count expression has exactly the same pre-sandhi word on every occurrence list in the three-numeral intersection.
+
+- [Panini.Derivation.KrtCases](../Panini/Derivation/KrtCases.lean)  `Panini.Whole.Repetition.agrees` → `Panini.Derivation.KrtCases.Numeral`
+- [Panini.Whole.CountForm](../Panini/Whole/CountForm.lean)  `Panini.Whole.Repetition.agrees` → `Panini.Whole.Repetition.before`
+
 ## [Counts](../Panini/Whole/Counts.lean)
 
 **`full`**  The complete noun and verb histories use the reading selected by both arbitrary raw counts and the choice of voice.
@@ -18407,6 +18421,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Clause](../Panini/Clause.lean)  `Panini.Whole.Frame.actors` → `Panini.Clause.Reading`
 - [Panini.Whole.PrePause](../Panini/Whole/PrePause.lean)  `Panini.Whole.Frame.actors` → `Panini.Whole.Construction.Before`
+
+## [GenLoc](../Panini/Whole/GenLoc.lean)
+
+**`recover`**  A genitive and a locative reading of one word force the same stem and dual on both sides, even before a noun is supplied.
+
+- [Panini.Whole.Bound](../Panini/Whole/Bound.lean)  `Panini.Whole.GenLoc.recover` → `Panini.Whole.Capacity.alternating`
+- [Panini.Whole.Capacity](../Panini/Whole/Capacity.lean)  `Panini.Whole.GenLoc.recover` → `Panini.Whole.Capacity.cover` → `Panini.Whole.Capacity.Code`
 
 ## [GovernedJoin](../Panini/Whole/GovernedJoin.lean)
 
@@ -18766,6 +18787,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Order](../Panini/Whole/Order.lean)  `Panini.Whole.Phrases.schedule_iff` → `Panini.Whole.Order.Caused`
 - [Panini.Whole.PhraseReplay](../Panini/Whole/PhraseReplay.lean)  `Panini.Whole.Phrases.schedule_iff` → `Panini.Whole.Phrases.Trail`
 
+## [Relational](../Panini/Whole/Relational.lean)
+
+**`choice`**  Keep relational grounds separate from the transactional exceptions and otherwise use the ordinary role case.
+
+- [Panini.Whole.Arguments](../Panini/Whole/Arguments.lean)  `Panini.Whole.Related.choice` → `Panini.Whole.Related.Direct` → `Panini.Whole.Arguments.row`
+- [Panini.Whole.Stake](../Panini/Whole/Stake.lean)  `Panini.Whole.Related.choice` → `Panini.Whole.Related.Direct` → `Panini.Whole.Stake.Choice`
+
+## [Repetition](../Panini/Whole/Repetition.lean)
+
+**`near`**  Check the optional affix on occurrence tokens with arbitrary times, keeping one actor and action kind.
+
+- [Panini.Certified.PrefixMeanings](../Panini/Certified/PrefixMeanings.lean)  `Panini.Whole.Repetition.near` → `Panini.Certified.PrefixMeanings.Count`
+- [Panini.Whole.TimeWindow](../Panini/Whole/TimeWindow.lean)  `Panini.Whole.Repetition.near` → `Panini.Whole.Repetition.Near`
+
 ## [Replay](../Panini/Whole/Replay.lean)
 
 **`replay_iff`**  Check submitted histories directly for either stem family, validating the case on the submitted citation.
@@ -18812,6 +18847,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Contrast](../Panini/Whole/Contrast.lean)  `Panini.Whole.Designation.shares_iff` → `Panini.Whole.Contrast.analyze`
 - [Panini.Whole.Designation](../Panini/Whole/Designation.lean)  `Panini.Whole.Designation.shares_iff` → `Panini.Whole.Designation.Designator`
+
+## [RoleReading](../Panini/Whole/RoleReading.lean)
+
+**`common`**  Exact overlap for all eight grounds at arbitrary counts with independently reconstructed stems.
+
+- [Panini.Whole.GenLoc](../Panini/Whole/GenLoc.lean)  `Panini.Whole.Related.common` → `Panini.Whole.GenLoc.no_instrument`
+- [Panini.Whole.RoleCase](../Panini/Whole/RoleCase.lean)  `Panini.Whole.Related.common` → `Panini.Whole.Related.asRelation`
 
 ## [SatBound](../Panini/Whole/SatBound.lean)
 
@@ -18941,6 +18983,41 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.ScoreForms](../Panini/Whole/ScoreForms.lean)  `Panini.Whole.Stake.complete` → `Panini.Whole.Stake.Correct` → `Panini.Whole.Stake.Emits`
 - [Panini.Whole.StakeContest](../Panini/Whole/StakeContest.lean)  `Panini.Whole.Stake.complete` → `Panini.Whole.Stake.Faithful`
+
+## [TimeCase](../Panini/Whole/TimeCase.lean)
+
+**`complete`**  Check actual occurrences through adverb selection and indeclinability to every spelling of their time locus or its relational genitive.
+
+- [Panini.Whole.CountAdverb](../Panini/Whole/CountAdverb.lean)  `Panini.Whole.Repetition.complete` → `Panini.Whole.Repetition.both` → `Panini.Whole.Repetition.adverbs`
+- [Panini.Whole.RoleCase](../Panini/Whole/RoleCase.lean)  `Panini.Whole.Repetition.complete` → `Panini.Whole.Related.word`
+
+## [TimeEdge](../Panini/Whole/TimeEdge.lean)
+
+**`calculated`**  Preserve dual s up to its actual neighbor and keep the three different junction patterns in time expressions.
+
+- [Panini.Grammar.Visarga](../Panini/Grammar/Visarga.lean)  `Panini.Whole.Repetition.calculated` → `Panini.Whole.Repetition.edge` → `Panini.Whole.Repetition.afterS` → `Panini.Grammar.Visarga.Hard.stop`
+- [Panini.Whole.CountForm](../Panini/Whole/CountForm.lean)  `Panini.Whole.Repetition.calculated` → `Panini.Whole.Repetition.atEndOfPhrase`
+
+## [TimeExamples](../Panini/Whole/TimeExamples.lean)
+
+**`witness`**  Every positive reading of a time expression has a complete generating event list.
+
+- [Panini.Whole.CommandSamples](../Panini/Whole/CommandSamples.lean)  `Panini.Whole.Repetition.witness` → `Panini.Whole.Oblation.counted`
+- [Panini.Whole.TimeReader](../Panini/Whole/TimeReader.lean)  `Panini.Whole.Repetition.witness` → `Panini.Whole.Repetition.Key`
+
+## [TimePhrase](../Panini/Whole/TimePhrase.lean)
+
+**`phrase_iff`**  Read the complete string back against the event list, the temporal link, the period count, the noun spelling and its grammatical analysis.
+
+- [Panini.Whole.TimeCase](../Panini/Whole/TimeCase.lean)  `Panini.Whole.Repetition.phrase_iff` → `Panini.Whole.Repetition.Ready` → `Panini.Whole.Repetition.Free`
+- [Panini.Whole.TimeEdge](../Panini/Whole/TimeEdge.lean)  `Panini.Whole.Repetition.phrase_iff` → `Panini.Whole.Repetition.inventory` → `Panini.Whole.Repetition.account`
+
+## [TimeReader](../Panini/Whole/TimeReader.lean)
+
+**`roundtrip`**  Test a recovered interpretation against the original time locus and the counted events.
+
+- [Panini.Whole.Reader](../Panini/Whole/Reader.lean)  `Panini.Whole.Repetition.roundtrip` → `Panini.Whole.Reader.Analysis`
+- [Panini.Whole.TimePhrase](../Panini/Whole/TimePhrase.lean)  `Panini.Whole.Repetition.roundtrip` → `Panini.Whole.Repetition.Phrase`
 
 ## [TooFew](../Panini/Whole/TooFew.lean)
 

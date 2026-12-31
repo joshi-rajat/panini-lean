@@ -151,6 +151,18 @@ ROOTS = (
      "1.1.11 1.4.23 1.4.49 1.4.54 2.3.2 2.3.61 3.3.162 3.4.87 6.1.77 6.1.87 6.1.101 6.1.125 6.1.127"),
     ("Oblation.evidence", "Check the imperative history and retain the other mood",
      "1.2.4 3.3.161 3.3.162 3.4.78 3.4.87 3.4.113 6.4.101 6.4.105"),
+    ("Related.common", "When a role and its relation give the same word",
+     "2.3.2 2.3.18 2.3.36 2.3.51 2.3.52 2.3.53 2.3.54 2.3.55 2.3.56 2.3.57 2.3.58 2.3.59 2.3.60 2.3.64"),
+    ("Related.simultaneous", "Overlapping reasons for a specific genitive",
+     "2.3.51 2.3.52 2.3.53 2.3.54 2.3.55 2.3.56 2.3.57 2.3.64"),
+    ("Repetition.two", "When counting an action gives two possible affix edits",
+     "5.4.17 5.4.18 5.4.19 5.4.20"),
+    ("Repetition.agrees", "Pre-sandhi agreement on dvis, tris and pañcakṛtvas",
+     "1.1.38 1.3.2 1.3.3 1.3.9 2.4.82 5.4.17 5.4.18"),
+    ("Repetition.every_branch", "Every counted adverb can extend to a noun reading",
+     "1.1.38 2.3.64 2.4.82 5.4.17 5.4.18 5.4.19 5.4.20"),
+    ("Repetition.both_iff", "Exactly when the two time expressions coincide",
+     "1.1.38 1.3.2 1.3.3 1.3.9 2.3.36 2.3.64 2.4.82 5.4.17 5.4.18"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
