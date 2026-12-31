@@ -2564,6 +2564,49 @@ in a self-contained *yad* clause distinguishes the two. Neither reading
 decides the historical question by itself. These expanded alternatives
 are outside the preceding inverse reader.
 
+## From the earlier action to a compound and a finite word
+
+For *prakṛtya vrajati*, the program starts with two occurrences, the
+particle and the verb. It checks their link, their positions, the actor
+and when the earlier action finished. The resulting compound carries its
+actual final constituent and suffix to 7.1.37. The next step replaces
+*ktvā* by *lyap*, removes the markers and realizes the word before
+*vrajati*. In the Vedic setting the interpretation of 7.1.38 also
+permits *prakṛtvā vrajati*. Changing the reference time in just one
+record invalidates the whole request. [Prakrtya](../Panini/Whole/Prakrtya.lean)
+proves the exact list and the rejection cases for *pra* with *kṛ*.
+Its two components have wider, different domains. Other roots in
+[Lyap](../Panini/Whole/Lyap.lean) take the compound type as input.
+[GerundStem](../Panini/Whole/GerundStem.lean) begins after the choice of
+*lyap*, with the lexical entry and current grade supplied.
+
+### What the other checks decide
+
+* The present of unprefixed *bhuj* gives *bhuṅkte* or *bhunakti*
+  according to the eating or protecting reading, with other grounds for
+  voice excluded. The infinitive study keeps distinct grants even when
+  they yield one *bhoktum* or *paktum*. Both use the same *bhuj* entry.
+* The cases for 3.4.25–66 take analysed arguments, event links and
+  meanings. The studies for 25–40 include selected actual spellings.
+  The *ktvā* alternative under 25 is a prediction of the interpretation.
+  Sections 41–64 stop at suffix histories and compound structure or case
+  citations. Their separate input types leave competition between families
+  open. The checks for 67–76 follow the role already expressed by a head
+  into the inflection of an agent or one intended object. The head itself
+  is supplied.
+* The repetition cases cover selected singulars, qualities, absence of
+  hardship and the idioms *yathāyatham* and *dvandvam*. The accent
+  calculation in [YadAccent](../Panini/Whole/YadAccent.lean) uses a
+  shared left context with earlier *bhuj* or *pā* and one finite
+  *vrajati*. It reports pitch separately. [Bath](../Panini/Whole/Bath.lean)
+  instead allows an initial *snātvā* before the earlier-action chain.
+
+The [dependency table](../reports/whole-support.md) links each statement
+to the corresponding source, including its assumptions and examples.
+These are finite programs on the indicated domains. Their composition
+outside those domains and a termination argument for unrestricted rule
+interaction remain open.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

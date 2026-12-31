@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 204 selected theorems have paths to 438 distinct local rule proofs among 3,983 catalog entries.
+The 229 selected theorems have paths to 528 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,27 +10,27 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 121 | 351 | 34.47% | 230 |
-| 2 | 64 | 268 | 23.88% | 204 |
-| 3 | 29 | 631 | 4.60% | 602 |
+| 1 | 125 | 351 | 35.61% | 226 |
+| 2 | 68 | 268 | 25.37% | 200 |
+| 3 | 82 | 631 | 13.00% | 549 |
 | 4 | 1 | 635 | 0.16% | 634 |
-| 5 | 47 | 555 | 8.47% | 508 |
-| 6 | 41 | 736 | 5.57% | 695 |
-| 7 | 30 | 438 | 6.85% | 408 |
-| 8 | 105 | 369 | 28.46% | 264 |
-| **All** | **438** | **3,983** | **11.00%** | **3,545** |
+| 5 | 48 | 555 | 8.65% | 507 |
+| 6 | 58 | 736 | 7.88% | 678 |
+| 7 | 35 | 438 | 7.99% | 403 |
+| 8 | 111 | 369 | 30.08% | 258 |
+| **All** | **528** | **3,983** | **13.26%** | **3,455** |
 
 ### Milestones for dependency paths
 
 | Share | Distinct entries needed | Additional entries needed |
 | ---: | ---: | ---: |
 | 10% | 399 | 0 |
-| 20% | 797 | 359 |
-| 30% | 1,195 | 757 |
-| 40% | 1,594 | 1,156 |
-| 50% | 1,992 | 1,554 |
-| 75% | 2,988 | 2,550 |
-| 100% | 3,983 | 3,545 |
+| 20% | 797 | 269 |
+| 30% | 1,195 | 667 |
+| 40% | 1,594 | 1,066 |
+| 50% | 1,992 | 1,464 |
+| 75% | 2,988 | 2,460 |
+| 100% | 3,983 | 3,455 |
 
 ## Selected theorems
 
@@ -240,6 +240,31 @@ Count each sūtra number once, even if several results use it. These percentages
 | Build a concrete timed input with the requested episode count and replay it | [`Loose.sound`](../Panini/Whole/LooseReplay.lean) | 51 |
 | Temporal or participant priority, two scopes of the closed-clause veto, and an explicit deferral outcome | [`FirstAction.exact`](../Panini/Whole/FirstAction.lean) | 52 |
 | Precisely which ṇamul proposals distinguish the two veto policies | [`FirstAction.difference`](../Panini/Whole/FirstAction.lean) | 5 |
+| From the meaning of bhuj to the middle or active third singular and its spelling | [`BhujVoice.exact`](../Panini/Whole/BhujVoice.lean) | 33 |
+| Recover the initial bathing action and every subsequent modifier from a joined expression | [`Bath.reader`](../Panini/Whole/Bath.lean) | 54 |
+| Choose ktvā or lyap from the compound, register and root through the final word pair | [`Lyap.derives_iff`](../Panini/Whole/Lyap.lean) | 31 |
+| Resolve the stem before lyap and realize supported prefix contacts | [`GerundStem.words_iff`](../Panini/Whole/GerundStem.lean) | 7 |
+| Distinguish four contexts of kṛ and retain the permitted first members and suffixes | [`FirstKrt.sound_complete`](../Panini/Whole/FirstKrt.lean) | 8 |
+| Derive object and measure compounds with a recorded suffix source | [`ObjectKrt.complete`](../Panini/Whole/ObjectKrt.lean) | 10 |
+| Insert the augment, lose the glide and check grading in the wetting example | [`ObjectKrt.wet_grade`](../Panini/Whole/ObjectKrt.lean) | 3 |
+| Check the onset and loss of causative i before ṇamul | [`ObjectKrt.no_ni`](../Panini/Whole/ObjectKrt.lean) | 8 |
+| Match the verb to its accompanying occurrence and construct the object compound | [`Samula.complete`](../Panini/Whole/Samula.lean) | 11 |
+| Rank instruments and recover the inflected or compounded members with their verb | [`ToolKrt.run_iff`](../Panini/Whole/ToolKrt.lean) | 41 |
+| Check five sources and the same-verb requirement before forming a compound | [`SameRoot.answers_iff`](../Panini/Whole/SameRoot.lean) | 8 |
+| Resolve overlapping ṇamul grounds and possible compound structures | [`NearKrt.run_iff`](../Panini/Whole/NearKrt.lean) | 17 |
+| Derive cases, repetition and compound options from separation, haste or interval evidence | [`RushKrt.complete`](../Panini/Whole/RushKrt.lean) | 35 |
+| Retain the source and marker history for each suffix and structure | [`PairedKrt.run_iff`](../Panini/Whole/PairedKrt.lean) | 18 |
+| Recover the one infinitive spelling from possibly overlapping grounds | [`CapacityTumun.words_iff`](../Panini/Whole/CapacityTumun.lean) | 18 |
+| Resolve the role expressed by the head before inflecting an argument | [`KrtRole.words_iff`](../Panini/Whole/KrtRole.lean) | 34 |
+| Determine when both dependents can surface together as genitives | [`KrtRole.double_words_iff`](../Panini/Whole/KrtRole.lean) | 34 |
+| Apply copying, gender transfer and inflection to the selected singular forms | [`EkaCopy.complete`](../Panini/Whole/EkaCopy.lean) | 10 |
+| Compare two routes for repeated qualities with a licensed first member | [`QualityCopy.sound_complete`](../Panini/Whole/QualityCopy.lean) | 11 |
+| Derive both instrumental forms with and without repetition | [`EasyCopy.sound_complete`](../Panini/Whole/EasyCopy.lean) | 12 |
+| Derive yathāyatham and dvandvam with neuter agreement | [`IdiomCopy.sound_complete`](../Panini/Whole/IdiomCopy.lean) | 12 |
+| Derive accent from the same context that governs the prior actions | [`YadAccent.exact`](../Panini/Whole/YadAccent.lean) | 88 |
+| Identify the finite bearer and the number of accent positions on the joined string | [`YadAccent.bearer`](../Panini/Whole/YadAccent.lean) | 82 |
+| Build the compound site from actual particle and verb occurrences | [`GatiLyap.exact_run`](../Panini/Whole/GatiLyap.lean) | 43 |
+| Predict precisely which pra and kṛ sequences survive through vrajati | [`Prakrtya.exact`](../Panini/Whole/Prakrtya.lean) | 73 |
 
 ## What the numbers mean
 
