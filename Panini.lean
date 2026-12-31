@@ -1,3 +1,5 @@
+import Panini.Whole.Replay
+import Panini.Whole.EndToEnd
 import Panini.Whole.Bound
 import Panini.Whole.Collision
 import Panini.Whole.An

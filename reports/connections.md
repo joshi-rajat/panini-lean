@@ -1,6 +1,6 @@
 # Connections between models
 
-2799 theorems link 403 modules, including 200 numbered modules. The list has 3504 checked pairs of dependencies, counting each theorem separately.
+2805 theorems link 409 modules, including 200 numbered modules. The list has 3513 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -17959,6 +17959,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Derivation.TwelveLower](../Panini/Derivation/TwelveLower.lean)  `Panini.TwelveMinimum.eleven` → `Panini.Derivation.TwelveLower.reverse_eleven`
 - [Panini.ElevenOrder](../Panini/ElevenOrder.lean)  `Panini.TwelveMinimum.eleven` → `Panini.ElevenOrder.dichotomy`
 
+## [Agreement](../Panini/Whole/Agreement.lean)
+
+**`controls`**  Prove the complete person, series, occurrence and citation tests for an arbitrary counted party with one possible pronoun.
+
+- [Panini.Certified.Person](../Panini/Certified/Person.lean)  `Panini.Whole.Agreement.controls` → `Panini.Certified.Person.Ordinary`
+- [Panini.Grammar.Personal](../Panini/Grammar/Personal.lean)  `Panini.Whole.Agreement.controls` → `Panini.Grammar.Personal.Agreement`
+
+**`controls`**  Use the same tiṅ occurrence to test the raw cardinality and assignment in the marked inventory.
+
+- [Panini.Certified.AgreementEndings](../Panini/Certified/AgreementEndings.lean)  `Panini.Whole.Agreement.controls` → `Panini.Whole.Agreement.OrdinaryChoice` → `Panini.Whole.Agreement.Valid` → `Panini.Certified.AgreementEndings.Ask.mk`
+- [Panini.Certified.Bases](../Panini/Certified/Bases.lean)  `Panini.Whole.Agreement.controls` → `Panini.Whole.Agreement.count_iff` → `Panini.Certified.Bases.Counting`
+
 ## [Alternating](../Panini/Whole/Alternating.lean)
 
 **`visibility`**  In 28 cells the independent derivation with visibility agrees with the six-stem analysis for every count in the selected column.
@@ -18065,12 +18077,46 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Integration.NumberCase](../Panini/Integration/NumberCase.lean)  `Panini.Whole.Frame.full` → `Panini.Whole.Frame.joined` → `Panini.Whole.Frame.reading` → `Panini.Whole.Frame.parse` → `Panini.Clause.parse` → `Panini.Integration.NumberCase.number?`
 - [Panini.Whole.Sentence](../Panini/Whole/Sentence.lean)  `Panini.Whole.Frame.full` → `Panini.Whole.Frame.Licensed`
 
+## [EndToEnd](../Panini/Whole/EndToEnd.lean)
+
+**`certified`**  Tie third plural, the actual raw count and pronoun, the marked jhi and the class sign to each path on the visible pieces.
+
+- [Panini.Whole.Agreement](../Panini/Whole/Agreement.lean)  `Panini.Whole.Origin.certified` → `Panini.Whole.Origin.EvidenceFor` → `Panini.Whole.Agreement.CertifiedChoice`
+- [Panini.Whole.Bhu](../Panini/Whole/Bhu.lean)  `Panini.Whole.Origin.certified` → `Panini.Whole.Origin.History`
+
+**`certified`**  The controller's original cardinality is tested at the actual verb occurrence, alongside the other participant and the two case histories.
+
+- [Panini.Whole.Agreement](../Panini/Whole/Agreement.lean)  `Panini.Whole.Frame.certified` → `Panini.Whole.Frame.Backed` → `Panini.Whole.Agreement.CertifiedChoice`
+- [Panini.Whole.Counts](../Panini/Whole/Counts.lean)  `Panini.Whole.Frame.certified` → `Panini.Whole.Frame.Counts`
+
+**`certified`**  Validate both nouns before the junction, retaining their distinct case proposals and intermediate suffix decisions.
+
+- [Panini.Whole.LocalWitness](../Panini/Whole/LocalWitness.lean)  `Panini.Whole.Frame.certified` → `Panini.Whole.Frame.checkedNoun` → `Panini.Whole.Evidence.prefixOK` → `Panini.Whole.Evidence.approve`
+- [Panini.Whole.Sentence](../Panini/Whole/Sentence.lean)  `Panini.Whole.Frame.certified` → `Panini.Whole.Frame.Licensed`
+
 ## [Frame](../Panini/Whole/Frame.lean)
 
 **`actors`**  The new branch uses the affix being edited before pause. It agrees with the earlier reconstruction by case and number at all six actor cells.
 
 - [Panini.Clause](../Panini/Clause.lean)  `Panini.Whole.Frame.actors` → `Panini.Clause.Reading`
 - [Panini.Whole.PrePause](../Panini/Whole/PrePause.lean)  `Panini.Whole.Frame.actors` → `Panini.Whole.Construction.Before`
+
+## [LocalWitness](../Panini/Whole/LocalWitness.lean)
+
+**`winner`**  The chosen rule satisfies its own specification and no active rule can defeat it under the two local conflict tests.
+
+- [Panini.Certified.Designations](../Panini/Certified/Designations.lean)  `Panini.Whole.Evidence.winner` → `Panini.Conflict.Transfer.displaced` → `Panini.Certified.Designations.later`
+- [Panini.Certified.EndingChanges](../Panini/Certified/EndingChanges.lean)  `Panini.Whole.Evidence.winner` → `Panini.Whole.Evidence.Candidate` → `Panini.Certified.EndingChanges.Ais`
+
+**`winner`**  Compare both stem-edit permissions and the ending proposal with the independent scope calculation.
+
+- [Panini.Certified.VowelStrength](../Panini/Certified/VowelStrength.lean)  `Panini.Whole.Evidence.winner` → `Panini.Whole.Evidence.Candidate` → `Panini.Certified.VowelStrength.Last.a`
+- [Panini.Whole.Boundary](../Panini/Whole/Boundary.lean)  `Panini.Whole.Evidence.winner` → `Panini.Whole.Boundary.Slot`
+
+**`validates`**  Local validation of any proposed history accepts exactly the complete histories, including both voiced and voiceless pause alternatives.
+
+- [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.Evidence.validates` → `Panini.Whole.Evidence.replay` → `Panini.Whole.Evidence.edge` → `Panini.Whole.Evidence.dental` → `Panini.Certified.ConsonantChoice.Contact.mk`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Evidence.validates` → `Panini.Whole.Nominal.History`
 
 ## [Nominal](../Panini/Whole/Nominal.lean)
 
@@ -18106,6 +18152,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Derivation.VerbalStem](../Panini/Derivation/VerbalStem.lean)  `Panini.Whole.Frame.controls` → `Panini.Derivation.VerbalStem.Branch`
 - [Panini.Grammar.Personal](../Panini/Grammar/Personal.lean)  `Panini.Whole.Frame.controls` → `Panini.Grammar.Personal.Result.assigned`
+
+## [Replay](../Panini/Whole/Replay.lean)
+
+**`replay_iff`**  Check submitted histories directly for either stem family, validating the case on the submitted citation.
+
+- [Panini.Whole.Alternating](../Panini/Whole/Alternating.lean)  `Panini.Whole.Nouns.replay_iff` → `Panini.Whole.Nouns.Legal` → `Panini.Whole.Alternating.original`
+- [Panini.Whole.LocalWitness](../Panini/Whole/LocalWitness.lean)  `Panini.Whole.Nouns.replay_iff` → `Panini.Whole.Nouns.verify` → `Panini.Whole.Evidence.replay`
 
 ## [Resolution](../Panini/Whole/Resolution.lean)
 

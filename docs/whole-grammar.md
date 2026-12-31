@@ -82,6 +82,19 @@ who is involved, and the relevant facts about them. The negative controls
 in [Examples](../Panini/Whole/Examples.lean) change event identifiers,
 purpose links, path membership and expression records one at a time.
 
+## Can we check a proposed derivation directly?
+
+For either noun family the [replay checker](../Panini/Whole/Replay.lean)
+checks one submitted history. It reads the actual case citation, checks
+the number and position in the triplet, and tests the steps through
+the final spelling. For the short-*a* branch it checks each proposed
+[winning rule](../Panini/Whole/LocalWitness.lean) against the live
+candidates and each possible defeat. For the six *n* stems it checks the
+base, grade, both sides of the junction and the pause. Lean proves that
+this accepts exactly the histories the generator returns. The two
+procedures share some underlying tests. They do not constitute independent
+linguistic sources.
+
 ## From counts to a joined sentence
 
 The [cooking example](../Panini/Clause.lean) fixes a present-tense
@@ -113,6 +126,26 @@ The derivation records cover the noun and verb decisions described
 above. The last boundary operations are checked by the resulting list
 of utterances. This does not assign a separate proof to every
 intermediate sound change in a general sentence.
+
+### Which participant controls the verb?
+
+The [agreement proof](../Panini/Whole/Agreement.lean) checks the marked
+ending against all 18 positions, retaining its series, person, number
+and citation. A pronoun only counts when its referent and role match an
+expressed pair. For one expressed role and at most one associate, this
+recovers the earlier controller for every cardinality, including zero.
+The [joined proof](../Panini/Whole/EndToEnd.lean) uses the actual
+verb record to check the count of the boys in the active and of the
+fruit in the passive. It checks both noun histories before the junction.
+
+Separately, 1.4.106 gives a useful test of interaction. In the local
+reading of a teasing quotation, the two verbs change person together,
+and the attendant takes singular even if several people are involved.
+The paired procedure covers every supplied pair of expression records,
+including overlapping speaker and addressee evidence. The theorem
+establishes a unique pair of **marked endings**. Recognizing teasing
+in discourse, deriving complete quoted verbs and joining the quotation
+remain open. The caller supplies the construction and the two verb series.
 
 ## Repeated steps and the timing of *jhi*
 

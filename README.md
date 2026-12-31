@@ -78,6 +78,8 @@ For ordinary masculine and neuter short-*a* nouns, Lean now checks the
 complete path from a case and count to every spelling at a pause. For
 example, the ablative singular of *rāma* allows *rāmāt* and *rāmād*.
 Returning just one, or the same spelling twice, fails the proof.
+A [second checker](Panini/Whole/Replay.lean) takes a proposed noun history
+and verifies its intermediate decisions directly.
 [See a worked example, the exact scope and the remaining gaps](docs/whole-grammar.md).
 
 ### What can a word tell us on its own?
