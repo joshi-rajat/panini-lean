@@ -1155,6 +1155,52 @@ with all noun histories. This is specific to the four-rule contest.
 The [examples](../Panini/Whole/ParticleSamples.lean) also check
 interruption, following a verb and a mismatched action ID.
 
+## Gati without prefix status
+
+The [larger placement model](../Panini/Whole/GatiSpan.lean) handles
+the two sides of one root. A verbal prefix is also a *gati* here.
+A *gati* can keep a stack of verbal particles together without being
+a prefix itself. Each position gets one of five sets of labels. The
+model distinguishes no label, nipāta alone, nipāta with gati, both
+with upasarga, and nipāta with karmapravacanīya.
+
+Inputs give the analyzed occurrence, dependencies, semantic readings,
+membership evidence for open lexical classes, inflectional status,
+affix history and change of state. The following words are computed
+in the actual input order. An imitation followed by *iti* illustrates
+why checking order after reversing the left side would be wrong.
+One [input record](../Panini/Whole/GatiSite.lean) supplies all
+applicable tests. An actual cvi in the history excludes 1.4.74.
+The special preservation of *m* on the gati branch is a decision
+about the cited form. It does not generate an entire inflection.
+The rule for withholding *tiras* replaces its ordinary prescription.
+Declining one optional rule cannot remove an independent requirement.
+Every positive result carries evidence for [1.4.56](../Panini/Whole/GatiNames.lean)
+on the same token. This treatment of competing sources is an explicit
+interpretation. Expert checking of these interactions remains open.
+
+The admissible lengths before the root in ordinary usage form an
+[integer interval](../Panini/Whole/GatiBounds.lean). Its endpoints
+come from the farthest required verbal particle and the nearest
+required interruption. Every length corresponds to exactly one
+sequence of labels for the given input. A rejected side always has
+a [witness](../Panini/Whole/GatiErrors.lean), either a required
+particle after the verb or a pair of positions with a compulsory
+interruption nearer the verb. Positions count from zero outwards.
+In the [Vedic placement test](../Panini/Whole/GatiVedic.lean), *k*
+locally ambiguous positions give exactly 2^k label sequences.
+Ambiguity requires kṛñ in this fragment.
+
+The [extended div derivation](../Panini/Whole/GatiDiv.lean) separates
+the placement role of gati from the preverb test for the case of the
+object. In a [constructed trade example](../Panini/Whole/GatiSamples.lean)
+*puras* alone gives only *dhanasya*. With preverb *prati* before it,
+both *dhanam* and *dhanasya* are possible. Changing *puras* to its
+inflected homonym or linking it to another event blocks that ordinary
+placement. These are controlled tests of an object form. The verb
+itself, lexical plausibility of the combination, accent and phonological
+contact across the full utterance have not been verified.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

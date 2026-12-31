@@ -1,6 +1,6 @@
 # Connections between models
 
-2944 theorems link 547 modules, including 200 numbered modules. The list has 3652 checked pairs of dependencies, counting each theorem separately.
+2949 theorems link 551 modules, including 200 numbered modules. The list has 3657 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18454,6 +18454,39 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Clause](../Panini/Clause.lean)  `Panini.Whole.Frame.actors` → `Panini.Clause.Reading`
 - [Panini.Whole.PrePause](../Panini/Whole/PrePause.lean)  `Panini.Whole.Frame.actors` → `Panini.Whole.Construction.Before`
+
+## [GatiDiv](../Panini/Whole/GatiDiv.lean)
+
+**`exact_frame`**  On every legal labeling the preverbs in the frame are exactly the upasarga occurrences in reading order.
+
+- [Panini.Whole.DivSpan](../Panini/Whole/DivSpan.lean)  `Panini.Whole.Gati.Div.exact_frame` → `Panini.Whole.DivSpan.frame`
+- [Panini.Whole.GatiPrefix](../Panini/Whole/GatiPrefix.lean)  `Panini.Whole.Gati.Div.exact_frame` → `Panini.Whole.Gati.list_iff`
+
+**`both_forms`**  Distinguish verbal positions that open the optional object case from gati-only interveners in any complete span.
+
+- [Panini.Whole.CommandPair](../Panini/Whole/CommandPair.lean)  `Panini.Whole.Gati.Div.both_forms` → `Panini.Whole.Cases.Test.Realizes`
+- [Panini.Whole.GatiPrefix](../Panini/Whole/GatiPrefix.lean)  `Panini.Whole.Gati.Div.both_forms` → `Panini.Whole.Gati.observable`
+
+## [GatiErrors](../Panini/Whole/GatiErrors.lean)
+
+**`obstruction`**  Every failed ordinary placement has a witness of one of two kinds. Each witness rules out all placements.
+
+- [Panini.Whole.GatiBounds](../Panini/Whole/GatiBounds.lean)  `Panini.Whole.Gati.obstruction` → `Panini.Whole.Gati.LegalBits`
+- [Panini.Whole.GatiDecisions](../Panini/Whole/GatiDecisions.lean)  `Panini.Whole.Gati.obstruction` → `Panini.Whole.Gati.certificate` → `Panini.Whole.Gati.Eligible`
+
+## [GatiNames](../Panini/Whole/GatiNames.lean)
+
+**`inheritance`**  Every positive label set has an introduction for this same token within the scope of the nipāta heading.
+
+- [Panini.Certified.Designations](../Panini/Certified/Designations.lean)  `Panini.Whole.Gati.inheritance` → `Panini.Certified.Designations.IntroducedHere`
+- [Panini.Whole.GatiDecisions](../Panini/Whole/GatiDecisions.lean)  `Panini.Whole.Gati.inheritance` → `Panini.Whole.Gati.Legal`
+
+## [GatiReading](../Panini/Whole/GatiReading.lean)
+
+**`enumerate_iff`**  Exactly one vector of full label sets per admissible length for an ordinary span.
+
+- [Panini.Whole.GatiBounds](../Panini/Whole/GatiBounds.lean)  `Panini.Whole.Gati.enumerate_iff` → `Panini.Whole.Gati.Fits`
+- [Panini.Whole.GatiNames](../Panini/Whole/GatiNames.lean)  `Panini.Whole.Gati.enumerate_iff` → `Panini.Whole.Gati.Positions` → `Panini.Whole.Gati.Verbal` → `Panini.Whole.Gati.labels`
 
 ## [GenLoc](../Panini/Whole/GenLoc.lean)
 

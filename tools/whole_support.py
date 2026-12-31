@@ -179,6 +179,14 @@ ROOTS = (
      "1.4.58 1.4.59 1.4.60 1.4.80 1.4.81 1.4.82 1.4.83 2.3.2 2.3.58 2.3.59 2.3.60"),
     ("DivSpan.two_fail", "Two positioned contexts cannot certify all four scores",
      "1.4.60 1.4.80 1.4.83 2.3.2 2.3.58 2.3.59 2.3.60"),
+    ("Gati.enumerate_iff", "Solve ordinary spans with overlapping gati rules and recover all names",
+     "1.4.56 1.4.57 1.4.58 1.4.59 1.4.60 1.4.61 1.4.62 1.4.63 1.4.64 1.4.65 1.4.66 1.4.67 1.4.68 1.4.69 1.4.70 1.4.71 1.4.72 1.4.73 1.4.74 1.4.75 1.4.76 1.4.77 1.4.78 1.4.79 1.4.80 1.4.81 1.4.82 1.4.83 1.4.84 1.4.85 1.4.86 1.4.87 1.4.88 1.4.89 1.4.90 1.4.91 1.4.92 1.4.93 1.4.94 1.4.95 1.4.96 1.4.97 1.4.98"),
+    ("Gati.obstruction", "Find all structural reasons for rejecting an ordinary placement",
+     "1.4.56 1.4.61 1.4.62 1.4.74 1.4.80 1.4.82"),
+    ("Gati.vedic_iff", "Enumerate Vedic spans with the same lexical restrictions",
+     "1.4.56 1.4.61 1.4.62 1.4.74 1.4.82"),
+    ("Gati.Div.both_forms", "Separate a gati-only intervener from the prefix that licenses two cases",
+     "1.4.56 1.4.57 1.4.58 1.4.59 1.4.60 1.4.61 1.4.62 1.4.63 1.4.64 1.4.65 1.4.66 1.4.67 1.4.68 1.4.69 1.4.70 1.4.71 1.4.72 1.4.73 1.4.74 1.4.75 1.4.76 1.4.77 1.4.78 1.4.79 1.4.80 1.4.81 1.4.82 1.4.83 1.4.84 1.4.85 1.4.86 1.4.87 1.4.88 1.4.89 1.4.90 1.4.91 1.4.92 1.4.93 1.4.94 1.4.95 1.4.96 1.4.97 1.4.98 2.3.2 2.3.58 2.3.59 2.3.60"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

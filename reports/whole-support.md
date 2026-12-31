@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 84 selected theorems have paths to 204 distinct local rule proofs among 3,983 catalog entries.
+The 88 selected theorems have paths to 225 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -90,6 +90,10 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Index each legal placement reading exactly once around a root | [`Stack.bijective`](../Panini/Whole/StackIndex.lean) | 22 |
 | Infer the preverbs of div before selecting the object form | [`DivSpan.words`](../Panini/Whole/DivTests.lean) | 36 |
 | Two positioned contexts cannot certify all four scores | [`DivSpan.two_fail`](../Panini/Whole/DivTests.lean) | 36 |
+| Solve ordinary spans with overlapping gati rules and recover all names | [`Gati.enumerate_iff`](../Panini/Whole/GatiReading.lean) | 43 |
+| Find all structural reasons for rejecting an ordinary placement | [`Gati.obstruction`](../Panini/Whole/GatiErrors.lean) | 43 |
+| Enumerate Vedic spans with the same lexical restrictions | [`Gati.vedic_iff`](../Panini/Whole/GatiVedic.lean) | 43 |
+| Separate a gati-only intervener from the prefix that licenses two cases | [`Gati.Div.both_forms`](../Panini/Whole/GatiDiv.lean) | 57 |
 
 ## What the numbers mean
 
