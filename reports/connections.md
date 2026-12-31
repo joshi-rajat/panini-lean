@@ -1,6 +1,6 @@
 # Connections between models
 
-4873 theorems link 995 modules, including 200 numbered modules. The list has 5838 checked pairs of dependencies, counting each theorem separately.
+4875 theorems link 996 modules, including 200 numbered modules. The list has 5840 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -29566,6 +29566,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Nominal.edges_agree` → `Panini.Grammar.Paradigm.pause`
 - [Panini.PluralTrace](../Panini/PluralTrace.lean)  `Panini.Whole.Nominal.edges_agree` → `Panini.Conflict.Transfer.Trace.final_s`
+
+## [SutContact](../Panini/Whole/SutContact.lean)
+
+**`accept_iff`**  The six lexical and semantic clauses apply at precisely the position licensed by the scope and intervention checks.
+
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.SutContact.accept_iff` → `Panini.Certified.Hiatus.Inserts`
+- [Panini.Certified.VowelJunctions](../Panini/Certified/VowelJunctions.lean)  `Panini.Whole.SutContact.accept_iff` → `Panini.Whole.SutContact.position` → `Panini.Certified.VowelJunctions.intervene`
+
+**`scratch_iff`**  Applying the shared six-clause procedure recovers the exact actor and purpose condition of the earlier recitation derivation.
+
+- [Panini.Certified.VowelJunctions](../Panini/Certified/VowelJunctions.lean)  `Panini.Whole.SutContact.scratch_iff` → `Panini.Whole.VerseJoin.insertion_iff` → `Panini.Certified.VowelJunctions.Owner.detached`
+- [Panini.Whole.VerseJoin](../Panini/Whole/VerseJoin.lean)  `Panini.Whole.SutContact.scratch_iff` → `Panini.Whole.VerseJoin.Special`
 
 ## [TanStem](../Panini/Whole/TanStem.lean)
 

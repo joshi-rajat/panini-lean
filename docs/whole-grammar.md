@@ -3654,6 +3654,33 @@ already settled. The scope limits for optional shortening still apply.
 Run `lake env lean --run tools/DivEdge.lean` for 156 contacts, 51 with
 two outputs, and 624 rejected changes to the source.
 
+## Can several rules call for the same inserted sound?
+
+The [insertion procedure](../Panini/Whole/SutContact.lean) combines
+6.1.135–142. Given the preverb, the root, their sounds, the meanings
+and a record of intervening material, it computes the position of
+the *s* of *suṭ*. It keeps the reason for each insertion.
+
+At most three rules can apply. Whenever several apply, **all give
+the same position and spelling**. For example, a test input with
+*upa* and *karoti* carries senses of ornamentation, gathering and
+maintenance. Three clauses support a single *s* immediately before
+*k*. This is a test of overlapping meanings in the model.
+
+The history of an intervening sound matters. An *a* supplied by the
+augment *aṭ* can intervene. An identical *a* classified as unrelated
+blocks the procedure. A reduplicated segment can intervene too. The
+proof also recovers the actor and purpose restriction used by the
+[earlier verse derivation](../Panini/Whole/VerseJoin.lean).
+
+These are licensed insertions before subsequent changes to the
+sibilant or a preceding nasal. The analysis and inflected sounds
+are supplied. No result means that these six clauses license no
+insertion. It leaves other ways of deriving the word open.
+
+Run `lake env lean --run tools/SutContact.lean` for 432 inputs.
+Twenty-four admit insertion, with 44 grounds between them.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

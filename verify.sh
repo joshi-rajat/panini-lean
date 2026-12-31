@@ -111,3 +111,4 @@ lake env lean -DwarningAsError=true --run tools/CheckIkOverlap.lean -- --report
 python3 tools/test_ik_overlap.py
 lake env lean -DwarningAsError=true --run tools/ShortGrant.lean
 lake env lean -DwarningAsError=true --run tools/DivEdge.lean
+lake env lean -DwarningAsError=true --run tools/SutContact.lean

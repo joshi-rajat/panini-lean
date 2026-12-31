@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 892 selected theorems have paths to 2680 distinct local rule proofs among 3,983 catalog entries.
+The 901 selected theorems have paths to 2686 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -15,12 +15,12 @@ Count each sūtra number once, even if several results use it. These percentages
 | 3 | 338 | 631 | 53.57% | 293 |
 | 4 | 635 | 635 | 100.00% | 0 |
 | 5 | 396 | 555 | 71.35% | 159 |
-| 6 | 396 | 736 | 53.80% | 340 |
+| 6 | 402 | 736 | 54.62% | 334 |
 | 7 | 242 | 438 | 55.25% | 196 |
 | 8 | 237 | 369 | 64.23% | 132 |
-| **All** | **2,680** | **3,983** | **67.29%** | **1,303** |
+| **All** | **2,686** | **3,983** | **67.44%** | **1,297** |
 
-The [remaining 1,303 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
+The [remaining 1,297 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -32,11 +32,11 @@ The [remaining 1,303 entries](whole-gaps.csv) already have local proofs. Each ro
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
-| 70% | 2,789 | 109 |
-| 75% | 2,988 | 308 |
-| 80% | 3,187 | 507 |
-| 90% | 3,585 | 905 |
-| 100% | 3,983 | 1,303 |
+| 70% | 2,789 | 103 |
+| 75% | 2,988 | 302 |
+| 80% | 3,187 | 501 |
+| 90% | 3,585 | 899 |
+| 100% | 3,983 | 1,297 |
 
 ### Does the rest of the library already use a missing proof?
 
@@ -70,7 +70,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 5.2 | 92 | 140 | 65.71% | 48 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
 | 5.3 | 104 | 119 | 87.39% | 15 | 21 | [`CaseChoice.complete`](../Panini/Whole/CaseChoice.lean) |
 | 5.4 | 90 | 160 | 56.25% | 70 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 116 | 223 | 52.02% | 107 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
+| 6.1 | 122 | 223 | 54.71% | 101 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
 | 6.2 | 105 | 199 | 52.76% | 94 | 13 | [`SchoolTone.complete`](../Panini/Whole/SchoolTone.lean) |
 | 6.3 | 70 | 139 | 50.36% | 69 | 9 | [`KinJoin.run_iff`](../Panini/Whole/KinJoin.lean) |
 | 6.4 | 105 | 175 | 60.00% | 70 | 10 | [`TeacherNasal.sound_complete`](../Panini/Whole/TeacherNasal.lean) |
@@ -994,6 +994,15 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Which div contacts have two outputs | [`DivEdge.alternatives`](../Panini/Whole/DivEdge.lean) | 22 |
 | No duplicates after div | [`DivEdge.distinct`](../Panini/Whole/DivEdge.lean) | 20 |
 | Existence of a completed junction exactly on the intended inputs | [`DivEdge.productive`](../Panini/Whole/DivEdge.lean) | 22 |
+| Exact attachment point after aṭ or reduplication | [`SutContact.position_iff`](../Panini/Whole/SutContact.lean) | 2 |
+| Six independent lexical and semantic rules | [`SutContact.local_iff`](../Panini/Whole/SutContact.lean) | 6 |
+| Agreement of placement and meaning on a proposed insertion | [`SutContact.accept_iff`](../Panini/Whole/SutContact.lean) | 8 |
+| All possible reasons for one insertion | [`SutContact.causes_iff`](../Panini/Whole/SutContact.lean) | 8 |
+| Generating every licensed position and spelling with all reasons | [`SutContact.sound_complete`](../Panini/Whole/SutContact.lean) | 8 |
+| The output and insertion site agree across different reasons | [`SutContact.single_insertion`](../Panini/Whole/SutContact.lean) | 8 |
+| At most three distinct authorizing rules | [`SutContact.bound`](../Panini/Whole/SutContact.lean) | 8 |
+| Intervening units require the right history even if the sounds agree | [`SutContact.rejects_opaque`](../Panini/Whole/SutContact.lean) | 8 |
+| Agreement with the actor and purpose condition in the verse derivation | [`SutContact.scratch_iff`](../Panini/Whole/SutContact.lean) | 2 |
 
 ## What the numbers mean
 
