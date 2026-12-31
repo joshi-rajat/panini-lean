@@ -1,6 +1,7 @@
 """Small dependency graphs that make false positives and losses observable."""
 import unittest
 
+from whole_support import quarter_counts, unselected_paths
 from whole_support import audit, witnesses, chapter_counts, milestones, spanning_groups, outside_paths
 
 
@@ -70,6 +71,36 @@ class Support(unittest.TestCase):
         exported["A", "d"] = "1"
         with self.assertRaisesRegex(ValueError, "unique local proof"):
             outside_paths(refs, set(), exported)
+
+    def test_quarter_union_is_not_a_single_theorem(self):
+        refs = ["1.1.1", "1.2.1", "1.2.2", "1.2.3", "8.1.1"]
+        results = {"z": ("a", refs[:3]), "a": ("b", refs[2:4] + [refs[2]])}
+        self.assertEqual(list(quarter_counts(refs, results)),
+                         [("1.1", 1, 1, 1, "z"), ("1.2", 3, 3, 2, "a"),
+                          ("8.1", 0, 1, 0, None)])
+        self.assertEqual(list(quarter_counts(refs[:1], {})), [("1.1", 0, 1, 0, None)])
+        with self.assertRaisesRegex(ValueError, "Unknown catalog"):
+            list(quarter_counts(refs[:1], results))
+
+    def test_extra_roots_find_preexisting_support_without_filling_gaps(self):
+        exported = {(self.owners[t], t): ref for t, ref in self.exact.items()}
+        reached = {"1"}
+        self.assertEqual(unselected_paths(self.owners, self.edges, self.names, exported, reached), {})
+        self.names[self.module].add("middle")
+        self.edges["middle"].append("b")
+        self.assertEqual(unselected_paths(self.owners, self.edges, self.names, exported, reached),
+                         {"2": ["middle", "b"]})
+        self.assertEqual(reached, {"1"})
+        self.owners["middle"] = None
+        self.assertEqual(unselected_paths(self.owners, self.edges, self.names, exported, reached),
+                         {"2": [self.root, "middle", "b"]})
+
+    def test_secondary_search_is_limited_to_owned_whole_theorems(self):
+        exported = {(self.owners[t], t): ref for t, ref in self.exact.items()}
+        self.names[self.module] = {"loop"}
+        self.owners["middle"] = "Panini.Elsewhere"
+        self.names["Panini.Elsewhere"] = {"middle"}
+        self.assertEqual(unselected_paths(self.owners, self.edges, self.names, exported, set()), {})
 
     def test_graph_definition_is_not_a_proof(self):
         self.names[self.module] = set()

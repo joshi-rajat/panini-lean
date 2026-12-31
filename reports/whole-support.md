@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 809 selected theorems have paths to 2663 distinct local rule proofs among 3,983 catalog entries.
+The 813 selected theorems have paths to 2668 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,17 +10,17 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 251 | 351 | 71.51% | 100 |
+| 1 | 253 | 351 | 72.08% | 98 |
 | 2 | 175 | 268 | 65.30% | 93 |
 | 3 | 338 | 631 | 53.57% | 293 |
 | 4 | 635 | 635 | 100.00% | 0 |
 | 5 | 396 | 555 | 71.35% | 159 |
 | 6 | 392 | 736 | 53.26% | 344 |
 | 7 | 242 | 438 | 55.25% | 196 |
-| 8 | 234 | 369 | 63.41% | 135 |
-| **All** | **2,663** | **3,983** | **66.86%** | **1,320** |
+| 8 | 237 | 369 | 64.23% | 132 |
+| **All** | **2,668** | **3,983** | **66.98%** | **1,315** |
 
-The [remaining 1,320 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
+The [remaining 1,315 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -32,11 +32,56 @@ The [remaining 1,320 entries](whole-gaps.csv) already have local proofs. Each ro
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
-| 70% | 2,789 | 126 |
-| 75% | 2,988 | 325 |
-| 80% | 3,187 | 524 |
-| 90% | 3,585 | 922 |
-| 100% | 3,983 | 1,320 |
+| 70% | 2,789 | 121 |
+| 75% | 2,988 | 320 |
+| 80% | 3,187 | 519 |
+| 90% | 3,585 | 917 |
+| 100% | 3,983 | 1,315 |
+
+### Does the rest of the library already use a missing proof?
+
+Before assigning new work, the audit also searches from **all** Lean theorems with an identified owner in `Panini.Whole`, including private and generated lemmas. It follows the same paths and stops at the first local certificate. A match here calls for inspection. It does not enter the selected count automatically.
+
+This search found no additional entries. A procedure may still be used without a reference to its proof.
+
+## How much of a quarter does one theorem reach?
+
+Each chapter has four quarters (*pādas*). Compare the union of all selected paths with the largest count achieved by any one theorem in that quarter. The final column links one such theorem. Even a full row leaves questions about which branches run together and whether their assumptions hold.
+
+| Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
+| ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| 1.1 | 64 | 75 | 85.33% | 11 | 10 | [`PronounVeto.complete`](../Panini/Whole/PronounVeto.lean) |
+| 1.2 | 38 | 73 | 52.05% | 35 | 8 | [`AccentQuantity.new_low`](../Panini/Whole/AccentQuantity.lean) |
+| 1.3 | 48 | 93 | 51.61% | 45 | 10 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) |
+| 1.4 | 103 | 110 | 93.64% | 7 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
+| 2.1 | 31 | 72 | 43.06% | 41 | 7 | [`ChargeJoin.run_iff`](../Panini/Whole/ChargeJoin.lean) |
+| 2.2 | 27 | 38 | 71.05% | 11 | 11 | [`ChargeJoin.run_iff`](../Panini/Whole/ChargeJoin.lean) |
+| 2.3 | 73 | 73 | 100.00% | 0 | 18 | [`CellEvidence.bound`](../Panini/Whole/CellEvidenceRead.lean) |
+| 2.4 | 44 | 85 | 51.76% | 41 | 5 | [`GroupCount.sound_complete`](../Panini/Whole/GroupCount.lean) |
+| 3.1 | 88 | 150 | 58.67% | 62 | 6 | [`AffixScope.sound_complete`](../Panini/Whole/AffixScope.lean) |
+| 3.2 | 92 | 188 | 48.94% | 96 | 7 | [`CoverLoss.sound_complete`](../Panini/Whole/CoverLoss.lean) |
+| 3.3 | 64 | 176 | 36.36% | 112 | 9 | [`NearTime.sound_complete`](../Panini/Whole/NearTime.lean) |
+| 3.4 | 94 | 117 | 80.34% | 23 | 12 | [`LeaveStem.sound_complete`](../Panini/Whole/LeaveStem.lean) |
+| 4.1 | 178 | 178 | 100.00% | 0 | 29 | [`TradeDescent.succession_progress`](../Panini/Whole/TradeDescent.lean) |
+| 4.2 | 145 | 145 | 100.00% | 0 | 38 | [`SchoolFrontier.complete`](../Panini/Whole/SchoolFrontier.lean) |
+| 4.3 | 168 | 168 | 100.00% | 0 | 41 | [`BirthHome.complete`](../Panini/Whole/BirthHome.lean) |
+| 4.4 | 144 | 144 | 100.00% | 0 | 41 | [`SpecialWork.complete`](../Panini/Whole/SpecialWork.lean) |
+| 5.1 | 110 | 136 | 80.88% | 26 | 23 | [`DistanceFee.complete`](../Panini/Whole/DistanceFee.lean) |
+| 5.2 | 92 | 140 | 65.71% | 48 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
+| 5.3 | 104 | 119 | 87.39% | 15 | 21 | [`CaseChoice.complete`](../Panini/Whole/CaseChoice.lean) |
+| 5.4 | 90 | 160 | 56.25% | 70 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
+| 6.1 | 112 | 223 | 50.22% | 111 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
+| 6.2 | 105 | 199 | 52.76% | 94 | 13 | [`SchoolTone.complete`](../Panini/Whole/SchoolTone.lean) |
+| 6.3 | 70 | 139 | 50.36% | 69 | 9 | [`KinJoin.run_iff`](../Panini/Whole/KinJoin.lean) |
+| 6.4 | 105 | 175 | 60.00% | 70 | 10 | [`TeacherNasal.sound_complete`](../Panini/Whole/TeacherNasal.lean) |
+| 7.1 | 50 | 103 | 48.54% | 53 | 7 | [`Clitic.certified`](../Panini/Whole/CliticSentence.lean) |
+| 7.2 | 80 | 118 | 67.80% | 38 | 12 | [`Clitic.certified`](../Panini/Whole/CliticSentence.lean) |
+| 7.3 | 73 | 120 | 60.83% | 47 | 7 | [`DesireName.sound_complete`](../Panini/Whole/DesireName.lean) |
+| 7.4 | 39 | 97 | 40.21% | 58 | 10 | [`CopyChanges.sound_complete`](../Panini/Whole/CopyChanges.lean) |
+| 8.1 | 74 | 74 | 100.00% | 0 | 47 | [`AfterVerb.languages`](../Panini/Whole/GotraCensure.lean) |
+| 8.2 | 64 | 108 | 59.26% | 44 | 8 | [`Tied.covers`](../Panini/Whole/TiedChoices.lean) |
+| 8.3 | 58 | 119 | 48.74% | 61 | 11 | [`Approach.count`](../Panini/Whole/ApproachGrammar.lean) |
+| 8.4 | 41 | 68 | 60.29% | 27 | 4 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) |
 
 ## Which individual results draw on all eight chapters?
 
@@ -866,6 +911,10 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Deriving rājakīya from the edited base | [`Rajan.built`](../Panini/Whole/RajanLive.lean) | 6 |
 | From the genitive source to agreement on the derived adjective | [`Rajan.sound_complete`](../Panini/Whole/RajanWord.lean) | 11 |
 | Which requests reach a fully inflected form | [`Rajan.total`](../Panini/Whole/RajanWord.lean) | 11 |
+| A newly low tone in the Subrahmaṇya formula | [`AccentQuantity.new_low`](../Panini/Whole/AccentQuantity.lean) | 8 |
+| Agreement along every modifier path after a lexical designation | [`SchoolPlace.agreement`](../Panini/Whole/SchoolPlace.lean) | 27 |
+| Independent repetition histories agree with both fixed prescriptions | [`IdiomCopy.certified`](../Panini/Whole/IdiomCopy.lean) | 14 |
+| Why the narrower particle rule blocks the dental alternative | [`LengthJoin.dental_blocked`](../Panini/Whole/LengthJoin.lean) | 2 |
 
 ## What the numbers mean
 

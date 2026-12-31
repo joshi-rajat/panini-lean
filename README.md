@@ -81,6 +81,11 @@ other results. A rule used by ten derivations still counts once.
 The percentage describes reuse. There is no known percentage for the
 correctness of the entire grammar.
 
+For each of the [32 quarters](reports/whole-support.md#how-much-of-a-quarter-does-one-theorem-reach),
+you can compare the combined count with the largest set of references
+in a single theorem. The report also checks for overlooked results in
+the rest of the `Panini.Whole` library before listing gaps.
+
 For example, [one combined proof](Panini/Whole/GomatiWord.lean) follows
 a possession claim into the word *gomatī*. An intermediate spelling
 hides a marker needed by a later rule. If the program forgets that

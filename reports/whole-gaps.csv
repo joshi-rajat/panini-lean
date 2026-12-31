@@ -25,13 +25,11 @@ sutra,module,certificate
 1.2.33,Panini.Certified.Quantity,Panini.Certified.Quantity.exactCall
 1.2.34,Panini.Certified.Quantity,Panini.Certified.Quantity.exactSacrifice
 1.2.35,Panini.Certified.Quantity,Panini.Certified.Quantity.exactCry
-1.2.38,Panini.Certified.Quantity,Panini.Certified.Quantity.exactDeva
 1.2.39,Panini.Certified.Quantity,Panini.Certified.Quantity.exactPost
 1.2.40,Panini.Certified.Quantity,Panini.Certified.Quantity.exactPre
 1.2.41,Panini.Certified.Quantity,Panini.Certified.Quantity.exactAprkta
 1.2.49,Panini.Certified.WordIdentity,Panini.Certified.WordIdentity.exactErase
 1.2.50,Panini.Certified.WordIdentity,Panini.Certified.WordIdentity.exactRestore
-1.2.53,Panini.Certified.UsageLimits,Panini.Certified.UsageLimits.exactInherent
 1.2.55,Panini.Certified.UsageLimits,Panini.Certified.UsageLimits.exactNonUse
 1.2.56,Panini.Certified.UsageLimits,Panini.Certified.UsageLimits.exactOrdinaryMeaning
 1.2.57,Panini.Certified.UsageLimits,Panini.Certified.UsageLimits.exactOrdinaryTime
@@ -1184,8 +1182,6 @@ sutra,module,certificate
 7.4.95,Panini.Certified.RootDoubling,Panini.Certified.RootDoubling.exactSeven
 7.4.96,Panini.Certified.RootDoubling,Panini.Certified.RootDoubling.exactWrap
 7.4.97,Panini.Certified.RootDoubling,Panini.Certified.RootDoubling.exactCount
-8.1.14,Panini.Certified.Repetition,Panini.Certified.Repetition.exactRespective
-8.1.15,Panini.Certified.Repetition,Panini.Certified.Repetition.exactIdiom
 8.2.11,Panini.Certified.WordEndings,Panini.Certified.WordEndings.exactNameVat
 8.2.12,Panini.Certified.WordEndings,Panini.Certified.WordEndings.exactSixNames
 8.2.13,Panini.Certified.WordEndings,Panini.Certified.WordEndings.exactUdan
@@ -1283,7 +1279,6 @@ sutra,module,certificate
 8.3.103,Panini.Certified.SibilantLimits,Panini.Certified.SibilantLimits.exactMetrical
 8.3.104,Panini.Certified.SibilantLimits,Panini.Certified.SibilantLimits.exactYajusT
 8.3.105,Panini.Certified.SibilantLimits,Panini.Certified.SibilantLimits.exactHymnForms
-8.3.106,Panini.Certified.SibilantLimits,Panini.Certified.SibilantLimits.exactPriorWord
 8.3.108,Panini.Certified.SibilantCases,Panini.Certified.SibilantCases.exactGain
 8.3.109,Panini.Certified.SibilantCases,Panini.Certified.SibilantCases.exactOvercome
 8.3.110,Panini.Certified.SibilantLimits,Panini.Certified.SibilantLimits.exactBarR

@@ -1637,6 +1637,14 @@ ROOTS = (
      "1.1.73 1.4.18 1.4.21 1.4.22 4.1.2 4.2.114 4.2.140 6.4.134 7.1.2 8.2.66 8.3.15"),
     ("Rajan.total", "Which requests reach a fully inflected form",
      "1.1.73 1.4.18 1.4.21 1.4.22 4.1.2 4.2.114 4.2.140 6.4.134 7.1.2 8.2.66 8.3.15"),
+    ("AccentQuantity.new_low", "A newly low tone in the Subrahmaṇya formula",
+     "1.2.27 1.2.29 1.2.30 1.2.31 1.2.32 1.2.36 1.2.37 1.2.38"),
+    ("SchoolPlace.agreement", "Agreement along every modifier path after a lexical designation",
+     "1.2.53 1.2.54 4.2.67 4.2.68 4.2.69 4.2.70 4.2.71 4.2.72 4.2.73 4.2.74 4.2.75 4.2.76 4.2.77 4.2.78 4.2.79 4.2.80 4.2.81 4.2.82 4.2.83 4.2.84 4.2.85 4.2.86 4.2.87 4.2.88 4.2.89 4.2.90 4.2.91"),
+    ("IdiomCopy.certified", "Independent repetition histories agree with both fixed prescriptions",
+     "1.2.47 1.4.21 1.4.22 4.1.2 8.1.1 8.1.2 8.1.3 8.1.11 8.1.14 8.1.15 8.2.66 8.3.15 8.3.23 8.4.58"),
+    ("LengthJoin.dental_blocked", "Why the narrower particle rule blocks the dental alternative",
+     "8.3.106 8.3.107"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
@@ -1644,8 +1652,12 @@ SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
 
 def witnesses(start, owners, edges, exact):
     """BFS stops at a closed local theorem. Keep one shortest path per ref."""
-    parent, found = {start: None}, {}
-    todo = deque([start])
+    return walk([start], owners, edges, exact)
+
+
+def walk(starts, owners, edges, exact):
+    parent, found = dict.fromkeys(starts), {}
+    todo = deque(parent)
     while todo:
         node = todo.popleft()
         if node in exact:
@@ -1698,6 +1710,38 @@ def chapter_counts(refs, reached):
         chapter_refs = {ref for ref in refs if ref.startswith(f"{chapter}.")}
         counts.append((chapter, len(chapter_refs & reached), len(chapter_refs)))
     return counts
+
+
+def quarter_counts(refs, results):
+    """For each pāda compare the union with the largest single intersection."""
+    locations = {}
+    for ref in refs:
+        chapter, quarter, _ = ref.split(".")
+        locations.setdefault((int(chapter), int(quarter)), set()).add(ref)
+    supports = {name: set(paths) for name, (_, paths) in results.items()}
+    covered = set().union(*supports.values())
+    require(covered <= set(refs), "Unknown catalog reference in dependency paths")
+    for (ch, part), members in sorted(locations.items()):
+        union = members & covered
+        best, witness = 0, None
+        for name in sorted(supports):
+            score = len(members & supports[name])
+            if score > best:
+                best, witness = score, name
+        yield f"{ch}.{part}", len(union), len(members), best, witness
+
+
+def unselected_paths(owners, edges, names, exported, reached):
+    """Find extra dependencies without promoting them to the selected set.
+
+    Search from all owned Whole theorems at once. This includes generated
+    and private lemmas, so a human must check the proposed starting point.
+    """
+    closed = {name: ref for (_, name), ref in exported.items()}
+    seeds = sorted(t for mod, group in names.items() if mod and mod.startswith("Panini.Whole.")
+                   for t in group if owners.get(t) == mod)
+    return {ref: path for ref, path in walk(seeds, owners, edges, closed).items()
+            if ref not in reached}
 
 
 def spanning_groups(refs, results):
@@ -1770,6 +1814,40 @@ def write(owners, edges, names, refs, out, path=Path(".lake/exact.tsv")):
     ])
     for percent, target, missing in milestones(total, count):
         lines.append(f"| {percent}% | {target:,} | {missing:,} |")
+    candidates = unselected_paths(owners, edges, names, exported, reached)
+    lines.extend([
+        "", "### Does the rest of the library already use a missing proof?", "",
+        "Before assigning new work, the audit also searches from **all** Lean theorems "
+        "with an identified owner in `Panini.Whole`, including private and generated "
+        "lemmas. It follows the same paths and stops at the first local certificate. "
+        "A match here calls for inspection. It does not enter the selected count automatically.", "",
+    ])
+    if candidates:
+        lines.extend([f"**{len(candidates):,}** entries outside the selected paths have "
+                      "another reference. Each line gives one shortest chain.", ""])
+        for ref in refs:
+            if ref in candidates:
+                chain = " → ".join(f"`{t}`" for t in candidates[ref])
+                lines.append(f"- {ref} through {chain}")
+    else:
+        lines.append("This search found no additional entries. A procedure may still "
+                     "be used without a reference to its proof.")
+    lines.extend([
+        "", "## How much of a quarter does one theorem reach?", "",
+        "Each chapter has four quarters (*pādas*). Compare the union of all selected "
+        "paths with the largest count achieved by any one theorem in that quarter. "
+        "The final column links one such theorem. Even a full row leaves questions "
+        "about which branches run together and whether their assumptions hold.", "",
+        "| Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |",
+        "| ---: | ---: | ---: | ---: | ---: | ---: | --- |",
+    ])
+    for quarter, used, size, best, name in quarter_counts(refs, results):
+        example = "—"
+        if name:
+            link = "../" + owners[name].replace(".", "/") + ".lean"
+            example = f"[`{name[len('Panini.Whole.'):]}`]({link})"
+        lines.append(f"| {quarter} | {used} | {size} | {used / size:.2%} | "
+                     f"{size - used} | {best} | {example} |")
     groups = spanning_groups(refs, results)
     shared = set().union(*groups)
     largest = max(map(len, groups), default=0)
