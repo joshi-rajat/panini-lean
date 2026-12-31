@@ -1,6 +1,6 @@
 # Connections between models
 
-2883 theorems link 484 modules, including 200 numbered modules. The list has 3591 checked pairs of dependencies, counting each theorem separately.
+2889 theorems link 491 modules, including 200 numbered modules. The list has 3597 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18279,6 +18279,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Extent.recover` → `Panini.Certified.CaseAssignment.Accomplished`
 - [Panini.Whole.Ambiguity](../Panini/Whole/Ambiguity.lean)  `Panini.Whole.Extent.recover` → `Panini.Whole.Extent.decoded` → `Panini.Whole.CaseSets.separates`
 
+## [FastGrouping](../Panini/Whole/FastGrouping.lean)
+
+**`agrees`**  Reconstruction from each proposed meaning finds exactly the same full compounds with the same multiplicity as all shift-reduce histories.
+
+- [Panini.Whole.Forest](../Panini/Whole/Forest.lean)  `Panini.Whole.Nested.agrees` → `Panini.Whole.Nested.candidate` → `Panini.Whole.Nested.verify` → `Panini.Whole.Nested.flatten`
+- [Panini.Whole.Greedy](../Panini/Whole/Greedy.lean)  `Panini.Whole.Nested.agrees` → `Panini.Whole.Nested.candidate` → `Panini.Whole.Nested.feed`
+
+## [Forest](../Panini/Whole/Forest.lean)
+
+**`all_forests`**  A list of trees is reached precisely if its original tokens in order give the input and every internal node has the required case and meaning.
+
+- [Panini.Whole.Nested](../Panini/Whole/Nested.lean)  `Panini.Whole.Nested.all_forests` → `Panini.Whole.Nested.Context`
+- [Panini.Whole.Stack](../Panini/Whole/Stack.lean)  `Panini.Whole.Nested.all_forests` → `Panini.Whole.Nested.Forest`
+
 ## [Frame](../Panini/Whole/Frame.lean)
 
 **`actors`**  The new branch uses the affix being edited before pause. It agrees with the earlier reconstruction by case and number at all six actor cells.
@@ -18292,6 +18306,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Coarguments](../Panini/Whole/Coarguments.lean)  `Panini.Whole.GovernedJoin.rows_iff` → `Panini.Whole.GovernedJoin.Fits` → `Panini.Whole.Dependent.Group.slots`
 - [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.GovernedJoin.rows_iff` → `Panini.Whole.GenitiveJoin.Allows`
+
+## [Grouping](../Panini/Whole/Grouping.lean)
+
+**`exact_outputs`**  Directly checking a submitted forest agrees with generating every bracketing, for every length and all supplied dependency and meaning data.
+
+- [Panini.Whole.Forest](../Panini/Whole/Forest.lean)  `Panini.Whole.Nested.exact_outputs` → `Panini.Whole.Nested.Spans`
+- [Panini.Whole.Nested](../Panini/Whole/Nested.lean)  `Panini.Whole.Nested.exact_outputs` → `Panini.Whole.Nested.Context`
 
 ## [Hire](../Panini/Whole/Hire.lean)
 
@@ -18423,6 +18444,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.GovernedJoin](../Panini/Whole/GovernedJoin.lean)  `Panini.Whole.Meal.structural_iff` → `Panini.Whole.GovernedJoin.rows`
 - [Panini.Whole.MealPhrase](../Panini/Whole/MealPhrase.lean)  `Panini.Whole.Meal.structural_iff` → `Panini.Whole.Meal.Input`
 
+## [Meanings](../Panini/Whole/Meanings.lean)
+
+**`ambiguity_bound`**  Every two distinct single-root compounds over a fixed token sequence require incomparable readings of the complete expression.
+
+- [Panini.Whole.Arcs](../Panini/Whole/Arcs.lean)  `Panini.Whole.Nested.ambiguity_bound` → `Panini.Whole.Nested.packing` → `Panini.Whole.Nested.comparable` → `Panini.Whole.Nested.recover_tree`
+- [Panini.Whole.Grouping](../Panini/Whole/Grouping.lean)  `Panini.Whole.Nested.ambiguity_bound` → `Panini.Whole.Nested.bears` → `Panini.Whole.Nested.Domain`
+
 ## [Means](../Panini/Whole/Means.lean)
 
 **`reading`**  Check the same entry at the lexical gate, in the role and expression tests, and in the final morphological analysis.
@@ -18436,6 +18464,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.MemberOrder.placement` → `Panini.Certified.Coordination.Class.tatpurusa`
 - [Panini.Certified.Quantity](../Panini/Certified/Quantity.lean)  `Panini.Whole.MemberOrder.placement` → `Panini.Whole.MemberOrder.determined` → `Panini.Certified.Quantity.nominated`
+
+## [Nested](../Panini/Whole/Nested.lean)
+
+**`eligible_iff`**  The two grammatical supports, case dependency, compound headings and an entire paraphrase reading must agree for a nested node.
+
+- [Panini.Certified.CompoundScope](../Panini/Certified/CompoundScope.lean)  `Panini.Whole.Nested.eligible_iff` → `Panini.Certified.CompoundScope.Pair.members`
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.Nested.eligible_iff` → `Panini.Whole.Nested.creates` → `Panini.Whole.GenitiveJoin.joined`
 
 ## [Nominal](../Panini/Whole/Nominal.lean)
 
@@ -18516,6 +18551,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.PairRun](../Panini/Whole/PairRun.lean)  `Panini.Whole.Pairs.reading_iff` → `Panini.Whole.Pairs.Admits`
 - [Panini.Whole.UniqueRow](../Panini/Whole/UniqueRow.lean)  `Panini.Whole.Pairs.reading_iff` → `Panini.Whole.Pairs.identify_iff` → `Panini.Whole.UniqueRow.recover`
+
+## [Parents](../Panini/Whole/Parents.lean)
+
+**`one_root`**  Assigning each token at most one eligible residual governor forces uniqueness of any complete single compound.
+
+- [Panini.Whole.Grouping](../Panini/Whole/Grouping.lean)  `Panini.Whole.Nested.one_root` → `Panini.Whole.Nested.Domain`
+- [Panini.Whole.Residual](../Panini/Whole/Residual.lean)  `Panini.Whole.Nested.one_root` → `Panini.Whole.Residual.Connects`
 
 ## [Participants](../Panini/Whole/Participants.lean)
 

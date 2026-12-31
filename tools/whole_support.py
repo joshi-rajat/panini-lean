@@ -99,6 +99,14 @@ ROOTS = (
      "8.3.23 8.3.37 8.4.59"),
     ("Joined.complete", "Recover compatible histories in the combined reader",
      "1.2.43 1.3.74 2.2.30 2.3.50 2.3.68 2.4.71 3.4.76 4.1.2 6.3.22"),
+    ("Nested.eligible_iff", "Meaning, scope and case for a genitive node",
+     "1.2.46 2.1.1 2.1.3 2.1.4 2.1.11 2.1.22 2.2.8 2.2.11 2.3.46 2.3.50"),
+    ("Nested.exact_outputs", "All segmentations and bracketings of a nominal sequence",
+     "1.2.46 2.1.1 2.1.4 2.2.8 2.3.50"),
+    ("Nested.ambiguity_bound", "Bounding compound ambiguity by whole readings",
+     "2.1.1 2.1.4 2.2.8 2.3.50"),
+    ("Nested.agrees", "Reconstruction from meanings versus complete search",
+     "1.2.46 2.1.1 2.1.3 2.1.4 2.1.11 2.1.22 2.2.8 2.3.46 2.3.50"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

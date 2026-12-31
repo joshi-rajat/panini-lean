@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 44 selected theorems have paths to 134 distinct local rule proofs among 3,983 catalog entries.
+The 48 selected theorems have paths to 139 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -50,6 +50,10 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Member order, stem status, gender and internal endings | [`Internal.modes`](../Panini/Whole/Internal.lean) | 11 |
 | Separate words and genitive compounds before p | [`Pairs.certified`](../Panini/Whole/PairReplay.lean) | 49 |
 | Recover compatible histories in the combined reader | [`Joined.complete`](../Panini/Whole/Joined.lean) | 65 |
+| Meaning, scope and case for a genitive node | [`Nested.eligible_iff`](../Panini/Whole/Nested.lean) | 18 |
+| All segmentations and bracketings of a nominal sequence | [`Nested.exact_outputs`](../Panini/Whole/Grouping.lean) | 18 |
+| Bounding compound ambiguity by whole readings | [`Nested.ambiguity_bound`](../Panini/Whole/Meanings.lean) | 18 |
+| Reconstruction from meanings versus complete search | [`Nested.agrees`](../Panini/Whole/FastGrouping.lean) | 18 |
 
 ## What the numbers mean
 

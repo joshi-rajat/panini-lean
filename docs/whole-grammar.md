@@ -719,6 +719,58 @@ possible raw count or every ordering of the noun steps.
 lake env lean --run tools/Phrase.lean -- caurasyaputraḥ cauraputraḥ devayoḫpūjakaḥ
 ```
 
+## Which words belong together?
+
+Consider three entries in this order, *rājan* (king), *puruṣa* (man)
+and *gṛha* (house). Suppose the man is connected to the house. Is the
+king connected to the man, or directly to the house? These questions
+describe two possible inputs to the [structural test](../Panini/Whole/NestedExample.lean).
+No conventional status is claimed for the resulting compounds.
+
+```text
+((rājan puruṣa) gṛha)
+(rājan (puruṣa gṛha))
+```
+
+The [input](../Panini/Whole/Nested.lean) supplies a nonempty sequence
+of nominal entries with unique occurrence IDs, keys, lexical senses,
+semantic units, referents and numbers. It also supplies directed case
+demands and candidate meanings for spans. The parser considers ordinary
+genitive compounds in the given order, with the head on the right.
+The lexical key at a node identifies its head. Other compound classes,
+special orders, retained endings and sound changes are outside this
+structural result.
+
+At **every** internal node the two supports must agree on their unit.
+The dependent must express a connection to that particular head
+under 2.3.50. The genitive route must be available. A single reading
+of this span must preserve exactly its lexical facts and connection
+facts under the interpretation of 2.1.1. A reading of the whole cannot
+supply a missing reading for one of its parts. No sentence-level
+relation is asserted between roots left separate.
+
+* The [exhaustive parser](../Panini/Whole/Grouping.lean) returns all and
+  only the licensed segmentations and binary groupings, without repeats.
+  For **n** entries and **r** final groups a path takes **2n + 1 − r**
+  moves, counting the final close. Every prefix can finish. There may
+  be many paths. This bound applies to one path.
+* With distinct IDs and a fixed word order, [two different single
+  compounds](../Panini/Whole/Arcs.lean) each have a connection missing
+  from the other. A unique eligible governor per word gives at most
+  one complete grouping. The [number of complete groupings](../Panini/Whole/Meanings.lean)
+  is bounded by the number of interpretations supplied for that whole
+  span. The three-word example attains the bound with two.
+* [Reconstruction](../Panini/Whole/FastGrouping.lean) starts from each
+  proposed meaning and tests the resulting tree. It finds exactly the
+  same single compounds as exhaustive search. The [cost proof](../Panini/Whole/Probes.lean)
+  gives at most **2(n − 1)** governor probes per supplied meaning for
+  reconstruction. A probe scans facts. Checking the resulting tree and
+  removing duplicates take additional work.
+
+```sh
+lake env lean --run tools/Grouping.lean
+```
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

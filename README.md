@@ -124,6 +124,10 @@ An uninterrupted spelling can still contain separate words.
 [See why the two genitives stay separate](docs/whole-grammar.md#is-a-continuous-spelling-a-compound)
 in all 36 spellings of the place construction.
 
+For longer nominal sequences, [the grouping proof](docs/whole-grammar.md#which-words-belong-together)
+checks every possible grouping under supplied dependency and meaning
+data. It covers arbitrary input lengths in this structural fragment.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.
