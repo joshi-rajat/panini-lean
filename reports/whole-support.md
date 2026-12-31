@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 161 selected theorems have paths to 387 distinct local rule proofs among 3,983 catalog entries.
+The 165 selected theorems have paths to 388 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -167,6 +167,10 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Complete proximity construction from supplied lexical visarga to all nominal readings | [`VisargaStem.Proximity.inverse`](../Panini/Whole/VisargaStemRecover.lean) | 41 |
 | Submitted paths with lexical visarga replay against a case test at any positive compatible count | [`VisargaStem.follows`](../Panini/Whole/VisargaStemCase.lean) | 16 |
 | Six replayable histories exactly at the supported dual in ābhyām in the wider reader | [`VisargaStem.sharp`](../Panini/Whole/VisargaStemBound.lean) | 10 |
+| Exactly which observations are indispensable to distributive repetition | [`Vipsa.essential`](../Panini/Whole/VipsaCoverage.lean) | 4 |
+| One singular realization repeated across a set of referents and joined to its predicate | [`Vipsa.productive`](../Panini/Whole/VipsaLanguage.lean) | 32 |
+| One proposed cut for each pair of lengths recovers every realizable quality clause | [`Vipsa.whole`](../Panini/Whole/VipsaText.lean) | 32 |
+| Arbitrarily many distinct subject stems attain the bound from the joined length | [`Vipsa.tight`](../Panini/Whole/VipsaText.lean) | 32 |
 
 ## What the numbers mean
 

@@ -1,3 +1,17 @@
+import Panini.Whole.VipsaEvidence
+import Panini.Whole.VipsaCoverage
+import Panini.Whole.VipsaSingular
+import Panini.Whole.VipsaContact
+import Panini.Whole.VipsaClause
+import Panini.Whole.VipsaLanguage
+import Panini.Whole.VipsaCut
+import Panini.Whole.VipsaInverse
+import Panini.Whole.VipsaGrid
+import Panini.Whole.VipsaWitness
+import Panini.Whole.VipsaSpacing
+import Panini.Whole.VipsaGuess
+import Panini.Whole.VipsaText
+import Panini.Whole.VipsaExamples
 import Panini.Whole.VisargaStemLex
 import Panini.Whole.VisargaStemNominal
 import Panini.Whole.VisargaStemInverse

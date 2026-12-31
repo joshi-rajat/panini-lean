@@ -1988,6 +1988,60 @@ The automated grid covers 168 cells, 176 histories with altered-output
 controls, and 20 phrases. It includes synthetic strings for the writing
 convention. These counts describe test coverage.
 
+## Reading a repeated subject without word breaks
+
+In *grāmo grāmo ramaṇīyaḥ* the same quality applies to every village.
+The [Kāśikā on 8.1.4](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.1.4.htm)
+also gives the example with *janapada*. The
+[reader](../tools/Vipsa.lean) finds one cut in each joined example.
+The grammar takes one referent at a time, so the noun and predicate
+are both singular even when the intended set is large.
+
+* Each fact identifies one predication and one referent. The intended
+  set must contain at least two distinct individuals. A single action
+  or quality must cover every one of them. Reordering or duplicating
+  evidence changes no judgment. Two different predications cannot pool
+  partial evidence. `Vipsa.essential` and `Vipsa.repair` characterize
+  exactly when removing or adding records changes a reading.
+* The connected quality branch takes ordinary masculine short-*a*
+  words with intrinsic content, no degree suffix and haś onsets.
+  Rule 2.3.46 supplies the nominatives. The subject retains *su* in
+  its history, reaching *-as* before pause. The first pitch contour
+  is supplied and must fit a segmentation. The second is lowered.
+  After copying, both final-s contacts give *o* and the adjective
+  ends in *aḥ* at pause. Spaces and pitch disappear from the display.
+* With the predicate supplied, only one subject stem is possible.
+  `Vipsa.inverse` recovers all supported predications, including ones
+  with the same spoken words. `Vipsa.whole` proves the text-only
+  reader returns a pair of stems exactly when some context and pitch
+  contour support a complete history. To try a cut, the reader checks
+  both copies and the predicate against their actual letters.
+
+**A sharp bound for this spelling model.** A string of *L* precomposed
+characters can have at most ⌊(*L* − 3) / 4⌋ distinct stem pairs, or
+zero if *L* is below three. The adjective needs at least three letters
+and each subject copy needs at least two. Two candidate cuts cannot
+be one letter apart. A position would have to be both *o* and the
+haś onset of the next copy. This leaves one candidate per pair of
+lengths. The bound counts cuts, without bounding the number of possible
+meanings or the cost of checking a candidate.
+
+For every *n*, [the proof](../Panini/Whole/VipsaText.lean) constructs
+a string of length 4*n* + 3 with exactly *n* subject stems. Take 2*n*
+copies of *go* followed by *gaḥ*. One, two or more *go* units can
+form the first word so long as its copy also fits. These are synthetic
+inputs to the open spelling model. Lexical attestation, other agreements,
+other onsets, degree and the recurring-action branch require separate
+treatment.
+
+```sh
+lake env lean --run tools/Vipsa.lean
+lake env lean --run tools/Vipsa.lean grāmogrāmoramaṇīyaḥ
+```
+
+The automated check tries 128 requests over all subsets of six
+observations, as well as the synthetic family for *n* from 0 to 32.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

@@ -1,6 +1,6 @@
 # Connections between models
 
-2977 theorems link 588 modules, including 200 numbered modules. The list has 3685 checked pairs of dependencies, counting each theorem separately.
+2978 theorems link 590 modules, including 200 numbered modules. The list has 3686 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -19351,6 +19351,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Bracketings](../Panini/Whole/Bracketings.lean)  `Panini.Whole.CompoundText.parse_generate` → `Panini.Whole.CompoundText.end_to_end`
 - [Panini.Whole.Segment](../Panini/Whole/Segment.lean)  `Panini.Whole.CompoundText.parse_generate` → `Panini.Whole.CompoundText.Bank.lexicon`
+
+## [VipsaText](../Panini/Whole/VipsaText.lean)
+
+**`tight`**  The text-only inverse reaches its length bound with pairwise distinct recovered subject stems.
+
+- [Panini.Whole.VipsaGuess](../Panini/Whole/VipsaGuess.lean)  `Panini.Whole.Vipsa.tight` → `Panini.Whole.Vipsa.limited` → `Panini.Whole.Vipsa.guess`
+- [Panini.Whole.VipsaWitness](../Panini/Whole/VipsaWitness.lean)  `Panini.Whole.Vipsa.tight` → `Panini.Whole.Vipsa.Grid.facts`
 
 ## [VisargaStemRecover](../Panini/Whole/VisargaStemRecover.lean)
 

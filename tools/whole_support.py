@@ -341,6 +341,14 @@ ROOTS = (
      "1.4.21 1.4.22 4.1.2"),
     ("VisargaStem.sharp", "Six replayable histories exactly at the supported dual in ābhyām in the wider reader",
      "1.4.21 1.4.22 4.1.2"),
+    ("Vipsa.essential", "Exactly which observations are indispensable to distributive repetition",
+     "8.1.1 8.1.2 8.1.3 8.1.4"),
+    ("Vipsa.productive", "One singular realization repeated across a set of referents and joined to its predicate",
+     "1.4.22 2.3.46 4.1.2 6.1.114 8.1.1 8.1.2 8.1.3 8.1.4 8.2.66"),
+    ("Vipsa.whole", "One proposed cut for each pair of lengths recovers every realizable quality clause",
+     "1.4.22 2.3.46 4.1.2 6.1.114 8.1.4 8.2.66"),
+    ("Vipsa.tight", "Arbitrarily many distinct subject stems attain the bound from the joined length",
+     "8.1.4"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
