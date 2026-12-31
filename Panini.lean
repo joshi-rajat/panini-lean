@@ -1,3 +1,12 @@
+import Panini.Whole.TinGround
+import Panini.Whole.TinFocus
+import Panini.Whole.TinPriority
+import Panini.Whole.TinLater
+import Panini.Whole.TinEvidence
+import Panini.Whole.TinResolve
+import Panini.Whole.TinSentence
+import Panini.Whole.TinVeto
+import Panini.Whole.TinSamples
 import Panini.Whole.CliticSamples
 import Panini.Whole.CliticLanguage
 import Panini.Whole.Headings

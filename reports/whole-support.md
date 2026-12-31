@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 109 selected theorems have paths to 279 distinct local rule proofs among 3,983 catalog entries.
+The 111 selected theorems have paths to 314 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -115,6 +115,8 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | At most three ordinary cells per spelling with context | [`Clitic.maximum`](../Panini/Whole/CliticCounts.lean) | 38 |
 | Which object cases agree even in pitch | [`Clitic.common_output`](../Panini/Whole/CliticMotion.lean) | 42 |
 | When all surface forms fail to distinguish different permissions | [`Clitic.same_language`](../Panini/Whole/CliticLanguage.lean) | 42 |
+| Finite accent after visibility and competing protections | [`Tin.certified`](../Panini/Whole/TinSentence.lean) | 42 |
+| When a blanket veto changes the observable pitches | [`Tin.distinguishes`](../Panini/Whole/TinVeto.lean) | 39 |
 
 ## What the numbers mean
 

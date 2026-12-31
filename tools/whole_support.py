@@ -232,6 +232,13 @@ ROOTS = (
      "2.3.2 2.3.12 2.3.14 7.2.90 8.1.20 8.1.21 8.1.22 8.1.23 8.1.24 8.1.25 8.1.26"),
     ("Clitic.same_language", "When all surface forms fail to distinguish different permissions",
      "2.3.2 2.3.12 2.3.14 7.2.90 8.1.20 8.1.21 8.1.22 8.1.23 8.1.24 8.1.25 8.1.26"),
+    ("Tin.certified", "Finite accent after visibility and competing protections",
+     "8.1.16 8.1.17 8.1.18 8.1.28 8.1.29 8.1.30 8.1.31 8.1.32 8.1.33 8.1.34 8.1.36 8.1.37 "
+     "8.1.38 8.1.39 8.1.40 8.1.41 8.1.42 8.1.43 8.1.44 8.1.45 8.1.47 8.1.48 8.1.49 8.1.50 "
+     "8.1.51 8.1.52 8.1.53 8.1.54 8.1.56 8.1.57 8.1.58 8.1.59 8.1.60 8.1.61 8.1.62 8.1.63 "
+     "8.1.64 8.1.65 8.1.66 8.1.72 8.1.73 8.1.74"),
+    ("Tin.distinguishes", "When a blanket veto changes the observable pitches",
+     "8.1.30 8.1.36 8.1.37 8.1.38 8.1.52 8.1.53 8.1.54 8.1.56 8.1.57 8.1.66"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

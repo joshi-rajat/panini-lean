@@ -1439,6 +1439,50 @@ The event analysis, identity of the object, path list and purpose links
 are inputs. A comparison of whole utterances would require generating
 the other words and checking that these analyses can co-occur with them.
 
+## When does the scope of an accent exception matter?
+
+The [finite word procedure](../Panini/Whole/TinSentence.lean) takes a
+parsed sentence with one marked verb. It computes the effective earlier
+words under 8.1.72–74. Rule 8.1.28 proposes lowering the whole verb
+after a nonfinite word outside a metrical opening. The
+[decision](../Panini/Whole/TinResolve.lean) combines 35 modifiers in
+8.1.29–34, 36–45, 47–54 and 56–66. A mandatory protection keeps the
+pitch. In its absence an optional protection allows both decisions.
+Without any protection the default stands. We retain both histories
+when the incoming contour is already low.
+
+* [The occurrence reading](../Panini/Whole/TinPriority.lean) compares
+  8.1.37–38 to 36 at each linked comparison and 54 to 30 at each
+  particle. Rule 53 qualifies 52 for the entire command. Lean checks
+  that each exception entails the applicability of its parent.
+* In Vedic mode following links receive their own decision at 56.
+  Earlier protections use the preceding context. The absence test at
+  45 still considers every overt link. Rules 57–66 see both sides.
+* [The comparison policy](../Panini/Whole/TinVeto.lean) cancels a
+  parent rule everywhere if an exception applies at one occurrence.
+  The two policies give different sets of contours exactly when a
+  parent has both a defeated and an undefeated use, no mandatory
+  protection survives the blanket veto, and the input has at least
+  one non-low vowel. Only 30 and 36 can split this way. A single
+  following word may supply its own independent protection at 56.
+
+In the [constructed tests](../Panini/Whole/TinSamples.lean) a prefixed
+imperative with *hanta* alone can keep or lose its pitch. Add a direct
+*yat* link. The occurrence reading now requires retention, while a
+blanket veto still allows lowering. For an adjacent praising *yathā*
+plus a following *yāvat* in ordinary speech the two policies require
+opposite decisions. Run `lake env lean --run tools/Tin.lean` or add
+`-- --all` for 48 probes. These are tests of the interpretation,
+without a claim that the constructed link combinations are attested.
+
+The input supplies word identities, senses, direct links, analyzed
+preverbs, unspoken material, agent identities, verb series order,
+junction and pitch. The two default agent indices coincide. This
+stage concerns one verb before group lowering and phonetic changes.
+The correlated Vedic construction of 35 and the paired *manye*
+construction of 46 require separate analyses. The interpretation of
+conflicts between independent grounds needs expert validation.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

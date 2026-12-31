@@ -42,6 +42,7 @@ lake env lean -DwarningAsError=true --run tools/Expressions.lean -- --check-all
 lake env lean -DwarningAsError=true --run tools/Address.lean -- --check-all
 lake env lean -DwarningAsError=true --run tools/Personal.lean -- --check-all
 lake env lean -DwarningAsError=true --run tools/Clitics.lean -- --check-all
+lake env lean -DwarningAsError=true --run tools/Tin.lean -- --check-all
 PANINI_EXACT=.lake/exact.tsv PANINI_THEOREM_LOG=.lake/theorems.tsv PANINI_DEPENDENCIES=.lake/edges.tsv \
   PANINI_MODULES=.lake/modules.txt lake env lean Audit.lean
 lake env lean --run tools/ExportCatalog.lean > .lake/catalog.tsv
