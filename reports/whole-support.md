@@ -1,0 +1,29 @@
+# Which local proofs do these derivations use?
+
+The 13 selected theorems have paths to 44 distinct local rule proofs among 3,983 catalog entries.
+
+Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
+
+| What was checked | Result | Local proofs reached |
+| --- | --- | ---: |
+| Direct replay of short-a histories | [`Evidence.validates`](../Panini/Whole/LocalWitness.lean) | 11 |
+| Replay with case selection across both stem families | [`Nouns.replay_iff`](../Panini/Whole/Replay.lean) | 18 |
+| Inverse with unknown stem and supplied context | [`Unknown.all_analyses`](../Panini/Whole/Unknown.lean) | 10 |
+| Visibility after loss of n | [`An.different`](../Panini/Whole/An.lean) | 8 |
+| Ordinary arguments and prior expression | [`Arguments.ordinary_word`](../Panini/Whole/Arguments.lean) | 12 |
+| Exceptions and optional case for objects | [`Objects.complete`](../Panini/Whole/Object.lean) | 9 |
+| Alternatives in separation | [`Alternatives.separation_count`](../Panini/Whole/Alternatives.lean) | 6 |
+| Ordinary and teasing pairs of marked endings | [`Agreement.pair_iff`](../Panini/Whole/Agreement.lean) | 10 |
+| From the lexical entry for bhū to a finished path | [`Origin.certified`](../Panini/Whole/EndToEnd.lean) | 14 |
+| Histories recovered from the observed spelling | [`Lexical.replay_iff`](../Panini/Whole/Lexical.lean) | 18 |
+| Distinguishing covered extent from attainment | [`Extent.recover`](../Panini/Whole/Extent.lean) | 12 |
+| Property versus substance in a means expression | [`Means.reading`](../Panini/Whole/Means.lean) | 18 |
+| Two nouns and a verb in a joined clause | [`Frame.certified`](../Panini/Whole/EndToEnd.lean) | 25 |
+
+## What the numbers mean
+
+A path can run through a definition, a type or a proof term. The search stops at the first closed `RuleExact` theorem on each branch. It skips the certificate index, local coverage and inventory modules. Importing a theorem or mentioning a sūtra in a comment supplies no edge.
+
+There are two reasons to avoid a completion percentage. A shared lemma may handle branches unused in a particular example. Also, a derivation can compute with a rule's procedure without citing its local theorem. For instance the general person proof checks both series, even when a specific example calls for only one. The rows overlap.
+
+The audit checks that named support survives a rebuild. Expert review of the interpretations, a common input domain and the remaining interactions still require separate work.

@@ -1,0 +1,50 @@
+"""Small dependency graphs that make false positives and losses observable."""
+import unittest
+
+from whole_support import audit, witnesses
+
+
+class Support(unittest.TestCase):
+    def setUp(self):
+        self.root = "Panini.Whole.Sample.proof"
+        self.module = "Panini.Whole.Sample"
+        self.owners = {self.root: self.module, "middle": self.module, "loop": None,
+                       "index": "Panini.CertificateIndex", "a": "A", "b": "B", "c": "C"}
+        self.edges = {self.root: ["middle", "index", "loop"], "loop": ["middle", self.root],
+                      "middle": ["a"], "a": ["b"], "b": [], "index": ["c"], "c": []}
+        self.exact = {"a": "1", "b": "2", "c": "3"}
+        self.names = {mod: {name} for name, mod in self.owners.items()}
+        self.names[self.module] = {self.root}
+
+    def run_audit(self, expected="1"):
+        exported = {(self.owners[t], t): ref for t, ref in self.exact.items()}
+        return audit(self.owners, self.edges, self.names, ["1", "2", "3"], exported,
+                     [("Sample.proof", "Example", expected)])
+
+    def test_stops_at_rule_and_ignores_index(self):
+        self.assertEqual(self.run_audit()[self.root][1], {"1": [self.root, "middle", "a"]})
+
+    def test_shortest_and_deterministic(self):
+        self.edges["loop"].append("a")
+        self.assertEqual(witnesses(self.root, self.owners, self.edges, self.exact)["1"],
+                         [self.root, "loop", "a"])
+        self.edges[self.root].append("a")
+        self.assertEqual(self.run_audit()[self.root][1]["1"], [self.root, "a"])
+
+    def test_missing_dependency(self):
+        with self.assertRaisesRegex(ValueError, "lost local proof"):
+            self.run_audit("1 2")
+
+    def test_graph_definition_is_not_a_proof(self):
+        self.names[self.module] = set()
+        with self.assertRaisesRegex(ValueError, "Missing derivation theorem"):
+            self.run_audit()
+
+    def test_misassigned_certificate(self):
+        self.exact["c"] = "2"
+        with self.assertRaisesRegex(ValueError, "one RuleExact"):
+            self.run_audit()
+
+
+if __name__ == "__main__":
+    unittest.main()

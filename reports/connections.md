@@ -1,6 +1,6 @@
 # Connections between models
 
-2805 theorems link 409 modules, including 200 numbered modules. The list has 3513 checked pairs of dependencies, counting each theorem separately.
+2810 theorems link 413 modules, including 200 numbered modules. The list has 3518 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -17985,6 +17985,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Alternatives.dual_collision` → `Panini.Certified.CaseAssignment.Graph`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Alternatives.dual_collision` → `Panini.Whole.Construction.Path` → `Panini.Whole.Nominal.History`
 
+## [Ambiguity](../Panini/Whole/Ambiguity.lean)
+
+**`classification`**  Classify all maximal sets of simultaneous case labels on arbitrary input words in the spelling model.
+
+- [Panini.Whole.CaseSets](../Panini/Whole/CaseSets.lean)  `Panini.Whole.CaseSets.classification` → `Panini.Whole.CaseSets.cover_cases`
+- [Panini.Whole.Unknown](../Panini/Whole/Unknown.lean)  `Panini.Whole.CaseSets.classification` → `Panini.Whole.Unknown.Reading`
+
 ## [An](../Panini/Whole/An.lean)
 
 **`different`**  For any admitted prefix and either site convention, ignoring the purpose of the early observer changes the final spelling after pause.
@@ -18077,6 +18084,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Integration.NumberCase](../Panini/Integration/NumberCase.lean)  `Panini.Whole.Frame.full` → `Panini.Whole.Frame.joined` → `Panini.Whole.Frame.reading` → `Panini.Whole.Frame.parse` → `Panini.Clause.parse` → `Panini.Integration.NumberCase.number?`
 - [Panini.Whole.Sentence](../Panini/Whole/Sentence.lean)  `Panini.Whole.Frame.full` → `Panini.Whole.Frame.Licensed`
 
+## [Distinguish](../Panini/Whole/Distinguish.lean)
+
+**`shared`**  With lexical entry and number unknown on each side, reduce equality of outputs for two number-independent policies to two compatible cases.
+
+- [Panini.Whole.Ambiguity](../Panini/Whole/Ambiguity.lean)  `Panini.Whole.Distinguish.Policy.shared` → `Panini.Whole.CaseSets.coexist`
+- [Panini.Whole.Context](../Panini/Whole/Context.lean)  `Panini.Whole.Distinguish.Policy.shared` → `Panini.Whole.Distinguish.Policy.Spells` → `Panini.Whole.Nouns.Context`
+
 ## [EndToEnd](../Panini/Whole/EndToEnd.lean)
 
 **`certified`**  Tie third plural, the actual raw count and pronoun, the marked jhi and the class sign to each path on the visible pieces.
@@ -18094,12 +18108,26 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.LocalWitness](../Panini/Whole/LocalWitness.lean)  `Panini.Whole.Frame.certified` → `Panini.Whole.Frame.checkedNoun` → `Panini.Whole.Evidence.prefixOK` → `Panini.Whole.Evidence.approve`
 - [Panini.Whole.Sentence](../Panini/Whole/Sentence.lean)  `Panini.Whole.Frame.certified` → `Panini.Whole.Frame.Licensed`
 
+## [Extent](../Panini/Whole/Extent.lean)
+
+**`recover`**  Within the extent construction the lone spelling determines the result condition even when the underlying nouns and counts are unknown.
+
+- [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Extent.recover` → `Panini.Certified.CaseAssignment.Accomplished`
+- [Panini.Whole.Ambiguity](../Panini/Whole/Ambiguity.lean)  `Panini.Whole.Extent.recover` → `Panini.Whole.Extent.decoded` → `Panini.Whole.CaseSets.separates`
+
 ## [Frame](../Panini/Whole/Frame.lean)
 
 **`actors`**  The new branch uses the affix being edited before pause. It agrees with the earlier reconstruction by case and number at all six actor cells.
 
 - [Panini.Clause](../Panini/Clause.lean)  `Panini.Whole.Frame.actors` → `Panini.Clause.Reading`
 - [Panini.Whole.PrePause](../Panini/Whole/PrePause.lean)  `Panini.Whole.Frame.actors` → `Panini.Whole.Construction.Before`
+
+## [Lexical](../Panini/Whole/Lexical.lean)
+
+**`replay_iff`**  For every cardinality the recovered record passes the direct checker exactly for its analyzed number and complete history.
+
+- [Panini.Whole.Replay](../Panini/Whole/Replay.lean)  `Panini.Whole.Lexical.replay_iff` → `Panini.Whole.Nouns.replay`
+- [Panini.Whole.Unknown](../Panini/Whole/Unknown.lean)  `Panini.Whole.Lexical.replay_iff` → `Panini.Whole.Unknown.Reading`
 
 ## [LocalWitness](../Panini/Whole/LocalWitness.lean)
 
@@ -18117,6 +18145,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.Evidence.validates` → `Panini.Whole.Evidence.replay` → `Panini.Whole.Evidence.edge` → `Panini.Whole.Evidence.dental` → `Panini.Certified.ConsonantChoice.Contact.mk`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Evidence.validates` → `Panini.Whole.Nominal.History`
+
+## [Means](../Panini/Whole/Means.lean)
+
+**`reading`**  Check the same entry at the lexical gate, in the role and expression tests, and in the final morphological analysis.
+
+- [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Means.reading` → `Panini.Whole.Cases.Test.allows` → `Panini.Certified.CaseAssignment.Query`
+- [Panini.Whole.Lexical](../Panini/Whole/Lexical.lean)  `Panini.Whole.Means.reading` → `Panini.Whole.Lexical.all`
 
 ## [Nominal](../Panini/Whole/Nominal.lean)
 

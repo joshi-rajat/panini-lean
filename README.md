@@ -88,7 +88,13 @@ In the two ordinary short-*a* paradigms and six listed nouns ending in
 *n*, [Lean proves a maximum of six analyses](Panini/Whole/Bound.lean)
 when the stem and gender are unknown. For *rāmābhyām*, the spelling
 permits three cases and two genders. An actual dictionary can narrow
-those choices. [Try the noun reader](docs/whole-grammar.md#how-many-analyses-can-one-word-have).
+those choices. With gender, stem and number unknown, a spelling can
+have at most **four cases** in this model. The accusative and instrumental
+never coincide. [Try the noun reader](docs/whole-grammar.md#how-many-analyses-can-one-word-have).
+
+See [which local proofs support the connected derivations](reports/whole-support.md).
+The table traces Lean dependencies. The remaining work includes the
+interactions outside these examples and independent Sanskrit review.
 
 ## Explore a disagreement
 

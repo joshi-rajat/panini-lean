@@ -32,7 +32,7 @@ for group in Batch Integration Grammar Derivation Certified Whole; do
   fi
 done
 lake build Panini
-lake env lean -DwarningAsError=true --run tools/Noun.lean > .lake/noun-examples.txt
+lake env lean -DwarningAsError=true --run tools/Noun.lean -- --trace > .lake/noun-examples.txt
 PANINI_EXACT=.lake/exact.tsv PANINI_THEOREM_LOG=.lake/theorems.tsv PANINI_DEPENDENCIES=.lake/edges.tsv \
   PANINI_MODULES=.lake/modules.txt lake env lean Audit.lean
 lake env lean --run tools/ExportCatalog.lean > .lake/catalog.tsv
@@ -52,7 +52,8 @@ lake env lean --run tools/Layout.lean names > reports/abbreviations.md
 lake env lean --run tools/Grades.lean table > reports/grades.md
 lake env lean --run tools/Experiments.lean > reports/experiments.md
 lake env lean -DwarningAsError=true --run tools/Plurals.lean > reports/plurals.md
-python3 tools/connections.py --extensions
+python3 tools/test_whole_support.py
+python3 tools/connections.py --extensions --whole-support
 python3 tools/coverage_report.py
 lake env lean -DwarningAsError=true tools/CheckIndex.lean
 python3 tools/certificate_index.py

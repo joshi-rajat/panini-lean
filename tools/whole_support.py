@@ -1,0 +1,124 @@
+"""Find which individual RuleExact proofs support selected derivation theorems."""
+
+from collections import deque
+import csv
+from pathlib import Path
+
+from certification import check_export, require
+
+# Minimum expected proof dependencies. Use the declaration, never an import
+# or a comment, as the start of each walk.
+ROOTS = (
+    ("Evidence.validates", "Direct replay of short-a histories",
+     "1.4.2 1.4.21 1.4.22 4.1.2 7.1.9 7.3.102 7.3.103 8.2.39 8.2.66 8.3.15 8.4.56"),
+    ("Nouns.replay_iff", "Replay with case selection across both stem families",
+     "1.4.103 1.4.104 8.2.1 8.2.2 8.2.3 8.2.7 8.2.8"),
+    ("Unknown.all_analyses", "Inverse with unknown stem and supplied context",
+     "1.4.21 1.4.22 4.1.2"),
+    ("An.different", "Visibility after loss of n", "8.2.1 8.2.2 8.2.3 8.2.7 8.2.8"),
+    ("Arguments.ordinary_word", "Ordinary arguments and prior expression",
+     "2.3.1 2.3.2 2.3.13 2.3.18 2.3.28 2.3.36 2.3.46"),
+    ("Objects.complete", "Exceptions and optional case for objects",
+     "2.3.2 2.3.3 2.3.12 2.3.14"),
+    ("Alternatives.separation_count", "Alternatives in separation", "2.3.32"),
+    ("Agreement.pair_iff", "Ordinary and teasing pairs of marked endings",
+     "1.4.99 1.4.100 1.4.101 1.4.102 1.4.104 1.4.105 1.4.106 1.4.107 1.4.108 3.4.78"),
+    ("Origin.certified", "From the lexical entry for bhū to a finished path",
+     "1.3.1 1.4.108 3.1.68 3.4.78 3.4.113"),
+    ("Lexical.replay_iff", "Histories recovered from the observed spelling",
+     "1.4.103 1.4.104 8.2.7 8.2.39"),
+    ("Extent.recover", "Distinguishing covered extent from attainment",
+     "2.3.5 2.3.6"),
+    ("Means.reading", "Property versus substance in a means expression",
+     "2.3.18 2.3.33"),
+    ("Frame.certified", "Two nouns and a verb in a joined clause",
+     "1.4.21 1.4.22 1.4.108 2.3.1 2.3.2 2.3.18 3.4.78 4.1.2"),
+)
+
+SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
+
+
+def witnesses(start, owners, edges, exact):
+    """BFS stops at a closed local theorem. Keep one shortest path per ref."""
+    parent, found = {start: None}, {}
+    todo = deque([start])
+    while todo:
+        node = todo.popleft()
+        if node in exact:
+            path = []
+            tail = node
+            while tail is not None:
+                path.append(tail)
+                tail = parent[tail]
+            found[exact[node]] = path[::-1]
+            continue
+        if owners[node] in SKIP:
+            continue
+        for child in sorted(edges[node]):
+            if child not in parent:
+                parent[child] = node
+                todo.append(child)
+    return found
+
+
+def audit(owners, edges, names, refs, exported, roots=ROOTS):
+    exact = {}
+    for (module, name), ref in exported.items():
+        require(owners.get(name) == module and name in names.get(module, ()),
+                f"Missing audited rule theorem {name}")
+        require(name not in exact, f"Duplicate rule theorem {name}")
+        exact[name] = ref
+    require(set(exact.values()) == set(refs) and len(exact) == len(refs),
+            "Require exactly one RuleExact theorem per catalog entry")
+    results = {}
+    for suffix, label, minimum in roots:
+        start = "Panini.Whole." + suffix
+        owner = owners.get(start)
+        require(owner and owner.startswith("Panini.Whole.") and
+                start in names.get(owner, ()), f"Missing derivation theorem {start}")
+        require(start not in results, f"Repeated audit root {start}")
+        paths = witnesses(start, owners, edges, exact)
+        missing = set(minimum.split()) - paths.keys()
+        require(not missing, f"{start} lost local proof support for {sorted(missing)}")
+        results[start] = label, {r: paths[r] for r in refs if r in paths}
+    return results
+
+
+def write(owners, edges, names, refs, out, path=Path(".lake/exact.tsv")):
+    results = audit(owners, edges, names, refs, check_export(path))
+    reached = {r for _, paths in results.values() for r in paths}
+    summary = (f"The {len(results)} selected theorems have paths to {len(reached)} distinct "
+               f"local rule proofs among {len(refs):,} catalog entries.")
+    print(summary)
+    lines = [
+        "# Which local proofs do these derivations use?", "", summary, "",
+        "Each row starts at a theorem. The [path table](whole-support.csv) gives "
+        "one shortest chain of Lean references from that theorem to each local "
+        "certificate it reaches. The [derivation guide](../docs/whole-grammar.md) "
+        "describes the inputs and the open problems.", "",
+        "| What was checked | Result | Local proofs reached |", "| --- | --- | ---: |",
+    ]
+    with (out / "whole-support.csv").open("w", encoding="utf8", newline="") as file:
+        writer = csv.writer(file, lineterminator="\n")
+        writer.writerow(["theorem", "sutra", "certificate", "edges", "path"])
+        for start, (label, paths) in results.items():
+            link = "../" + owners[start].replace(".", "/") + ".lean"
+            lines.append(f"| {label} | [`{start[len('Panini.Whole.'):]}`]({link}) | {len(paths)} |")
+            for ref, chain in paths.items():
+                writer.writerow([start, ref, chain[-1], len(chain) - 1, " → ".join(chain)])
+    lines.extend([
+        "", "## What the numbers mean", "",
+        "A path can run through a definition, a type or a proof term. The search "
+        "stops at the first closed `RuleExact` theorem on each branch. It skips "
+        "the certificate index, local coverage and inventory modules. Importing "
+        "a theorem or mentioning a sūtra in a comment supplies no edge.", "",
+        "There are two reasons to avoid a completion percentage. A shared lemma "
+        "may handle branches unused in a particular example. Also, a derivation "
+        "can compute with a rule's procedure without citing its local theorem. "
+        "For instance the general person proof checks both series, even when a "
+        "specific example calls for only one. The rows overlap.", "",
+        "The audit checks that named support survives a rebuild. Expert review "
+        "of the interpretations, a common input domain and the remaining "
+        "interactions still require separate work.", "",
+    ])
+    (out / "whole-support.md").write_text("\n".join(lines), encoding="utf8")

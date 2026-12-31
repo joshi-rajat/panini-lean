@@ -1,3 +1,6 @@
+import Panini.Whole.Explain
+import Panini.Whole.Extent
+import Panini.Whole.Means
 import Panini.Whole.Replay
 import Panini.Whole.EndToEnd
 import Panini.Whole.Bound

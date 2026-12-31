@@ -12,6 +12,9 @@ procedure. Every returned derivation should be legal (soundness), every
 legal derivation should be found (completeness), and no legal choice should
 get stuck. The 3,983 local certificates establish properties of separate
 operations. Their count gives no percentage for this target.
+The [support report](../reports/whole-support.md) traces selected derivation
+theorems back to specific local proof terms. The verification script
+regenerates the paths and checks that the expected dependencies survive.
 
 ## One word, with the decisions left in
 
@@ -266,6 +269,61 @@ precomposed lowercase IAST forms at pause.
 ```sh
 lake env lean --run tools/Noun.lean rāmābhyām devebhyaḥ rājabhiḥ pathaḥ
 ```
+
+Add `-- --trace` after the file name to print the decisions. Each recovered
+[history](../Panini/Whole/Explain.lean) passes through the direct checker
+before printing. The [projection proof](../Panini/Whole/Lexical.lean)
+establishes one history per recovered reading, in order. A representative
+plural count of three works for every larger cardinality as well.
+
+```sh
+lake env lean --run tools/Noun.lean -- --trace rājñaḥ rājñe rājabhyām rājabhyaḥ rājñoḥ
+```
+
+### How much case ambiguity can survive?
+
+Forget the lexical entry, number and gender. The remaining cases for
+any spelling form a subset of one of the following five rows. All five
+rows occur and none can be enlarged. The proof checks the overlapping
+suffixes for arbitrary ordinary stems and all the words of the six
+alternating nouns. See [the cover](../Panini/Whole/CaseSets.lean) and
+[the classification](../Panini/Whole/Ambiguity.lean).
+
+| Example | All case labels in the spelling model |
+| --- | --- |
+| *rājñaḥ* | nominative, accusative, ablative, genitive |
+| *rājabhyām* | instrumental, dative, ablative |
+| *rājñe* | nominative, accusative, dative, locative |
+| *rājabhyaḥ* | nominative, dative, ablative |
+| *rājñoḥ* | genitive, locative |
+
+For example, the nominative reading of *rājñaḥ* requires the hypothetical
+ordinary stem *rājña*. The three remaining readings come from *rājan*.
+The table deliberately allows hypotheses that a dictionary might exclude.
+Six readings for *rāmābhyām* and at most four cases for any word are
+consistent because several readings can have the same case.
+
+### Can the spelling reveal which rule applied?
+
+Six of the 21 unordered pairs of different cases never coincide here.
+[The distinction theorem](../Panini/Whole/Distinguish.lean) uses these
+pairs to compare constructions whose choice of case is independent of
+the lexical entry and number. Each side can use a different stem,
+gender and count.
+
+* In the [extent construction](../Panini/Whole/Extent.lean) the
+  accusative and instrumental are disjoint. Given this construction, an
+  observed word tells us whether the measured action attained its result
+  in the reading of 2.3.5–6. The controls give *māsam* when the action
+  merely stopped or a different action reached the result and *māsena*
+  when the same action reached it. A gap in the supplied measure blocks
+  both. The spelling alone cannot identify the construction in free text.
+* For [2.3.33](../Panini/Whole/Means.lean) the candidate stem itself
+  enters the rule. A property used as an unexpressed instrument can give
+  *alpena*, *alpāt* or *alpād*. The substantive reading retains only
+  *alpena* in the singular. In the dual the first reading allows two
+  histories that both produce *alpābhyām*. Reading the lemma from the
+  entry prevents the permission for *alpa* from carrying over to *phala*.
 
 ## Open obligations
 

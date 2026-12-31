@@ -8,6 +8,7 @@ import sys
 
 from coverage_report import resolve, theorem_index, catalog
 import extensions
+import whole_support
 
 
 def read_edges(path):
@@ -130,6 +131,7 @@ def main():
     parser.add_argument("--graph", type=Path, default=Path(".lake/edges.tsv"))
     parser.add_argument("--theorems", type=Path, default=Path(".lake/theorems.tsv"))
     parser.add_argument("--extensions", action="store_true")
+    parser.add_argument("--whole-support", action="store_true")
     parser.add_argument("--out", type=Path, default=Path("reports/connections.md"))
     args = parser.parse_args()
     try:
@@ -140,6 +142,8 @@ def main():
         report(rows, args.out)
         if args.extensions:
             extensions.write(owners, edges, names, catalog(Path(".lake/catalog.tsv")), args.out.parent)
+        if args.whole_support:
+            whole_support.write(owners, edges, names, catalog(Path(".lake/catalog.tsv")), args.out.parent)
     except (OSError, ValueError) as exc:
         sys.exit(str(exc))
 
