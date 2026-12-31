@@ -155,6 +155,12 @@ give *asma + bhyam* and *asm + abhyam*. Their [full pronoun tables](docs/whole-g
 agree at pause. Lean pinpoints the six stems in each table that differ
 before the ending is attached.
 
+How many times did someone eat before leaving? Under our
+[reading of repeated actions](docs/whole-grammar.md#how-many-earlier-actions-could-the-string-describe),
+*bhuktvā bhuktvā vrajati* can describe two, three, or any larger number
+of eating episodes. The [reader](tools/Loose.lean) constructs a timed
+example for any requested count in the permitted range.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.

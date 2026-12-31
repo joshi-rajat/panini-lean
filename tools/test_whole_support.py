@@ -1,7 +1,7 @@
 """Small dependency graphs that make false positives and losses observable."""
 import unittest
 
-from whole_support import audit, witnesses
+from whole_support import audit, witnesses, chapter_counts, milestones
 
 
 class Support(unittest.TestCase):
@@ -34,6 +34,20 @@ class Support(unittest.TestCase):
     def test_missing_dependency(self):
         with self.assertRaisesRegex(ValueError, "lost local proof"):
             self.run_audit("1 2")
+
+    def test_chapters_deduplicate_and_include_untouched_chapters(self):
+        refs = ["1.1.1", "1.1.2", "2.1.1", "8.1.1"]
+        self.assertEqual(chapter_counts(refs, ["1.1.1", "1.1.1", "8.1.1"]),
+                         [(1, 1, 2), (2, 0, 1), (8, 1, 1)])
+        with self.assertRaisesRegex(ValueError, "Unknown catalog reference"):
+            chapter_counts(refs, ["2.1.2"])
+
+    def test_milestones_require_reaching_the_actual_threshold(self):
+        rows = list(milestones(3983, 437))
+        self.assertIn((10, 399, 0), rows)
+        self.assertIn((30, 1195, 758), rows)
+        self.assertIn((50, 1992, 1555), rows)
+        self.assertIn((100, 3983, 3546), rows)
 
     def test_graph_definition_is_not_a_proof(self):
         self.names[self.module] = set()

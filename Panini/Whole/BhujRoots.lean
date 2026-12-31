@@ -7,6 +7,8 @@ https://thevyasa.in/dhatupatha/ 7.17, 1.1074 and 1.286.
 The bhuj of eating and the pā of drinking have a single low vowel
 after removing markers. Preserve the lexical accent even though the
 surface printer drops tone. The separate protection reading is absent.
+The note after 7.17 classifies the root as anudātta and the
+marker as udātta. The latter does not itself license middle voice.
 -/
 
 namespace Panini.Whole.Bhuj
@@ -25,7 +27,7 @@ def host : Act → List Phone
   | .eat => [bha,low .u,ja]
   | .drink => [pa,low .aa]
 
-def note : Phone := .v .a .svarita true
+def note : Phone := .v .a .udatta true
 def entry : Act → Lexeme
   | .eat => ⟨"bhuj",host .eat ++ [note]⟩
   | .drink => ⟨"pā",host .drink⟩
@@ -87,5 +89,10 @@ def Moving :=
 theorem moving : Moving :=
   ⟨(ItMarkers.exactNasal.iff_spec _).mp rfl,(ItMarkers.exactDeletion.iff_spec _).mp rfl,
     rfl,rfl,rfl,rfl⟩
+
+theorem marker_accent :
+    (entry .eat).citation = [bha,.v .u .anudatta false,ja,.v .a .udatta true] ∧
+    (log .eat).any Markers.byBenefit = false ∧ heard .eat = "bhuj" :=
+  ⟨rfl,rfl,rfl⟩
 
 end Panini.Whole.Bhuj

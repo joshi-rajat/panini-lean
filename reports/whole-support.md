@@ -1,8 +1,38 @@
 # Which local proofs do these derivations use?
 
-The 199 selected theorems have paths to 437 distinct local rule proofs among 3,983 catalog entries.
+The 204 selected theorems have paths to 438 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
+
+## Share of catalog entries reached by the selected theorems
+
+Count each sūtra number once, even if several results use it. These percentages track dependency paths. A whole-grammar theorem still needs a shared domain and proofs of all allowed interactions, including termination and rejection of invalid derivations.
+
+| Chapter | Reached | Catalog entries | Share | Still outside the paths |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 121 | 351 | 34.47% | 230 |
+| 2 | 64 | 268 | 23.88% | 204 |
+| 3 | 29 | 631 | 4.60% | 602 |
+| 4 | 1 | 635 | 0.16% | 634 |
+| 5 | 47 | 555 | 8.47% | 508 |
+| 6 | 41 | 736 | 5.57% | 695 |
+| 7 | 30 | 438 | 6.85% | 408 |
+| 8 | 105 | 369 | 28.46% | 264 |
+| **All** | **438** | **3,983** | **11.00%** | **3,545** |
+
+### Milestones for dependency paths
+
+| Share | Distinct entries needed | Additional entries needed |
+| ---: | ---: | ---: |
+| 10% | 399 | 0 |
+| 20% | 797 | 359 |
+| 30% | 1,195 | 757 |
+| 40% | 1,594 | 1,156 |
+| 50% | 1,992 | 1,554 |
+| 75% | 2,988 | 2,550 |
+| 100% | 3,983 | 3,545 |
+
+## Selected theorems
 
 | What was checked | Result | Local proofs reached |
 | --- | --- | ---: |
@@ -205,6 +235,11 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Recover the suffix and nasal choices directly from the joined string | [`Bhuj.reader`](../Panini/Whole/BhujRead.lean) | 51 |
 | Recover every prior-action grouping at a unique rank from continuous text at the episode bound | [`Group.index_iff`](../Panini/Whole/GroupReplay.lean) | 51 |
 | Construct a timed request for the selected grouping and verify its spelling | [`Group.replays`](../Panini/Whole/GroupReplay.lean) | 51 |
+| A finite inverse for joined prior-action phrases with unrestricted episode counts | [`Loose.exact`](../Panini/Whole/LoosePlans.lean) | 51 |
+| Every compatible count of earlier episodes from one string with no supplied roots or grouping | [`Loose.fast_iff`](../Panini/Whole/LooseFast.lean) | 51 |
+| Build a concrete timed input with the requested episode count and replay it | [`Loose.sound`](../Panini/Whole/LooseReplay.lean) | 51 |
+| Temporal or participant priority, two scopes of the closed-clause veto, and an explicit deferral outcome | [`FirstAction.exact`](../Panini/Whole/FirstAction.lean) | 52 |
+| Precisely which ṇamul proposals distinguish the two veto policies | [`FirstAction.difference`](../Panini/Whole/FirstAction.lean) | 5 |
 
 ## What the numbers mean
 

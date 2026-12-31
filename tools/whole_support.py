@@ -417,6 +417,16 @@ ROOTS = (
      "1.1.39 1.1.40 3.4.21 3.4.22 3.4.23 6.4.66 7.3.33 7.3.86 8.1.4 8.2.30 8.4.59"),
     ("Group.replays", "Construct a timed request for the selected grouping and verify its spelling",
      "1.3.78 3.2.123 3.4.21 3.4.23 7.2.10 8.1.4 8.4.55"),
+    ("Loose.exact", "A finite inverse for joined prior-action phrases with unrestricted episode counts",
+     "3.2.123 3.4.21 3.4.22 3.4.23 6.4.66 7.3.33 8.1.4 8.4.59"),
+    ("Loose.fast_iff", "Every compatible count of earlier episodes from one string with no supplied roots or grouping",
+     "1.1.39 1.1.40 3.4.22 7.2.10 8.1.4 8.2.30 8.4.55"),
+    ("Loose.sound", "Build a concrete timed input with the requested episode count and replay it",
+     "3.4.21 3.4.23 7.3.86 8.1.4 8.4.59"),
+    ("FirstAction.exact", "Temporal or participant priority, two scopes of the closed-clause veto, and an explicit deferral outcome",
+     "3.4.21 3.4.22 3.4.23 3.4.24 8.1.4 8.3.23 8.4.59"),
+    ("FirstAction.difference", "Precisely which ṇamul proposals distinguish the two veto policies",
+     "3.4.21 3.4.22 3.4.23 3.4.24"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
@@ -468,6 +478,25 @@ def audit(owners, edges, names, refs, exported, roots=ROOTS):
     return results
 
 
+def chapter_counts(refs, reached):
+    """Count a numbered entry once even when many roots reach it."""
+    refs, reached = set(refs), set(reached)
+    require(reached <= refs, "Unknown catalog reference in dependency paths")
+    chapters = sorted({int(ref.split(".")[0]) for ref in refs})
+    counts = []
+    for chapter in chapters:
+        chapter_refs = {ref for ref in refs if ref.startswith(f"{chapter}.")}
+        counts.append((chapter, len(chapter_refs & reached), len(chapter_refs)))
+    return counts
+
+
+def milestones(total, reached):
+    """Round a target number of distinct references up to a whole rule."""
+    for percent in (10, 20, 30, 40, 50, 75, 100):
+        target = (total * percent + 99) // 100
+        yield percent, target, max(0, target - reached)
+
+
 def write(owners, edges, names, refs, out, path=Path(".lake/exact.tsv")):
     results = audit(owners, edges, names, refs, check_export(path))
     reached = {r for _, paths in results.values() for r in paths}
@@ -480,8 +509,29 @@ def write(owners, edges, names, refs, out, path=Path(".lake/exact.tsv")):
         "one shortest chain of Lean references from that theorem to each local "
         "certificate it reaches. The [derivation guide](../docs/whole-grammar.md) "
         "describes the inputs and the open problems.", "",
-        "| What was checked | Result | Local proofs reached |", "| --- | --- | ---: |",
+        "## Share of catalog entries reached by the selected theorems", "",
+        "Count each sūtra number once, even if several results use it. "
+        "These percentages track dependency paths. A whole-grammar theorem "
+        "still needs a shared domain and proofs of all allowed interactions, "
+        "including termination and rejection of invalid derivations.", "",
+        "| Chapter | Reached | Catalog entries | Share | Still outside the paths |",
+        "| ---: | ---: | ---: | ---: | ---: |",
     ]
+    for chapter, used, total in chapter_counts(refs, reached):
+        lines.append(f"| {chapter} | {used:,} | {total:,} | {used / total:.2%} | "
+                     f"{total - used:,} |")
+    count, total = len(reached), len(refs)
+    lines.extend([
+        f"| **All** | **{count:,}** | **{total:,}** | **{count / total:.2%}** | "
+        f"**{total - count:,}** |", "",
+        "### Milestones for dependency paths", "",
+        "| Share | Distinct entries needed | Additional entries needed |",
+        "| ---: | ---: | ---: |",
+    ])
+    for percent, target, missing in milestones(total, count):
+        lines.append(f"| {percent}% | {target:,} | {missing:,} |")
+    lines.extend(["", "## Selected theorems", "",
+                  "| What was checked | Result | Local proofs reached |", "| --- | --- | ---: |"])
     with (out / "whole-support.csv").open("w", encoding="utf8", newline="") as file:
         writer = csv.writer(file, lineterminator="\n")
         writer.writerow(["theorem", "sutra", "certificate", "edges", "path"])

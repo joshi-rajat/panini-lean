@@ -1,6 +1,6 @@
 # Connections between models
 
-2993 theorems link 608 modules, including 200 numbered modules. The list has 3701 checked pairs of dependencies, counting each theorem separately.
+2995 theorems link 609 modules, including 200 numbered modules. The list has 3703 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18573,6 +18573,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Forest](../Panini/Whole/Forest.lean)  `Panini.Whole.Nested.agrees` → `Panini.Whole.Nested.candidate` → `Panini.Whole.Nested.verify` → `Panini.Whole.Nested.flatten`
 - [Panini.Whole.Greedy](../Panini/Whole/Greedy.lean)  `Panini.Whole.Nested.agrees` → `Panini.Whole.Nested.candidate` → `Panini.Whole.Nested.feed`
+
+## [FirstAction](../Panini/Whole/FirstAction.lean)
+
+**`resolution`**  Compare every episode with the motion and resolve the two suffixes and deferral under each scope of the veto.
+
+- [Panini.Certified.Nonfinite](../Panini/Certified/Nonfinite.lean)  `Panini.Whole.FirstAction.resolution` → `Panini.Whole.Bhuj.Eligible` → `Panini.Certified.Nonfinite.Scope`
+- [Panini.Whole.BhujClock](../Panini/Whole/BhujClock.lean)  `Panini.Whole.FirstAction.resolution` → `Panini.Whole.Bhuj.Block`
+
+**`exact`**  Carry each admitted temporal choice through the one-block sentence with just the nasal contacts belonging to it.
+
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.FirstAction.exact` → `Panini.Whole.FirstAction.Spoken` → `Panini.Whole.FirstAction.Single` → `Panini.Whole.Bhuj.Nasal` → `Panini.Certified.Consonants.nasalSpec`
+- [Panini.Certified.Nonfinite](../Panini/Certified/Nonfinite.lean)  `Panini.Whole.FirstAction.exact` → `Panini.Whole.Bhuj.Block` → `Panini.Whole.Bhuj.Block.mk` → `Panini.Certified.Nonfinite.Scope`
 
 ## [Forest](../Panini/Whole/Forest.lean)
 

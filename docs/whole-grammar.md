@@ -2505,6 +2505,65 @@ all 517 groupings for the 127 sequences of at most six episodes and
 retrieves the last of 573,147,844,013,817,084,101 groupings on 100
 identical episodes without enumerating them.
 
+## How many earlier actions could the string describe?
+
+The same words can describe an arbitrarily long series of episodes.
+*Bhuktvā pītvā vrajati* requires exactly two earlier episodes in the
+present fragment. *Bhuktvā bhuktvā vrajati* and *bhojaṃ bhojaṃ vrajati*
+each allow any number from two upward. The second example can be two
+single gerunds or a recurrent block. The third requires a recurrent
+block, since a single ṇamul is unavailable here.
+
+`Loose.exact` removes the preceding maximum-t assumption. It gives
+a finite list of all possible groupings and suffix and sound choices
+for an arbitrary joined string. Each double stands for a group of
+any size from two upward. Different doubles can expand independently.
+We count episodes of the two earlier actions, excluding the motion.
+Speaker identity, dates, clause annotations and pitch histories are
+existentially quantified. Root choices, suffixes and contacts retain
+the restrictions of the *vrajati* fragment above.
+
+The initial b or p gives the visible sequence of actions in this
+vocabulary. For an accepted text with alternating actions the visible
+length is the only possible episode count. Otherwise there is a pair
+of equal neighbors. If some group is already doubled, add episodes
+to that group. If all are single, combine a neighboring equal pair
+under the doubled ktvā reading, then add episodes. In both cases
+every count from the visible length upward has a timed witness.
+
+`Loose.fast_iff` proves a shortcut correct even on malformed strings.
+The characters u, ī, o, y suggest one reading. Check that candidate
+against the full string with the prior reader. When it fails, no
+other grouping can work. A second scan of the initials determines
+the entire range. This uses no enumeration of the possible groupings.
+`Loose.sound` and `Loose.complete` check construction of a witness
+for a requested count. Run, for example,
+`lake env lean --run tools/Loose.lean -- bhuktvābhuktvāvrajati 17`.
+Check mode compares the two procedures on 157 forward analyses,
+tests altered forms and replays two inputs of 1,000 episodes.
+
+## Who ate first?
+
+[3.4.24](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.24.htm)
+distinguishes eating before the other diners from explicitly saying
+that eating comes before going. The first comparison with *agre*,
+*prathama* or *pūrva* on a single action allows ktvā, a single
+ṇamul, or deferral to a finite continuation. A spatial use of
+*agre* supplies no such choice. A recurrent block retains the
+double reading. The contextual expressions are supplied annotations
+outside the printed span. Deferral is recorded separately, leaving
+construction of the finite alternative open.
+
+`FirstAction.exact` proves the one-block result under two readings of
+[3.4.23](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.23.htm).
+The first tests only proposals reconstructed by the local certificate
+from 21 and 22. The second extends the veto to the temporal section as
+suggested by the Nyāsa. `FirstAction.difference` proves where a decision
+changes. Only the single ṇamul of a qualified participant comparison
+in a self-contained *yad* clause distinguishes the two. Neither reading
+decides the historical question by itself. These expanded alternatives
+are outside the preceding inverse reader.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
