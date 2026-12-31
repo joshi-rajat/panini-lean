@@ -2754,6 +2754,71 @@ which pedigree and social readings can reach both treatments in a later
 generation. The examples remain restricted by their input lexicons and
 do not imply complete coverage of chapter 4.
 
+## How many actions could one sentence describe?
+
+The first two forms still describe one participant and one earlier
+act. Now allow arbitrarily many intervening blocks of eating and
+drinking before the motion. Every episode must belong to the same
+participant and finish before the motion starts. We count just the
+eating and drinking episodes in this table.
+
+| Constructed test | Possible counts in the ordinary reading |
+| --- | --- |
+| *gomatī prakṛtya vrajati* | 0 |
+| *gomatī prakṛtya pītvābhuktvāvrajati* | 2 |
+| *gomatī prakṛtya bhuktvābhuktvāvrajati* | Every integer from 2 up |
+
+The difference in the last two rows comes from the interpretation
+of repetition. A recurrent action can be pronounced twice even when
+there were more than two episodes. Two different actions cannot form
+one such block. The list gives the order of the pronounced forms.
+The grammar imposes no time order between sibling blocks.
+
+[TripClause](../Panini/Whole/TripClause.lean) proves that the generator
+agrees with the admissible histories and recovers exactly the earlier
+three-word language at zero blocks. It reuses the same finite input for
+both checks and prints the verb once. [TripReader](../Panini/Whole/TripReader.lean)
+decodes the two separated forms and then scans the continuous remainder.
+[TripCount](../Panini/Whole/TripCount.lean) proves that, for a fixed
+admitted input with *r* recurrent blocks, the list contains exactly
+5^*r* distinct sentences in the ordinary setting and twice that many
+with the Vedic alternative enabled. Invalid inputs give no results.
+
+[TripReplay](../Panini/Whole/TripReplay.lean) starts with only the
+spelling, the register and a proposed count. Its range test succeeds
+exactly when a matching input exists. The program can build one such
+input at any allowed size, even when the range has no upper bound.
+Run `lake env lean --run tools/Trip.lean` for examples. The tests
+replay 1,413 generated cases, check 252 altered final blocks and
+construct a 1,000-episode reading. The argument for arbitrary lengths
+is by proof. It depends on the Bhuj and Carrier lexical choices,
+two fixed spaces, the assumed repetition analysis and no pitch.
+It does not establish that all these strings are idiomatic Sanskrit.
+
+### Where an earlier decision matters in chapter 6
+
+The new derivations treat copying, vowel contacts, lexical and
+compound pitch, retained case endings and changes to a stem before
+an ending. Examples include the following.
+
+* [GradeContact](../Panini/Whole/GradeContact.lean) distinguishes two
+  contexts before *iti* even when the preceding sounds agree.
+* [FirstTone](../Panini/Whole/FirstTone.lean) checks compound
+  formation and exceptional preservation of a first accent against
+  the ordinary final accent. [CityTone](../Panini/Whole/CityTone.lean)
+  connects the accent of selected place names with regional derivation.
+* [KeptCase](../Panini/Whole/KeptCase.lean) follows the actual
+  numbered locative in two readings of *bandha*. A free pair and a
+  compound with a retained ending have different histories.
+* [PastContext](../Panini/Whole/PastContext.lean) distinguishes
+  past stems with and without a prohibition and tests the position
+  of *sma*. [WeakStem](../Panini/Whole/WeakStem.lean) follows the
+  selected ending into the weak form of a limited set of stems.
+
+Each construction declares which analyses it assumes. They use
+different input records. Their union does not yet define a single
+procedure for choosing among all possible constructions.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

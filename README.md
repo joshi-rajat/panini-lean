@@ -181,6 +181,11 @@ fails? [Try the six-sentence example](docs/whole-grammar.md#can-three-good-words
 Its proof uses results from every chapter and checks that the same person
 participates in both actions. It covers one construction.
 
+How many actions can one sentence describe? In a [small model of
+repetition](Panini/Whole/TripReplay.lean), a written pair of identical
+forms can describe any number of episodes from two upward. Lean checks
+a reader that can build a matching history for every permitted count.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.

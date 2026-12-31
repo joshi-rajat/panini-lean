@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 324 selected theorems have paths to 1558 distinct local rule proofs among 3,983 catalog entries.
+The 375 selected theorems have paths to 1814 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,15 +10,15 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 137 | 351 | 39.03% | 214 |
-| 2 | 76 | 268 | 28.36% | 192 |
-| 3 | 83 | 631 | 13.15% | 548 |
+| 1 | 147 | 351 | 41.88% | 204 |
+| 2 | 93 | 268 | 34.70% | 175 |
+| 3 | 105 | 631 | 16.64% | 526 |
 | 4 | 628 | 635 | 98.90% | 7 |
-| 5 | 391 | 555 | 70.45% | 164 |
-| 6 | 79 | 736 | 10.73% | 657 |
-| 7 | 49 | 438 | 11.19% | 389 |
-| 8 | 115 | 369 | 31.17% | 254 |
-| **All** | **1,558** | **3,983** | **39.12%** | **2,425** |
+| 5 | 392 | 555 | 70.63% | 163 |
+| 6 | 257 | 736 | 34.92% | 479 |
+| 7 | 65 | 438 | 14.84% | 373 |
+| 8 | 127 | 369 | 34.42% | 242 |
+| **All** | **1,814** | **3,983** | **45.54%** | **2,169** |
 
 ### Milestones for dependency paths
 
@@ -27,10 +27,10 @@ Count each sūtra number once, even if several results use it. These percentages
 | 10% | 399 | 0 |
 | 20% | 797 | 0 |
 | 30% | 1,195 | 0 |
-| 40% | 1,594 | 36 |
-| 50% | 1,992 | 434 |
-| 75% | 2,988 | 1,430 |
-| 100% | 3,983 | 2,425 |
+| 40% | 1,594 | 0 |
+| 50% | 1,992 | 178 |
+| 75% | 2,988 | 1,174 |
+| 100% | 3,983 | 2,169 |
 
 ## Selected theorems
 
@@ -360,6 +360,57 @@ Count each sūtra number once, even if several results use it. These percentages
 | Characterize both Kuru histories that can feed a later generation | [`TradeDescent.succession_progress`](../Panini/Whole/TradeDescent.lean) | 30 |
 | Recover the source case and competing readings for one observed stem | [`WorthyUse.recover_iff`](../Panini/Whole/WorthyUse.lean) | 34 |
 | Determine when a name and a study reading can yield the same result | [`SchoolEntry.coincidence_iff`](../Panini/Whole/SchoolEntry.lean) | 13 |
+| Shared participant and finite verb across an arbitrary list of earlier actions | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 126 |
+| Recovery of the original three-word language with no intervening blocks | [`Trip.bare`](../Panini/Whole/TripClause.lean) | 126 |
+| Recovering a whole trace from the sentence and the input | [`Trip.reader`](../Panini/Whole/TripReader.lean) | 126 |
+| Distinct spellings with both register and repeated-action choices | [`Trip.count`](../Panini/Whole/TripCount.lean) | 126 |
+| Agreement and temporal precedence of every individual episode | [`Trip.allAgents`](../Panini/Whole/TripCount.lean) | 126 |
+| All possible episode totals given just the spelling and register | [`Trip.counts`](../Panini/Whole/TripReplay.lean) | 126 |
+| Constructing a complete admissible input at every predicted size | [`Trip.sound`](../Panini/Whole/TripReplay.lean) | 126 |
+| Selecting and changing the repeated portion of a prepared host | [`CopyStem.sound_complete`](../Panini/Whole/CopyStem.lean) | 12 |
+| Recovering the host after reduplication | [`CopyStem.replay`](../Panini/Whole/CopyStem.lean) | 12 |
+| Lexical alternatives before applying the perfect copy | [`PerfectBase.effective`](../Panini/Whole/PerfectBase.lean) | 9 |
+| Voice and copying in the third singular perfect of hveñ | [`CallingBase.exact_trace`](../Panini/Whole/CallingBase.lean) | 22 |
+| Disappearance of the competing ending site | [`CallingBase.lost_au_site`](../Panini/Whole/CallingBase.lean) | 10 |
+| Effective base selection for motion and causation in six lexical entries | [`MotionBase.exact_forms`](../Panini/Whole/MotionBase.lean) | 16 |
+| Causative forms of bhī and vi-smiṅ with their voice conditions | [`FearBase.exact`](../Panini/Whole/FearBase.lean) | 12 |
+| Nominative histories and loss at pause | [`FinalLoss.exact`](../Panini/Whole/FinalLoss.lean) | 10 |
+| Timing and insertion at a vowel followed by ch | [`TukJoin.complete`](../Panini/Whole/TukJoin.lean) | 8 |
+| Marked yat, grade and contact for five transitive roots | [`SaleContact.complete`](../Panini/Whole/SaleContact.lean) | 11 |
+| Alternative outcomes at iti with identical sounds | [`GradeContact.contrast`](../Panini/Whole/GradeContact.lean) | 5 |
+| Case and number through the high-vowel contacts | [`DualVowel.sound_complete`](../Panini/Whole/DualVowel.lean) | 11 |
+| Resolving competing contacts after go | [`CowJoin.join_iff`](../Panini/Whole/CowJoin.lean) | 8 |
+| Protected vowels and alternatives before five following words | [`VerseJoin.realized`](../Panini/Whole/VerseJoin.lean) | 14 |
+| Pitch of the derivative from prefixed kṝ | [`LexPitch.complete`](../Panini/Whole/LexPitch.lean) | 31 |
+| Family names with or without an audible outer suffix | [`SuffixPitch.exact`](../Panini/Whole/SuffixPitch.lean) | 13 |
+| Instrumental formation and the compound pitch veto | [`PitchControl.derive_iff`](../Panini/Whole/PitchControl.lean) | 15 |
+| Ending history and subsequent lowering in context | [`EndingTone.surface`](../Panini/Whole/EndingTone.lean) | 53 |
+| Last accents from competing stem histories | [`LastTone.run_iff`](../Panini/Whole/LastTone.lean) | 11 |
+| Compound formation and preservation of the first accent | [`FirstTone.exact_run`](../Panini/Whole/FirstTone.lean) | 10 |
+| Genitive formation and authority readings of pati | [`AgentTone.complete`](../Panini/Whole/AgentTone.lean) | 15 |
+| Exceptional lexical accents against the compound default | [`GodsTone.run_iff`](../Panini/Whole/GodsTone.lean) | 29 |
+| Resolving the particle and case before pitch assignment | [`GatiTone.exact_run`](../Panini/Whole/GatiTone.lean) | 71 |
+| Object-conditioned aṇ and the joined primary accent | [`KeeperTone.run_iff`](../Panini/Whole/KeeperTone.lean) | 10 |
+| Accent of pura names and regional derivation | [`CityTone.run_iff`](../Panini/Whole/CityTone.lean) | 34 |
+| Directional compound formation and the surviving pitch | [`DirectionTone.complete`](../Panini/Whole/DirectionTone.lean) | 8 |
+| Gender and shortening in the accent of śālā and kanthā | [`EndTone.exact`](../Panini/Whole/EndTone.lean) | 20 |
+| Negative compound readings with a surviving accent | [`DenialTone.complete`](../Panini/Whole/DenialTone.lean) | 62 |
+| Compound ending and pitch on two-member possessives | [`FaceTone.complete`](../Panini/Whole/FaceTone.lean) | 31 |
+| Prefix pitch and its lexical veto | [`PrefixTone.complete`](../Panini/Whole/PrefixTone.lean) | 9 |
+| Retaining or losing a locative with two analyses of bandha | [`KeptCase.run_iff`](../Panini/Whole/KeptCase.lean) | 12 |
+| Ordering two members before final loss and retroflexion | [`KinJoin.run_iff`](../Panini/Whole/KinJoin.lean) | 16 |
+| Feminines before bhāryā and degree suffixes | [`GenderJoin.sound_complete`](../Panini/Whole/GenderJoin.lean) | 53 |
+| Additive numerals through ending loss and the genitive | [`NumberJoin.complete`](../Panini/Whole/NumberJoin.lean) | 13 |
+| Instrumental participation to the contracted saha compound | [`HiddenJoin.exact_run`](../Panini/Whole/HiddenJoin.lean) | 8 |
+| Vowel contact after a compound-ending veto | [`StudentJoin.complete`](../Panini/Whole/StudentJoin.lean) | 9 |
+| Licensing the compound before changing pathin | [`RoadJoin.derivation_iff`](../Panini/Whole/RoadJoin.lean) | 15 |
+| Vowel length feeding s and n changes | [`LengthJoin.surface_iff`](../Panini/Whole/LengthJoin.lean) | 10 |
+| Case and augment priority before length and retroflexion | [`LongStem.words`](../Panini/Whole/LongStem.lean) | 14 |
+| Nasal loss and surviving alternatives in finite and ktvā forms | [`LostNasal.words_iff`](../Panini/Whole/LostNasal.lean) | 29 |
+| Case and prior expression through the two kṣi outcomes | [`LostCause.surface_iff`](../Panini/Whole/LostCause.lean) | 19 |
+| Prohibition and sma in the choice of past augment | [`PastContext.result_iff`](../Panini/Whole/PastContext.lean) | 8 |
+| Twelve present cells through optional stem changes | [`RootLoss.word_iff`](../Panini/Whole/RootLoss.lean) | 49 |
+| Weak -an stems and eligibility of the actual following ending | [`WeakStem.derive_iff`](../Panini/Whole/WeakStem.lean) | 11 |
 
 ## What the numbers mean
 
