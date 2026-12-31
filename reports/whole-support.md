@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 175 selected theorems have paths to 398 distinct local rule proofs among 3,983 catalog entries.
+The 179 selected theorems have paths to 399 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -181,6 +181,10 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Grade of iṇ after śap has disappeared and the marked tip remains available | [`Eti.grade`](../Panini/Whole/EtiCore.lean) | 7 |
 | All joint spans at short a and e for a governed motion root or an ordinary root | [`Eti.unique`](../Panini/Whole/EtiJunction.lean) | 2 |
 | Recover the preverb from a complete prefixed eti word and check the entire path | [`Eti.inverse`](../Panini/Whole/EtiRead.lean) | 25 |
+| A following ending can change without changing the previous consonant-initial contact | [`Approach.sameContact`](../Panini/Whole/ApproachStem.lean) | 30 |
+| The shared action reading, actual noun histories and common agreement yield exactly the four grammatical words | [`Approach.audit`](../Panini/Whole/ApproachEvidence.lean) | 40 |
+| Distribute one action over the targets and join the full sentence with all three licensed contacts | [`Approach.exact`](../Panini/Whole/ApproachSurface.lean) | 70 |
+| Distinct spellings of one action clause and exact conditions for eight | [`Approach.count`](../Panini/Whole/ApproachGrammar.lean) | 70 |
 
 ## What the numbers mean
 

@@ -369,6 +369,14 @@ ROOTS = (
      "6.1.89 6.1.94"),
     ("Eti.inverse", "Recover the preverb from a complete prefixed eti word and check the entire path",
      "1.3.3 1.3.9 1.4.59 1.4.60 1.4.80 2.4.72 3.1.68 3.4.78 3.4.113 6.1.89 6.1.94 7.3.84"),
+    ("Approach.sameContact", "A following ending can change without changing the previous consonant-initial contact",
+     "6.1.114 8.2.66 8.3.35 8.3.36 8.3.37 8.4.40 8.4.41"),
+    ("Approach.audit", "The shared action reading, actual noun histories and common agreement yield exactly the four grammatical words",
+     "1.3.78 2.3.1 2.3.2 2.3.46 3.4.69 6.1.89 6.1.94 8.1.1 8.1.2 8.1.3 8.1.4"),
+    ("Approach.exact", "Distribute one action over the targets and join the full sentence with all three licensed contacts",
+     "1.4.59 2.3.1 2.4.72 3.1.68 3.4.69 4.1.2 6.1.89 7.3.84 8.1.4 8.2.66 8.3.23 8.3.37 8.4.59"),
+    ("Approach.count", "Distinct spellings of one action clause and exact conditions for eight",
+     "1.3.78 2.3.1 6.1.89 8.1.4 8.2.66 8.3.37"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

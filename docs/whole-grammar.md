@@ -2134,6 +2134,54 @@ The check mode tests 1,248 input combinations, including a wrong
 homonym, expired event, wrong target, live and withdrawn blockers,
 and a controller supplied by an understood pronoun.
 
+## Each person and the same action
+
+The [Kāśikā on 8.1.4](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.1.4.htm)
+gives *puruṣaḥ puruṣo nidhanam upaiti*. In the joined text the first
+copy is followed by *p*, the second by *n*. The object ends in *m*
+before *u*. With the ordinary hard-contact policy we get two texts,
+*puruṣaḥpuruṣonidhanamupaiti* and *puruṣaḫpuruṣonidhanamupaiti*. The second displays the
+optional labial breath before *p* permitted by
+[8.3.37](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.3.37.htm).
+The cited passage supplies the first reading.
+
+* `Approach.agreement` checks that **each** target can control the
+  same third singular verb. A first-person pronoun associated with a
+  different member of the group blocks this analysis even when the
+  representative member alone would give *upaiti*.
+* `Approach.goal_form` proves that prior expression of the object
+  switches the neuter singular from accusative to nominative without
+  changing *am*. `Approach.audit` checks the actual case of the
+  object and the agent expressed by the personal ending. It checks
+  that the two subjects repeat one whole inflected form with a low
+  contour on the second copy.
+* `Approach.sameContact` proves that changing the following noun's
+  ending leaves the preceding contact unchanged when the new ending
+  begins with a non-sibilant. `Approach.mRule` passes the actual
+  verb onset through 8.3.23 and the optional nasal step before *p*.
+* `Approach.exact` and `Approach.grammar` give both directions and
+  progress for finite inputs. `Approach.count` proves the admitted
+  language has 1, 2, 4 or 8 distinct continuous spellings. Both noun
+  bodies must start with a sibilant or one of *k kh p ph*, without a
+  sibilant immediately following, and the verb must start with *pra*
+  to attain eight. These conditions also suffice for an admitted input.
+  Fixed widths at each boundary prevent different choices from merging.
+
+This family takes ordinary masculine and neuter short-a stems with
+specified consonant-initial phone sequences. The role assignments,
+common object, lexical uses, event identity, first contour, temporal
+reading and prior grounds are supplied. Accents are erased in printed
+text. The proof does not settle generic tense, optional omission of
+repetition, internal validity of arbitrary stems, or unrelated readings
+of those strings. The timeline and example contour are test inputs.
+
+`lake env lean --run tools/Approach.lean` prints the two forms,
+two rejections and a separate constructed eight-output example.
+Check mode crosses all 46 first phones in both positions with four
+preverbs. Of 8,464 synthetic inputs, 4,356 are admitted, giving 8,000
+outputs counted across inputs and 49 eight-output cases. A further
+1,518 tests vary the first two phones and the later ending.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
