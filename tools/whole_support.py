@@ -407,6 +407,12 @@ ROOTS = (
      "1.2.45 3.3.162 6.1.107 8.1.4 8.3.23"),
     ("Adhya.explains", "A short list of blocking targets for each impossible degree",
      "3.3.162 5.3.57 8.1.4"),
+    ("Bhuj.exact", "Same-agent prior actions with recurrence, veto and all joined boundaries",
+     "1.1.3 1.1.5 1.1.39 1.1.40 1.2.18 1.3.1 1.3.2 1.3.3 1.3.7 1.3.8 1.3.9 1.3.78 2.4.82 3.1.68 3.2.123 3.4.21 3.4.22 3.4.23 3.4.78 3.4.113 3.4.114 6.4.66 7.2.10 7.2.35 7.2.115 7.2.116 7.3.33 7.3.86 8.1.1 8.1.2 8.1.3 8.1.4 8.2.30 8.2.36 8.3.23 8.4.55 8.4.58 8.4.59"),
+    ("Bhuj.number", "Distinct spellings as a power of five for fixed modifier chains",
+     "3.2.123 3.4.21 3.4.22 3.4.23 8.1.4 8.4.59"),
+    ("Bhuj.reader", "Recover the suffix and nasal choices directly from the joined string",
+     "3.4.22 6.4.66 7.3.33 7.3.86 8.2.30 8.4.55 8.4.59"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

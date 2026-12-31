@@ -1,6 +1,6 @@
 # Connections between models
 
-2988 theorems link 602 modules, including 200 numbered modules. The list has 3696 checked pairs of dependencies, counting each theorem separately.
+2993 theorems link 608 modules, including 200 numbered modules. The list has 3701 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18111,6 +18111,41 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Origin](../Panini/Whole/Origin.lean)  `Panini.Whole.Origin.full` → `Panini.Whole.Origin.Domain`
 - [Panini.Whole.Visible](../Panini/Whole/Visible.lean)  `Panini.Whole.Origin.full` → `Panini.Whole.Rewriting.Path`
+
+## [BhujAugment](../Panini/Whole/BhujAugment.lean)
+
+**`bare`**  Compute the default iṭ site from the realized suffix and the veto from root tone.
+
+- [Panini.Certified.AugmentBans](../Panini/Certified/AugmentBans.lean)  `Panini.Whole.Bhuj.bare` → `Panini.Certified.AugmentBans.Low`
+- [Panini.Certified.AugmentChoices](../Panini/Certified/AugmentChoices.lean)  `Panini.Whole.Bhuj.bare` → `Panini.Certified.AugmentChoices.DefaultIt`
+
+## [BhujDrink](../Panini/Whole/BhujDrink.lean)
+
+**`drinking`**  Separate pā of drinking before effective k from the independent ṇit kṛt environment of yuk.
+
+- [Panini.Certified.StemChanges](../Panini/Certified/StemChanges.lean)  `Panini.Whole.Bhuj.drinking` → `Panini.Certified.StemChanges.Affix.kn`
+- [Panini.Certified.VrddhiBases](../Panini/Certified/VrddhiBases.lean)  `Panini.Whole.Bhuj.drinking` → `Panini.Certified.VrddhiBases.LongA`
+
+## [BhujGrammar](../Panini/Whole/BhujGrammar.lean)
+
+**`exact`**  Carry the suffix, veto, repeated word, sound contacts and finite verb across a list of arbitrary length.
+
+- [Panini.Certified.Nonfinite](../Panini/Certified/Nonfinite.lean)  `Panini.Whole.Bhuj.exact` → `Panini.Whole.Bhuj.Authorized` → `Panini.Whole.Bhuj.Eligible` → `Panini.Certified.Nonfinite.Scope`
+- [Panini.Certified.Repetition](../Panini/Certified/Repetition.lean)  `Panini.Whole.Bhuj.exact` → `Panini.Whole.Bhuj.Derives` → `Panini.Whole.Bhuj.Trial` → `Panini.Whole.Bhuj.ValidCopy` → `Panini.Whole.Bhuj.Copies` → `Panini.Certified.Repetition.Form`
+
+## [BhujSelect](../Panini/Whole/BhujSelect.lean)
+
+**`selection`**  Require an admitted root, all earlier intervals and the absence of a live veto on the proposal.
+
+- [Panini.Certified.ItMarkers](../Panini/Certified/ItMarkers.lean)  `Panini.Whole.Bhuj.selection` → `Panini.Certified.ItMarkers.Lexeme`
+- [Panini.Certified.Nonfinite](../Panini/Certified/Nonfinite.lean)  `Panini.Whole.Bhuj.selection` → `Panini.Certified.Nonfinite.Scope`
+
+## [BhujSuffix](../Panini/Whole/BhujSuffix.lean)
+
+**`stable`**  Distinguish the two grounds before allowing luk of a following case ending.
+
+- [Panini.Certified.PronounScope](../Panini/Certified/PronounScope.lean)  `Panini.Whole.Bhuj.stable` → `Panini.Certified.PronounScope.Basis.byFinal`
+- [Panini.Certified.RootChanges](../Panini/Certified/RootChanges.lean)  `Panini.Whole.Bhuj.stable` → `Panini.Certified.RootChanges.Boundary`
 
 ## [Bound](../Panini/Whole/Bound.lean)
 

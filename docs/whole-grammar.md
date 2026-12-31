@@ -2403,6 +2403,67 @@ the eight-choice input and the three blocking targets. Check mode
 compares both conflict procedures on 72 requests and 240 traces,
 recovers all 72 texts and rejects 504 modified inputs.
 
+## Earlier actions before *vrajati*
+
+*Bhuktvā vrajati* describes one person eating before going. In the
+recurrent reading the two copies can be *bhuktvā bhuktvā* or
+*bhojaṃ bhojaṃ*. The corresponding choices for drinking are
+*pītvā pītvā* and *pāyaṃ pāyaṃ*. See the Kāśikā on
+[3.4.21](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.21.htm),
+[3.4.22](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.22.htm),
+[3.4.23](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.23.htm)
+and [8.1.4](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.1.4.htm).
+The [accented root list](https://thevyasa.in/dhatupatha/) supplies
+7.17, 1.1074 and 1.286. `BhujExamples` checks both ordinary examples
+and the two sets of doubled forms.
+
+* A modifier is a nonempty block of dated episodes. Endpoints count as
+  occupied. One episode is ordinary. Two or more must be contiguous,
+  primary, and agree in root and actor. This is a choice of granularity
+  for the reading of recurrence. Every episode must end before motion
+  starts and share its agent. `Bhuj.compressed` justifies checking only
+  the last time and the first agent after validation. Every modifier
+  relates to the finite verb independently. No ordering constraint is
+  inferred between modifiers from their order in the sentence.
+* Resolve both positive proposals against the same clause. A word already
+  expressing the temporal order excludes this reading. With *yad*, 3.4.23
+  blocks both alternatives when no further dependency remains. Context
+  words and the dependencies are supplied annotations outside the printed
+  span. No general analysis of clauses or other uses of the affixes is
+  assumed.
+* Removing the k of *ktvā* leaves *tvā* while retaining the signal that
+  blocks guṇa. The two low roots veto iṭ. In *bhuktvā*, j becomes g and
+  then k. In *bhojam*, u becomes o. The drinking forms distinguish
+  6.4.66 from the y inserted under 7.3.33. The two suffixes give different
+  grounds for indeclinability. The proof checks luk for any supplied
+  following sup. It does not choose a case. The finite verb uses the
+  supplied residual voice facts, present interval, third singular
+  agreement, śap and tip.
+* Copy the complete form before adjusting any external boundary. Check
+  the two-nucleus contour and the lowering of the second occurrence.
+  Print without pitch. With *-am*, each final m can surface as ṃ or
+  as the nasal corresponding to the following segment. This is m before
+  bh or p, and v̐ before v. The latter is printed separately from the
+  following v. This inventory omits additional pronunciation variants,
+  including optional consonant doubling.
+
+`Bhuj.exact` relates the terminating generator to a derivation checking
+the actual initial of each following expression. `Bhuj.grammar` gives
+progress. For an accepted, fixed input with k repeated blocks,
+`Bhuj.number` proves exactly 5^k distinct joined spellings. Each block
+of this kind has one ktvā choice and four ṇamul choices. The prefix
+argument in `Bhuj.separate` prevents later material from concealing
+a different choice. `Bhuj.sharp` constructs a family for every k.
+This count presumes supplied block boundaries and lexical analyses.
+It makes no claim that every long formal witness is idiomatic.
+
+`Bhuj.reader` verifies one continuous text without constructing the
+product. Run `lake env lean --run tools/Bhuj.lean` for examples.
+Check mode compares all 85 sequences of up to three blocks with a
+separate spelling table, tests 1,885 readings and rejects their 1,885
+extra-letter variants plus 36 controls. It also checks a supplied text
+with 100 repeated blocks by direct reading.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
