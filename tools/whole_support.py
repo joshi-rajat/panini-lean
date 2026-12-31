@@ -349,6 +349,18 @@ ROOTS = (
      "1.4.22 2.3.46 4.1.2 6.1.114 8.1.4 8.2.66"),
     ("Vipsa.tight", "Arbitrarily many distinct subject stems attain the bound from the joined length",
      "8.1.4"),
+    ("Khar.maximal", "An admissible visarga treatment must outrank every applicable competitor",
+     "8.3.34 8.3.35 8.3.36 8.3.37"),
+    ("Khar.four", "Four contact types are necessary and sufficient to identify all ten sets of outputs",
+     "8.3.34 8.3.35 8.3.36 8.3.37 8.4.40 8.4.41"),
+    ("Khar.sharp", "The exact three-example minimum for positively identifiable visarga behaviors",
+     "8.3.34 8.3.35 8.3.36 8.3.37 8.4.40 8.4.41"),
+    ("Khar.Edge.classes", "Forty combined behaviors at final as with four ranked visarga treatments",
+     "6.1.113 6.1.114 8.2.1 8.2.66 8.3.15 8.3.17 8.3.34 8.3.35 8.3.36 8.3.37 8.4.40 8.4.41"),
+    ("Khar.Edge.six", "A minimal separating panel of six complete output lists across both stages",
+     "8.2.66 8.3.34 8.3.35 8.3.36 8.3.37"),
+    ("Khar.Edge.exact_count", "Exactly sixteen combined behaviors can be forced by positive observations",
+     "8.2.66 8.3.34 8.3.35 8.3.36 8.3.37"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

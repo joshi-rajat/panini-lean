@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 165 selected theorems have paths to 388 distinct local rule proofs among 3,983 catalog entries.
+The 171 selected theorems have paths to 393 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -171,6 +171,12 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | One singular realization repeated across a set of referents and joined to its predicate | [`Vipsa.productive`](../Panini/Whole/VipsaLanguage.lean) | 32 |
 | One proposed cut for each pair of lengths recovers every realizable quality clause | [`Vipsa.whole`](../Panini/Whole/VipsaText.lean) | 32 |
 | Arbitrarily many distinct subject stems attain the bound from the joined length | [`Vipsa.tight`](../Panini/Whole/VipsaText.lean) | 32 |
+| An admissible visarga treatment must outrank every applicable competitor | [`Khar.maximal`](../Panini/Whole/KharWinner.lean) | 4 |
+| Four contact types are necessary and sufficient to identify all ten sets of outputs | [`Khar.four`](../Panini/Whole/KharIdentify.lean) | 6 |
+| The exact three-example minimum for positively identifiable visarga behaviors | [`Khar.sharp`](../Panini/Whole/KharThree.lean) | 6 |
+| Forty combined behaviors at final as with four ranked visarga treatments | [`Khar.Edge.classes`](../Panini/Whole/KharBehavior.lean) | 30 |
+| A minimal separating panel of six complete output lists across both stages | [`Khar.Edge.six`](../Panini/Whole/KharSix.lean) | 30 |
+| Exactly sixteen combined behaviors can be forced by positive observations | [`Khar.Edge.exact_count`](../Panini/Whole/KharFive.lean) | 30 |
 
 ## What the numbers mean
 
