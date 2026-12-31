@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 294 selected theorems have paths to 1338 distinct local rule proofs among 3,983 catalog entries.
+The 324 selected theorems have paths to 1558 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,15 +10,15 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 135 | 351 | 38.46% | 216 |
-| 2 | 75 | 268 | 27.99% | 193 |
+| 1 | 137 | 351 | 39.03% | 214 |
+| 2 | 76 | 268 | 28.36% | 192 |
 | 3 | 83 | 631 | 13.15% | 548 |
-| 4 | 415 | 635 | 65.35% | 220 |
+| 4 | 628 | 635 | 98.90% | 7 |
 | 5 | 391 | 555 | 70.45% | 164 |
-| 6 | 76 | 736 | 10.33% | 660 |
-| 7 | 48 | 438 | 10.96% | 390 |
+| 6 | 79 | 736 | 10.73% | 657 |
+| 7 | 49 | 438 | 11.19% | 389 |
 | 8 | 115 | 369 | 31.17% | 254 |
-| **All** | **1,338** | **3,983** | **33.59%** | **2,645** |
+| **All** | **1,558** | **3,983** | **39.12%** | **2,425** |
 
 ### Milestones for dependency paths
 
@@ -27,10 +27,10 @@ Count each sūtra number once, even if several results use it. These percentages
 | 10% | 399 | 0 |
 | 20% | 797 | 0 |
 | 30% | 1,195 | 0 |
-| 40% | 1,594 | 256 |
-| 50% | 1,992 | 654 |
-| 75% | 2,988 | 1,650 |
-| 100% | 3,983 | 2,645 |
+| 40% | 1,594 | 36 |
+| 50% | 1,992 | 434 |
+| 75% | 2,988 | 1,430 |
+| 100% | 3,983 | 2,425 |
 
 ## Selected theorems
 
@@ -330,6 +330,36 @@ Count each sūtra number once, even if several results use it. These percentages
 | Derive the nominative in rī on the unblocked ṛ-final branch | [`Striya.agentWords`](../Panini/Whole/StriyaAgent.lean) | 15 |
 | Follow observed possession into feminine formation and the distinction between mat and vat | [`Gomati.exact`](../Panini/Whole/GomatiWord.lean) | 23 |
 | Removing the u marker erases every reading along this derivation | [`Gomati.erasure`](../Panini/Whole/GomatiWord.lean) | 23 |
+| Check the complete subject and predicate against one event and participant | [`Carrier.exact`](../Panini/Whole/CarrierClause.lean) | 100 |
+| Count the sentences including register and show every output is distinct | [`Carrier.counts`](../Panini/Whole/CarrierCount.lean) | 100 |
+| Recover the item and earlier-action suffix and test the entire input | [`Carrier.inverse`](../Panini/Whole/CarrierReader.lean) | 100 |
+| Characterize every possible text in this construction by six exact spellings | [`Carrier.completeLanguage`](../Panini/Whole/CarrierReader.lean) | 100 |
+| Resolve special titles and lexical class grounds against the first feminine grant | [`EarlyOverride.complete`](../Panini/Whole/EarlyOverride.lean) | 14 |
+| Determine the licensed stem under the supplied school and body-part analysis | [`BodyStem.complete`](../Panini/Whole/BodyStem.lean) | 22 |
+| Follow a genitive through maternal or earlier feminine history to the chosen stem | [`WomenAfter.complete`](../Panini/Whole/WomenAfter.lean) | 33 |
+| Compare descent and evaluative readings before removing an eligible suffix | [`KulaAfter.exact`](../Panini/Whole/KulaAfter.lean) | 20 |
+| Resolve professional and regional alternatives with visible derivational history | [`TradeDescent.sound_complete`](../Panini/Whole/TradeDescent.lean) | 23 |
+| Use family rank and social evidence to determine the subsequent lineage result | [`HonorClan.derivation`](../Panini/Whole/HonorClan.lean) | 22 |
+| Identify exactly which social and family histories admit both subsequent treatments | [`HonorClan.twin_iff`](../Panini/Whole/HonorClan.lean) | 22 |
+| Compare naming a practice with studying a title | [`SchoolEntry.output_iff`](../Panini/Whole/SchoolEntry.lean) | 13 |
+| Feed regional evidence to the inherited locality derivation | [`SchoolFrontier.complete`](../Panini/Whole/SchoolFrontier.lean) | 41 |
+| Resolve temporal and northern readings from the linked case expression | [`NorthPlace.complete`](../Panini/Whole/NorthPlace.lean) | 30 |
+| Select the surviving suffixes for further named towns and places | [`RankPlace.derive_iff`](../Panini/Whole/RankPlace.lean) | 32 |
+| Extend the temporal alternatives with the spatial readings | [`MiddleRegion.complete`](../Panini/Whole/MiddleRegion.lean) | 26 |
+| Compare origin, current home and allegiance under the supplied ancestry | [`BirthHome.complete`](../Panini/Whole/BirthHome.lean) | 44 |
+| Carry earlier title and author evidence to the realized reading | [`AncientBook.sound_complete`](../Panini/Whole/AncientBook.lean) | 16 |
+| Choose between a connection to an object or group and a material reading | [`Belonging.complete`](../Panini/Whole/Belonging.lean) | 15 |
+| Derive the selected material and food changes with their register | [`GrainUse.complete`](../Panini/Whole/GrainUse.lean) | 20 |
+| Follow the material, the new form and its further use through elision | [`MaterialUse.complete`](../Panini/Whole/MaterialUse.lean) | 32 |
+| Follow a relation to the vehicle or load through the selected suffix | [`CartDuty.complete`](../Panini/Whole/CartDuty.lean) | 34 |
+| Recover the appropriate derivative from case and affix evidence | [`WorthyUse.complete`](../Panini/Whole/WorthyUse.lean) | 17 |
+| Resolve further Vedic readings through lexical and semantic evidence | [`VedicCurrent.complete`](../Panini/Whole/VedicCurrent.lean) | 17 |
+| Realize the licensed Vedic place forms with their pitch | [`VedicCurrent.local_iff`](../Panini/Whole/VedicCurrent.lean) | 9 |
+| Recover the ritual layer and the actual suppressed possessive | [`VedicCurrent.brick_iff`](../Panini/Whole/VedicCurrent.lean) | 4 |
+| Carry the material reading into a price construction and trace the amount | [`MaterialUse.amount_complete`](../Panini/Whole/MaterialUse.lean) | 21 |
+| Characterize both Kuru histories that can feed a later generation | [`TradeDescent.succession_progress`](../Panini/Whole/TradeDescent.lean) | 30 |
+| Recover the source case and competing readings for one observed stem | [`WorthyUse.recover_iff`](../Panini/Whole/WorthyUse.lean) | 34 |
+| Determine when a name and a study reading can yield the same result | [`SchoolEntry.coincidence_iff`](../Panini/Whole/SchoolEntry.lean) | 13 |
 
 ## What the numbers mean
 

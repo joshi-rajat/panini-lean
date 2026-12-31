@@ -64,6 +64,7 @@ lake env lean -DwarningAsError=true --run tools/Adhya.lean -- --check-all
 lake env lean -DwarningAsError=true --run tools/Bhuj.lean -- --check-all
 lake env lean -DwarningAsError=true --run tools/Gerunds.lean -- --check-all
 lake env lean -DwarningAsError=true --run tools/Loose.lean -- --check-all
+lake env lean -DwarningAsError=true --run tools/Carrier.lean -- --check-all
 PANINI_EXACT=.lake/exact.tsv PANINI_THEOREM_LOG=.lake/theorems.tsv PANINI_DEPENDENCIES=.lake/edges.tsv \
   PANINI_MODULES=.lake/modules.txt lake env lean Audit.lean
 lake env lean --run tools/ExportCatalog.lean > .lake/catalog.tsv

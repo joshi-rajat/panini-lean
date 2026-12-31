@@ -2699,6 +2699,61 @@ does not handle every possessive formation. Extending those vocabularies,
 testing overlapping grounds between programs and obtaining independent
 review of the readings remain open.
 
+## Can three good words make a bad sentence?
+
+Consider the constructed test *gomatī prakṛtya vrajati*. In the chosen
+reading the woman with cattle is the person who performed the earlier
+action and who now goes. Change the identity of the cattle owner in
+both the possession claim and its supporting observation. The subject
+is still a valid word. The two verbs still form a possible sequence.
+Putting the three together now fails. The finite ending no longer
+expresses the agent role of **that** nominal, so this construction
+cannot select the nominative for it.
+
+* [CarrierRole](../Panini/Whole/CarrierRole.lean) checks the two
+  participant descriptions against the same event. The finite ending
+  constrains the number. The earlier act has to finish before the
+  motion begins. The motion cannot occupy either earlier token.
+* [CarrierClause](../Panini/Whole/CarrierClause.lean) specifies the
+  permissible subject, earlier suffix, predicate and text independently
+  of the list that the program returns. Each admitted input produces a
+  result and every recorded result has the right explanation.
+* [CarrierCount](../Panini/Whole/CarrierCount.lean) proves one output
+  in the ordinary setting and two in the Vedic setting for admitted
+  inputs. Repeating evidence cannot duplicate a sentence.
+* [CarrierReader](../Panini/Whole/CarrierReader.lean) proves exactly
+  six possible spellings over all such inputs. One can read back the
+  lexical item and the earlier suffix. The word *prakṛtya* alone cannot
+  tell which register was used. Even a successful reading does not tell
+  us who the participant was.
+
+Run `lake env lean --run tools/Carrier.lean` to see the six spellings.
+Add `-- gomatī prakṛtya vrajati` to check a spelling. The test suite
+varies the owner, both agents, number and time in 576 combinations,
+then checks 36 altered inputs separately.
+
+The [dependency audit](../reports/whole-support.md) finds paths to
+rules from all eight chapters in this one construction. These include
+the number and case of the agent, the compound, the marker needed for
+the feminine, the possession relation, and the later sound changes.
+A path can include a rule governing a different branch of a shared
+lemma. The example assumes technical lexical entries, the interpretation
+of possession, one predicate and a fixed word order. It omits pitch,
+further case government and other constructions. No textual attestation
+of these sentences is assumed.
+
+### Following previously incomplete derivations
+
+Further chapter 4 proofs take earlier results as input. They extend
+maternal and family histories, regional place names, title and residence
+readings, uses of grain and materials, vehicle terms and Vedic alternatives.
+For example, [MiddleRegion](../Panini/Whole/MiddleRegion.lean) proves that
+the spatial extension preserves the earlier temporal list and adds exactly
+its own alternatives. [HonorClan](../Panini/Whole/HonorClan.lean) checks
+which pedigree and social readings can reach both treatments in a later
+generation. The examples remain restricted by their input lexicons and
+do not imply complete coverage of chapter 4.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

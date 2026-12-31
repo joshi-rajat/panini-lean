@@ -176,6 +176,11 @@ How many times did someone eat before leaving? Under our
 of eating episodes. The [reader](tools/Loose.lean) constructs a timed
 example for any requested count in the permitted range.
 
+Can a noun and two verbs each pass their own checks while the sentence
+fails? [Try the six-sentence example](docs/whole-grammar.md#can-three-good-words-make-a-bad-sentence).
+Its proof uses results from every chapter and checks that the same person
+participates in both actions. It covers one construction.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.
