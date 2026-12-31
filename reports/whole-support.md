@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 765 selected theorems have paths to 2603 distinct local rule proofs among 3,983 catalog entries.
+The 782 selected theorems have paths to 2625 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,17 +10,17 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 233 | 351 | 66.38% | 118 |
-| 2 | 144 | 268 | 53.73% | 124 |
-| 3 | 336 | 631 | 53.25% | 295 |
+| 1 | 251 | 351 | 71.51% | 100 |
+| 2 | 145 | 268 | 54.10% | 123 |
+| 3 | 338 | 631 | 53.57% | 293 |
 | 4 | 628 | 635 | 98.90% | 7 |
 | 5 | 396 | 555 | 71.35% | 159 |
 | 6 | 391 | 736 | 53.12% | 345 |
-| 7 | 241 | 438 | 55.02% | 197 |
+| 7 | 242 | 438 | 55.25% | 196 |
 | 8 | 234 | 369 | 63.41% | 135 |
-| **All** | **2,603** | **3,983** | **65.35%** | **1,380** |
+| **All** | **2,625** | **3,983** | **65.91%** | **1,358** |
 
-The [remaining 1,380 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
+The [remaining 1,358 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -32,11 +32,11 @@ The [remaining 1,380 entries](whole-gaps.csv) already have local proofs. Each ro
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
-| 70% | 2,789 | 186 |
-| 75% | 2,988 | 385 |
-| 80% | 3,187 | 584 |
-| 90% | 3,585 | 982 |
-| 100% | 3,983 | 1,380 |
+| 70% | 2,789 | 164 |
+| 75% | 2,988 | 363 |
+| 80% | 3,187 | 562 |
+| 90% | 3,585 | 960 |
+| 100% | 3,983 | 1,358 |
 
 ## Which individual results draw on all eight chapters?
 
@@ -822,6 +822,23 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Both selected signs start with y so neither permits the vowel-initial alternative | [`EndKrp.no_variation`](../Panini/Whole/EndKrp.lean) | 1 |
 | When a Vedic exception gives an additional word | [`SibilantVeto.two_iff`](../Panini/Whole/SibilantVeto.lean) | 17 |
 | How the role of water reaches the initial consonant | [`SibilantMotion.sharp_iff`](../Panini/Whole/SibilantMotion.lean) | 22 |
+| Historical readings from local replacements checked at their actual offsets | [`Overlay.view_iff`](../Panini/Whole/OverlayHistory.lean) | 3 |
+| Two events witness inconsistent visibility after validating the whole history | [`Overlay.clash`](../Panini/Whole/OverlayHistory.lean) | 3 |
+| Three possible views of two nested changes with arbitrary surrounding sounds | [`Overlay.all_views`](../Panini/Whole/OverlayContact.lean) | 3 |
+| Read and spell each accepted contact from the history of overlapping replacements | [`Overlay.replay`](../Panini/Whole/OverlayReplay.lean) | 17 |
+| Characterizing the valid requests for the junction checker | [`Overlay.progress`](../Panini/Whole/OverlayReplay.lean) | 17 |
+| The duration of a strengthened vowel before a place-name suffix | [`BasisGrade.sound_complete`](../Panini/Whole/BasisGrade.lean) | 12 |
+| Articulation selects the nasal in the two outputs of vañc | [`BasisKin.sound_complete`](../Panini/Whole/BasisKin.lean) | 14 |
+| Particle provenance before a Vedic vowel junction | [`BasisPause.sound_complete`](../Panini/Whole/BasisPause.lean) | 6 |
+| The meaning of optionality in a pronoun exception | [`BasisChoice.complete`](../Panini/Whole/BasisChoice.lean) | 8 |
+| Verifying sound positions in the formation of the third ordinal | [`BasisSam.sound_complete`](../Panini/Whole/BasisSam.lean) | 23 |
+| Locating the nasal inside an unsplit root | [`BasisPlace.path_iff`](../Panini/Whole/BasisPlace.lean) | 19 |
+| The short substitute in two direct neuter cases | [`BasisMatch.sound_complete`](../Panini/Whole/BasisMatch.lean) | 17 |
+| The old form and the changed glide at a copying site | [`BasisCopy.sound_complete`](../Panini/Whole/BasisCopy.lean) | 8 |
+| Locating the final window in an imitation of a sound | [`BasisEdge.sound_complete`](../Panini/Whole/BasisEdge.lean) | 7 |
+| A deleted intensive suffix and the site of a later grade | [`BasisLoss.sound_complete`](../Panini/Whole/BasisLoss.lean) | 26 |
+| An absent affix and a deleted affix in a copying construction | [`BasisAbsent.sound_complete`](../Panini/Whole/BasisAbsent.lean) | 19 |
+| Which t is adjacent to d in a past formation with ktavatu | [`BasisWindow.sound_complete`](../Panini/Whole/BasisWindow.lean) | 13 |
 
 ## What the numbers mean
 

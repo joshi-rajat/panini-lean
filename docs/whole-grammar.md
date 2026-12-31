@@ -3248,6 +3248,50 @@ additional reason for an existing form from an additional form.
 [RetroContact](../Panini/Whole/RetroContact.lean) follows a change
 of a word-final consonant into contact with *l* or *h*.
 
+## What if the next rule needs a larger piece of the word?
+
+One rule may change a single consonant and the next may need to
+inspect a pair of consonants. The [offset checker](../Panini/Whole/OverlayChange.lean)
+stores where each change starts, the sounds it expects and the sounds
+it produces. Offsets count sounds in the **current** word. An insertion
+at the end is allowed. An insertion past the end is rejected. When
+two edits are disjoint the order does not matter if the offset of
+the right edit accounts for any change in the length of the left one.
+
+[Replay](../Panini/Whole/OverlayHistory.lean) verifies each replacement
+against the actual word before applying it. It records the full words
+on both sides and preserves the original visibility decision of each
+edit. This allows arbitrary overlaps and changes of length. A stale
+offset and a valid history with no common visible prefix are different
+failures. The proofs concern supplied histories and the stated
+single-prefix criterion. They do not infer a rule order for all edits.
+
+[The word boundary example](../Panini/Whole/OverlayContact.lean)
+starts with the prior derivation of *agnicit* or *somasut* before
+*lunāti* or *hasati*. The nominative ending has disappeared. The
+final *t* becomes *d* under 8.2.39. The next window contains both
+that *d* and the first sound of the verb. With *l* the result is
+*ll*. With *h* either *d h* or *ddh* is allowed in this model.
+[The checker](../Panini/Whole/OverlayReplay.lean) reads the window
+at two different stages and accepts exactly the prior grammar's
+histories and words. The result holds for any material surrounding
+the tested window.
+
+Run `lake env lean --run tools/Overlay.lean`. Tests reverse the edits,
+change the intermediate stop, tamper with the affix history and attempt
+to insert past the end of a shortened word.
+
+### Replacing supplied assumptions with earlier derivations
+
+[The nasal in *bhañj*](../Panini/Whole/BasisPlace.lean) is now located
+from a whole root and marker evidence before the later deletion.
+[The absence of an affix](../Panini/Whole/BasisAbsent.lean) alone cannot
+show whether it was due and then deleted. The new test distinguishes
+the two histories before copying. [The ordinal](../Panini/Whole/BasisSam.lean)
+checks positions in the earlier sound substitution before a later
+contraction and feminine inflection. Each proof states which lexical
+and contextual facts it still takes as input.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
