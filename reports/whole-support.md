@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 681 selected theorems have paths to 2478 distinct local rule proofs among 3,983 catalog entries.
+The 732 selected theorems have paths to 2563 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,15 +10,17 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 231 | 351 | 65.81% | 120 |
+| 1 | 233 | 351 | 66.38% | 118 |
 | 2 | 144 | 268 | 53.73% | 124 |
-| 3 | 331 | 631 | 52.46% | 300 |
+| 3 | 333 | 631 | 52.77% | 298 |
 | 4 | 628 | 635 | 98.90% | 7 |
-| 5 | 394 | 555 | 70.99% | 161 |
-| 6 | 350 | 736 | 47.55% | 386 |
-| 7 | 203 | 438 | 46.35% | 235 |
-| 8 | 197 | 369 | 53.39% | 172 |
-| **All** | **2,478** | **3,983** | **62.21%** | **1,505** |
+| 5 | 396 | 555 | 71.35% | 159 |
+| 6 | 390 | 736 | 52.99% | 346 |
+| 7 | 239 | 438 | 54.57% | 199 |
+| 8 | 200 | 369 | 54.20% | 169 |
+| **All** | **2,563** | **3,983** | **64.35%** | **1,420** |
+
+The [remaining 1,420 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -30,22 +32,23 @@ Count each sūtra number once, even if several results use it. These percentages
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
-| 70% | 2,789 | 311 |
-| 75% | 2,988 | 510 |
-| 80% | 3,187 | 709 |
-| 90% | 3,585 | 1,107 |
-| 100% | 3,983 | 1,505 |
+| 70% | 2,789 | 226 |
+| 75% | 2,988 | 425 |
+| 80% | 3,187 | 624 |
+| 90% | 3,585 | 1,022 |
+| 100% | 3,983 | 1,420 |
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **47** each reach at least one local proof in every chapter. Together their paths reach **213** different entries. The largest single set among them contains **126** entries.
+Among the selected theorems, **57** each reach at least one local proof in every chapter. Together their paths reach **213** different entries. The largest single set among them contains **126** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
 | Example result | Theorems with this set | Local proofs | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
-| [`Liquid.exact`](../Panini/Whole/LiquidRun.lean) | 23 | 104 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 14 |
+| [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 6 | 106 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 16 |
+| [`Liquid.exact`](../Panini/Whole/LiquidRun.lean) | 27 | 104 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 14 |
 | [`Carrier.exact`](../Panini/Whole/CarrierClause.lean) | 4 | 100 | 59 | 8 | 7 | 7 | 9 | 4 | 4 | 2 |
 | [`Quench.exact`](../Panini/Whole/QuenchRun.lean) | 8 | 84 | 13 | 7 | 4 | 1 | 21 | 20 | 6 | 12 |
 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) | 4 | 75 | 29 | 7 | 11 | 1 | 5 | 10 | 1 | 11 |
@@ -735,6 +738,57 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Exact division counts for arbitrary dictionaries | [`StreamCut.counted`](../Panini/Whole/StreamCutTable.lean) | 104 |
 | Retrieving any allowed division by its position | [`StreamCut.reachable`](../Panini/Whole/StreamCutIndex.lean) | 104 |
 | When the table agrees with the unique reader | [`StreamCut.clean`](../Panini/Whole/StreamCutIndex.lean) | 104 |
+| Unique division when the lengths of object bases differ by at most eighteen | [`StreamCut.forced`](../Panini/Whole/StreamCutWidth.lean) | 104 |
+| Two divisions at a length difference of nineteen | [`StreamCut.band_limit`](../Panini/Whole/StreamCutWidth.lean) | 104 |
+| Recovering every division for one fixed object even when the base conceals joins | [`StreamCut.singleton`](../Panini/Whole/StreamCutWidth.lean) | 104 |
+| A noun in a triple determines how to split the continuous spelling | [`Tied.align`](../Panini/Whole/TiedRoot.lean) | 104 |
+| Joint explanations from two different forward grammars | [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 106 |
+| All explanations for one noun position share the breaks | [`Tied.determined`](../Panini/Whole/TiedRead.lean) | 106 |
+| Counting explanations without listing histories | [`Tied.counted`](../Panini/Whole/TiedCount.lean) | 36 |
+| Inconsistent observations need at most three triples to witness the contradiction | [`Tied.refute`](../Panini/Whole/TiedCount.lean) | 106 |
+| Allowing either noun to occur in the other text | [`Tied.found`](../Panini/Whole/TiedChoices.lean) | 106 |
+| Counting both positions of the shared noun | [`Tied.total_eq`](../Panini/Whole/TiedChoices.lean) | 36 |
+| At most two candidate divisions suffice across both positions | [`Tied.covers`](../Panini/Whole/TiedChoices.lean) | 106 |
+| When both positions must agree on the breaks | [`Tied.narrow`](../Panini/Whole/TiedChoices.lean) | 106 |
+| Surviving endings and length in five feminine kinship words | [`LengthCase.sound_complete`](../Panini/Whole/LengthCase.lean) | 15 |
+| One earlier action through optional insertion and nasal contact | [`VerbalLength.words_iff`](../Panini/Whole/VerbalLength.lean) | 15 |
+| The relation of an instrument or support to the stem of rañj | [`ColourNasal.sound_complete`](../Panini/Whole/ColourNasal.lean) | 16 |
+| Timing of replacement in śādhi and jahi | [`TeacherNasal.sound_complete`](../Panini/Whole/TeacherNasal.lean) | 18 |
+| Personal or impersonal readings in the present of jan | [`StretchNasal.sound_complete`](../Panini/Whole/StretchNasal.lean) | 23 |
+| An indexed cause and two Vedic agent forms | [`KinNasal.derive_iff`](../Panini/Whole/KinNasal.lean) | 19 |
+| Causative evidence distinguishing dāpya and deya | [`CausativeY.sound_complete`](../Panini/Whole/CausativeY.lean) | 12 |
+| An unfulfilled wish and the endings of five roots | [`GhuElide.sound_complete`](../Panini/Whole/GhuElide.lean) | 27 |
+| Two treatments of s in benedictive endings | [`GhuElide.agreement`](../Panini/Whole/GhuElide.lean) | 1 |
+| Prefix and agent identity in the dual before a glide | [`ExpandY.sound_complete`](../Panini/Whole/ExpandY.lean) | 16 |
+| A rain compound restores a prohibited glide | [`RainGlide.sound_complete`](../Panini/Whole/RainGlide.lean) | 13 |
+| Mental state and instrument in the causative of duṣ | [`CauseLoss.sound_complete`](../Panini/Whole/CauseLoss.lean) | 23 |
+| Object gender and the stem change in dviṣantapa | [`CoverLoss.sound_complete`](../Panini/Whole/CoverLoss.lean) | 33 |
+| Directives and the choices of hāk in two numbers | [`LeaveStem.sound_complete`](../Panini/Whole/LeaveStem.lean) | 45 |
+| Second singular perfects with competing contractions | [`PerfectLoss.output_iff`](../Panini/Whole/PerfectLoss.lean) | 25 |
+| The foot of a possessive compound in five case and number slots | [`VasuLoss.complete`](../Panini/Whole/VasuLoss.lean) | 12 |
+| Directional stems and the three dative endings | [`SelfLoss.complete`](../Panini/Whole/SelfLoss.lean) | 26 |
+| A day alone or as the second member of a numerical compound | [`DayLoss.complete`](../Panini/Whole/DayLoss.lean) | 27 |
+| Degree and the treatment of the adjective base | [`MostLoss.words_iff`](../Panini/Whole/MostLoss.lean) | 10 |
+| Genitive relation and the interpretation of brahman | [`BrahmaLoss.complete`](../Panini/Whole/BrahmaLoss.lean) | 15 |
+| A name and an action from svan or dhvan | [`NameAugment.sound_complete`](../Panini/Whole/NameAugment.lean) | 35 |
+| The readings of an act of honour with apa | [`HonourAugment.sound_complete`](../Panini/Whole/HonourAugment.lean) | 32 |
+| Vowel length in the middle aorist of vṛṅ and smṛ | [`LongAugment.output_iff`](../Panini/Whole/LongAugment.lean) | 20 |
+| Greed and the prior action of lubh | [`SplitAugment.sound_complete`](../Panini/Whole/SplitAugment.lean) | 14 |
+| Two future stems with competing insertion rules | [`VedicAugment.sound_complete`](../Panini/Whole/VedicAugment.lean) | 24 |
+| Endings of rud in two tenses | [`RudAugment.sound_complete`](../Panini/Whole/RudAugment.lean) | 23 |
+| Masculine and neuter singulars of adas | [`FarPronoun.complete`](../Panini/Whole/FarPronoun.lean) | 37 |
+| Causative insertions after a changed root | [`BornGrade.sound_complete`](../Panini/Whole/BornGrade.lean) | 12 |
+| Four feminine stems and size-based ka | [`EarlyAp.complete`](../Panini/Whole/EarlyAp.lean) | 40 |
+| The same reduplicated base from ji and jyā | [`PalatalGrade.sound_complete`](../Panini/Whole/PalatalGrade.lean) | 25 |
+| A preverb and the instrumental singular | [`RitualGrade.complete`](../Panini/Whole/RitualGrade.lean) | 33 |
+| Feminine ordinals in a dative construction | [`CallGrade.sound_complete`](../Panini/Whole/CallGrade.lean) | 21 |
+| A compound with śvan under two secondary readings | [`DogGrade.complete`](../Panini/Whole/DogGrade.lean) | 42 |
+| Years until an event or the duration of work | [`YearGrade.sound_complete`](../Panini/Whole/YearGrade.lean) | 23 |
+| Competing sites of strengthening in negative compounds | [`HalfGrade.sound_complete`](../Panini/Whole/HalfGrade.lean) | 21 |
+| Present singular and plural of mīñ after pra | [`ClassGrade.sound_complete`](../Panini/Whole/ClassGrade.lean) | 26 |
+| The effect of a linked sma on the finite stem | [`AwakeGrade.surface_iff`](../Panini/Whole/AwakeGrade.lean) | 30 |
+| Whether a vowel is still available for strengthening after loss | [`CausativeY.priority`](../Panini/Whole/CausativeY.lean) | 10 |
+| An outer suffix reverses the earlier vowel change | [`CoverLoss.shortening`](../Panini/Whole/CoverLoss.lean) | 6 |
 
 ## What the numbers mean
 

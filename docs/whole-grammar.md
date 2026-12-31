@@ -3150,6 +3150,57 @@ instrument formation when an earlier suffix has disappeared.
 sound affect the final consonant. These are separate domains. Passing
 the clause division tests makes no claim about those constructions.
 
+## Can another sentence settle the missing breaks?
+
+Take two different kinds of input. One is an unbroken string of the
+drinking clauses above. The other is a nonempty list of three-word
+observations, each in the form used by the [series reader](../Panini/Whole/SeriesRead.lean).
+The first and second groups of people or things retain their positions
+across the observations. Assume **one** of these groups has the same
+singular noun entry as every object in the unbroken text. Its position,
+base, gender and role are unknown. The link concerns vocabulary. It says
+nothing about whether the events or individuals are identical.
+
+A direct singular form here ends in *am* or *aḥ*. Removing those last
+two characters from a candidate word of the first observation proposes
+a base. The [reader](../Panini/Whole/TiedRoot.lean) still checks the
+lexical entry, number, gender, permissible roles and the complete
+unbroken spelling. There are [at most two candidate divisions](../Panini/Whole/TiedChoices.lean),
+one per noun position. Different gender or role histories may survive
+with exactly the same breaks. [The counting proof](../Panini/Whole/TiedCount.lean)
+retains each distinct combination of noun position, lexical pair,
+number categories, roles and breaks. It does not enumerate histories
+to compute the answer. If the link fails, the unbroken text and at
+most three of the observations already demonstrate the failure.
+
+Why can each position give at most one division? Consider two readings
+at their first different break. The longer piece must absorb an ending,
+a new subject and at least one more character of object base. Its base
+therefore has at least 19 more characters. [The proof](../Panini/Whole/StreamCutWidth.lean)
+also gives uniqueness for any dictionary whose longest and shortest
+bases differ by at most 18, even if both are long. At 19 a synthetic
+two-noun example admits both divisions.
+
+Run `lake env lean --run tools/Tied.lean` to see the examples.
+In one test the observations are *jalam rājā paśyati* and *jalam
+rājānam paśyati*. The second makes water the seer. This deliberately
+tests case alone, with no check for animacy or lexical plausibility.
+A forced link between *jala* and *dugdha* fails. The larger replay
+checks 1,000 observations against 32 joined clauses.
+
+### Stem changes after an earlier choice
+
+[TeacherNasal](../Panini/Whole/TeacherNasal.lean) tests how the loss of
+a class sign affects the commands *śādhi* and *jahi*.
+[GhuElide](../Panini/Whole/GhuElide.lean) compares two accounts of the
+loss of two *s* sounds in a singular blessing. The singular and dual
+endings agree in spelling. The discussion of
+[3.4.104](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.104.htm)
+matters when assessing the order of the two losses.
+[PalatalGrade](../Panini/Whole/PalatalGrade.lean) follows different
+roots through a shared intermediate form in the perfect. These
+derivations have their own input restrictions.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

@@ -1,7 +1,7 @@
 """Small dependency graphs that make false positives and losses observable."""
 import unittest
 
-from whole_support import audit, witnesses, chapter_counts, milestones, spanning_groups
+from whole_support import audit, witnesses, chapter_counts, milestones, spanning_groups, outside_paths
 
 
 class Support(unittest.TestCase):
@@ -58,6 +58,18 @@ class Support(unittest.TestCase):
         self.assertIn((30, 1195, 758), rows)
         self.assertIn((50, 1992, 1555), rows)
         self.assertIn((100, 3983, 3546), rows)
+
+    def test_unreached_entries_retain_their_proofs_and_catalog_order(self):
+        exported = {("C", "c"): "3", ("A", "a"): "1", ("B", "b"): "2"}
+        refs = ["1", "2", "3"]
+        self.assertEqual(outside_paths(refs, {"2"}, exported),
+                         [("1", "A", "a"), ("3", "C", "c")])
+        self.assertEqual(outside_paths(refs, set(refs), exported), [])
+        with self.assertRaisesRegex(ValueError, "Unknown catalog"):
+            outside_paths(refs, {"5"}, exported)
+        exported["A", "d"] = "1"
+        with self.assertRaisesRegex(ValueError, "unique local proof"):
+            outside_paths(refs, set(), exported)
 
     def test_graph_definition_is_not_a_proof(self):
         self.names[self.module] = set()

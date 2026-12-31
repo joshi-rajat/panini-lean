@@ -202,6 +202,11 @@ The proof recovers *gomatī*, *jalam*, *pibati* and *atra* from
 The [chapter breakdown](reports/whole-support.md#which-individual-results-draw-on-all-eight-chapters)
 shows when a single theorem uses local results from all eight chapters.
 
+Can a word in another sentence reveal where to split the text?
+[The joint reader](docs/whole-grammar.md#can-another-sentence-settle-the-missing-breaks)
+checks when this works. The [remaining entries](reports/whole-gaps.csv)
+list the existing local proofs outside the selected derivations.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.
