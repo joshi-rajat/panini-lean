@@ -1617,6 +1617,37 @@ participant analysis or make a general claim about the necessity of
 8.1.46. Try `lake env lean --run tools/Manye.lean`, or add
 `-- manye bhokṣyase` to inspect just that pair.
 
+## Which word receives the low pitch?
+
+[AfterVerb](../Panini/Whole/GotraPair.lean) places one noun immediately after
+a finite group. The noun's identity and sense feed both sides of the junction.
+Rule 8.1.27 can lower the noun after a finite verb. Membership in the same
+class can protect the verb under 8.1.57 and excludes the censure operation
+of 8.1.69. The noun has its own opening position. The finite group still
+checks the attachment and status of every preceding particle. The
+`outputs` theorem gives both directions for the pair of resulting contours.
+
+[GotraCensure](../Panini/Whole/GotraCensure.lean) compares two analyses of
+direct criticism of a nonplural action inside a verse unit, without another
+lowering from praise. The verb must be eligible for 8.1.28 and have the
+non-preverb predecessor required for protection. This excludes an attached
+prefix. A listed noun leaves the verb unchanged and takes low pitch itself,
+with retention also allowed for *nāma*. Outside that class the verb takes low
+pitch and the noun keeps its pitch.
+
+Compare just the pitches, starting with the same incoming tones on each
+side. A shared output requires the verb to be entirely low already and
+either a low noun or the *nāma* option. The two sets of outputs coincide
+exactly when **both** words are already entirely low. The distinction
+between a single observation and the whole set matters here.
+
+[Five constructed probes](../Panini/Whole/GotraExamples.lean) use H for high and
+L for low. With *pacati* HLL and a noun HL, *gotra* gives HLL + LL, *nāma*
+also allows HLL + HL, and *pūti* gives LLL + HL. Adding *pra* before *pacati*
+in the *gotra* case gives H + LLL + LL. Starting a new verse at the noun
+instead gives HLL + HL. These tests supply word identities, senses and
+incoming pitches. They make no claim of attestation or of phonetic sandhi.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

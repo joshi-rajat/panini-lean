@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 122 selected theorems have paths to 322 distinct local rule proofs among 3,983 catalog entries.
+The 125 selected theorems have paths to 323 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -128,6 +128,9 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Ending-based participants can mask the special accent rule | [`Manye.identical`](../Panini/Whole/ManyeCompare.lean) | 56 |
 | Conditions distinguishing the special rule on discourse participants | [`Manye.separates`](../Panini/Whole/ManyeCompare.lean) | 56 |
 | Recover a joking or serious reading from two word forms | [`Manye.reads`](../Panini/Whole/ManyeRead.lean) | 56 |
+| Pitch pairs for a finite group and its following noun | [`AfterVerb.outputs`](../Panini/Whole/GotraPair.lean) | 87 |
+| A shared contour pair under two analyses of criticism | [`AfterVerb.recognition`](../Panini/Whole/GotraCensure.lean) | 87 |
+| When the pitch sets match across two kinds of criticism | [`AfterVerb.languages`](../Panini/Whole/GotraCensure.lean) | 87 |
 
 ## What the numbers mean
 

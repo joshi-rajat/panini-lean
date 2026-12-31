@@ -1,3 +1,9 @@
+import Panini.Whole.GotraNoun
+import Panini.Whole.GotraPair
+import Panini.Whole.GotraScope
+import Panini.Whole.GotraSound
+import Panini.Whole.GotraCensure
+import Panini.Whole.GotraExamples
 import Panini.Whole.ManyePair
 import Panini.Whole.ManyeWords
 import Panini.Whole.ManyeSite

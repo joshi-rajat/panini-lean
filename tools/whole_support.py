@@ -261,6 +261,12 @@ ROOTS = (
      "1.4.106 3.4.79 3.4.80 6.1.97 8.1.46 8.1.51"),
     ("Manye.reads", "Recover a joking or serious reading from two word forms",
      "1.4.106 3.4.79 3.4.80 6.1.97 8.1.46 8.1.51"),
+    ("AfterVerb.outputs", "Pitch pairs for a finite group and its following noun",
+     "1.4.59 8.1.27 8.1.28 8.1.57 8.1.68 8.1.69 8.1.70 8.1.71"),
+    ("AfterVerb.recognition", "A shared contour pair under two analyses of criticism",
+     "8.1.27 8.1.57 8.1.69"),
+    ("AfterVerb.languages", "When the pitch sets match across two kinds of criticism",
+     "8.1.27 8.1.57 8.1.69"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
