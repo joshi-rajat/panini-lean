@@ -1,6 +1,6 @@
 # Connections between models
 
-2970 theorems link 580 modules, including 200 numbered modules. The list has 3678 checked pairs of dependencies, counting each theorem separately.
+2974 theorems link 584 modules, including 200 numbered modules. The list has 3682 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -19105,6 +19105,34 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.GenLoc](../Panini/Whole/GenLoc.lean)  `Panini.Whole.Related.common` → `Panini.Whole.GenLoc.no_instrument`
 - [Panini.Whole.RoleCase](../Panini/Whole/RoleCase.lean)  `Panini.Whole.Related.common` → `Panini.Whole.Related.asRelation`
+
+## [RuCells](../Panini/Whole/RuCells.lean)
+
+**`derives`**  Exactly the underlying final-as cells licensed by the construction continue through the competing external sound changes.
+
+- [Panini.Whole.PrePause](../Panini/Whole/PrePause.lean)  `Panini.Whole.Ru.Noun.derives` → `Panini.Whole.Construction.Before`
+- [Panini.Whole.RuGrammar](../Panini/Whole/RuGrammar.lean)  `Panini.Whole.Ru.Noun.derives` → `Panini.Whole.Ru.Permitted`
+
+## [RuCompetition](../Panini/Whole/RuCompetition.lean)
+
+**`total`**  Derive a unique next operation at every final short as for all visibility and priority choices.
+
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.Ru.total` → `Panini.Whole.Ru.offers` → `Panini.Whole.Ru.early` → `Panini.Certified.Hiatus.atShort`
+- [Panini.Whole.Visibility](../Panini/Whole/Visibility.lean)  `Panini.Whole.Ru.total` → `Panini.Whole.Ru.offers` → `Panini.Whole.Ru.early_iff` → `Panini.Whole.Visibility.Result`
+
+## [RuInverse](../Panini/Whole/RuInverse.lean)
+
+**`inverse`**  Five possible cells and one extracted body recover the complete connected nominal histories for every cardinal count.
+
+- [Panini.Whole.RuCells](../Panini/Whole/RuCells.lean)  `Panini.Whole.Ru.Noun.inverse` → `Panini.Whole.Ru.Noun.Derives`
+- [Panini.Whole.RuExtract](../Panini/Whole/RuExtract.lean)  `Panini.Whole.Ru.Noun.inverse` → `Panini.Whole.Ru.Noun.analyze` → `Panini.Whole.Ru.extract`
+
+## [RuTests](../Panini/Whole/RuTests.lean)
+
+**`histories`**  The unexpressed source admits either gender at any plural count, and the expressed role admits the hypothetical long nominative stem at count one.
+
+- [Panini.Whole.Arguments](../Panini/Whole/Arguments.lean)  `Panini.Whole.Ru.Noun.histories` → `Panini.Whole.Arguments.simple`
+- [Panini.Whole.RuInverse](../Panini/Whole/RuInverse.lean)  `Panini.Whole.Ru.Noun.histories` → `Panini.Whole.Ru.Noun.Analysis`
 
 ## [SatBound](../Panini/Whole/SatBound.lean)
 

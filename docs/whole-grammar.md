@@ -1843,6 +1843,71 @@ doubling, external sandhi and dictionary validation. It assumes the graph
 and the order used for display. The parser does not infer the graph from
 natural prose.
 
+## When can an earlier operation see the result of a later one?
+
+[Ru](../Panini/Whole/RuView.lean) starts from underlying short *-as* at
+a pada boundary. The ordinary visibility rule 8.2.1 hides the change of
+*s* to tagged *r* (8.2.66) from the earlier 6.1.113 and 6.1.114. The
+[Kāśikā and Nyāsa on 6.1.113](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.113.htm)
+explain why expressly referring to *ru* makes this change visible.
+The model gives the [continuation at 6.1.114](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.114.htm)
+the same access. These two exceptions are separate from giving the more
+specific *u* precedence over *y* from 8.3.17.
+
+| Next input | Count | Result under the selected reading |
+| --- | ---: | --- |
+| Short *a* | 1 | *u*, then *a + u → o*, then test whether *o* absorbs *a* |
+| *haś* consonant | 20 | *u*, then *o* |
+| Other vowel | 12 | *y*, subject to light articulation and loss |
+| Hard onset or pause | 14 | Visarga at this stage |
+
+[The procedure](../Panini/Whole/RuFinish.lean) uses the first two phones
+of the right word. It checks the constituent and visibility effects of
+each merger (6.1.84–87, 109). The seven conditions of 6.1.115–121 can
+block the second merger. All applicable reasons are recorded. For instance
+the key *uras* remains available in Yajus even though *o* has formed.
+The *y* path distinguishes light pronunciation, full pronunciation and
+deletion (8.3.18–19), with mandatory loss before the particle *uñ* or a
+*haś* consonant (8.3.21–22). The last case matters for the counterfactuals.
+
+[The experiment](../Panini/Whole/RuData.lean) varies both access decisions
+and the priority of *u* over *y*. The eight settings yield four behaviors.
+At any fixed input their written results coincide completely or have no
+spelling in common. For observations consistent with one setting, the
+behavior can be recovered exactly when the data include a short *a* onset
+and a *haś* onset. One example of each suffices. The pair *vṛkṣotra*
+and *yaśobhaga*, given *vṛkṣas + atra* and *yaśas + bhaga*, uniquely selects
+the stated reading in this family. Some other behaviors have several
+indistinguishable settings. These are predictions of an explicit comparison,
+not a test of all analyses of 8.2.1.
+
+[The decoder](../Panini/Whole/RuExtract.lean) takes the joined spelling
+and the known right phones. It recovers the unchanged body preceding *-as*
+even with unknown pronunciation, priority, access and register.
+[The connection to declension](../Panini/Whole/RuNoun.lean) uses the actual
+underlying ending before pause. Across the 42 ordinary cells it admits
+masculine nominative singular and the dative and ablative plurals of
+either gender. Open spelling analysis has exactly zero, one or five answers.
+Every plural candidate brings along both genders of both plural cases
+and a possible longer nominative stem.
+
+For *devebhyotra* given *atra*, an unexpressed source selects the two
+ablative plural readings of *deva*. A source already conveyed by the finite
+verb leaves only the hypothetical nominative *devebhya*. The [checked
+histories](../Panini/Whole/RuTests.lean) cover arbitrary counts. The test
+of prior expression in this simple argument construction leaves at most
+two candidates for any input. The spelling tests impose no dictionary.
+
+Run `lake env lean --run tools/Ru.lean`. With `--check-all` it checks
+752 contacts (47 onsets including pause, eight settings, two annotation
+sets), 126 noun inputs across three contacts and separate recitation
+controls. Removing both access exceptions changes 21 of 47 ordinary
+contacts. Citation keys, right-side analysis, accent and recitation context
+are supplied. Joined strings omit spaces and avagraha. They do not merge
+new hiatus created by glide deletion. Pluta, other final vowels, other
+word-specific exceptions, further visarga changes and accent realization
+remain outside this stage.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

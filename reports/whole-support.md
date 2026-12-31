@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 146 selected theorems have paths to 370 distinct local rule proofs among 3,983 catalog entries.
+The 152 selected theorems have paths to 382 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -152,6 +152,12 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | The case and the particle count cannot both be ambiguous | [`Pari.exclusive`](../Panini/Whole/PariReadback.lean) | 24 |
 | Sharp maximum of 24 analyses with a single free pari | [`Pari.one`](../Panini/Whole/PariSharp.lean) | 24 |
 | Sharp maximum of four analyses with repeated pari | [`Pari.two`](../Panini/Whole/PariSharp.lean) | 24 |
+| Competing ru observers classify the next edit on every ordinary onset and at pause | [`Ru.total`](../Panini/Whole/RuCompetition.lean) | 8 |
+| Short as through glide treatments and seven grounds of preservation | [`Ru.sound_complete`](../Panini/Whole/RuGrammar.lean) | 24 |
+| Exactly which observation sets identify every final-as policy behavior | [`Ru.necessary`](../Panini/Whole/RuData.lean) | 24 |
+| Recover the unchanged body even with unknown visibility and priority | [`Ru.collision`](../Panini/Whole/RuExtract.lean) | 24 |
+| Five ordinary noun candidates suffice before a known next word | [`Ru.Noun.inverse`](../Panini/Whole/RuInverse.lean) | 27 |
+| Positive and contrasting role histories in a connected spelling | [`Ru.Noun.histories`](../Panini/Whole/RuTests.lean) | 34 |
 
 ## What the numbers mean
 

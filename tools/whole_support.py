@@ -310,6 +310,19 @@ ROOTS = (
      "2.3.8 8.1.5"),
     ("Pari.two", "Sharp maximum of four analyses with repeated pari",
      "2.3.10 8.1.5"),
+    ("Ru.total", "Competing ru observers classify the next edit on every ordinary onset and at pause",
+     "6.1.113 6.1.114 8.2.1 8.2.66 8.3.15 8.3.17"),
+    ("Ru.sound_complete", "Short as through glide treatments and seven grounds of preservation",
+     "6.1.84 6.1.85 6.1.86 6.1.87 6.1.109 6.1.113 6.1.114 6.1.115 6.1.116 6.1.117 6.1.118 6.1.119 6.1.120 6.1.121 "
+     "8.2.1 8.2.66 8.3.15 8.3.17 8.3.18 8.3.19 8.3.21 8.3.22"),
+    ("Ru.necessary", "Exactly which observation sets identify every final-as policy behavior",
+     "6.1.113 6.1.114 8.2.1 8.3.17 8.3.22"),
+    ("Ru.collision", "Recover the unchanged body even with unknown visibility and priority",
+     "6.1.109 6.1.113 6.1.114 8.3.17"),
+    ("Ru.Noun.inverse", "Five ordinary noun candidates suffice before a known next word",
+     "1.4.21 1.4.22 4.1.2 6.1.113 6.1.114 8.2.66"),
+    ("Ru.Noun.histories", "Positive and contrasting role histories in a connected spelling",
+     "2.3.1 2.3.46 4.1.2 6.1.113 8.2.66"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
