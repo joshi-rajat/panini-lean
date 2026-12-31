@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 40 selected theorems have paths to 123 distinct local rule proofs among 3,983 catalog entries.
+The 44 selected theorems have paths to 134 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -46,6 +46,10 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Both structural decisions for a joined place spelling | [`Meal.read_structure`](../Panini/Whole/MealStructure.lean) | 47 |
 | A recovered participial object remains separate | [`Participle.structure_iff`](../Panini/Whole/SatStructure.lean) | 44 |
 | Agent expression, lexical restoration and special use of aka | [`Aka.compound_iff`](../Panini/Whole/Aka.lean) | 24 |
+| Residual genitive under a specified governor | [`Residual.routes_iff`](../Panini/Whole/Residual.lean) | 11 |
+| Member order, stem status, gender and internal endings | [`Internal.modes`](../Panini/Whole/Internal.lean) | 11 |
+| Separate words and genitive compounds before p | [`Pairs.certified`](../Panini/Whole/PairReplay.lean) | 49 |
+| Recover compatible histories in the combined reader | [`Joined.complete`](../Panini/Whole/Joined.lean) | 65 |
 
 ## What the numbers mean
 

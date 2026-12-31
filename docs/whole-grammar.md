@@ -555,7 +555,7 @@ of which readings are acceptable in a text remains open.
 
 ## Reading a joined expression
 
-The [reader](../Panini/Whole/Phrases.lean) takes a continuous IAST string.
+The [first three constructions](../Panini/Whole/Phrases.lean) take a continuous IAST string.
 The caller supplies no count, voice, or choice of construction.
 
 | Construction | Readings | Joined spellings |
@@ -648,13 +648,76 @@ and the linguistic inputs still need independent review.
   livelihood example. Marking an agent of a different event has no
   effect on the competition.
 
-These decisions concern only the genitive *tatpuruṣa* route. They end
-at the structural plan. A plan with separate words retains the original
+These structural decisions concern only the genitive *tatpuruṣa* route. The next section follows three pairs beyond that plan. A plan with separate words retains the original
 expression. An empty list means there was no eligible input to that
 route. The adapter assumes an analyzed nominative head, its lexical
 key, referent and meaning. Its unclassified formation slot is for
 ordinary unlisted heads outside further restrictions. It cannot
 classify arbitrary Sanskrit derivatives from their spelling.
+
+## What does a lost ending hide?
+
+Consider *caurasyaputraḥ*. The first word has the ending expected
+of a singular genitive. That still leaves three readings in the
+[small vocabulary](../Panini/Whole/PairStories.lean).
+
+| Intended use | Structure | Treatment of the genitive |
+| --- | --- | --- |
+| Ordinary | Separate words | Pronounced |
+| Insult | Separate words | Pronounced |
+| Insult | Compound | Retained by the option in 6.3.22 |
+
+Now read *cauraputraḥ*. The head is still singular. With no internal
+ending, either use and **all three dependent numbers** give that same
+spelling. These six analyses count grammatical inputs. They make no
+claim about which combinations are plausible as family relationships.
+
+The [input check](../Panini/Whole/Residual.lean) tests a directed
+dependency under 2.3.50 for *caura* and *putra*. Two other pairs use
+objects of agent nouns in *aka*. In this vocabulary *deva* and
+*pūjaka* can remain separate or compound. For *odana* and *pācaka*,
+the ordinary use keeps the words separate and the livelihood reading
+requires a compound.
+
+The [member order](../Panini/Whole/MemberOrder.lean) follows the
+nominal citation of the genitive in 2.2.8. In a compound, 2.4.71
+removes the internal nominative ending. The [retention test](../Panini/Whole/Retention.lean)
+checks 6.3.21–24 before deleting the genitive. In the overlapping
+case, each optional rule relaxes only its corresponding demand.
+The kinship and learning exceptions have their own structural tests
+outside this three-pair vocabulary.
+
+The [generator](../Panini/Whole/PairRun.lean) rejects either zero
+count. Every admitted plan finishes. It inflects the combined stem
+after deletion. When the genitive is retained, it realizes the first
+member before *p* and uses the ordinary masculine nominative endings
+on the right. We assume these lexical readings, no further ordering
+or gender exceptions, ordinary short-*a* inflection, and no additional
+compound-specific changes. The three right-hand stems are supplied.
+
+Lean proves an [exact criterion for overlap](../Panini/Whole/PairView.lean).
+Two admitted readings share a spelling precisely if the lexical pair,
+head number and visible dependent number agree. The last field is
+empty for a deleted genitive. Sharing even one spelling implies
+equality of the entire sets of spellings. The [inverse](../Panini/Whole/PairReader.lean)
+returns zero, one, three or six readings for any string.
+
+| Reader component | Grammatical readings | Spellings | Recorded paths |
+| --- | ---: | ---: | ---: |
+| Three earlier constructions | 99 | 196 | 196 |
+| Three pairs with five uses | 81 | 54 | 111 |
+| Combined | 180 | 250 | 307 |
+
+The [combined reader](../Panini/Whole/Joined.lean) writes *ḥ* and
+*ḫ* separately before *p*. Writing both as *ḥ* gives 45 spellings
+for the three new pairs. Plural *ṃ* and *m* remain distinct.
+Each path uses one representative count for a plural. The path
+count describes the executable inventory, without counting every
+possible raw count or every ordering of the noun steps.
+
+```sh
+lake env lean --run tools/Phrase.lean -- caurasyaputraḥ cauraputraḥ devayoḫpūjakaḥ
+```
 
 ## Open obligations
 

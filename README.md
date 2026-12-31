@@ -106,15 +106,18 @@ genitive and a plural accusative depends on how the governing participle was for
 
 ### Can we read a whole phrase?
 
-For three fixed constructions, the [phrase reader](tools/Phrase.lean)
-accepts 196 joined spellings. It finds the construction and grammatical
-numbers from the string alone and replays one compatible derivation.
-[See what remains unknown](docs/whole-grammar.md#reading-a-joined-expression).
-The [order proof](docs/whole-grammar.md#can-the-nouns-be-derived-in-either-order)
-also checks every way of interleaving two stages on the dependent nouns.
+The [phrase reader](tools/Phrase.lean) recognizes 250 joined spellings.
+For *cauraputraḥ*, the head is singular. The ending of the first member
+has disappeared, so **singular, dual and plural all give the same text**.
+With the two uses modeled here, the reader returns six readings.
+[Compare the three readings of *caurasyaputraḥ*](docs/whole-grammar.md#what-does-a-lost-ending-hide).
+
+For the [earlier three constructions](docs/whole-grammar.md#reading-a-joined-expression),
+the spelling identifies a single reading. The [order proof](docs/whole-grammar.md#can-the-nouns-be-derived-in-either-order)
+also checks every way of interleaving two stages on their dependent nouns.
 
 ```sh
-lake env lean --run tools/Phrase.lean -- devobālenaphalaṃpācayate
+lake env lean --run tools/Phrase.lean -- devobālenaphalaṃpācayate cauraputraḥ
 ```
 
 An uninterrupted spelling can still contain separate words.

@@ -1,6 +1,6 @@
 # Connections between models
 
-2874 theorems link 470 modules, including 200 numbered modules. The list has 3582 checked pairs of dependencies, counting each theorem separately.
+2883 theorems link 484 modules, including 200 numbered modules. The list has 3591 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18314,6 +18314,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Integration.Engine](../Panini/Integration/Engine.lean)  `Panini.Whole.Interleave.all_orders` → `Panini.Integration.Engine.System`
 - [Panini.Whole.Ranked](../Panini/Whole/Ranked.lean)  `Panini.Whole.Interleave.all_orders` → `Panini.Whole.Implements`
 
+## [Internal](../Panini/Whole/Internal.lean)
+
+**`modes`**  A free pair keeps its own endings. For a compound check the order, agreement, stem status, loss of the inner head ending and permitted treatment of the genitive.
+
+- [Panini.Whole.MemberOrder](../Panini/Whole/MemberOrder.lean)  `Panini.Whole.Internal.modes` → `Panini.Whole.Internal.Aligned` → `Panini.Whole.MemberOrder.Pair.left`
+- [Panini.Whole.Retention](../Panini/Whole/Retention.lean)  `Panini.Whole.Internal.modes` → `Panini.Whole.Internal.Aligned` → `Panini.Whole.Retention.Site.left`
+
+## [Joined](../Panini/Whole/Joined.lean)
+
+**`complete`**  A string is generated from a given input precisely when a checked history in the shared reader agrees with that input.
+
+- [Panini.Whole.PairReplay](../Panini/Whole/PairReplay.lean)  `Panini.Whole.Joined.complete` → `Panini.Whole.Pairs.Trail`
+- [Panini.Whole.PhraseReplay](../Panini/Whole/PhraseReplay.lean)  `Panini.Whole.Joined.complete` → `Panini.Whole.Phrases.Trail`
+
 ## [Joint](../Panini/Whole/Joint.lean)
 
 **`no_intersection`**  A simultaneous bundle cannot be implemented by intersecting the two ordinary unexpressed surface languages.
@@ -18416,6 +18430,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Means.reading` → `Panini.Whole.Cases.Test.allows` → `Panini.Certified.CaseAssignment.Query`
 - [Panini.Whole.Lexical](../Panini/Whole/Lexical.lean)  `Panini.Whole.Means.reading` → `Panini.Whole.Lexical.all`
 
+## [MemberOrder](../Panini/Whole/MemberOrder.lean)
+
+**`placement`**  The case used to cite the genitive in 2.2.8 fixes the first occurrence and the complete order even among arbitrary proposed member lists.
+
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.MemberOrder.placement` → `Panini.Certified.Coordination.Class.tatpurusa`
+- [Panini.Certified.Quantity](../Panini/Certified/Quantity.lean)  `Panini.Whole.MemberOrder.placement` → `Panini.Whole.MemberOrder.determined` → `Panini.Certified.Quantity.nominated`
+
 ## [Nominal](../Panini/Whole/Nominal.lean)
 
 **`agreement`**  All words agree in order and multiplicity, even when either the spelling or the count is rejected.
@@ -18467,6 +18488,34 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.PastStems](../Panini/Certified/PastStems.lean)  `Panini.Whole.Origin.material` → `Panini.Certified.PastStems.Marker.sap`
 - [Panini.Derivation.Markers](../Panini/Derivation/Markers.lean)  `Panini.Whole.Origin.material` → `Panini.Derivation.Markers.Reading.series`
+
+## [PairReplay](../Panini/Whole/PairReplay.lean)
+
+**`certified`**  Recheck both histories and account for the pronunciation choices represented by each spelling.
+
+- [Panini.Whole.PairBoundary](../Panini/Whole/PairBoundary.lean)  `Panini.Whole.Pairs.certified` → `Panini.Whole.Pairs.Edge`
+- [Panini.Whole.PairRun](../Panini/Whole/PairRun.lean)  `Panini.Whole.Pairs.certified` → `Panini.Whole.Pairs.Admits`
+
+## [PairRun](../Panini/Whole/PairRun.lean)
+
+**`run_iff`**  Generate exactly the histories that meet case, structural and boundary conditions, including both empty-input checks.
+
+- [Panini.Whole.PairParts](../Panini/Whole/PairParts.lean)  `Panini.Whole.Pairs.run_iff` → `Panini.Whole.Pairs.Input`
+- [Panini.Whole.PairStories](../Panini/Whole/PairStories.lean)  `Panini.Whole.Pairs.run_iff` → `Panini.Whole.Pairs.table`
+
+## [PairStories](../Panini/Whole/PairStories.lean)
+
+**`modes_iff`**  Compare empty, optional, mandatory and retaining genitive routes on five readings using the actual raw dependent count.
+
+- [Panini.Whole.Aka](../Panini/Whole/Aka.lean)  `Panini.Whole.Pairs.modes_iff` → `Panini.Whole.Pairs.alternatives` → `Panini.Whole.Aka.run`
+- [Panini.Whole.Internal](../Panini/Whole/Internal.lean)  `Panini.Whole.Pairs.modes_iff` → `Panini.Whole.Internal.Effect`
+
+## [PairView](../Panini/Whole/PairView.lean)
+
+**`reading_iff`**  A derivable string recovers the pair and the head number and shows the dependent number precisely when the genitive survives.
+
+- [Panini.Whole.PairRun](../Panini/Whole/PairRun.lean)  `Panini.Whole.Pairs.reading_iff` → `Panini.Whole.Pairs.Admits`
+- [Panini.Whole.UniqueRow](../Panini/Whole/UniqueRow.lean)  `Panini.Whole.Pairs.reading_iff` → `Panini.Whole.Pairs.identify_iff` → `Panini.Whole.UniqueRow.recover`
 
 ## [Participants](../Panini/Whole/Participants.lean)
 
@@ -18525,12 +18574,26 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Alternating](../Panini/Whole/Alternating.lean)  `Panini.Whole.Nouns.replay_iff` → `Panini.Whole.Nouns.Legal` → `Panini.Whole.Alternating.original`
 - [Panini.Whole.LocalWitness](../Panini/Whole/LocalWitness.lean)  `Panini.Whole.Nouns.replay_iff` → `Panini.Whole.Nouns.verify` → `Panini.Whole.Evidence.replay`
 
+## [Residual](../Panini/Whole/Residual.lean)
+
+**`routes_iff`**  Only the demands on the specified dependent under this governor can license the ordinary genitive compound construction.
+
+- [Panini.Certified.CaseOptions](../Panini/Certified/CaseOptions.lean)  `Panini.Whole.Residual.routes_iff` → `Panini.Whole.Residual.Connects` → `Panini.Certified.CaseOptions.Dependency`
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.Residual.routes_iff` → `Panini.Whole.GenitiveJoin.plans`
+
 ## [Resolution](../Panini/Whole/Resolution.lean)
 
 **`resolve_exact`**  Compare all live edits and the remaining nominal contacts to a separate 42-cell specification before pause.
 
 - [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Nominal.resolve_exact` → `Panini.Whole.Nominal.Affixed.gender` → `Panini.Grammar.Paradigm.Gender`
 - [Panini.Whole.Boundary](../Panini/Whole/Boundary.lean)  `Panini.Whole.Nominal.resolve_exact` → `Panini.Whole.Boundary.Slot`
+
+## [Retention](../Panini/Whole/Retention.lean)
+
+**`choices_iff`**  The general internal luk proposal competes with four scoped retention rules at the same genitive and number.
+
+- [Panini.Certified.RootChanges](../Panini/Certified/RootChanges.lean)  `Panini.Whole.Retention.choices_iff` → `Panini.Whole.Retention.drop` → `Panini.Certified.RootChanges.internalLuk`
+- [Panini.Certified.WordJoins](../Panini/Certified/WordJoins.lean)  `Panini.Whole.Retention.choices_iff` → `Panini.Whole.Retention.Drop` → `Panini.Whole.Retention.Related` → `Panini.Certified.WordJoins.FinalR`
 
 ## [Rewriting](../Panini/Whole/Rewriting.lean)
 

@@ -89,6 +89,16 @@ ROOTS = (
      "2.2.8 2.2.11 2.3.69 3.2.127 3.2.131"),
     ("Aka.compound_iff", "Agent expression, lexical restoration and special use of aka",
      "2.2.8 2.2.9 2.2.14 2.2.16 2.2.17 2.3.1 2.3.65 2.3.66 2.3.70"),
+    ("Residual.routes_iff", "Residual genitive under a specified governor",
+     "2.2.8 2.3.50"),
+    ("Internal.modes", "Member order, stem status, gender and internal endings",
+     "1.2.43 1.2.46 2.2.30 2.3.46 2.4.26 2.4.71 6.3.1 6.3.21 6.3.22 6.3.23 6.3.24"),
+    ("Pairs.certified", "Separate words and genitive compounds before p",
+     "1.2.43 1.2.46 1.4.21 1.4.22 2.2.8 2.2.9 2.2.16 2.2.17 2.2.30 2.3.46 "
+     "2.3.50 2.3.65 2.3.70 2.4.26 2.4.71 4.1.2 6.3.21 6.3.22 8.2.66 8.3.15 "
+     "8.3.23 8.3.37 8.4.59"),
+    ("Joined.complete", "Recover compatible histories in the combined reader",
+     "1.2.43 1.3.74 2.2.30 2.3.50 2.3.68 2.4.71 3.4.76 4.1.2 6.3.22"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
