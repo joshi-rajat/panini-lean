@@ -393,6 +393,12 @@ ROOTS = (
      "1.1.22 1.1.38 1.3.1 1.3.2 1.3.3 1.3.5 1.3.8 1.3.9 1.3.72 1.3.77 1.3.78 1.4.18 1.4.101 1.4.102 3.1.68 3.2.123 3.4.78 3.4.79 3.4.113 5.3.56 5.3.57 5.3.58 5.4.11 6.1.77 6.1.78 6.4.148 8.1.1 8.1.2 8.1.3 8.1.4 8.1.28"),
     ("Nitya.compatible", "Exact range of episode counts for every compatible spelling and interval",
      "1.3.72 3.2.123 5.3.57 8.1.1 8.1.4"),
+    ("Naya.exact", "Both endings of the second singular command of ṇīñ with four linked preverbs",
+     "1.2.4 1.3.1 1.3.3 1.3.4 1.3.9 1.3.36 1.3.37 1.3.72 1.3.77 1.3.78 1.4.59 1.4.60 1.4.80 3.1.68 3.3.162 3.4.69 3.4.77 3.4.78 3.4.79 3.4.80 3.4.87 3.4.90 3.4.91 3.4.113 6.1.65 6.1.77 6.1.78 6.4.105 7.3.84 8.4.14 8.4.16"),
+    ("Naya.reading", "All compatible rule answers behind a written command",
+     "1.3.36 1.3.37 1.3.72 1.3.77 1.3.78 3.3.162 8.4.14"),
+    ("Naya.optimal", "Necessity of three isolated evidence tests even with adaptive observation",
+     "1.3.36 1.3.37 1.3.72 1.3.77 1.3.78 3.3.162"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

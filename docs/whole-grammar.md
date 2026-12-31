@@ -2288,6 +2288,66 @@ Check mode compares 3,780 requests with independent expected forms,
 including 336 admitted and 24 with two choices. It also checks
 thousand-episode histories, malformed inputs and mixed copies.
 
+## A command, its preverb and the reasons for its ending
+
+Start with [ṇīñ](https://sanskritvidya.com/read/dhatupatha/1/1049)
+in a supplied bhvādi list. [NayaGrammar](../Panini/Whole/NayaGrammar.lean)
+checks the ordinary second singular agent in the loṭ branch of
+[3.3.162](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.162.htm).
+The input gives the event, addressee, speech act, meaning and
+preverb dependencies. It excludes other independent grounds, moods,
+special command substitutions and metrical usage.
+
+1. Keep the ñ marker after deletion for 1.3.72 and 77. A separate
+   demand under [1.3.36](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.36.htm)
+   or [1.3.37](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.37.htm)
+   survives the option concerning a spoken beneficiary. This is the
+   chosen interpretation of overlapping grants. If no mandatory
+   ground survives, use the residue test before offering either the
+   active alone or both series.
+2. Preserve the initial ṇ in the citation alongside the dental n
+   of [6.1.65](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.65.htm).
+   The command endings lack p, but śap has it. Applying the marker test
+   to the wrong suffix would lose [guṇa](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.84.htm).
+   [6.1.78](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.78.htm)
+   gives *naya* from *ne* and *a*. Active *sip* yields
+   [hi](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.87.htm)
+   which [disappears after short a](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.105.htm).
+   Middle *thās* yields *se*, then
+   [sva](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.91.htm).
+3. [8.4.14](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.14.htm)
+   uses the original ṇ and the dependency. Across *ā, upa, pra, pari*
+   the active list is *ānaya, upanaya, praṇaya, pariṇaya*. Each has
+   a corresponding middle in *-sva*. These are morphological
+   predictions. The model assumes that the supplied prefix, senses
+   and arguments can occur together. The command projection ends
+   before sentence accent and external contact.
+
+[NayaReader](../Panini/Whole/NayaReader.lean) inverts the eight
+spellings. The four answers to 1.3.36, 37, 72 and 77 have 12 possible
+combinations in the input model. A single active form fits two and a
+single middle form fits eleven. Even when the entire output list
+contains just the middle, **ten combinations remain**. This counts
+rule answers. Different records can describe one interpretation and
+the model permits combinations without corpus evidence.
+
+[NayaAdaptive](../Panini/Whole/NayaAdaptive.lean) studies a controlled
+experiment on this program. Keep any subset of the three lists of
+senses, object information and result facts, including any spoken
+cue in the result list. Observe the entire output list. Testing each
+list alone recovers all four answers. All three isolated tests are
+indispensable in the worst case, even for a well-founded decision tree
+that chooses later tests from earlier answers. When three independent
+grounds each demand the middle, retaining a second one hides whether
+the first one was present. This bound depends on the stated operations
+and the independent inputs. It makes no claim about experimental
+access to a speaker’s intentions.
+
+Run `lake env lean --run tools/Naya.lean` for a sample intervention.
+Check mode compares 384 selections producing 420 forms, 36 selections
+with both endings. It also tests event identity, initiation, object
+location, missing dependencies, agreement and altered spellings.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

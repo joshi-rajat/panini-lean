@@ -1,6 +1,6 @@
 # Connections between models
 
-2983 theorems link 595 modules, including 200 numbered modules. The list has 3691 checked pairs of dependencies, counting each theorem separately.
+2987 theorems link 600 modules, including 200 numbered modules. The list has 3695 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18804,6 +18804,34 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Bracketings](../Panini/Whole/Bracketings.lean)  `Panini.Whole.CompoundText.multiply` → `Panini.Whole.CompoundText.shared`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.CompoundText.multiply` → `Panini.Whole.CompoundText.finishes_once` → `Panini.Whole.Nominal.History`
+
+## [NayaCore](../Panini/Whole/NayaCore.lean)
+
+**`stem`**  The vowel expansion supplies the short a context in which only hi disappears.
+
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.Naya.stem` → `Panini.Certified.Sandhi.BeforeVowel`
+- [Panini.Certified.StemElisions](../Panini/Certified/StemElisions.lean)  `Panini.Whole.Naya.stem` → `Panini.Certified.StemElisions.AfterA`
+
+## [NayaGrammar](../Panini/Whole/NayaGrammar.lean)
+
+**`exact`**  Every proposed command trace agrees with the licensed series, the four decisions, the stem and the prefixed spelling.
+
+- [Panini.Whole.NayaCore](../Panini/Whole/NayaCore.lean)  `Panini.Whole.Naya.exact` → `Panini.Whole.Naya.Evidence` → `Panini.Whole.Naya.History`
+- [Panini.Whole.NayaVoice](../Panini/Whole/NayaVoice.lean)  `Panini.Whole.Naya.exact` → `Panini.Whole.Naya.Permits`
+
+## [NayaSign](../Panini/Whole/NayaSign.lean)
+
+**`graded`**  Substituting the ending's pit status for śap would forbid the verified root grade.
+
+- [Panini.Batch.B175](../Panini/Batch/B175.lean)  `Panini.Whole.Naya.graded` → `Panini.Batch.B175.Affix.pit`
+- [Panini.Certified.VerbAlternation](../Panini/Certified/VerbAlternation.lean)  `Panini.Whole.Naya.graded` → `Panini.Certified.VerbAlternation.Regular`
+
+## [NayaVoice](../Panini/Whole/NayaVoice.lean)
+
+**`voices`**  Feed separate grants for ṇīñ into the residue test before exercising the beneficiary option.
+
+- [Panini.Certified.RemainingVoices](../Panini/Certified/RemainingVoices.lean)  `Panini.Whole.Naya.voices` → `Panini.Certified.RemainingVoices.defaultRun`
+- [Panini.Certified.Voices](../Panini/Certified/Voices.lean)  `Panini.Whole.Naya.voices` → `Panini.Whole.Naya.Internal` → `Panini.Certified.Voices.Argument`
 
 ## [NearAdhas](../Panini/Whole/NearAdhas.lean)
 
