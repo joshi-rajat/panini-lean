@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 732 selected theorems have paths to 2563 distinct local rule proofs among 3,983 catalog entries.
+The 765 selected theorems have paths to 2603 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -12,15 +12,15 @@ Count each sūtra number once, even if several results use it. These percentages
 | ---: | ---: | ---: | ---: | ---: |
 | 1 | 233 | 351 | 66.38% | 118 |
 | 2 | 144 | 268 | 53.73% | 124 |
-| 3 | 333 | 631 | 52.77% | 298 |
+| 3 | 336 | 631 | 53.25% | 295 |
 | 4 | 628 | 635 | 98.90% | 7 |
 | 5 | 396 | 555 | 71.35% | 159 |
-| 6 | 390 | 736 | 52.99% | 346 |
-| 7 | 239 | 438 | 54.57% | 199 |
-| 8 | 200 | 369 | 54.20% | 169 |
-| **All** | **2,563** | **3,983** | **64.35%** | **1,420** |
+| 6 | 391 | 736 | 53.12% | 345 |
+| 7 | 241 | 438 | 55.02% | 197 |
+| 8 | 234 | 369 | 63.41% | 135 |
+| **All** | **2,603** | **3,983** | **65.35%** | **1,380** |
 
-The [remaining 1,420 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
+The [remaining 1,380 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -32,11 +32,11 @@ The [remaining 1,420 entries](whole-gaps.csv) already have local proofs. Each ro
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
-| 70% | 2,789 | 226 |
-| 75% | 2,988 | 425 |
-| 80% | 3,187 | 624 |
-| 90% | 3,585 | 1,022 |
-| 100% | 3,983 | 1,420 |
+| 70% | 2,789 | 186 |
+| 75% | 2,988 | 385 |
+| 80% | 3,187 | 584 |
+| 90% | 3,585 | 982 |
+| 100% | 3,983 | 1,380 |
 
 ## Which individual results draw on all eight chapters?
 
@@ -789,6 +789,39 @@ The table groups theorems with exactly the same set of local dependencies and li
 | The effect of a linked sma on the finite stem | [`AwakeGrade.surface_iff`](../Panini/Whole/AwakeGrade.lean) | 30 |
 | Whether a vowel is still available for strengthening after loss | [`CausativeY.priority`](../Panini/Whole/CausativeY.lean) | 10 |
 | An outer suffix reverses the earlier vowel change | [`CoverLoss.shortening`](../Panini/Whole/CoverLoss.lean) | 6 |
+| All and only the cuts matching every change on a single span | [`Snapshot.exact`](../Panini/Whole/SnapshotView.lean) | 3 |
+| When a physical history can be read at one cut | [`Snapshot.possible`](../Panini/Whole/SnapshotView.lean) | 3 |
+| Two edits that refute the single-cut reading | [`Snapshot.reject`](../Panini/Whole/SnapshotOrder.lean) | 3 |
+| A sufficient condition in textual order without visibility exceptions | [`Snapshot.ordered`](../Panini/Whole/SnapshotOrder.lean) | 3 |
+| Three observers of one onset after ud | [`Snapshot.three`](../Panini/Whole/SnapshotContact.lean) | 4 |
+| Recovering all outputs after optional consonant loss from different historical views | [`Snapshot.replay`](../Panini/Whole/SnapshotContact.lean) | 6 |
+| The limit of a single cut for the named ru exceptions | [`Snapshot.obstruction`](../Panini/Whole/SnapshotRu.lean) | 3 |
+| A licensed u replacement and an incompatible observation | [`Snapshot.event`](../Panini/Whole/SnapshotRu.lean) | 8 |
+| The instrumental of an abundance adjective with Vedic anaṅ | [`EndNames.complete`](../Panini/Whole/EndNames.lean) | 20 |
+| Swallowing with ni in two constructions | [`EndKrp.sound_complete`](../Panini/Whole/EndKrp.lean) | 22 |
+| A shared intention and the consonants of naddhum | [`EndNah.sound_complete`](../Panini/Whole/EndNah.lean) | 11 |
+| Competing changes in past participles before pause | [`EndCluster.sound_complete`](../Panini/Whole/EndCluster.lean) | 14 |
+| The different clusters of śuṣ and tuṣ through inflection | [`EndDry.sound_complete`](../Panini/Whole/EndDry.lean) | 12 |
+| Known or found in the past participle of vid | [`EndKnown.sound_complete`](../Panini/Whole/EndKnown.lean) | 26 |
+| A Vedic form in an invocation and before a dental | [`EndInvocation.sound_complete`](../Panini/Whole/EndInvocation.lean) | 22 |
+| The understood addressee and the past of cakās | [`EndPerson.sound_complete`](../Panini/Whole/EndPerson.lean) | 24 |
+| Relative pitch and length in a Vedic question | [`EndQuestion.sound_complete`](../Panini/Whole/EndQuestion.lean) | 6 |
+| Distributive and independent repetitions of kim | [`SibilantTwin.sound_complete`](../Panini/Whole/SibilantTwin.lean) | 20 |
+| Six before the next word in two sound environments | [`SibilantStop.sound_complete`](../Panini/Whole/SibilantStop.lean) | 20 |
+| Counted repetition before a verb or inside a compound | [`SibilantTime.sound_complete`](../Panini/Whole/SibilantTime.lean) | 16 |
+| Retained case endings before pṛṣṭha | [`SibilantPlace.sound_complete`](../Panini/Whole/SibilantPlace.lean) | 12 |
+| Two causative desideratives through a second sibilant | [`SibilantDesire.sound_complete`](../Panini/Whole/SibilantDesire.lean) | 29 |
+| Water as location or participant in a clause with syand | [`SibilantMotion.sound_complete`](../Panini/Whole/SibilantMotion.lean) | 30 |
+| An expression of fear inside or outside a compound | [`SibilantSense.sound_complete`](../Panini/Whole/SibilantSense.lean) | 31 |
+| Retained locatives and the sibilant in two names | [`SibilantName.sound_complete`](../Panini/Whole/SibilantName.lean) | 25 |
+| Gold, heating and repeated action with nis | [`SibilantHeat.sound_complete`](../Panini/Whole/SibilantHeat.lean) | 16 |
+| A regional name and the act of drinking milk | [`RetroCountry.sound_complete`](../Panini/Whole/RetroCountry.lean) | 36 |
+| The effect of a preverb on two numbers in kvip | [`RetroAction.sound_complete`](../Panini/Whole/RetroAction.lean) | 15 |
+| Adjacent l or h after a final consonant change | [`RetroContact.sound_complete`](../Panini/Whole/RetroContact.lean) | 14 |
+| An additional Vedic option or another ground for the same spelling | [`SibilantVeto.sound_complete`](../Panini/Whole/SibilantVeto.lean) | 17 |
+| Both selected signs start with y so neither permits the vowel-initial alternative | [`EndKrp.no_variation`](../Panini/Whole/EndKrp.lean) | 1 |
+| When a Vedic exception gives an additional word | [`SibilantVeto.two_iff`](../Panini/Whole/SibilantVeto.lean) | 17 |
+| How the role of water reaches the initial consonant | [`SibilantMotion.sharp_iff`](../Panini/Whole/SibilantMotion.lean) | 22 |
 
 ## What the numbers mean
 

@@ -3201,6 +3201,53 @@ matters when assessing the order of the two losses.
 roots through a shared intermediate form in the perfect. These
 derivations have their own input restrictions.
 
+## Can one earlier state explain everything a rule sees?
+
+An earlier rule may have to consult a word as it was before a later
+change. Suppose several changes replace **the same span**. Could we
+always implement this by going back to one point in the history?
+
+[SnapshotView](../Panini/Whole/SnapshotView.lean) first checks that
+each change starts with the sounds left by the preceding change. It
+then asks which side of each edit the observer needs, using the
+existing interpretation of 8.2.1–3. One point in the history works
+exactly when every visible edit precedes every hidden one. If the
+check succeeds, both the number of edits and the sounds at that point
+are unique. [SnapshotOrder](../Panini/Whole/SnapshotOrder.lean) proves
+that any failure on a valid history has a two-edit witness, an earlier
+hidden edit followed by a visible one. Ordinary edits in nondecreasing
+rule order pass when the specified exceptions are absent.
+
+* [After *ud*](../Panini/Whole/SnapshotContact.lean), the root onset
+  changes from *s* to *th*. The replacement can then disappear.
+  The early observer needs the original for the prefix consonant.
+  The middle view keeps the replacement. The late view records the
+  outcome of the optional deletion. Using these views reproduces
+  exactly the previous derivation for the two roots in scope.
+* [At final *as* before short *a*](../Panini/Whole/SnapshotRu.lean),
+  the selected analysis projects the change as *s → r → u*.
+  Under the two named exceptions, 6.1.113 and 6.1.114 see the source
+  of the *r*. A different early observer can be required to ignore the
+  first edit while seeing the second. No single point in the history
+  meets those requirements. This exposes a limitation of using a single
+  stored version for that observer. It does not reject the word.
+
+Run `lake env lean --run tools/Snapshot.lean`. It exercises the two
+*ud* histories and the *ru* history at every catalog address. These
+are hypothetical queries. The test does not establish that the
+observer applies there. Partial overlaps and the derivation of
+exceptions from an independent account of scope remain open.
+
+### Further choices in chapter eight
+
+[SibilantMotion](../Panini/Whole/SibilantMotion.lean) compares water as
+a location with water as another participant. Both the number and
+the initial sound of the verb are at issue.
+[SibilantVeto](../Panini/Whole/SibilantVeto.lean) separates an
+additional reason for an existing form from an additional form.
+[RetroContact](../Panini/Whole/RetroContact.lean) follows a change
+of a word-final consonant into contact with *l* or *h*.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
