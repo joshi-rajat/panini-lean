@@ -114,6 +114,70 @@ above. The last boundary operations are checked by the resulting list
 of utterances. This does not assign a separate proof to every
 intermediate sound change in a general sentence.
 
+## Repeated steps and the timing of *jhi*
+
+The [rank proof](../Panini/Whole/Ranked.lean) compares a search program
+with a separate description of legal steps and final states. An
+implementation must show that every legal step appears in its search,
+every returned step is legal, and every step strictly decreases a natural
+number. A [representation proof](../Panini/Whole/Representation.lean)
+also checks for missing paths through states the program never named.
+
+The [bhū example](../Panini/Whole/Bhu.lean) uses those proofs. The caller
+supplies a dictionary, the selected entry, count, participant information
+and any associated pronoun. The fixed reading is agentive present, in
+the ordinary *bhvādi* class. [Admission](../Panini/Whole/Origin.lean)
+checks the entry and action sense, derives third-person plural agreement,
+retains the marker records and tests the *śap* insertion before the
+five-rule experiment starts. Other requests fall outside this example.
+
+The [visible rewrite proof](../Panini/Whole/Visible.lean) allows a proposed
+history to give arbitrary lists of pieces at each step. Every legal prefix
+from *bhū + a + jhi* extends to a finished path in at most four steps
+in total. The result holds for both timing choices and all assignments
+of numerical priorities to rules at each configuration. With tied
+priorities the two choices reproduce the [earlier comparison](../Panini/Bhavanti.lean).
+
+| When *jhi* may expand | Paths to *bhavanti* | Paths to the rival *bhuvanti* |
+| --- | ---: | ---: |
+| After the preceding pieces fuse | 1 | 0 |
+| As soon as the preceding span is available | 5 | 1 |
+
+These are model predictions. The proofs do not choose an interpretation
+of the timing rule, establish the rival as acceptable Sanskrit or show
+that other rules cannot interfere. The bound covers the five rewrites
+after insertion. It says nothing about a global bound for the book.
+
+## Which version of a stem can a rule see?
+
+For *rājan* with *bhis*, the final *n* disappears before the finished
+word is pronounced. The three earlier rules that could change a short
+*a* stem or its ending must still see the *n* in this reading of
+8.2.1–2. The [observer calculation](../Panini/Whole/Visibility.lean)
+uses effective rule numbers from the catalog and the purpose of each
+operation. It also handles the separate exception of 8.2.3 for *mu*.
+
+The [boundary calculation](../Panini/Whole/AnBoundary.lean) checks the
+*pada* designation, exclusion of *bha*, deletion and the local
+prohibition test. The [comparison through pause](../Panini/Whole/An.lean)
+changes only the information passed to the earlier observers. On one
+side they know they are operating on or before a *sup* ending. On the
+other we deliberately omit that information.
+
+| *rājan* with | Correct view in this model | When every observer sees the deletion |
+| --- | --- | --- |
+| Instrumental plural | rājabhiḥ | rājaiḥ |
+| Instrumental, dative or ablative dual | rājabhyām | rājābhyām |
+| Dative or ablative plural | rājabhyaḥ | rājebhyaḥ |
+| Locative plural | rājasu | rājeṣu |
+
+For every admitted prefix the two views give different words in each of
+these seven cells. The claim concerns an ordinary short *-an* window
+with unchanged prefix, outside the *ahan* exception, compounds and
+address. Lexical classification is supplied. The last column gives
+deliberately altered computations, without judging those strings in
+other contexts. General interaction between overlapping edits is open.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

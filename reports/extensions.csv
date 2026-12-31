@@ -493,6 +493,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 1.2.73,B008,Panini.Derivation.ResidueCases,Panini.Derivation.ResidueCases.mixed_eq,"Only a herd of mature domestic cloven-hoofed animals retains the feminine, with an audible difference in the accusative plural.",yes,B008 B126 B127 B128 B129 B160 B170 B175 B187 B188 B191 B200
 1.3.1,B008,Panini.Certified.ItMarkers,Panini.Certified.ItMarkers.exactRoot,"Designate an action-denoting bhūvādi entry as dhātu across arbitrary gaṇas, distinguishing a nonverbal use.",yes,B008
 1.3.1,B008,Panini.Derivation.Markers,Panini.Derivation.Markers.roots_exact,Recognition of the action readings of four entries agrees with B008 after projection from their explanatory logs.,yes,B008
+1.3.1,B008,Panini.Whole.Origin,Panini.Whole.Origin.listed_iff,Require both the named entry and the actual teaching sounds in an action use before admitting bhū to this particular experiment.,yes,B008
 1.3.2,B008,Panini.Certified.ItMarkers,Panini.Certified.ItMarkers.exactNasal,"At arbitrary original positions designate a nasalized vowel of upadeśa, with no accent restriction.",yes,B008
 1.3.2,B008,Panini.Derivation.AbstractNouns,Panini.Derivation.AbstractNouns.citation_test,"Nasal vowels within ḍupac, ḍuvap, ṭuvep and ṭuśvi citations vanish before root spelling.",yes,B008 B053 B163 B165
 1.3.2,B008,Panini.Derivation.Comparison,Panini.Derivation.Comparison.marker,On supplied vati with nasal final i precisely that vowel is marked.,yes,B002 B008 B101
@@ -903,10 +904,12 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 1.4.17,B013,Panini.Derivation.StemAlternation,Panini.Derivation.StemAlternation.slot_agreement,Weak consonant-initial suffixes confer pada on the stem.,yes,B013 B063 B151 B164
 1.4.17,B013,Panini.Derivation.VedicRelations,Panini.Derivation.VedicRelations.nasal_boundary,A consonant-initial nonpossessive tātil allows the preceding expression to keep pada status.,yes,B008 B013 B095 B192 B200
 1.4.17,B013,Panini.Derivation.WordBoundaries,Panini.Derivation.WordBoundaries.loses_n,"On the selected case slots the stem alone has pada before bhyām, bhyas and locative plural su.",yes,B013 B165 B185
+1.4.17,B013,Panini.Whole.AnBoundary,Panini.Whole.An.title,The overt bh or s of the selected endings licenses a pada boundary on the preceding ordinary stem.,no,B018 B063
 1.4.18,B013,Panini.Certified.Bases,Panini.Certified.Bases.exactBha,The y or vowel onset replaces the ordinary svādi proposal by bha while respecting the sit exception.,no,B018
 1.4.18,B013,Panini.Derivation.FeminineChoice,Panini.Derivation.FeminineChoice.reduced,Before either of the two vowel-initial feminine suffixes the non-strong host is bha.,yes,B008 B013 B063 B121
 1.4.18,B013,Panini.Derivation.StemAlternation,Panini.Derivation.StemAlternation.slot_agreement,Weak vowel-initial suffixes confer bha. Strong vowels are excluded.,yes,B013 B063 B151 B164
 1.4.18,B013,Panini.Derivation.WordBoundaries,Panini.Derivation.WordBoundaries.loses_n,Bha before the weak vowel onsets blocks stem-final n loss. Nonneuter au has neither designation.,yes,B013 B165 B185
+1.4.18,B013,Panini.Whole.AnBoundary,Panini.Whole.An.title,None of the four onsets causes a competing bha assignment.,no,B018 B063
 1.4.19,B013,Panini.Certified.Bases,Panini.Certified.Bases.exactMat,A base ending in dental t or s receives a bha proposal before a suffix used in the matup sense.,no,B018
 1.4.19,B013,Panini.Derivation.WordBoundaries,Panini.Derivation.WordBoundaries.s_contrast,On the supplied possessive analyses both vini and matup give bha at final s.,yes,B013 B188
 1.4.19,B013,Panini.Derivation.WordBoundaries,Panini.Derivation.WordBoundaries.t_matup,The t-final possessive base keeps its dental stop regardless of the yavādi decision.,yes,B013 B165 B185 B187
@@ -2192,6 +2195,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 3.1.68,B035,Panini.Derivation.PassiveStems,Panini.Derivation.PassiveStems.present_markers,Pac has ordinary śap and the optional roots retain it next to śyan.,yes,B018 B035 B061 B062 B126 B127 B128 B156 B159 B168 B174 B175 B178 B197
 3.1.68,B035,Panini.Derivation.SecondaryRoots,Panini.Derivation.SecondaryRoots.presents,"The default agent sign śap applies to all three secondary roots, with present endings selected by the two marked histories.",yes,B012 B018 B031 B033 B035 B061 B063 B126 B127 B128 B153 B166 B167 B170 B175
 3.1.68,B035,Panini.Derivation.VerbalStem,Panini.Derivation.VerbalStem.stage_iff,"All three roots admit ordinary śap in agent use, distinct from yak.",yes,B010 B035 B061 B174
+3.1.68,B035,Panini.Whole.Origin,Panini.Whole.Origin.material,For this vacant agentive slot the resulting śap matches the stem-sign procedure.,yes,B008 B018 B035 B061 B062 B063
 3.1.69,B035,Panini.Certified.PastStems,Panini.Certified.PastStems.exactDivadi,Give śyan after divādi before an agent sārvadhātuka suffix.,no,
 3.1.69,B035,Panini.Derivation.Habitual,Panini.Derivation.Habitual.hidden_class,Khaś supplies the sārvadhātuka environment in which divādi man acquires śyan.,yes,B008 B035 B063 B126 B127 B170 B172 B175
 3.1.69,B035,Panini.Derivation.PassiveStems,Panini.Derivation.PassiveStems.present_markers,"Regular divādi mid has only śyan, as does yas with pra or ā.",yes,B018 B035 B061 B062 B126 B127 B128 B156 B159 B168 B174 B175 B178 B197
@@ -3508,6 +3512,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 3.4.78,B061,Panini.Derivation.VoiceDefaults,Panini.Derivation.VoiceDefaults.ordered_assignment,In laṭ and loṭ the ordered input table and the assigned token agree for all eighteen marked tiṅ names.,yes,B008 B018 B061
 3.4.78,B061,Panini.Grammar.Perfect,Panini.Grammar.Perfect.ending_alignment,The three original third-person parasmaipada slots retain their marked endings.,yes,B061 B063
 3.4.78,B061,Panini.Grammar.Personal,Panini.Grammar.Personal.assignment,All eighteen marked affix citations and their marker-free texts agree across the inventories.,yes,B018 B061 B062
+3.4.78,B061,Panini.Whole.Origin,Panini.Whole.Origin.material,The ending log and arithmetic third-plural assignment agree on jhi before the pending replacement.,yes,B008 B018 B035 B061 B062 B063
 3.4.79,B061,Panini.Certified.AgreementEndings,Panini.Certified.AgreementEndings.exactTi,Replace the final vowel and any following sounds by e on ṭit middle endings outside whole-ending exceptions.,yes,B061 B062
 3.4.79,B061,Panini.Derivation.Markers,Panini.Derivation.Markers.realized,After marker loss the laṭ middle replaces the ṭi portion in all regular cells.,yes,B008 B018 B061 B062
 3.4.79,B061,Panini.Derivation.Metarules,Panini.Derivation.Metarules.middle_cut,"The ṭi reading predicts the complete default ṭit middle result, excluding thās and the two special perfect slots.",yes,B061
@@ -3628,6 +3633,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 3.4.113,B063,Panini.Derivation.Participles,Panini.Derivation.Participles.common_stage,Both sat replacements carry the supplied ś marker and receive the ordinary sārvadhātuka designation.,yes,B018 B035 B045 B063
 3.4.113,B063,Panini.Derivation.SecondaryRoots,Panini.Derivation.SecondaryRoots.classes,Ś-marked śap gives the sārvadhātuka environment.,yes,B031 B033 B063
 3.4.113,B063,Panini.Derivation.VedicInfinitives,Panini.Derivation.VedicInfinitives.class_iff,Eś and both śadhyai suffixes carry a recovered ś marker for the regular class decision.,yes,B008 B063
+3.4.113,B063,Panini.Whole.Origin,Panini.Whole.Origin.material,The supplied finite slot under dhātoḥ feeds the ordinary sārvadhātuka test.,yes,B008 B018 B035 B061 B062 B063
 3.4.114,B063,Panini.Certified.Absolutives,Panini.Certified.Absolutives.exactRemainder,Designate the remaining affixes prescribed under dhātoḥ as ārdhadhātuka.,yes,B063
 3.4.114,B063,Panini.Derivation.AffixClass,Panini.Derivation.AffixClass.scope,"The tumun case gets iṭ, but neither nominal bhyām nor tva belongs to the verbal remainder.",yes,B063 B166
 3.4.114,B063,Panini.Derivation.ClassSigns,Panini.Derivation.ClassSigns.class_grade,The plain u sign is ārdhadhātuka and allows root guṇa.,yes,B035 B063 B175
@@ -8433,9 +8439,12 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 8.1.74,B185,Panini.Derivation.RecitedAccent,Panini.Derivation.RecitedAccent.independent_addresses,Both predecessor views remain visible as different sets of peaks in the ordinary co-referential plural window.,yes,B006 B132 B163 B165 B185 B200
 8.2.1,B185,Panini.Certified.ConsonantChoice,Panini.Certified.ConsonantChoice.exactPrior,"Make a later Tripādī edit invisible to an earlier operation except to its own general rule, restoring the prior form.",no,
 8.2.1,B185,Panini.Derivation.Possessor,Panini.Derivation.Possessor.final_order,For 8.2.7 the deletion of t by 8.2.23 is invisible. A second pass would lose the surviving n.,yes,B185 B186
+8.2.1,B185,Panini.Whole.Visibility,Panini.Whole.Visibility.test_iff,"The effective observer and scope exception decide the default view, even when both sound lists coincide.",no,
 8.2.2,B185,Panini.Certified.ConsonantChoice,Panini.Certified.ConsonantChoice.exactNView,"Narrow earlier invisibility of nominal n-deletion to both kinds of sup operation, accent, designation and tuk before kṛt.",no,
 8.2.2,B185,Panini.Derivation.WordBoundaries,Panini.Derivation.WordBoundaries.exposed_a,On a stem in -an the designation test still sees n. A kyac vowel change can use the exposed a.,yes,B013 B165 B185
+8.2.2,B185,Panini.Whole.Visibility,Panini.Whole.Visibility.test_iff,On the n-deletion branch the original is reserved for the stipulated actions of an earlier observer.,no,
 8.2.3,B185,Panini.Certified.ConsonantChoice,Panini.Certified.ConsonantChoice.exactMuView,Make the actual result of the 8.2.80 mu substitution visible when applying 7.3.120 nā.,no,
+8.2.3,B185,Panini.Whole.Visibility,Panini.Whole.Visibility.test_iff,On the mu branch the special observer reads the changed side irrespective of default ordering.,no,
 8.2.4,B185,Panini.Certified.WordEndings,Panini.Certified.WordEndings.exactGlideAccent,Assign svarita to the low nucleus immediately after yaṇ substituted for a high or svarita vowel.,no,
 8.2.5,B185,Panini.Certified.WordEndings,Panini.Certified.WordEndings.exactHighUnion,Give the common vowel substitute high tone when one source is high and the other low.,no,
 8.2.6,B185,Panini.Certified.WordEndings,Panini.Certified.WordEndings.exactInitialUnion,Allow high or svarita on a common substitute when the right low vowel starts a pada and the left is high.,no,
@@ -8459,8 +8468,10 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 8.2.7,B185,Panini.Derivation.VedicNouns,Panini.Derivation.VedicNouns.final_contrast,Final n exposed by su loss disappears in the non-vocative forms.,yes,B043 B126 B151 B175 B185
 8.2.7,B185,Panini.Derivation.VerbalCompound,Panini.Derivation.VerbalCompound.n_endings,Both lengthened forms lose final n at the nominal pada edge.,yes,B126 B151 B155 B158 B170 B172 B173 B185
 8.2.7,B185,Panini.Derivation.WordBoundaries,Panini.Derivation.WordBoundaries.loses_n,An ordinary final n is removed exactly at the inner pada boundaries of this eleven-slot inventory.,yes,B013 B165 B185
+8.2.7,B185,Panini.Whole.AnBoundary,Panini.Whole.An.deletion,The actual pada test licenses deletion of the final n before the four endings.,no,B018 B063 B126
 8.2.8,B185,Panini.Certified.WordEndings,Panini.Certified.WordEndings.exactPreserveN,"Retain n at ṅi outside the following-member exception and in the singular vocative, optionally deleting it in the neuter vocative.",no,B126
 8.2.8,B185,Panini.Derivation.VedicNouns,Panini.Derivation.VedicNouns.final_contrast,Retain final n in the singular vocative of man and van.,yes,B043 B126 B151 B175 B185
+8.2.8,B185,Panini.Whole.AnBoundary,Panini.Whole.An.deletion,"Neither the vocative nor the locative singular exception is present, even in the locative plural.",no,B018 B063 B126
 8.2.9,B185,Panini.Certified.WordEndings,Panini.Certified.WordEndings.exactMaVat,"Substitute v for initial m of matup after final or penultimate m, a or ā, excluding yavādi.",no,B126
 8.2.9,B185,Panini.Derivation.Possessor,Panini.Derivation.Possessor.matup_edge,"Final a turns mat into vat on these stems except yavādi yava, with arbitrary dictionary and initial material in the general test.",yes,B185
 8.2.9,B185,Panini.Derivation.RitualBricks,Panini.Derivation.RitualBricks.brick_forms,Penultimate a of mūrdhan conditions vat in the new outer matup.,yes,B063 B064 B094 B106 B126 B127 B128 B129 B158 B159 B160 B170 B173 B175 B185 B188 B189 B191

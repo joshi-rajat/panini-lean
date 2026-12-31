@@ -1,6 +1,6 @@
 # Connections between models
 
-2782 theorems link 386 modules, including 200 numbered modules. The list has 3487 checked pairs of dependencies, counting each theorem separately.
+2791 theorems link 396 modules, including 200 numbered modules. The list has 3496 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -17966,6 +17966,25 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Alternatives.dual_collision` → `Panini.Certified.CaseAssignment.Graph`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Alternatives.dual_collision` → `Panini.Whole.Construction.Path` → `Panini.Whole.Nominal.History`
 
+## [An](../Panini/Whole/An.lean)
+
+**`different`**  For any admitted prefix and either site convention, ignoring the purpose of the early observer changes the final spelling after pause.
+
+- [Panini.Whole.AnBoundary](../Panini/Whole/AnBoundary.lean)  `Panini.Whole.An.different` → `Panini.Whole.An.choose` → `Panini.Whole.An.delete`
+- [Panini.Whole.Surface](../Panini/Whole/Surface.lean)  `Panini.Whole.An.different` → `Panini.Whole.An.form` → `Panini.Whole.Nominal.edges`
+
+## [AnBoundary](../Panini/Whole/AnBoundary.lean)
+
+**`deletion`**  The outcome of the name competition is passed as a condition to the actual n-deletion test.
+
+- [Panini.Certified.Bases](../Panini/Certified/Bases.lean)  `Panini.Whole.An.deletion` → `Panini.Whole.An.locus` → `Panini.Whole.An.pada` → `Panini.Certified.Bases.Edge`
+- [Panini.Certified.WordEndings](../Panini/Certified/WordEndings.lean)  `Panini.Whole.An.deletion` → `Panini.Certified.WordEndings.DropNSpec`
+
+**`contrast`**  Keeping the original n disables each of the three ordinary short-a edits. Erasing the purpose of the observation admits exactly the candidates of the short-a conflict.
+
+- [Panini.LiveBhis](../Panini/LiveBhis.lean)  `Panini.Whole.An.contrast` → `Panini.Conflict.Transfer.Live.liveChoices`
+- [Panini.Whole.Visibility](../Panini/Whole/Visibility.lean)  `Panini.Whole.An.contrast` → `Panini.Whole.Visibility.Client`
+
 ## [Arguments](../Panini/Whole/Arguments.lean)
 
 **`ordinary_exact`**  Route a single argument through the expression test, five case prescriptions and the first-case rule.
@@ -17984,6 +18003,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Batch.B018](../Panini/Batch/B018.lean)  `Panini.Whole.Nominal.recitations` → `Panini.Whole.Nominal.cellIndex` → `Panini.Batch.B018.Vacana`
 - [Panini.Certified.Feminines](../Panini/Certified/Feminines.lean)  `Panini.Whole.Nominal.recitations` → `Panini.Certified.Feminines.index`
+
+## [Bhu](../Panini/Whole/Bhu.lean)
+
+**`full`**  Check the lexical entry and agreement, the two marker logs, each successive list of pieces and the final transcription.
+
+- [Panini.Whole.Origin](../Panini/Whole/Origin.lean)  `Panini.Whole.Origin.full` → `Panini.Whole.Origin.Domain`
+- [Panini.Whole.Visible](../Panini/Whole/Visible.lean)  `Panini.Whole.Origin.full` → `Panini.Whole.Rewriting.Path`
 
 ## [Boundary](../Panini/Whole/Boundary.lean)
 
@@ -18027,6 +18053,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Objects.complete` → `Panini.Certified.CaseAssignment.Clause`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Objects.complete` → `Panini.Whole.Nominal.History`
 
+## [Origin](../Panini/Whole/Origin.lean)
+
+**`material`**  Pass the actual retained jhi through the classification and class-sign decisions for bhū.
+
+- [Panini.Certified.PastStems](../Panini/Certified/PastStems.lean)  `Panini.Whole.Origin.material` → `Panini.Certified.PastStems.Marker.sap`
+- [Panini.Derivation.Markers](../Panini/Derivation/Markers.lean)  `Panini.Whole.Origin.material` → `Panini.Derivation.Markers.Reading.series`
+
 ## [Predicate](../Panini/Whole/Predicate.lean)
 
 **`controls`**  Recover the controller's number, series, person and verb class sign from the same complete finite record.
@@ -18041,6 +18074,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Nominal.resolve_exact` → `Panini.Whole.Nominal.Affixed.gender` → `Panini.Grammar.Paradigm.Gender`
 - [Panini.Whole.Boundary](../Panini/Whole/Boundary.lean)  `Panini.Whole.Nominal.resolve_exact` → `Panini.Whole.Boundary.Slot`
 
+## [Rewriting](../Panini/Whole/Rewriting.lean)
+
+**`exhaustive`**  Every string rewrite at every represented configuration has a stage successor in the graph, with multiplicity and the gate checked before ordering.
+
+- [Panini.Bhavanti](../Panini/Bhavanti.lean)  `Panini.Whole.Rewriting.exhaustive` → `Panini.Bhavanti.Gate`
+- [Panini.Derivation.Markers](../Panini/Derivation/Markers.lean)  `Panini.Whole.Rewriting.exhaustive` → `Panini.Whole.Rewriting.targets` → `Panini.Bhavanti.rewrite` → `Panini.Derivation.Markers.expand?`
+
+**`execute`**  For arbitrary state-dependent priority assignments all and only complete permitted rewrite histories are returned.
+
+- [Panini.Bhavanti](../Panini/Bhavanti.lean)  `Panini.Whole.Rewriting.execute` → `Panini.Bhavanti.Gate`
+- [Panini.Whole.Ranked](../Panini/Whole/Ranked.lean)  `Panini.Whole.Rewriting.execute` → `Panini.Whole.Implements.exact_runs`
+
 ## [Sentence](../Panini/Whole/Sentence.lean)
 
 **`projected`**  Projecting actual pre-pause paths recovers all earlier utterances in the same order with the same multiplicities.
@@ -18054,6 +18099,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Nominal.edges_agree` → `Panini.Grammar.Paradigm.pause`
 - [Panini.PluralTrace](../Panini/PluralTrace.lean)  `Panini.Whole.Nominal.edges_agree` → `Panini.Conflict.Transfer.Trace.final_s`
+
+## [Visibility](../Panini/Whole/Visibility.lean)
+
+**`three`**  Compute all three observer addresses from the catalog. They probe sup or its preceding stem and must still see the deleted n.
+
+- [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.Visibility.three` → `Panini.Certified.ConsonantChoice.Operation`
+- [Panini.Grammar.Scheduler](../Panini/Grammar/Scheduler.lean)  `Panini.Whole.Visibility.three` → `Panini.Whole.Visibility.observer` → `Panini.Grammar.Scheduler.source`
+
+## [Visible](../Panini/Whole/Visible.lean)
+
+**`exact_search`**  Search is complete even for proposed histories written in arbitrary visible segment lists without a preassigned inventory of intermediate states.
+
+- [Panini.Bhavanti](../Panini/Bhavanti.lean)  `Panini.Whole.Rewriting.exact_search` → `Panini.Bhavanti.Gate`
+- [Panini.Whole.Representation](../Panini/Whole/Representation.lean)  `Panini.Whole.Rewriting.exact_search` → `Panini.Whole.Represents.exact`
 
 ## [Words](../Panini/Words.lean)
 
