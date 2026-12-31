@@ -133,6 +133,11 @@ ending cannot resolve the grouping](docs/whole-grammar.md#can-the-ending-settle-
 In one three-word test, two groupings and three cases give six readings
 of *devalokagajābhyām*.
 
+In a [four-rule test of case priority](docs/whole-grammar.md#three-tests-for-four-case-rules),
+three questions about *dhanam* and *dhanasya* decide whether a scoring
+agrees with the chosen interpretation on every noun input. Lean also
+shows why two contexts cannot give that guarantee.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.

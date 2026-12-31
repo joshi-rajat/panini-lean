@@ -1,3 +1,4 @@
+import Panini.Whole.ScoreErrors
 import Panini.Whole.DemoBank
 import Panini.Whole.CompoundCells
 import Panini.Whole.Probes

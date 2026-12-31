@@ -1699,10 +1699,13 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 2.3.57,B026,Panini.Derivation.SecondaryRoots,Panini.Derivation.SecondaryRoots.praise_trade,In this two-sense sample only trade allows the specific relational genitive. Direct objects take the accusative.,yes,B012 B018 B026 B031 B033 B035 B061 B063 B126 B127 B128 B151 B153 B160 B162 B170 B175 B176 B187 B188 B191 B194 B197 B200
 2.3.58,B026,Panini.Certified.Genitives,Panini.Certified.Genitives.exactStake,Div in the shared transactional senses assigns the object genitive before the two following qualifications.,no,B024 B063
 2.3.58,B026,Panini.Derivation.GenitiveVerbs,Panini.Derivation.GenitiveVerbs.stake_agrees,Bare div takes the genitive of the stake even on direct construal in ordinary language.,yes,B026 B027 B063
+2.3.58,B026,Panini.Whole.Stake,Panini.Whole.Stake.choice,Transactional div still requires the object construal when an exception is available.,no,B024 B063
 2.3.59,B026,Panini.Certified.Genitives,Panini.Certified.Genitives.exactPrefixed,Any preverb on transactional div opens the object accusative alongside genitive.,no,B024 B063
 2.3.59,B026,Panini.Derivation.GenitiveVerbs,Panini.Derivation.GenitiveVerbs.stake_agrees,A nonempty preverb list adds the accusative in ordinary language.,yes,B026 B027 B063
+2.3.59,B026,Panini.Whole.Stake,Panini.Whole.Stake.choice,Every nonempty preverb list permits both rows even with the Brāhmaṇa flag.,no,B024 B063
 2.3.60,B027,Panini.Certified.Genitives,Panini.Certified.Genitives.exactBrahmana,Unprefixed transactional div in Brāhmaṇa takes the object accusative in place of genitive.,no,B024 B063
 2.3.60,B027,Panini.Derivation.GenitiveVerbs,Panini.Derivation.GenitiveVerbs.stake_agrees,"The corresponding Brāhmaṇa stake has just the accusative, with or without a preverb.",yes,B026 B027 B063
+2.3.60,B027,Panini.Whole.Stake,Panini.Whole.Stake.choice,Without a preverb the Brāhmaṇa condition removes the entire genitive choice.,no,B024 B063
 2.3.61,B027,Panini.Certified.CaseOptions,Panini.Certified.CaseOptions.exactOblation,"Genitive of the edible offering object with preṣya or brū in second singular imperative, deity as recipient and no prasthita modifier.",no,B024 B063
 2.3.61,B027,Panini.Derivation.GenitiveVerbs,Panini.Derivation.GenitiveVerbs.pairing,"Two imperatives, deity recipient and an offering awaiting presentation jointly select genitive instead of accusative.",yes,B024 B026 B027 B063
 2.3.62,B027,Panini.Certified.UsageConditions,Panini.Certified.UsageConditions.exactRecipient,For a Vedic dative sense admit the cited genitive or dative reading without freely interchanging them.,no,

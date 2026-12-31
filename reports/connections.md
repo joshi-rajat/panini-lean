@@ -1,6 +1,6 @@
 # Connections between models
 
-2896 theorems link 499 modules, including 200 numbered modules. The list has 3604 checked pairs of dependencies, counting each theorem separately.
+2903 theorems link 504 modules, including 200 numbered modules. The list has 3611 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18745,6 +18745,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Interleave](../Panini/Whole/Interleave.lean)  `Panini.Whole.Stages.scheduled` → `Panini.Whole.Interleave.Fits`
 - [Panini.Whole.Stages](../Panini/Whole/Stages.lean)  `Panini.Whole.Stages.scheduled` → `Panini.Whole.Stages.Phase`
 
+## [ScoreErrors](../Panini/Whole/ScoreErrors.lean)
+
+**`safe`**  Extra spellings are excluded exactly by the two strict inequalities between the object, transactional genitive and register rules.
+
+- [Panini.Whole.CaseContest](../Panini/Whole/CaseContest.lean)  `Panini.Whole.Stake.safe` → `Panini.Whole.Cases.Contest.ranked`
+- [Panini.Whole.ScoreForms](../Panini/Whole/ScoreForms.lean)  `Panini.Whole.Stake.safe` → `Panini.Whole.Stake.Emits`
+
+**`covers`**  All expected words survive precisely when the two general rules tie or the genitive wins without beating either qualification.
+
+- [Panini.Whole.CaseContest](../Panini/Whole/CaseContest.lean)  `Panini.Whole.Stake.covers` → `Panini.Whole.Cases.Contest.ranked`
+- [Panini.Whole.ScoreForms](../Panini/Whole/ScoreForms.lean)  `Panini.Whole.Stake.covers` → `Panini.Whole.Stake.Emits`
+
 ## [Sentence](../Panini/Whole/Sentence.lean)
 
 **`projected`**  Projecting actual pre-pause paths recovers all earlier utterances in the same order with the same multiplicities.
@@ -18766,6 +18778,27 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.Bases](../Panini/Certified/Bases.lean)  `Panini.Whole.Source.form` → `Panini.Whole.Source.plan` → `Panini.Whole.Source.test` → `Panini.Certified.Bases.concealing`
 - [Panini.Certified.Designations](../Panini/Certified/Designations.lean)  `Panini.Whole.Source.form` → `Panini.Whole.Source.Supports` → `Panini.Certified.Designations.Focus`
 
+## [Stake](../Panini/Whole/Stake.lean)
+
+**`surface`**  Settle the mandatory and optional exceptions before deriving all noun spellings at the given count.
+
+- [Panini.Whole.Context](../Panini/Whole/Context.lean)  `Panini.Whole.Stake.surface` → `Panini.Whole.Nouns.Context`
+- [Panini.Whole.Object](../Panini/Whole/Object.lean)  `Panini.Whole.Stake.surface` → `Panini.Whole.Stake.test` → `Panini.Whole.Cases.Test.overrides`
+
+## [StakeContest](../Panini/Whole/StakeContest.lean)
+
+**`faithful`**  The four scored prescriptions agree with the ordered exception model at every case and number under the specified three inequalities.
+
+- [Panini.Whole.CaseContest](../Panini/Whole/CaseContest.lean)  `Panini.Whole.Stake.faithful` → `Panini.Whole.Cases.Contest.ranked`
+- [Panini.Whole.Stake](../Panini/Whole/Stake.lean)  `Panini.Whole.Stake.faithful` → `Panini.Whole.Stake.Intends` → `Panini.Whole.Stake.Choice`
+
+## [StakeWord](../Panini/Whole/StakeWord.lean)
+
+**`cross`**  Two transactional interpretations with different cases can coincide exactly on the listed six spellings and only with a singular and a plural.
+
+- [Panini.Whole.AccGen](../Panini/Whole/AccGen.lean)  `Panini.Whole.Stake.cross` → `Panini.Whole.Dependent.clashes`
+- [Panini.Whole.Stake](../Panini/Whole/Stake.lean)  `Panini.Whole.Stake.cross` → `Panini.Whole.Stake.Choice`
+
 ## [Surface](../Panini/Whole/Surface.lean)
 
 **`edges_agree`**  The ru path and dental alternatives agree with the previous table on arbitrary tails.
@@ -18786,6 +18819,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Interleave](../Panini/Whole/Interleave.lean)  `Panini.Whole.Stages.triple` → `Panini.Whole.Interleave.Fits`
 - [Panini.Whole.Schedules](../Panini/Whole/Schedules.lean)  `Panini.Whole.Stages.triple` → `Panini.Whole.Stages.Result`
+
+## [ThreeTests](../Panini/Whole/ThreeTests.lean)
+
+**`complete`**  Three presence or absence checks on one noun and count decide the agreement of all words across both inflection families and every frame.
+
+- [Panini.Whole.ScoreForms](../Panini/Whole/ScoreForms.lean)  `Panini.Whole.Stake.complete` → `Panini.Whole.Stake.Correct` → `Panini.Whole.Stake.Emits`
+- [Panini.Whole.StakeContest](../Panini/Whole/StakeContest.lean)  `Panini.Whole.Stake.complete` → `Panini.Whole.Stake.Faithful`
+
+## [TooFew](../Panini/Whole/TooFew.lean)
+
+**`insufficient`**  Every pair of frames admits an incorrect score assignment that agrees on all their complete histories for every entry, spelling and count.
+
+- [Panini.Whole.Context](../Panini/Whole/Context.lean)  `Panini.Whole.Stake.insufficient` → `Panini.Whole.Stake.SameAt` → `Panini.Whole.Nouns.Context`
+- [Panini.Whole.ThreeTests](../Panini/Whole/ThreeTests.lean)  `Panini.Whole.Stake.insufficient` → `Panini.Whole.Stake.Correct`
 
 ## [Unknown](../Panini/Whole/Unknown.lean)
 

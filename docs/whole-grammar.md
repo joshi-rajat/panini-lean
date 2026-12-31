@@ -862,6 +862,60 @@ per vocabulary. The multiplier displayed below counts hidden choices.
 lake env lean --run tools/Grouping.lean -- --analyze devalokagajābhyām devalokagajaḥ
 ```
 
+## Three tests for four case rules
+
+Consider the object of *div* in a transaction. The [reference
+interpretation](../Panini/Whole/Stake.lean) assumes the analysis of
+the verb, the role, the prefix list, the text register and records of
+prior expression. The default accusative is 2.3.2. For an unexpressed
+object in the indicated senses of *div*, 2.3.58 prescribes the genitive.
+A preverb opens both cases under 2.3.59. Without a preverb, the
+Brāhmaṇa condition in 2.3.60 requires the accusative. The example
+uses *dhana* in the singular. Spelling follows the ordinary unaccented
+noun models throughout. This experiment concerns case selection.
+The test phrases have no claim to attestation or Vedic phonology.
+
+| Verb analysis | Expected noun forms | One test |
+| --- | --- | --- |
+| Ordinary, unprefixed | *dhanasya* | Reject *dhanam* |
+| With *prati* | *dhanam*, *dhanasya* | Accept *dhanam* |
+| Brāhmaṇa, unprefixed | *dhanam* | Reject *dhanasya* |
+
+Now give the four rules arbitrary nonnegative integer scores.
+[Score each applicable rule](../Panini/Whole/CaseContest.lean) across
+its whole set of case choices. Keep every case proposed by a rule
+tied for highest score. No other rules enter this competition.
+
+* [All three tests pass](../Panini/Whole/ThreeTests.lean) exactly when
+  the two systems agree on **every final spelling** in the model.
+  Under these conditions even the complete noun histories agree.
+  Any supported noun at any fixed positive count works in place of
+  this example. Use a form from each of its two cases.
+* [No two fixed verbal contexts suffice](../Panini/Whole/TooFew.lean).
+  For any two, Lean constructs a wrong scoring that agrees throughout
+  both, even if one can inspect all noun histories at all counts.
+  The observer has no access to the scores or the internal ties.
+* [The exact requirements](../Panini/Whole/StakeContest.lean) are
+  **2.3.2 < 2.3.58 < 2.3.60** and **2.3.58 ≤ 2.3.59**, comparing
+  scores. The order of 2.3.59 and 2.3.60 is unconstrained.
+  [Checking only expected forms](../Panini/Whole/ScoreErrors.lean)
+  lets an all-tied system pass even though it produces extra forms.
+  Scores 0, 1, 0, 2 in numerical rule order admit no extra forms but
+  lose the prefixed accusative.
+* The proof uses [separation at a fixed count](../Panini/Whole/StakeWord.lean).
+  If counts may vary, genitive and accusative coincide precisely on
+  the six alternating entries at their common singular genitive and
+  plural accusative spellings. This matters when the data omit number.
+
+Run the examples or enter four scores in numerical rule order.
+The automated check compares 256 assignments with the proved conditions.
+The theorem has no upper bound on scores.
+
+```sh
+lake env lean --run tools/Div.lean
+lake env lean --run tools/Div.lean -- 0 2 4 3
+```
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

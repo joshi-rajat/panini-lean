@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 55 selected theorems have paths to 139 distinct local rule proofs among 3,983 catalog entries.
+The 61 selected theorems have paths to 142 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -61,6 +61,12 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Recovering lexical boundaries, grouping, case and number from a word | [`CompoundText.parse_generate`](../Panini/Whole/Unpack.lean) | 38 |
 | Witnessing each unsegmented reading by a replayable inflection | [`CompoundText.parse_check`](../Panini/Whole/Unpack.lean) | 44 |
 | Counting precisely the hidden number choices for each reading | [`CompoundText.how_many`](../Panini/Whole/Pool.lean) | 24 |
+| Transactional div with the preverb option and register override | [`Stake.surface`](../Panini/Whole/Stake.lean) | 13 |
+| Exactly when different object cases can share a final spelling | [`Stake.cross`](../Panini/Whole/StakeWord.lean) | 13 |
+| Three word tests decide correctness of four priorities | [`Stake.complete`](../Panini/Whole/ThreeTests.lean) | 14 |
+| No two verbal frames determine agreement for all inputs | [`Stake.insufficient`](../Panini/Whole/TooFew.lean) | 14 |
+| All priority scores that exclude extra spellings | [`Stake.safe`](../Panini/Whole/ScoreErrors.lean) | 14 |
+| All priority scores that preserve every expected spelling | [`Stake.covers`](../Panini/Whole/ScoreErrors.lean) | 14 |
 
 ## What the numbers mean
 

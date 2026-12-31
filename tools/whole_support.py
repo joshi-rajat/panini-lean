@@ -121,6 +121,18 @@ ROOTS = (
      "1.2.43 1.2.46 2.1.1 2.1.3 2.1.4 2.1.11 2.1.22 2.2.8 2.2.30 2.3.46 2.3.50 2.4.26 2.4.71 6.3.1 6.3.21 6.3.22 6.3.23 6.3.24 1.4.21 1.4.22 2.3.1 2.3.2 2.3.13 2.3.18 2.3.28 2.3.36 4.1.2 8.2.39 8.2.66 8.3.15 8.4.56"),
     ("CompoundText.how_many", "Counting precisely the hidden number choices for each reading",
      "2.1.1 2.2.8 2.3.50"),
+    ("Stake.surface", "Transactional div with the preverb option and register override",
+     "2.3.58 2.3.59 2.3.60 4.1.2"),
+    ("Stake.cross", "Exactly when different object cases can share a final spelling",
+     "2.3.58 2.3.59 2.3.60"),
+    ("Stake.complete", "Three word tests decide correctness of four priorities",
+     "2.3.2 2.3.58 2.3.59 2.3.60 4.1.2"),
+    ("Stake.insufficient", "No two verbal frames determine agreement for all inputs",
+     "2.3.2 2.3.58 2.3.59 2.3.60"),
+    ("Stake.safe", "All priority scores that exclude extra spellings",
+     "2.3.2 2.3.58 2.3.59 2.3.60"),
+    ("Stake.covers", "All priority scores that preserve every expected spelling",
+     "2.3.2 2.3.58 2.3.59 2.3.60"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
