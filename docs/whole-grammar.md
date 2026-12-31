@@ -3628,6 +3628,32 @@ and extended vowels remain outside this calculation.
 Run `lake env lean --run tools/ShortGrant.lean` to check 1,092 contexts
 and the collision before *iti*.
 
+## Can one edit create a new junction?
+
+The [nominal derivation](../Panini/Whole/DivEdge.lean) starts with an
+analyzed word ending in the noun *div*. Rule 6.1.131 replaces its last
+*v* with *u*. This exposes *i + u* in *diu*. The program checks the
+glide at those two positions and obtains *dyu*. Only then does it read
+the final vowel for the next word.
+
+Before *a*, the ordinary change gives *dyva*. The additional
+shortening reading gives *dyu a* if the right side has no *s* marker
+and the compound is not obligatory. Before *u*, only *dyū* remains.
+Before short *ṛ* or *ḷ*, two readings remain even with those restrictions.
+
+Lean proves which inputs reach this stage and which finished spellings
+are possible, including the effect of arbitrary earlier members and
+material after the next vowel. A [counting proof](../Panini/Whole/ShortGrantCount.lean)
+covers all seven *ik* endings. For the *u* derived here there are either
+one or two distinct answers. Substituting an already changed *diu*
+at the start fails the source check.
+
+This fixes the order of the internal change and the word boundary.
+It assumes an analyzed nominal and word end, with preceding members
+already settled. The scope limits for optional shortening still apply.
+Run `lake env lean --run tools/DivEdge.lean` for 156 contacts, 51 with
+two outputs, and 624 rejected changes to the source.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 879 selected theorems have paths to 2679 distinct local rule proofs among 3,983 catalog entries.
+The 892 selected theorems have paths to 2680 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -15,12 +15,12 @@ Count each sūtra number once, even if several results use it. These percentages
 | 3 | 338 | 631 | 53.57% | 293 |
 | 4 | 635 | 635 | 100.00% | 0 |
 | 5 | 396 | 555 | 71.35% | 159 |
-| 6 | 395 | 736 | 53.67% | 341 |
+| 6 | 396 | 736 | 53.80% | 340 |
 | 7 | 242 | 438 | 55.25% | 196 |
 | 8 | 237 | 369 | 64.23% | 132 |
-| **All** | **2,679** | **3,983** | **67.26%** | **1,304** |
+| **All** | **2,680** | **3,983** | **67.29%** | **1,303** |
 
-The [remaining 1,304 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
+The [remaining 1,303 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -32,11 +32,11 @@ The [remaining 1,304 entries](whole-gaps.csv) already have local proofs. Each ro
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
-| 70% | 2,789 | 110 |
-| 75% | 2,988 | 309 |
-| 80% | 3,187 | 508 |
-| 90% | 3,585 | 906 |
-| 100% | 3,983 | 1,304 |
+| 70% | 2,789 | 109 |
+| 75% | 2,988 | 308 |
+| 80% | 3,187 | 507 |
+| 90% | 3,585 | 905 |
+| 100% | 3,983 | 1,303 |
 
 ### Does the rest of the library already use a missing proof?
 
@@ -50,7 +50,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 | Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 1.1 | 72 | 75 | 96.00% | 3 | 13 | [`ShortGrant.answers_unique`](../Panini/Whole/ShortGrant.lean) |
+| 1.1 | 72 | 75 | 96.00% | 3 | 13 | [`DivEdge.alternatives`](../Panini/Whole/DivEdge.lean) |
 | 1.2 | 38 | 73 | 52.05% | 35 | 8 | [`AccentQuantity.new_low`](../Panini/Whole/AccentQuantity.lean) |
 | 1.3 | 48 | 93 | 51.61% | 45 | 10 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) |
 | 1.4 | 103 | 110 | 93.64% | 7 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
@@ -70,7 +70,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 5.2 | 92 | 140 | 65.71% | 48 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
 | 5.3 | 104 | 119 | 87.39% | 15 | 21 | [`CaseChoice.complete`](../Panini/Whole/CaseChoice.lean) |
 | 5.4 | 90 | 160 | 56.25% | 70 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 115 | 223 | 51.57% | 108 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
+| 6.1 | 116 | 223 | 52.02% | 107 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
 | 6.2 | 105 | 199 | 52.76% | 94 | 13 | [`SchoolTone.complete`](../Panini/Whole/SchoolTone.lean) |
 | 6.3 | 70 | 139 | 50.36% | 69 | 9 | [`KinJoin.run_iff`](../Panini/Whole/KinJoin.lean) |
 | 6.4 | 105 | 175 | 60.00% | 70 | 10 | [`TeacherNasal.sound_complete`](../Panini/Whole/TeacherNasal.lean) |
@@ -981,6 +981,19 @@ The table groups theorems with exactly the same set of local dependencies and li
 | No contraction or glide spells the shortened hiatus | [`ShortGrant.never_edit`](../Panini/Whole/ShortGrant.lean) | 3 |
 | When the ordinary route can duplicate a protected reading | [`ShortGrant.overlap`](../Panini/Whole/ShortGrant.lean) | 19 |
 | Exact conditions for a shortening grant to add no spelling | [`ShortGrant.collision`](../Panini/Whole/ShortGrant.lean) | 21 |
+| Exact membership of the distinct spellings after optional shortening | [`ShortGrant.all_answers`](../Panini/Whole/ShortGrantCount.lean) | 21 |
+| Number of answers for any ordinary ik ending | [`ShortGrant.count`](../Panini/Whole/ShortGrantCount.lean) | 21 |
+| Exact characterization of the two-spelling inputs | [`ShortGrant.two`](../Panini/Whole/ShortGrantCount.lean) | 21 |
+| Exact characterization of the three-spelling inputs | [`ShortGrant.three`](../Panini/Whole/ShortGrantCount.lean) | 21 |
+| The nominal replacement recovers precisely the licensed final member | [`DivEdge.correct`](../Panini/Whole/DivEdge.lean) | 1 |
+| An exposed internal site for the glide after replacing v by u | [`DivEdge.enabled`](../Panini/Whole/DivEdge.lean) | 9 |
+| Agreement after deriving the next boundary from the actual internal edit | [`DivEdge.result`](../Panini/Whole/DivEdge.lean) | 9 |
+| Reject an incorrect final member or category before the boundary | [`DivEdge.reject`](../Panini/Whole/DivEdge.lean) | 1 |
+| Complete derivations from nominal div through optional hiatus | [`DivEdge.sound_complete`](../Panini/Whole/DivEdge.lean) | 22 |
+| At most two choices after the actual nominal substitution | [`DivEdge.size`](../Panini/Whole/DivEdge.lean) | 22 |
+| Which div contacts have two outputs | [`DivEdge.alternatives`](../Panini/Whole/DivEdge.lean) | 22 |
+| No duplicates after div | [`DivEdge.distinct`](../Panini/Whole/DivEdge.lean) | 20 |
+| Existence of a completed junction exactly on the intended inputs | [`DivEdge.productive`](../Panini/Whole/DivEdge.lean) | 22 |
 
 ## What the numbers mean
 

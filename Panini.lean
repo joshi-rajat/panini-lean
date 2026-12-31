@@ -1,3 +1,5 @@
+import Panini.Whole.ShortGrantCount
+import Panini.Whole.DivEdge
 import Panini.Whole.ShortGrant
 import Panini.Whole.ContinueO
 import Panini.Whole.WordContact

@@ -1,6 +1,6 @@
 # Connections between models
 
-4871 theorems link 994 modules, including 200 numbered modules. The list has 5836 checked pairs of dependencies, counting each theorem separately.
+4873 theorems link 995 modules, including 200 numbered modules. The list has 5838 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21077,6 +21077,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Ambiguity](../Panini/Whole/Ambiguity.lean)  `Panini.Whole.Distinguish.Policy.shared` → `Panini.Whole.CaseSets.coexist`
 - [Panini.Whole.Context](../Panini/Whole/Context.lean)  `Panini.Whole.Distinguish.Policy.shared` → `Panini.Whole.Distinguish.Policy.Spells` → `Panini.Whole.Nouns.Context`
+
+## [DivEdge](../Panini/Whole/DivEdge.lean)
+
+**`enabled`**  The output of the nominal replacement licenses a checked move at its last two positions.
+
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.DivEdge.enabled` → `Panini.Certified.Hiatus.divRun`
+- [Panini.Whole.IkChainOrder](../Panini/Whole/IkChainOrder.lean)  `Panini.Whole.DivEdge.enabled` → `Panini.Whole.IkChain.Move.history`
+
+**`sound_complete`**  Every permitted junction extends the nominal substitution and the newly exposed internal glide. Other sources are rejected.
+
+- [Panini.Whole.IkChainOrder](../Panini/Whole/IkChainOrder.lean)  `Panini.Whole.DivEdge.sound_complete` → `Panini.Whole.DivEdge.reject` → `Panini.Whole.IkChain.Move`
+- [Panini.Whole.ShortGrant](../Panini/Whole/ShortGrant.lean)  `Panini.Whole.DivEdge.sound_complete` → `Panini.Whole.ShortGrant.Conditions`
 
 ## [DivSpan](../Panini/Whole/DivSpan.lean)
 
