@@ -1,3 +1,17 @@
+import Panini.Whole.HiMasks
+import Panini.Whole.HiGuard
+import Panini.Whole.HiJoint
+import Panini.Whole.HiContour
+import Panini.Whole.HiIndex
+import Panini.Whole.HiSpan
+import Panini.Whole.HiSentence
+import Panini.Whole.HiExamples
+import Panini.Whole.HiBounds
+import Panini.Whole.HiAlter
+import Panini.Whole.HiSpectrum
+import Panini.Whole.HiFour
+import Panini.Whole.HiReading
+import Panini.Whole.HiFast
 import Panini.Whole.Renewed
 import Panini.Whole.GatiPitch
 import Panini.Whole.AccentGroup

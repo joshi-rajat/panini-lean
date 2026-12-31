@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 115 selected theorems have paths to 318 distinct local rule proofs among 3,983 catalog entries.
+The 118 selected theorems have paths to 319 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -121,6 +121,9 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | When four accent histories give three different groups | [`VerbalGroup.exactly_three`](../Panini/Whole/GroupContrast.lean) | 46 |
 | When competing readings survive the later group operations | [`VerbalGroup.audible_iff`](../Panini/Whole/GroupShift.lean) | 46 |
 | Agreement, prefix identities and tone counts in three commands | [`VerbalGroup.Commands.alignment`](../Panini/Whole/AccentVerb.lean) | 108 |
+| A unique lookup index for each correlated finite pitch pattern | [`CausalHi.retrieve`](../Panini/Whole/HiFast.lean) | 43 |
+| An upper gap once one member has a fixed contour | [`CausalHi.gap_bound`](../Panini/Whole/HiBounds.lean) | 43 |
+| All possible counts from retuning one fully flexible series | [`CausalHi.spectrum`](../Panini/Whole/HiSpectrum.lean) | 43 |
 
 ## What the numbers mean
 

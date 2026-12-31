@@ -247,6 +247,12 @@ ROOTS = (
      "8.1.30 8.1.36 8.1.54 8.1.68 8.1.69 8.1.70 8.1.71"),
     ("VerbalGroup.Commands.alignment", "Agreement, prefix identities and tone counts in three commands",
      "1.4.56 1.4.59 3.3.162 3.4.78 3.4.87 6.1.87 8.1.28 8.1.68 8.1.69 8.1.70 8.1.71"),
+    ("CausalHi.retrieve", "A unique lookup index for each correlated finite pitch pattern",
+     "8.1.16 8.1.17 8.1.18 8.1.28 8.1.34 8.1.35 8.1.56 8.1.66 8.1.72 8.1.73 8.1.74"),
+    ("CausalHi.gap_bound", "An upper gap once one member has a fixed contour",
+     "8.1.28 8.1.35 8.1.56 8.1.66"),
+    ("CausalHi.spectrum", "All possible counts from retuning one fully flexible series",
+     "8.1.28 8.1.35 8.1.56 8.1.66"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

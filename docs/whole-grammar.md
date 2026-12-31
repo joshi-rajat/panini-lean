@@ -1532,6 +1532,49 @@ singular commands check input tone counts. The general block takes
 contours of arbitrary lengths. This branch excludes detached gatis
 and does not cover accent in a nominal compound under 67.
 
+## How many pitches are possible in a Vedic correlation?
+
+Take causal *hi* before a series of finite forms. In this reading
+of 8.1.35 the series must contain a reason and a consequence. Every
+verb must be eligible for lowering under 28 and at least one must
+keep its pitch. The input [lists the sentence once](../Panini/Whole/HiSpan.lean).
+Each verb recovers the same words, including the same occurrence of
+*hi* after the removal of hidden vocatives from its effective context.
+Other supplied links to the series are shared. The later verbs need
+an effective nonfinite predecessor. A hidden vocative alone cannot
+separate a verb from the previous one for this purpose.
+
+[The joint proof](../Panini/Whole/HiReading.lean) permits lowering
+only when the individual sentence rules also permit it. Independent
+mandatory protections remain in force. A verb already low can serve
+as the retained member. We count distinguishable lists of whole-word
+pitches before group accent. Multiple histories can agree in sound.
+
+For an eligible series of *n* verbs, call a member flexible if it has
+a non-low vowel and no mandatory independent protection. With *j*
+flexible members the [count](../Panini/Whole/HiBounds.lean) is
+
+* **2ⁿ − 1** when every member is flexible. Only the all-lowered
+  choice is excluded.
+* **2ʲ** when at least one member is fixed. That member can supply
+  the required retention. In particular this leaves at most 2ⁿ⁻¹
+  different patterns.
+
+The [converse](../Panini/Whole/HiSpectrum.lean) starts with any fully
+flexible series and changes only the input pitches after a chosen
+position. Word order, links and tone counts stay fixed. In the
+[four-member test](../Panini/Whole/HiFour.lean) this gives exactly
+1, 2, 4, 8 or 15 patterns. The counts concern possible inputs to this
+model. An independently established Vedic recitation can fix a
+particular pitch or choice.
+
+The [index](../Panini/Whole/HiFast.lean) selects one pattern without
+enumerating the others. Try `lake env lean --run tools/Hi.lean` for
+the two-word contour lists, or append `-- 80 1000` for a numbered
+pattern from a constructed stress test. The test suite compares
+1,044 lookups with enumeration and checks the last index and first
+out-of-range index on 80 members.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
