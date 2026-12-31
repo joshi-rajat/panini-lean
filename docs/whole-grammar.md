@@ -1947,6 +1947,47 @@ check tries 1,344 contexts with and without the supplement. 360 produce
 outputs with it. Of 600 output checks, 280 have several noun analyses.
 These counts describe the grid, including repeated spellings.
 
+## From the stem duḥkha to a complete proximity phrase
+
+The temporal example [*uparyupari duḥkham* on 8.1.7](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.1.7.htm)
+now runs from the supplied noun *duḥkha*. `VisargaStem.Proximity` joins
+the original adverb and boundary procedures to the wider noun pass.
+It returns the joined example and the separate-vowel prediction
+described above. The latter still needs linguistic review.
+
+`VisargaStem` accepts the old ordinary stems and also checks every
+occurrence of lexical ḥ after a vowel letter before k or p (including
+kh and ph). This is a convention for an already formed stem. It says
+nothing about a derivation from *dus* or the correctness of its
+internal sandhi. In the existing nasal scan, ḥ blocks earlier triggers.
+A later trigger can still affect the added n. All 42 cells retain the
+whole base in the history. Every unmarked stem keeps its original
+histories, and every previously recognized word or proximity phrase
+keeps its exact list of analyses. This includes final ḥ at pause.
+
+* On its own *duḥkham* permits a neuter nominative, a neuter accusative
+  and a masculine accusative in the open spelling model. The repeated
+  adverb plus the supplement eliminates the nominative. A dictionary
+  is needed to discard the masculine candidate.
+* For any recognized phrase with lexical ḥ in the noun, the adverb
+  spelling, stem and number are determined. Both modeled genders occur
+  exactly in the singular. The dual and plural determine the gender.
+* The updated [noun reader](../tools/Noun.lean) recovers one replayable
+  history per reading. Six is still the maximum at pause, attained
+  exactly on supported bases followed by *ābhyām*. Case tests check the
+  ending actually issued. Replay covers all counts of the reported number.
+  Existing passes using the older alphabet remain separately scoped.
+
+```sh
+lake env lean --run tools/VisargaStem.lean
+lake env lean --run tools/Noun.lean -- --trace duḥkham duḥkhābhyām
+lake env lean --run tools/Noun.lean -- --participles duḥkhasya duḥkham
+```
+
+The automated grid covers 168 cells, 176 histories with altered-output
+controls, and 20 phrases. It includes synthetic strings for the writing
+convention. These counts describe test coverage.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

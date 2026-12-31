@@ -1,6 +1,6 @@
 # Connections between models
 
-2976 theorems link 586 modules, including 200 numbered modules. The list has 3684 checked pairs of dependencies, counting each theorem separately.
+2977 theorems link 588 modules, including 200 numbered modules. The list has 3685 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -19351,6 +19351,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Bracketings](../Panini/Whole/Bracketings.lean)  `Panini.Whole.CompoundText.parse_generate` → `Panini.Whole.CompoundText.end_to_end`
 - [Panini.Whole.Segment](../Panini/Whole/Segment.lean)  `Panini.Whole.CompoundText.parse_generate` → `Panini.Whole.CompoundText.Bank.lexicon`
+
+## [VisargaStemRecover](../Panini/Whole/VisargaStemRecover.lean)
+
+**`inverse`**  Invert the widened proximity construction without lexical or boundary hints.
+
+- [Panini.Whole.NearInverse](../Panini/Whole/NearInverse.lean)  `Panini.Whole.VisargaStem.Proximity.inverse` → `Panini.Whole.Near.Reading`
+- [Panini.Whole.VisargaStemContext](../Panini/Whole/VisargaStemContext.lean)  `Panini.Whole.VisargaStem.Proximity.inverse` → `Panini.Whole.VisargaStem.Proximity.exact` → `Panini.Whole.VisargaStem.Proximity.noun` → `Panini.Whole.VisargaStem.derives`
 
 ## [Visibility](../Panini/Whole/Visibility.lean)
 

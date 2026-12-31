@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 157 selected theorems have paths to 387 distinct local rule proofs among 3,983 catalog entries.
+The 161 selected theorems have paths to 387 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -163,6 +163,10 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Exactly when a proximity phrase with accusative dependent is productive | [`Near.productive`](../Panini/Whole/NearGrammar.lean) | 41 |
 | Identify the repeated adverb and recover the noun across both contacts | [`Near.inverse`](../Panini/Whole/NearInverse.lean) | 41 |
 | Which licensed proximity readings with the same noun can share a spelling | [`Near.distinguish`](../Panini/Whole/NearMeaning.lean) | 41 |
+| All contextual readings of a short-a stem with lexical visarga or a listed alternating stem | [`VisargaStem.every`](../Panini/Whole/VisargaStemContext.lean) | 10 |
+| Complete proximity construction from supplied lexical visarga to all nominal readings | [`VisargaStem.Proximity.inverse`](../Panini/Whole/VisargaStemRecover.lean) | 41 |
+| Submitted paths with lexical visarga replay against a case test at any positive compatible count | [`VisargaStem.follows`](../Panini/Whole/VisargaStemCase.lean) | 16 |
+| Six replayable histories exactly at the supported dual in ābhyām in the wider reader | [`VisargaStem.sharp`](../Panini/Whole/VisargaStemBound.lean) | 10 |
 
 ## What the numbers mean
 

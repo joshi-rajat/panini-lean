@@ -1,5 +1,4 @@
-import Panini.Whole.Explain
-import Panini.Whole.SatReader
+import Panini.Whole.VisargaStemCase
 
 /-!
 Inspect all case and number readings of one or more words at pause.
@@ -60,6 +59,6 @@ def main (args : List String) : IO Unit := do
       for (title,i) in [(" · direct", Participle.direct),
           (" · replacing laṭ", Participle.substituted)] do
         showWord (args.contains "--trace") w title
-          (Participle.histories i w) (Participle.valid i w)
+          (VisargaStem.historiesIn Participle.test i w) (VisargaStem.validIn Participle.test i w)
     else
-      showWord (args.contains "--trace") w "" (Explain.histories w) (Explain.valid w)
+      showWord (args.contains "--trace") w "" (VisargaStem.explain w) (VisargaStem.valid w)

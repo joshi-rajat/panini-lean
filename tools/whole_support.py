@@ -333,6 +333,14 @@ ROOTS = (
      "4.1.2 6.1.77 6.1.113 6.1.114 8.1.7 8.2.66"),
     ("Near.distinguish", "Which licensed proximity readings with the same noun can share a spelling",
      "6.1.115 6.1.120 8.1.7"),
+    ("VisargaStem.every", "All contextual readings of a short-a stem with lexical visarga or a listed alternating stem",
+     "1.4.21 1.4.22 4.1.2"),
+    ("VisargaStem.Proximity.inverse", "Complete proximity construction from supplied lexical visarga to all nominal readings",
+     "4.1.2 5.3.27 5.3.31 6.1.77 6.1.113 6.1.114 8.1.3 8.1.7 8.2.66"),
+    ("VisargaStem.follows", "Submitted paths with lexical visarga replay against a case test at any positive compatible count",
+     "1.4.21 1.4.22 4.1.2"),
+    ("VisargaStem.sharp", "Six replayable histories exactly at the supported dual in ābhyām in the wider reader",
+     "1.4.21 1.4.22 4.1.2"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

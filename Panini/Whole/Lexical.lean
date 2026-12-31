@@ -116,7 +116,7 @@ theorem replay_iff (s : Bool) (i : I) (w : String) (e : Entry) (c : Case) (n : C
     exact ⟨⟨a.1,(renumber b (represents n) _ _ _ _).mp l⟩,b⟩
 
 
-private theorem filter_one (l : List (History × String)) (w : String)
+theorem filter_one (l : List (History × String)) (w : String)
     (hd : (l.map Prod.snd).Nodup) (hw : w ∈ l.map Prod.snd) :
     ∃ x, l.filter (·.2 == w) = [x] := by
   induction l with

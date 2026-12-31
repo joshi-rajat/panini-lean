@@ -1,3 +1,17 @@
+import Panini.Whole.VisargaStemLex
+import Panini.Whole.VisargaStemNominal
+import Panini.Whole.VisargaStemInverse
+import Panini.Whole.VisargaStemFamily
+import Panini.Whole.VisargaStemReader
+import Panini.Whole.VisargaStemContext
+import Panini.Whole.VisargaStemProximity
+import Panini.Whole.VisargaStemRecover
+import Panini.Whole.VisargaStemGender
+import Panini.Whole.VisargaStemExamples
+import Panini.Whole.VisargaStemReplay
+import Panini.Whole.VisargaStemExplain
+import Panini.Whole.VisargaStemBound
+import Panini.Whole.VisargaStemCase
 import Panini.Whole.NearSource
 import Panini.Whole.NearRepeat
 import Panini.Whole.NearGlide
