@@ -1,6 +1,6 @@
 # Connections between models
 
-2966 theorems link 575 modules, including 200 numbered modules. The list has 3674 checked pairs of dependencies, counting each theorem separately.
+2970 theorems link 580 modules, including 200 numbered modules. The list has 3678 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18898,6 +18898,34 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Grouping](../Panini/Whole/Grouping.lean)  `Panini.Whole.Nested.one_root` → `Panini.Whole.Nested.Domain`
 - [Panini.Whole.Residual](../Panini/Whole/Residual.lean)  `Panini.Whole.Nested.one_root` → `Panini.Whole.Residual.Connects`
+
+## [PariAmbiguity](../Panini/Whole/PariAmbiguity.lean)
+
+**`overlap`**  Opposite case analyses of a single observation force singular exclusion and plural reference on the same entry.
+
+- [Panini.Whole.AccAbl](../Panini/Whole/AccAbl.lean)  `Panini.Whole.Pari.overlap` → `Panini.Whole.Dependent.ablative_clashes`
+- [Panini.Whole.PariInverse](../Panini/Whole/PariInverse.lean)  `Panini.Whole.Pari.overlap` → `Panini.Whole.Pari.Analysis`
+
+## [PariInverse](../Panini/Whole/PariInverse.lean)
+
+**`inverse`**  A single count-free analysis accounts for all and only the complete joint derivations at every raw count.
+
+- [Panini.Whole.PariGrammar](../Panini/Whole/PariGrammar.lean)  `Panini.Whole.Pari.inverse` → `Panini.Whole.Pari.Input.edges`
+- [Panini.Whole.Unknown](../Panini/Whole/Unknown.lean)  `Panini.Whole.Pari.inverse` → `Panini.Whole.Unknown.Reading`
+
+## [PariProduct](../Panini/Whole/PariProduct.lean)
+
+**`spurious`**  Recombination adds precisely the doubled accusatives when both semantic readings are available.
+
+- [Panini.Whole.AccAbl](../Panini/Whole/AccAbl.lean)  `Panini.Whole.Pari.spurious` → `Panini.Whole.Pari.distinct_cases` → `Panini.Whole.Dependent.ablative_clashes`
+- [Panini.Whole.PariInverse](../Panini/Whole/PariInverse.lean)  `Panini.Whole.Pari.spurious` → `Panini.Whole.Pari.spurious._proof_1` → `Panini.Whole.Pari.outputs` → `Panini.Whole.Pari.Analysis`
+
+## [PariReading](../Panini/Whole/PariReading.lean)
+
+**`joint`**  The semantic dependency that permits a second occurrence of pari determines the case of its noun.
+
+- [Panini.Whole.EchoPair](../Panini/Whole/EchoPair.lean)  `Panini.Whole.Pari.joint` → `Panini.Whole.Pari.permit` → `Panini.Whole.Echo.Pair`
+- [Panini.Whole.ParticleCase](../Panini/Whole/ParticleCase.lean)  `Panini.Whole.Pari.joint` → `Panini.Whole.Particles.Active`
 
 ## [Participants](../Panini/Whole/Participants.lean)
 

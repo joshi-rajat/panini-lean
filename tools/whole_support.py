@@ -298,6 +298,18 @@ ROOTS = (
      "6.1.87 8.1.6"),
     ("Verse.ambiguity", "All pairs of distinct verse positions giving one spelling",
      "6.1.87 8.1.6 8.3.23"),
+    ("Pari.derivation", "One dependency controls optional repetition and the actual inflected noun",
+     "1.4.88 1.4.90 2.3.8 2.3.10 8.1.1 8.1.2 8.1.3 8.1.5"),
+    ("Pari.complete", "Recover the original edge and noun history after erasing written boundaries",
+     "1.4.88 1.4.90 2.3.8 2.3.10 4.1.2 8.1.5"),
+    ("Pari.spurious", "Exactly which observations are added by independent recombination",
+     "1.4.88 1.4.90 2.3.8 2.3.10 8.1.5"),
+    ("Pari.exclusive", "The case and the particle count cannot both be ambiguous",
+     "1.4.88 1.4.90 2.3.8 2.3.10 8.1.5"),
+    ("Pari.one", "Sharp maximum of 24 analyses with a single free pari",
+     "2.3.8 8.1.5"),
+    ("Pari.two", "Sharp maximum of four analyses with repeated pari",
+     "2.3.10 8.1.5"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

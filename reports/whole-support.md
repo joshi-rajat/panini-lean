@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 140 selected theorems have paths to 369 distinct local rule proofs among 3,983 catalog entries.
+The 146 selected theorems have paths to 370 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -146,6 +146,12 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | No further metrical repetition from any resulting scan | [`Verse.finished`](../Panini/Whole/VersePositions.lean) | 12 |
 | When the two metrical readings differ about eligibility | [`Verse.disagreement`](../Panini/Whole/VerseTally.lean) | 12 |
 | All pairs of distinct verse positions giving one spelling | [`Verse.ambiguity`](../Panini/Whole/VerseSpelling.lean) | 12 |
+| One dependency controls optional repetition and the actual inflected noun | [`Pari.derivation`](../Panini/Whole/PariGrammar.lean) | 34 |
+| Recover the original edge and noun history after erasing written boundaries | [`Pari.complete`](../Panini/Whole/PariReadback.lean) | 34 |
+| Exactly which observations are added by independent recombination | [`Pari.spurious`](../Panini/Whole/PariProduct.lean) | 34 |
+| The case and the particle count cannot both be ambiguous | [`Pari.exclusive`](../Panini/Whole/PariReadback.lean) | 24 |
+| Sharp maximum of 24 analyses with a single free pari | [`Pari.one`](../Panini/Whole/PariSharp.lean) | 24 |
+| Sharp maximum of four analyses with repeated pari | [`Pari.two`](../Panini/Whole/PariSharp.lean) | 24 |
 
 ## What the numbers mean
 

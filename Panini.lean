@@ -1,3 +1,14 @@
+import Panini.Whole.PariReading
+import Panini.Whole.PariGrammar
+import Panini.Whole.AccAbl
+import Panini.Whole.PariInverse
+import Panini.Whole.PariAmbiguity
+import Panini.Whole.PariBound
+import Panini.Whole.PariSharp
+import Panini.Whole.PariProduct
+import Panini.Whole.PariBoundary
+import Panini.Whole.PariCuts
+import Panini.Whole.PariReadback
 import Panini.Whole.VerseContact
 import Panini.Whole.VerseCount
 import Panini.Whole.VerseLine

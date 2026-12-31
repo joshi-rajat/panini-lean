@@ -1793,6 +1793,56 @@ search on a 1,000-token line. Among 450 two-site cases, 8 give the same
 sequence of scan units and 35 the same continuous spelling. These are
 controlled tests of the stated model.
 
+## How much does a second *pari* tell us?
+
+[Pari](../Panini/Whole/PariGrammar.lean) takes a graph of alternative
+dependencies for one nominal target, a two-vowel pitch contour, a noun
+entry and a count. The same edge must license both decisions.
+
+| Free *pari* | Number of copies | Case of the dependent |
+| --- | --- | --- |
+| Exclusion (1.4.88, 2.3.10, 8.1.5) | One or two | Ablative |
+| A reference sense of 1.4.90 (2.3.8) | One | Accusative |
+
+The second occurrence has two low vowels under 8.1.1–3. Each licensed
+branch reaches a completed inflection. Independent recombination
+of possible copy counts and possible nouns [adds exactly the doubled
+accusatives](../Panini/Whole/PariProduct.lean) when both readings are
+available at the target. The existing merged case procedure can instead
+lose the single accusative. In the example graph with *vṛkṣa*, one
+*pari* allows *vṛkṣam*, *vṛkṣāt* and *vṛkṣād*. Two allow only the latter two.
+
+[The inverse](../Panini/Whole/PariInverse.lean) requires no noun entry,
+gender, count or case. The number of copies and the noun spelling suffice
+to recover all compatible edge and noun analyses in the supplied graph.
+With both senses, exactly six spellings can have both cases after one
+*pari* — *rājñaḥ, śunaḥ, yūnaḥ, ātmanaḥ, pathaḥ, mathaḥ*. Each pairs
+ablative singular with accusative plural of the same alternating entry.
+Doubling selects the ablative. Knowing the number also fixes the case.
+
+Counting distinct edges (including direction), entries, cases and numbers
+gives [sharp bounds](../Panini/Whole/PariSharp.lean) of 24 with one *pari*
+and 4 with two, regardless of graph size. The six spellings attaining
+24 include *rājānam*. The open stem model also proposes masculine and
+neuter *rājāna* alongside *rājan*. All four reference senses in both
+directions are needed. Four requires both exclusion directions and an
+ordinary ablative spelling compatible with both genders.
+
+[Removing spaces](../Panini/Whole/PariReadback.lean) from the particle-first
+citation forms introduces a different ambiguity. *pariparivṛkṣāt* can
+split as *pari pari | vṛkṣāt* or *pari | parivṛkṣāt*. An alternative cut
+exists exactly when the shorter noun admits an ordinary ablative reading
+and the graph allows exclusion. Both analyses have the same grammatical
+number, and the longer stem adds *pari*. Case ambiguity and ambiguity of
+the cut cannot coexist. The decoder tries at most two cuts.
+
+Run `lake env lean --run tools/Pari.lean` for examples. The `--check-all`
+test covers 300 inputs with 420 outputs counted separately per input,
+80 with two cuts. The construction excludes compounds, other grounds for
+doubling, external sandhi and dictionary validation. It assumes the graph
+and the order used for display. The parser does not infer the graph from
+natural prose.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
