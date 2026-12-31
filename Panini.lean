@@ -1,3 +1,9 @@
+import Panini.Whole.RegionOrder
+import Panini.Whole.RegionStable
+import Panini.Whole.RegionPlural
+import Panini.Whole.RajanGrant
+import Panini.Whole.RajanLive
+import Panini.Whole.RajanWord
 import Panini.Whole.CellEvidenceGate
 import Panini.Whole.CellEvidenceRange
 import Panini.Whole.CellEvidencePairs

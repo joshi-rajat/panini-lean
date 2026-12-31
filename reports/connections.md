@@ -1,6 +1,6 @@
 # Connections between models
 
-4836 theorems link 973 modules, including 200 numbered modules. The list has 5801 checked pairs of dependencies, counting each theorem separately.
+4843 theorems link 978 modules, including 200 numbered modules. The list has 5808 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -27045,6 +27045,32 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.StemElisions](../Panini/Certified/StemElisions.lean)  `Panini.Whole.RainGlide.complete` → `Panini.Whole.RainGlide.resolve` → `Panini.Certified.StemElisions.pair`
 - [Panini.Whole.FinalLoss](../Panini/Whole/FinalLoss.lean)  `Panini.Whole.RainGlide.complete` → `Panini.Whole.FinalLoss.Paused`
 
+## [RajanGrant](../Panini/Whole/RajanGrant.lean)
+
+**`start_iff`**  Derive cha from the initial vowel and check the edit of the very same source occurrence to rājak.
+
+- [Panini.Certified.RegionalNames](../Panini/Certified/RegionalNames.lean)  `Panini.Whole.Rajan.start_iff` → `Panini.Whole.Rajan.allows` → `Panini.Certified.RegionalNames.Act.grant`
+- [Panini.Certified.Technical](../Panini/Certified/Technical.lean)  `Panini.Whole.Rajan.start_iff` → `Panini.Whole.Rajan.Graded` → `Panini.Certified.Technical.Phone`
+
+## [RajanLive](../Panini/Whole/RajanLive.lean)
+
+**`contrast`**  The same bha environment admits penultimate loss on the original name and rejects every proposed deletion after the edit to k.
+
+- [Panini.Certified.StemElisions](../Panini/Certified/StemElisions.lean)  `Panini.Whole.Rajan.contrast` → `Panini.Whole.Rajan.loss_iff` → `Panini.Certified.StemElisions.Affix.mk`
+- [Panini.Whole.RajanGrant](../Panini/Whole/RajanGrant.lean)  `Panini.Whole.Rajan.contrast` → `Panini.Whole.Rajan.Domain`
+
+**`built`**  Pass the live base through the cha expansion and the existing regional spelling procedure.
+
+- [Panini.Certified.EndingChanges](../Panini/Certified/EndingChanges.lean)  `Panini.Whole.Rajan.built` → `Panini.Whole.Rajan.expansion` → `Panini.Certified.EndingChanges.Initial.mk`
+- [Panini.Derivation.TownForms](../Panini/Derivation/TownForms.lean)  `Panini.Whole.Rajan.built` → `Panini.Derivation.TownForms.iast`
+
+## [RajanWord](../Panini/Whole/RajanWord.lean)
+
+**`sound_complete`**  The linked genitive and the living k produce exactly the complete ordinary nominal histories of rājakīya.
+
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Rajan.sound_complete` → `Panini.Whole.Nominal.History`
+- [Panini.Whole.RajanLive](../Panini/Whole/RajanLive.lean)  `Panini.Whole.Rajan.sound_complete` → `Panini.Whole.Rajan.build`
+
 ## [RankPlace](../Panini/Whole/RankPlace.lean)
 
 **`rank_iff`**  The proper-name reading of the city competes with assessment, personal and geographic restrictions on one case-supported source.
@@ -27169,6 +27195,27 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.FeminineDerivations](../Panini/Certified/FeminineDerivations.lean)  `Panini.Whole.RegionClan.ordinary_retained` → `Panini.Whole.RegionClan.grammar` → `Panini.Whole.RegionClan.realize` → `Panini.Whole.RegionClan.trial` → `Panini.Certified.FeminineDerivations.Descent.kuru`
 - [Panini.Certified.StemOptions](../Panini/Certified/StemOptions.lean)  `Panini.Whole.RegionClan.ordinary_retained` → `Panini.Certified.StemOptions.Gender`
+
+## [RegionOrder](../Panini/Whole/RegionOrder.lean)
+
+**`grant_iff`**  Test the six source grants before assigning the technical name, alongside the separate descent use of kuru.
+
+- [Panini.Certified.Lineage](../Panini/Certified/Lineage.lean)  `Panini.Whole.RegionOrder.grant_iff` → `Panini.Certified.Lineage.Chartered`
+- [Panini.Whole.RegionClan](../Panini/Whole/RegionClan.lean)  `Panini.Whole.RegionOrder.grant_iff` → `Panini.Whole.RegionClan.Fits`
+
+## [RegionPlural](../Panini/Whole/RegionPlural.lean)
+
+**`erased`**  Every ordering returns exactly the bare sequence if the counted head itself triggers territorial plural loss.
+
+- [Panini.Whole.RegionClan](../Panini/Whole/RegionClan.lean)  `Panini.Whole.RegionOrder.erased` → `Panini.Whole.RegionClan.Domain`
+- [Panini.Whole.RegionOrder](../Panini/Whole/RegionOrder.lean)  `Panini.Whole.RegionOrder.erased` → `Panini.Whole.RegionOrder.observe`
+
+## [RegionStable](../Panini/Whole/RegionStable.lean)
+
+**`stable_iff`**  Replace the comparison of all rankings by pairwise comparison of deletion grounds and surviving suffixes.
+
+- [Panini.Whole.RegionClan](../Panini/Whole/RegionClan.lean)  `Panini.Whole.RegionOrder.stable_iff` → `Panini.Whole.RegionClan.Domain`
+- [Panini.Whole.RegionOrder](../Panini/Whole/RegionOrder.lean)  `Panini.Whole.RegionOrder.stable_iff` → `Panini.Whole.RegionOrder.observe`
 
 ## [RegionWord](../Panini/Whole/RegionWord.lean)
 

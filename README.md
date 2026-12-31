@@ -211,6 +211,11 @@ How many roads does *pathaḥ* refer to? In the noun table it could be
 one or several. [As the reference point for ‘near’](docs/whole-grammar.md#how-much-can-case-context-tell-us),
 it leaves two readings, both singular.
 
+Can we tell which rule won if its suffix disappears?
+[Try all 5,040 rankings](docs/whole-grammar.md#when-does-a-deleted-suffix-hide-the-priority-order)
+in a seven-rule example. Changing who is counted makes the difference
+between one and three possible sequences before pronunciation.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.

@@ -3337,6 +3337,56 @@ copied after a change of root. Other tests follow *ad* into a
 [noun](../Panini/Whole/AjRoot.lean). The files separate examples in the
 commentaries from predictions such as the first-person forms of the wish.
 
+## When does a deleted suffix hide the priority order?
+
+The [territorial grammar](../Panini/Whole/RegionClan.lean) gives a
+preferred order to seven proposals. Keep each proposal's conditions and
+the later deletion rules fixed. [Change only the order](../Panini/Whole/RegionOrder.lean).
+Which changes could we detect from the sequence of marked constituents
+that remains before pronunciation?
+
+For a positive count, any eligible proposal can win in some permutation.
+No permutation changes which inputs are accepted. A [pairwise test](../Panini/Whole/RegionStable.lean)
+decides whether all orders agree. For each pair of eligible grants, the
+two suffixes must both disappear or both survive with identical spelling.
+Loss and retention always differ by one constituent, even with an
+arbitrary sequence following the suffix.
+
+For [nonfeminine territorial *Kuru*](../Panini/Whole/RegionPlural.lean)
+at a positive count, all orders agree exactly when the plural counts the
+head referred to by the suffix itself. In the constructed controls below,
+the count is three and the same *jas* is carried along as right context.
+Only the index being counted changes.
+
+| What the count refers to | Possible marked sequences across all 5,040 orders |
+| --- | --- |
+| The head | *kuru + jas* |
+| A different index | *kuru + añ + jas*, *kuru + aṇ + jas*, *kuru + ṇya + jas* |
+
+This varies the grammar for comparison. It gives no license to use an
+arbitrary order in Sanskrit. The controls stop before subsequent
+inflection and sound changes. The fixed-order output agrees with the
+previous derivation on every input.
+
+## Which form of the stem does a later rule see?
+
+In the [royal adjective](../Panini/Whole/RajanGrant.lean), the first
+vowel of *rājan* already licenses *cha* in the supported genitive
+construction. Rule 4.2.140 also changes final *n* to *k*. The same
+[test for loss of the penultimate vowel](../Panini/Whole/RajanLive.lean)
+would succeed on the old base. It fails on the changed base, whatever
+output is proposed. Expanding the suffix yields *rājakīya*.
+
+The [agreement proof](../Panini/Whole/RajanWord.lean) takes the case,
+gender and count of the head into the ordinary masculine or neuter
+declension. It checks complete histories for every count, rejecting
+zero, a missing dependency or a mismatched source case. The choice to
+derive and the meaning of the genitive remain input assumptions.
+
+Run `lake env lean --run tools/RegionOrder.lean` for both examples.
+The `--check-all` mode compares the pairwise answer with enumeration on
+the two test inputs and checks the adjective across 42 cells.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

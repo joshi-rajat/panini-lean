@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 797 selected theorems have paths to 2656 distinct local rule proofs among 3,983 catalog entries.
+The 809 selected theorems have paths to 2663 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -13,14 +13,14 @@ Count each sūtra number once, even if several results use it. These percentages
 | 1 | 251 | 351 | 71.51% | 100 |
 | 2 | 175 | 268 | 65.30% | 93 |
 | 3 | 338 | 631 | 53.57% | 293 |
-| 4 | 628 | 635 | 98.90% | 7 |
+| 4 | 635 | 635 | 100.00% | 0 |
 | 5 | 396 | 555 | 71.35% | 159 |
 | 6 | 392 | 736 | 53.26% | 344 |
 | 7 | 242 | 438 | 55.25% | 196 |
 | 8 | 234 | 369 | 63.41% | 135 |
-| **All** | **2,656** | **3,983** | **66.68%** | **1,327** |
+| **All** | **2,663** | **3,983** | **66.86%** | **1,320** |
 
-The [remaining 1,327 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
+The [remaining 1,320 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -32,11 +32,11 @@ The [remaining 1,327 entries](whole-gaps.csv) already have local proofs. Each ro
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
-| 70% | 2,789 | 133 |
-| 75% | 2,988 | 332 |
-| 80% | 3,187 | 531 |
-| 90% | 3,585 | 929 |
-| 100% | 3,983 | 1,327 |
+| 70% | 2,789 | 126 |
+| 75% | 2,988 | 325 |
+| 80% | 3,187 | 524 |
+| 90% | 3,585 | 922 |
+| 100% | 3,983 | 1,320 |
 
 ## Which individual results draw on all eight chapters?
 
@@ -854,6 +854,18 @@ The table groups theorems with exactly the same set of local dependencies and li
 | When auxiliary status protects as from replacement | [`BeingRoot.run_iff`](../Panini/Whole/BeingRoot.lean) | 14 |
 | The two readings of ācakṣ in the middle perfect | [`TellRoot.sound_complete`](../Panini/Whole/TellRoot.lean) | 16 |
 | From a role for aj to the nominative singular | [`AjRoot.sound_complete`](../Panini/Whole/AjRoot.lean) | 33 |
+| Which affix proposals can win under some ordering | [`RegionOrder.possible`](../Panini/Whole/RegionOrder.lean) | 8 |
+| Recovering the original territorial grammar under its preferred order | [`RegionOrder.reference`](../Panini/Whole/RegionOrder.lean) | 13 |
+| Reordering keeps the same valid inputs | [`RegionOrder.same_domain`](../Panini/Whole/RegionOrder.lean) | 8 |
+| When can the residual sequence distinguish different rankings | [`RegionOrder.stable_iff`](../Panini/Whole/RegionStable.lean) | 13 |
+| Comparing eligible grants in pairs decides stability over all orderings | [`RegionOrder.constant_iff`](../Panini/Whole/RegionStable.lean) | 13 |
+| Every ranking loses the suffix in a territorial plural of the counted head | [`RegionOrder.erased`](../Panini/Whole/RegionPlural.lean) | 13 |
+| When a change of ranking is visible in nonfeminine territorial Kuru | [`RegionOrder.kuru_iff`](../Panini/Whole/RegionPlural.lean) | 13 |
+| How the vowel and a linked genitive let rājan take cha | [`Rajan.start_iff`](../Panini/Whole/RajanGrant.lean) | 3 |
+| The final k stops an earlier possible loss of a | [`Rajan.contrast`](../Panini/Whole/RajanLive.lean) | 5 |
+| Deriving rājakīya from the edited base | [`Rajan.built`](../Panini/Whole/RajanLive.lean) | 6 |
+| From the genitive source to agreement on the derived adjective | [`Rajan.sound_complete`](../Panini/Whole/RajanWord.lean) | 11 |
+| Which requests reach a fully inflected form | [`Rajan.total`](../Panini/Whole/RajanWord.lean) | 11 |
 
 ## What the numbers mean
 
