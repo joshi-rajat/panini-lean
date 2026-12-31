@@ -8,8 +8,6 @@ sutra,module,certificate
 1.1.21,Panini.Certified.PronounScope,Panini.Certified.PronounScope.exactTransfer
 1.1.50,Panini.Certified.Interpretation,Panini.Certified.Interpretation.exactClosest
 1.1.54,Panini.Certified.Technical,Panini.Certified.Technical.exactInitial
-1.1.69,Panini.Certified.Technical,Panini.Certified.Technical.exactFamily
-1.1.71,Panini.Certified.Technical,Panini.Certified.Technical.exactRange
 1.2.2,Panini.Certified.Retention,Panini.Certified.Retention.exactVij
 1.2.3,Panini.Certified.Retention,Panini.Certified.Retention.exactUrnu
 1.2.6,Panini.Certified.Retention,Panini.Certified.Retention.exactIndhBhu

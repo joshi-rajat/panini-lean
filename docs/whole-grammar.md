@@ -3387,6 +3387,57 @@ Run `lake env lean --run tools/RegionOrder.lean` for both examples.
 The `--check-all` mode compares the pairwise answer with enumeration on
 the two test inputs and checks the adjective across 42 cells.
 
+## When can we save one sound position?
+
+In the second row of the sound list, vocalic *ṛ* and *ḷ* sit side by
+side. Every one of the [41 chosen groups](../Panini/Inventory.lean)
+contains both or neither. Is there any reason to store them separately?
+
+| What a stored position can answer | Minimum sound positions | Markers at that minimum | Minimum combined cost |
+| --- | ---: | ---: | ---: |
+| Only its literal sound | 43 | 14 | 57 |
+| Its sound and the related sounds allowed below | 42 | 14 | 56 |
+
+The [first check](../Panini/Whole/Recital.lean) reads sounds and markers
+as separate positions in a single series. It uses the local 1.1.71
+interpretation with the given start and end occurrences. For every
+selected name, every proposed closing letter and every listed sound,
+it agrees with the earlier decoder that removed the markers first.
+
+The [second check](../Panini/Whole/RecitalFamily.lean) asks whether a
+sound is named either directly or by the reading of 1.1.69 with the
+joint treatment of vocalic *ṛ* and *ḷ*. We restrict the test to plain
+citations, without an affix use, an *u* marker or a *t* boundary.
+At the level of the listed sounds the only added cross-references
+are between these two vowels. No query asks for a particular pitch,
+duration or nasalization. This differs from the base projection in
+[Readback](../Panini/Readback.lean), which keeps the vowels separate.
+
+The [shorter table](../Panini/Whole/RecitalShort.lean) removes *ḷ* and
+moves subsequent cuts back one position. Each group still has to use
+one interval for **all** candidate sounds. As before, the expense is
+the number of stored sound occurrences plus the number of closing
+positions. This does not charge for the decoder, class keys or the
+choice of interval for each key.
+
+Why can we save only one? [Normalize](../Panini/Whole/RecitalBudget.lean)
+each stored *ḷ* to *ṛ*. This keeps the length fixed. The remaining
+41 distinct labels must occur, and three classes still force *h*
+to repeat. The [marker argument](../Panini/Total.lean) needs at
+least 15 more positions beyond the distinct labels, counting repeats
+and cuts together. The same argument with all 42 labels still gives
+the original bound of 57.
+
+[An extra query](../Panini/Whole/RecitalBoundary.lean) shows the limit
+of the result. Start at *ḷ* and stop at *K*. The literal interval
+contains only *ḷ*. No table using the joint convention can answer that
+query literally, even with unlimited space. This is a mechanical test,
+outside the selected inventory. It makes no claim about attested usage
+or a historical change to the recitation.
+
+Run `lake env lean --run tools/Recital.lean` to compare the 1,722
+membership answers and repeat them with an invalid closing letter.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

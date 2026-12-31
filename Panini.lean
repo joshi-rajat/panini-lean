@@ -1,3 +1,8 @@
+import Panini.Whole.Recital
+import Panini.Whole.RecitalFamily
+import Panini.Whole.RecitalBudget
+import Panini.Whole.RecitalShort
+import Panini.Whole.RecitalBoundary
 import Panini.Whole.RegionOrder
 import Panini.Whole.RegionStable
 import Panini.Whole.RegionPlural

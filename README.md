@@ -221,6 +221,11 @@ Can we tell which rule won if its suffix disappears?
 in a seven-rule example. Changing who is counted makes the difference
 between one and three possible sequences before pronunciation.
 
+Why does the literal sound list need 57 positions? For 41 groups,
+vocalic *ṛ* and *ḷ* always occur together. Allow one position to stand
+for both and the [minimum drops to 56](docs/whole-grammar.md#when-can-we-save-one-sound-position).
+The shorter table cannot answer a query that separates the two.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.

@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 813 selected theorems have paths to 2668 distinct local rule proofs among 3,983 catalog entries.
+The 819 selected theorems have paths to 2670 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,7 +10,7 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 253 | 351 | 72.08% | 98 |
+| 1 | 255 | 351 | 72.65% | 96 |
 | 2 | 175 | 268 | 65.30% | 93 |
 | 3 | 338 | 631 | 53.57% | 293 |
 | 4 | 635 | 635 | 100.00% | 0 |
@@ -18,9 +18,9 @@ Count each sūtra number once, even if several results use it. These percentages
 | 6 | 392 | 736 | 53.26% | 344 |
 | 7 | 242 | 438 | 55.25% | 196 |
 | 8 | 237 | 369 | 64.23% | 132 |
-| **All** | **2,668** | **3,983** | **66.98%** | **1,315** |
+| **All** | **2,670** | **3,983** | **67.03%** | **1,313** |
 
-The [remaining 1,315 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
+The [remaining 1,313 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -32,11 +32,11 @@ The [remaining 1,315 entries](whole-gaps.csv) already have local proofs. Each ro
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
-| 70% | 2,789 | 121 |
-| 75% | 2,988 | 320 |
-| 80% | 3,187 | 519 |
-| 90% | 3,585 | 917 |
-| 100% | 3,983 | 1,315 |
+| 70% | 2,789 | 119 |
+| 75% | 2,988 | 318 |
+| 80% | 3,187 | 517 |
+| 90% | 3,585 | 915 |
+| 100% | 3,983 | 1,313 |
 
 ### Does the rest of the library already use a missing proof?
 
@@ -50,7 +50,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 | Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 1.1 | 64 | 75 | 85.33% | 11 | 10 | [`PronounVeto.complete`](../Panini/Whole/PronounVeto.lean) |
+| 1.1 | 66 | 75 | 88.00% | 9 | 10 | [`PronounVeto.complete`](../Panini/Whole/PronounVeto.lean) |
 | 1.2 | 38 | 73 | 52.05% | 35 | 8 | [`AccentQuantity.new_low`](../Panini/Whole/AccentQuantity.lean) |
 | 1.3 | 48 | 93 | 51.61% | 45 | 10 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) |
 | 1.4 | 103 | 110 | 93.64% | 7 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
@@ -915,6 +915,12 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Agreement along every modifier path after a lexical designation | [`SchoolPlace.agreement`](../Panini/Whole/SchoolPlace.lean) | 27 |
 | Independent repetition histories agree with both fixed prescriptions | [`IdiomCopy.certified`](../Panini/Whole/IdiomCopy.lean) | 14 |
 | Why the narrower particle rule blocks the dental alternative | [`LengthJoin.dental_blocked`](../Panini/Whole/LengthJoin.lean) | 2 |
+| From mixed sound and marker positions to the literal classes | [`Recital.exact`](../Panini/Whole/Recital.lean) | 1 |
+| Joint treatment of vocalic ṛ and ḷ changes none of the 41 answers | [`Recital.invariant`](../Panini/Whole/RecitalFamily.lean) | 2 |
+| Equivalent lookup on normalized sound representatives | [`Recital.windows_iff`](../Panini/Whole/RecitalBudget.lean) | 2 |
+| The lower bound with joint treatment | [`Recital.lower`](../Panini/Whole/RecitalBudget.lean) | 2 |
+| The 42 sound positions and 14 markers attain the new bound | [`Recital.optimum`](../Panini/Whole/RecitalShort.lean) | 2 |
+| Where family expansion cannot preserve a literal lookup | [`Recital.boundary`](../Panini/Whole/RecitalBoundary.lean) | 2 |
 
 ## What the numbers mean
 

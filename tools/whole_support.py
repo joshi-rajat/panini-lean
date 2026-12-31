@@ -1645,6 +1645,18 @@ ROOTS = (
      "1.2.47 1.4.21 1.4.22 4.1.2 8.1.1 8.1.2 8.1.3 8.1.11 8.1.14 8.1.15 8.2.66 8.3.15 8.3.23 8.4.58"),
     ("LengthJoin.dental_blocked", "Why the narrower particle rule blocks the dental alternative",
      "8.3.106 8.3.107"),
+    ("Recital.exact", "From mixed sound and marker positions to the literal classes",
+     "1.1.71"),
+    ("Recital.invariant", "Joint treatment of vocalic ṛ and ḷ changes none of the 41 answers",
+     "1.1.69 1.1.71"),
+    ("Recital.windows_iff", "Equivalent lookup on normalized sound representatives",
+     "1.1.69 1.1.71"),
+    ("Recital.lower", "The lower bound with joint treatment",
+     "1.1.69 1.1.71"),
+    ("Recital.optimum", "The 42 sound positions and 14 markers attain the new bound",
+     "1.1.69 1.1.71"),
+    ("Recital.boundary", "Where family expansion cannot preserve a literal lookup",
+     "1.1.69 1.1.71"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

@@ -1,6 +1,6 @@
 # Connections between models
 
-4843 theorems link 978 modules, including 200 numbered modules. The list has 5808 checked pairs of dependencies, counting each theorem separately.
+4848 theorems link 982 modules, including 200 numbered modules. The list has 5813 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -27183,6 +27183,41 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Derivation.KrtCases](../Panini/Derivation/KrtCases.lean)  `Panini.Whole.RecipientWitness.sound_complete` → `Panini.Whole.RecipientWitness.grammar` → `Panini.Whole.RecipientWitness.issue` → `Panini.Whole.RecipientWitness.select` → `Panini.Derivation.KrtCases.allocation`
 - [Panini.Whole.FinalLoss](../Panini/Whole/FinalLoss.lean)  `Panini.Whole.RecipientWitness.sound_complete` → `Panini.Whole.RecipientWitness.Finishes` → `Panini.Whole.FinalLoss.Paused`
+
+## [Recital](../Panini/Whole/Recital.lean)
+
+**`exact`**  For all 41 classes compare the independent position and marker prescription with membership after the markers have been removed.
+
+- [Panini.Certified.Technical](../Panini/Certified/Technical.lean)  `Panini.Whole.Recital.exact` → `Panini.Certified.Technical.Range`
+- [Panini.Grammar.Phonemes](../Panini/Grammar/Phonemes.lean)  `Panini.Whole.Recital.exact` → `Panini.Whole.Recital.literal` → `Panini.Whole.Recital.injective` → `Panini.Grammar.Phonemes.readSound?`
+
+## [RecitalBoundary](../Panini/Whole/RecitalBoundary.lean)
+
+**`boundary`**  One extra mechanically valid interval suffices to distinguish literal lookup from the family convention regardless of table size.
+
+- [Panini.Whole.Recital](../Panini/Whole/Recital.lean)  `Panini.Whole.Recital.boundary` → `Panini.Whole.Recital.query`
+- [Panini.Whole.RecitalBudget](../Panini/Whole/RecitalBudget.lean)  `Panini.Whole.Recital.boundary` → `Panini.Whole.Recital.Reads`
+
+## [RecitalBudget](../Panini/Whole/RecitalBudget.lean)
+
+**`lower`**  The sound and marker bound survives with one fewer independently stored letter under the joint reading.
+
+- [Panini.Total](../Panini/Total.lean)  `Panini.Whole.Recital.lower` → `Panini.TotalProof.Sample`
+- [Panini.Whole.RecitalFamily](../Panini/Whole/RecitalFamily.lean)  `Panini.Whole.Recital.lower` → `Panini.Whole.Recital.rep`
+
+## [RecitalFamily](../Panini/Whole/RecitalFamily.lean)
+
+**`invariant`**  At the level of sound representatives, joint treatment changes no answer on the 41 fixed classes, even on an incorrect closing letter.
+
+- [Panini.Certified.Technical](../Panini/Certified/Technical.lean)  `Panini.Whole.Recital.invariant` → `Panini.Certified.Technical.Phone`
+- [Panini.Whole.Recital](../Panini/Whole/Recital.lean)  `Panini.Whole.Recital.invariant` → `Panini.Whole.Recital.closing`
+
+## [RecitalShort](../Panini/Whole/RecitalShort.lean)
+
+**`optimum`**  An actual 42 plus 14 table for family-expanded queries reaches the lower bound and fails the literal specification.
+
+- [Panini.Minimum](../Panini/Minimum.lean)  `Panini.Whole.Recital.optimum` → `Panini.Whole.Recital.missing` → `Panini.covers_sounds`
+- [Panini.Whole.RecitalBudget](../Panini/Whole/RecitalBudget.lean)  `Panini.Whole.Recital.optimum` → `Panini.Whole.Recital.Faithful`
 
 ## [RegionClan](../Panini/Whole/RegionClan.lean)
 
