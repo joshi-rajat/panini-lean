@@ -1,3 +1,12 @@
+import Panini.Whole.Renewed
+import Panini.Whole.GatiPitch
+import Panini.Whole.AccentGroup
+import Panini.Whole.GroupContrast
+import Panini.Whole.GroupSamples
+import Panini.Whole.AccentSpan
+import Panini.Whole.GroupShift
+import Panini.Whole.GroupProbes
+import Panini.Whole.AccentVerb
 import Panini.Whole.TinGround
 import Panini.Whole.TinFocus
 import Panini.Whole.TinPriority

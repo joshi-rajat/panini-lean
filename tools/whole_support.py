@@ -239,6 +239,14 @@ ROOTS = (
      "8.1.64 8.1.65 8.1.66 8.1.72 8.1.73 8.1.74"),
     ("Tin.distinguishes", "When a blanket veto changes the observable pitches",
      "8.1.30 8.1.36 8.1.37 8.1.38 8.1.52 8.1.53 8.1.54 8.1.56 8.1.57 8.1.66"),
+    ("VerbalGroup.group", "Attached preverbs and the pitch of each group member",
+     "1.4.56 1.4.58 1.4.59 1.4.60 8.1.28 8.1.36 8.1.56 8.1.66 8.1.68 8.1.69 8.1.70 8.1.71"),
+    ("VerbalGroup.exactly_three", "When four accent histories give three different groups",
+     "8.1.28 8.1.54 8.1.68 8.1.69 8.1.70 8.1.71"),
+    ("VerbalGroup.audible_iff", "When competing readings survive the later group operations",
+     "8.1.30 8.1.36 8.1.54 8.1.68 8.1.69 8.1.70 8.1.71"),
+    ("VerbalGroup.Commands.alignment", "Agreement, prefix identities and tone counts in three commands",
+     "1.4.56 1.4.59 3.3.162 3.4.78 3.4.87 6.1.87 8.1.28 8.1.68 8.1.69 8.1.70 8.1.71"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

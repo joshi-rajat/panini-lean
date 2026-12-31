@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 111 selected theorems have paths to 314 distinct local rule proofs among 3,983 catalog entries.
+The 115 selected theorems have paths to 318 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -117,6 +117,10 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | When all surface forms fail to distinguish different permissions | [`Clitic.same_language`](../Panini/Whole/CliticLanguage.lean) | 42 |
 | Finite accent after visibility and competing protections | [`Tin.certified`](../Panini/Whole/TinSentence.lean) | 42 |
 | When a blanket veto changes the observable pitches | [`Tin.distinguishes`](../Panini/Whole/TinVeto.lean) | 39 |
+| Attached preverbs and the pitch of each group member | [`VerbalGroup.group`](../Panini/Whole/AccentSpan.lean) | 89 |
+| When four accent histories give three different groups | [`VerbalGroup.exactly_three`](../Panini/Whole/GroupContrast.lean) | 46 |
+| When competing readings survive the later group operations | [`VerbalGroup.audible_iff`](../Panini/Whole/GroupShift.lean) | 46 |
+| Agreement, prefix identities and tone counts in three commands | [`VerbalGroup.Commands.alignment`](../Panini/Whole/AccentVerb.lean) | 108 |
 
 ## What the numbers mean
 

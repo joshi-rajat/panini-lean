@@ -1483,6 +1483,55 @@ The correlated Vedic construction of 35 and the paired *manye*
 construction of 46 require separate analyses. The interpretation of
 conflicts between independent grounds needs expert validation.
 
+## Which tones survive on the verb and its prefixes?
+
+[Check each attached word](../Panini/Whole/AccentSpan.lean) as an
+upasarga of one action. A word with only the gati designation cannot
+fill that slot. [The finite word](../Panini/Whole/AccentGroup.lean)
+has the immediately attached prefixes in its left context. The later
+group operation sees the context outside the block. The first member
+carries the metrical opening. Other members are internal.
+
+Rules 68 and 69 can lower the whole group after the verb has already
+received a pitch. The implementation lets compulsory praise lowering
+prevail over an option under plural censure. It then checks each
+attached prefix against the next member under 70–71. In an internal
+block, every prefix except the last is lowered. The last is lowered
+if the finite form still has a high tone anywhere, including the
+ending. The decision distinguishes a high tone from a falling one.
+
+[Lean proves a sharp bound](../Panini/Whole/GroupContrast.lean) for
+one fixed analysis with its incoming contours. Four histories yield
+at most three group patterns. Three occur exactly when both stages
+are optional, the verb has a non-low tone and so does its last prefix.
+The group option requires criticism of a plural action and no
+compulsory lowering under 68. The two lowering histories of the
+whole group coincide.
+
+| Decision on the verb | Decision on the group | Prefix and verb in a constructed test |
+|---|---|---|
+| Keep | Lower | L + LLL |
+| Keep | Keep | L + LLH |
+| Lower | Lower | L + LLL |
+| Lower | Keep | H + LLL |
+
+Here H is high and L is low. In [another test](../Panini/Whole/GroupProbes.lean)
+the occurrence and blanket policies disagree at the verb. With a high
+starting tone on the prefix this is audible. With a low prefix the
+plural option masks the difference. [The general criterion](../Panini/Whole/GroupShift.lean)
+compares sets of complete group contours, before sandhi.
+
+The [command branch](../Panini/Whole/AccentVerb.lean) carries the
+addressee and prefix history of *brūhi*, *anubrūhi* and *preṣya*
+into this check. It pairs the joined spelling with separate pitch
+tracks from before the junction. In particular it does not predict
+the fused pitch of *e* in *preṣya*. Run
+`lake env lean --run tools/Groups.lean` to inspect the patterns.
+The examples supply tones, relations and discourse senses. The
+singular commands check input tone counts. The general block takes
+contours of arbitrary lengths. This branch excludes detached gatis
+and does not cover accent in a nominal compound under 67.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
