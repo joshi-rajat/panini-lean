@@ -80,6 +80,14 @@ example, the ablative singular of *rāma* allows *rāmāt* and *rāmād*.
 Returning just one, or the same spelling twice, fails the proof.
 [See a worked example, the exact scope and the remaining gaps](docs/whole-grammar.md).
 
+### What can a word tell us on its own?
+
+In the two ordinary short-*a* paradigms and six listed nouns ending in
+*n*, [Lean proves a maximum of six analyses](Panini/Whole/Bound.lean)
+when the stem and gender are unknown. For *rāmābhyām*, the spelling
+permits three cases and two genders. An actual dictionary can narrow
+those choices. [Try the noun reader](docs/whole-grammar.md#how-many-analyses-can-one-word-have).
+
 ## Explore a disagreement
 
 [Download the offline proof reader](https://raw.githubusercontent.com/joshi-rajat/panini-lean/main/reports/explorer.html)

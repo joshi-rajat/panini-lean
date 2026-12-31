@@ -210,6 +210,30 @@ ordinary stem spelling, even when the case and gender are both unknown.
 The qualification matters. For *pathaḥ*, the open spelling test admits
 a singular of *patha* alongside singular and plural readings of *pathin*.
 
+### How many analyses can one word have?
+
+[The sharp bound](../Panini/Whole/Bound.lean) for the unfiltered model
+is **six**. Count one analysis for each combination of entry (including
+gender), case and grammatical number. Different internal histories for
+the same combination count once. Six is attained exactly when a supported
+ordinary prefix is followed by *-ābhyām*. For *rāmābhyām* the three
+possible cases are instrumental, dative and ablative, all dual. The
+spelling alone permits each in either gender. Fixing a dictionary can
+remove candidates, including the mechanically proposed neuter analysis.
+
+The [ordinary bound](../Panini/Whole/Capacity.lean) applies to arbitrarily
+long words by comparing suffixes. For every word from a listed alternating
+entry, Lean checks that its own readings together with all compatible
+ordinary candidates number at most five. The maximum of six is specific
+to the families and spelling conventions here.
+
+After building the project, try the [reader](../tools/Noun.lean) on
+precomposed lowercase IAST forms at pause.
+
+```sh
+lake env lean --run tools/Noun.lean rāmābhyām devebhyaḥ rājabhiḥ pathaḥ
+```
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

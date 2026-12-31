@@ -1,6 +1,6 @@
 # Connections between models
 
-2798 theorems link 402 modules, including 200 numbered modules. The list has 3503 checked pairs of dependencies, counting each theorem separately.
+2799 theorems link 403 modules, including 200 numbered modules. The list has 3504 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18017,6 +18017,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Origin](../Panini/Whole/Origin.lean)  `Panini.Whole.Origin.full` → `Panini.Whole.Origin.Domain`
 - [Panini.Whole.Visible](../Panini/Whole/Visible.lean)  `Panini.Whole.Origin.full` → `Panini.Whole.Rewriting.Path`
+
+## [Bound](../Panini/Whole/Bound.lean)
+
+**`sharp`**  Every input in the open inverse has at most six distinct analyses. The bound is attained exactly at the supported ordinary dual in ābhyām.
+
+- [Panini.Whole.Capacity](../Panini/Whole/Capacity.lean)  `Panini.Whole.Capacity.sharp` → `Panini.Whole.Capacity.six_obliques`
+- [Panini.Whole.Unknown](../Panini/Whole/Unknown.lean)  `Panini.Whole.Capacity.sharp` → `Panini.Whole.Unknown.Reading`
 
 ## [Boundary](../Panini/Whole/Boundary.lean)
 

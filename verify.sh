@@ -32,6 +32,7 @@ for group in Batch Integration Grammar Derivation Certified Whole; do
   fi
 done
 lake build Panini
+lake env lean -DwarningAsError=true --run tools/Noun.lean > .lake/noun-examples.txt
 PANINI_EXACT=.lake/exact.tsv PANINI_THEOREM_LOG=.lake/theorems.tsv PANINI_DEPENDENCIES=.lake/edges.tsv \
   PANINI_MODULES=.lake/modules.txt lake env lean Audit.lean
 lake env lean --run tools/ExportCatalog.lean > .lake/catalog.tsv
