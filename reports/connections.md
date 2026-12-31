@@ -1,6 +1,6 @@
 # Connections between models
 
-2958 theorems link 562 modules, including 200 numbered modules. The list has 3666 checked pairs of dependencies, counting each theorem separately.
+2961 theorems link 567 modules, including 200 numbered modules. The list has 3669 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18884,6 +18884,25 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Observation](../Panini/Whole/Observation.lean)  `Panini.Whole.Particles.detects` → `Panini.Whole.Cases.Test.Simulates`
 - [Panini.Whole.ParticlePriority](../Panini/Whole/ParticlePriority.lean)  `Panini.Whole.Particles.detects` → `Panini.Whole.Particles.Exception`
+
+## [PersonalReplay](../Panini/Whole/PersonalReplay.lean)
+
+**`replay`**  Check the suffix, through-m proposal and final d proposal against their three local specifications.
+
+- [Panini.Whole.PersonalEnding](../Panini/Whole/PersonalEnding.lean)  `Panini.Whole.Personal.replay` → `Panini.Whole.Personal.Cell`
+- [Panini.Whole.PersonalFront](../Panini/Whole/PersonalFront.lean)  `Panini.Whole.Personal.replay` → `Panini.Whole.Personal.Chosen`
+
+**`agreement`**  Compare deleting d with deleting ad over both personal paradigms under the declared junction conventions.
+
+- [Panini.Batch.B169](../Panini/Batch/B169.lean)  `Panini.Whole.Personal.agreement` → `Panini.Batch.B169.Person`
+- [Panini.Whole.PersonalBack](../Panini/Whole/PersonalBack.lean)  `Panini.Whole.Personal.agreement` → `Panini.Whole.Personal.Replay` → `Panini.Whole.Personal.BackSpec`
+
+## [PersonalWords](../Panini/Whole/PersonalWords.lean)
+
+**`certified`**  Check cardinality and original sup before the three personal-pronoun edits, and compare the full word at pause.
+
+- [Panini.Whole.Attachment](../Panini/Whole/Attachment.lean)  `Panini.Whole.Personal.certified` → `Panini.Whole.Personal.CellOf` → `Panini.Whole.Nominal.Numbered`
+- [Panini.Whole.PersonalReplay](../Panini/Whole/PersonalReplay.lean)  `Panini.Whole.Personal.certified` → `Panini.Whole.Personal.History`
 
 ## [PhraseReplay](../Panini/Whole/PhraseReplay.lean)
 

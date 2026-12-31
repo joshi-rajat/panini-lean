@@ -150,6 +150,11 @@ pitches. The [vocative proof](docs/whole-grammar.md#calling-someone-by-name)
 shows exactly when earlier words make that difference in the selected
 reading. Try `lake env lean --run tools/Address.lean -- rāma rāmau rāmāḥ`.
 
+For *asmabhyam*, where does the second *a* come from? Two readings
+give *asma + bhyam* and *asm + abhyam*. Their [full pronoun tables](docs/whole-grammar.md#two-analyses-of-the-personal-pronouns)
+agree at pause. Lean pinpoints the six stems in each table that differ
+before the ending is attached.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.

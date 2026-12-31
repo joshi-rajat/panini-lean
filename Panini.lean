@@ -1,3 +1,5 @@
+import Panini.Whole.Headings
+import Panini.Whole.PersonalReader
 import Panini.Whole.PlutaSamples
 import Panini.Whole.AddressSamples
 import Panini.Whole.GatiSamples

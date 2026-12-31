@@ -208,6 +208,19 @@ ROOTS = (
      "1.4.10 1.4.11 1.4.12 8.1.19 8.2.82 8.2.84 8.2.85 8.2.86"),
     ("Pluta.timing", "Three morae without the split or its dependent glide",
      "1.2.27 1.4.10 1.4.11 1.4.12 8.2.82 8.2.84 8.2.85 8.2.86 8.2.106 8.2.107 8.2.108"),
+    ("Headings.vocative", "Interpret overlapping headings for an address",
+     "8.1.16 8.1.17 8.1.18 8.1.19"),
+    ("Headings.finite", "Interpret overlapping headings for finite-word lowering",
+     "8.1.16 8.1.17 8.1.18 8.1.28"),
+    ("Headings.ordinary", "Left context before a nonvocative",
+     "8.1.72 8.1.73 8.1.74"),
+    ("Personal.certified", "Full personal pronouns with three independently replayed edits",
+     "1.4.21 1.4.22 4.1.2 7.1.27 7.1.28 7.1.29 7.1.30 7.1.31 7.1.32 7.1.33 "
+     "7.2.86 7.2.87 7.2.88 7.2.89 7.2.90 7.2.91 7.2.92 7.2.93 7.2.94 7.2.95 7.2.96 7.2.97 8.2.23"),
+    ("Personal.contact", "All suffix pairs that conceal differing pronoun stems",
+     "7.1.30 7.2.90 7.2.91 8.2.23"),
+    ("Personal.sound", "All case ambiguities of independent full pronouns",
+     "7.1.29 7.1.30 7.2.88 7.2.90 8.2.23"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

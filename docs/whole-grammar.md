@@ -1311,6 +1311,76 @@ other reasons to prolong a vowel or arbitrary interactions across
 sentence boundaries. The choice of readings and the constructed
 examples still require independent linguistic review.
 
+## What carries over from the three headings in 8.1?
+
+The [scope interpreter](../Panini/Whole/Headings.lean) applies 8.1.16,
+17 and 18 in order, preserving the received list of requirements.
+Rules 19–68 inherit the preceding-word condition, whole-expression
+low pitch and the two metrical exclusions. Rules 69–74 retain the
+pitch instructions and exclusions without the preceding-word condition.
+The condition on a pada continues through 8.3.54. Individual recipients
+determine how these requirements are used. We check the position and
+pitch tests at 19 and 28 against the local rules. Before a nonvocative
+the [earlier address analysis](../Panini/Whole/AddressShape.lean) has
+one effective context, obtained by ignoring internal vocatives.
+
+## Two analyses of the personal pronouns
+
+The [local reading of 7.2.90](../Panini/Certified/PronounChanges.lean)
+deletes *d* from *ad*. The [earlier paradigm](../Panini/Batch/B169.lean)
+deletes the whole *ad*. Compare the dative plural of *asmad*. One
+derivation joins *asma* with *bhyam*. The other joins *asm* with
+*abhyam*. Both give *asmabhyam*. That agreement depends on how each
+analysis treats the ending.
+
+[Lean checks the comparison](../Panini/Whole/PersonalComparison.lean)
+for *asmad* and *yuṣmad*, seven cases and three numbers. The two
+register settings differ only in the use of 7.2.88 for nominative
+duals. For each of the 42 cells in each setting we retain the original
+case and number, verify the [suffix edit](../Panini/Whole/PersonalEnding.lean)
+and independently check the changes [through m](../Panini/Whole/PersonalFront.lean)
+and [at final d](../Panini/Whole/PersonalBack.lean) on the original
+pronoun. Writing those two disjoint edits back in either order gives
+the same pieces.
+
+| Comparison | Ordinary | Vedic setting |
+|---|---:|---:|
+| Cells where the residual deletion applies | 16 | 18 |
+| Different stems before attaching the ending | 6 | 6 |
+| Different suffix strings | 4 | 4 |
+| Different joined strings before final cluster reduction | 2 | 2 |
+| Different final spellings | 0 | 0 |
+
+The stems differ only in the dative, ablative and genitive plurals.
+For those stems Lean characterizes **any** pair of suffix strings
+giving the same joined letters. The suffix on the *ad* deletion
+side must equal the one on the *d* deletion side if the latter
+begins with *a* or *ā*. Otherwise it must have an extra initial *a*.
+At most two strings on the *d* side fit a given string on the other
+side. This is an equality test under the restricted joining function.
+It confers no grammatical license on an arbitrary string.
+
+The accusative plural has a separate difference. Replacing only the
+first sound of the remaining *as* produces *ns*. The [final cluster
+rule](../Panini/Whole/PersonalReplay.lean) removes *s* in those two
+forms. The earlier paradigm already uses *n*. We use its limited
+boundary contractions and final *s* to *ḥ* convention in both routes.
+Agreement across the grid cannot settle the historical interpretation
+of 7.2.90. Lexical insertions, compounds, special number readings,
+general sandhi and independent validation of the contact rules remain
+outside this comparison.
+
+The [full-form reader](../Panini/Whole/PersonalReader.lean) recovers
+person and number uniquely at pause. Only duals can have several cases.
+Instrumental, dative and ablative coincide, as do genitive and locative.
+In the ordinary setting nominative and accusative duals also coincide.
+The resulting grids have 34 and 36 spellings respectively.
+
+Run `lake env lean --run tools/Personal.lean` to see the differing
+stems and endings. Add `-- --vedic` to change the nominative dual or
+`-- yuvābhyām tava` to read spellings. The `--check-all` test compares
+3,528 ordered pairs within the two grids.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

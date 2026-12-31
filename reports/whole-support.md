@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 98 selected theorems have paths to 246 distinct local rule proofs among 3,983 catalog entries.
+The 104 selected theorems have paths to 270 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -104,6 +104,12 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Distant call from word formation to the choice of a carrier | [`Pluta.certified`](../Panini/Whole/PlutaCall.lean) | 23 |
 | When protraction erases a difference of pitch | [`Pluta.indistinguishable`](../Panini/Whole/PlutaAudible.lean) | 23 |
 | Three morae without the split or its dependent glide | [`Pluta.timing`](../Panini/Whole/PlutaDuration.lean) | 26 |
+| Interpret overlapping headings for an address | [`Headings.vocative`](../Panini/Whole/Headings.lean) | 4 |
+| Interpret overlapping headings for finite-word lowering | [`Headings.finite`](../Panini/Whole/Headings.lean) | 4 |
+| Left context before a nonvocative | [`Headings.ordinary`](../Panini/Whole/Headings.lean) | 3 |
+| Full personal pronouns with three independently replayed edits | [`Personal.certified`](../Panini/Whole/PersonalWords.lean) | 23 |
+| All suffix pairs that conceal differing pronoun stems | [`Personal.contact`](../Panini/Whole/PersonalComparison.lean) | 20 |
+| All case ambiguities of independent full pronouns | [`Personal.sound`](../Panini/Whole/PersonalReader.lean) | 20 |
 
 ## What the numbers mean
 
