@@ -3515,6 +3515,36 @@ Run `lake env lean --run tools/IkChain.lean` for the examples. Add
 `--check-all` to test the counts and check a 99-step history, a wrong
 output, a premature stop and a reversed history.
 
+## When must two vowels stay separate?
+
+The [word boundary proof](../Panini/Whole/WordContact.lean) adds a
+decision before the two competing substitutions. The caller supplies
+the first word after inflection, its analysis, and the next word with
+its register and lexical identity. At one close contact, 1.1.11–19
+decide whether to protect the last vowel (*pragṛhya*). The test for
+6.1.125 uses the position of the actual next vowel. Vedic *āṅ* has
+a separate nasalized reading under 6.1.126. Any ordinary junction
+outside the two substitution rules passes to another rule family.
+The program records this handoff and omits it from the list of
+realized outputs.
+
+For the seven ordinary *ik* endings (*i, ī, u, ū, ṛ, ṝ, ḷ*), Lean proves
+that **every licensed decision yields a complete junction**. The number
+of distinct outputs is three for *uñ* before non-Vedic *iti* and one
+for every other input in that domain. The three possibilities are
+*viti*, *u iti* and *ū̃ iti*. The last has a nasal long vowel. Vedic
+*iti* leaves only *u iti*, as does replacing *uñ* by a different
+one-vowel particle pronounced *u* before non-Vedic *iti*.
+
+This uses the separate readings of 1.1.17 and 1.1.18 and the ordinary
+dual reading in [Opening](../Panini/Certified/Opening.lean). It does
+not infer lexical tags from spelling. The claim covers one boundary,
+without pitch, extended vowels or additional metrical exceptions.
+
+Run `lake env lean --run tools/WordContact.lean` for the contrast.
+Add `--check-all` to test 546 tagged boundaries, Vedic *āṅ* against
+plain *ā* before all 13 vowels and the three *uñ* readings.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

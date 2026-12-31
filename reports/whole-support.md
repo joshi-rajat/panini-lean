@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 849 selected theorems have paths to 2672 distinct local rule proofs among 3,983 catalog entries.
+The 862 selected theorems have paths to 2678 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,17 +10,17 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 256 | 351 | 72.93% | 95 |
+| 1 | 261 | 351 | 74.36% | 90 |
 | 2 | 175 | 268 | 65.30% | 93 |
 | 3 | 338 | 631 | 53.57% | 293 |
 | 4 | 635 | 635 | 100.00% | 0 |
 | 5 | 396 | 555 | 71.35% | 159 |
-| 6 | 393 | 736 | 53.40% | 343 |
+| 6 | 394 | 736 | 53.53% | 342 |
 | 7 | 242 | 438 | 55.25% | 196 |
 | 8 | 237 | 369 | 64.23% | 132 |
-| **All** | **2,672** | **3,983** | **67.09%** | **1,311** |
+| **All** | **2,678** | **3,983** | **67.24%** | **1,305** |
 
-The [remaining 1,311 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
+The [remaining 1,305 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -32,11 +32,11 @@ The [remaining 1,311 entries](whole-gaps.csv) already have local proofs. Each ro
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
-| 70% | 2,789 | 117 |
-| 75% | 2,988 | 316 |
-| 80% | 3,187 | 515 |
-| 90% | 3,585 | 913 |
-| 100% | 3,983 | 1,311 |
+| 70% | 2,789 | 111 |
+| 75% | 2,988 | 310 |
+| 80% | 3,187 | 509 |
+| 90% | 3,585 | 907 |
+| 100% | 3,983 | 1,305 |
 
 ### Does the rest of the library already use a missing proof?
 
@@ -50,7 +50,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 | Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 1.1 | 67 | 75 | 89.33% | 8 | 10 | [`PronounVeto.complete`](../Panini/Whole/PronounVeto.lean) |
+| 1.1 | 72 | 75 | 96.00% | 3 | 13 | [`WordContact.distinct_ik`](../Panini/Whole/WordContact.lean) |
 | 1.2 | 38 | 73 | 52.05% | 35 | 8 | [`AccentQuantity.new_low`](../Panini/Whole/AccentQuantity.lean) |
 | 1.3 | 48 | 93 | 51.61% | 45 | 10 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) |
 | 1.4 | 103 | 110 | 93.64% | 7 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
@@ -70,7 +70,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 5.2 | 92 | 140 | 65.71% | 48 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
 | 5.3 | 104 | 119 | 87.39% | 15 | 21 | [`CaseChoice.complete`](../Panini/Whole/CaseChoice.lean) |
 | 5.4 | 90 | 160 | 56.25% | 70 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 113 | 223 | 50.67% | 110 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
+| 6.1 | 114 | 223 | 51.12% | 109 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
 | 6.2 | 105 | 199 | 52.76% | 94 | 13 | [`SchoolTone.complete`](../Panini/Whole/SchoolTone.lean) |
 | 6.3 | 70 | 139 | 50.36% | 69 | 9 | [`KinJoin.run_iff`](../Panini/Whole/KinJoin.lean) |
 | 6.4 | 105 | 175 | 60.00% | 70 | 10 | [`TeacherNasal.sound_complete`](../Panini/Whole/TeacherNasal.lean) |
@@ -951,6 +951,19 @@ The table groups theorems with exactly the same set of local dependencies and li
 | All contraction schedules on two or more i vowels end in one long ī | [`IkChain.common_end`](../Panini/Whole/IkChainCount.lean) | 8 |
 | Checking one full history against the legal steps and stopping condition | [`IkChain.check_iff`](../Panini/Whole/IkChainReplay.lean) | 8 |
 | Single-history validation agrees with exhaustive search | [`IkChain.check_search`](../Panini/Whole/IkChainReplay.lean) | 8 |
+| Designation from the nine individual readings on one analyzed word | [`WordContact.clause_iff`](../Panini/Whole/WordContact.lean) | 9 |
+| Optional decisions and the fallback if no rule applies | [`WordContact.outcome_iff`](../Panini/Whole/WordContact.lean) | 9 |
+| Vedic āṅ distinguished from a single long vowel | [`WordContact.special_iff`](../Panini/Whole/WordContact.lean) | 1 |
+| Protected finals at the source index of the conditioning vowel | [`WordContact.marked_kept`](../Panini/Whole/WordContact.lean) | 10 |
+| An open junction yields the timed proposal or an explicit handoff | [`WordContact.regular_iff`](../Panini/Whole/WordContact.lean) | 8 |
+| Resolution of designation and replacement before vowel competition | [`WordContact.step_iff`](../Panini/Whole/WordContact.lean) | 19 |
+| All boundary decisions on analyzed words | [`WordContact.sound_complete`](../Panini/Whole/WordContact.lean) | 19 |
+| Exact conditions requiring a different rule family | [`WordContact.pending_iff`](../Panini/Whole/WordContact.lean) | 19 |
+| Every ik ending receives a concrete action | [`WordContact.no_pending_ik`](../Panini/Whole/WordContact.lean) | 19 |
+| Realized words with both surrounding sequences | [`WordContact.surfaces_iff`](../Panini/Whole/WordContact.lean) | 19 |
+| Every entitled decision on ik has a surface form | [`WordContact.realized_ik`](../Panini/Whole/WordContact.lean) | 19 |
+| One or three results on the seven ik endings | [`WordContact.ik_count`](../Panini/Whole/WordContact.lean) | 19 |
+| The three spellings are distinct | [`WordContact.distinct_ik`](../Panini/Whole/WordContact.lean) | 19 |
 
 ## What the numbers mean
 

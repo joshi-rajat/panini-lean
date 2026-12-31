@@ -1,10 +1,5 @@
 sutra,module,certificate
 1.1.6,Panini.Certified.GradeLocus,Panini.Certified.GradeLocus.exactOrigin
-1.1.12,Panini.Certified.Opening,Panini.Certified.Opening.exactAdas
-1.1.13,Panini.Certified.Opening,Panini.Certified.Opening.exactShe
-1.1.17,Panini.Certified.Opening,Panini.Certified.Opening.exactUn
-1.1.18,Panini.Certified.Opening,Panini.Certified.Opening.exactNasalU
-1.1.19,Panini.Certified.Opening,Panini.Certified.Opening.exactLocative
 1.1.21,Panini.Certified.PronounScope,Panini.Certified.PronounScope.exactTransfer
 1.1.54,Panini.Certified.Technical,Panini.Certified.Technical.exactInitial
 1.2.2,Panini.Certified.Retention,Panini.Certified.Retention.exactVij
@@ -688,7 +683,6 @@ sutra,module,certificate
 6.1.104,Panini.Certified.VowelJunctions,Panini.Certified.VowelJunctions.exactNoA
 6.1.110,Panini.Certified.Sandhi,Panini.Certified.Sandhi.exactObliqueEng
 6.1.112,Panini.Certified.Hiatus,Panini.Certified.Hiatus.exactYan
-6.1.126,Panini.Certified.Hiatus,Panini.Certified.Hiatus.exactAng
 6.1.128,Panini.Certified.Hiatus,Panini.Certified.Hiatus.exactBeforeR
 6.1.131,Panini.Certified.Hiatus,Panini.Certified.Hiatus.exactDiv
 6.1.132,Panini.Certified.Hiatus,Panini.Certified.Hiatus.exactPronoun

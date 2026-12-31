@@ -235,6 +235,11 @@ every order of vowel edits stops. Six *i* vowels give 120 orders and one
 answer, *ī*. For *i + i + a*, the choice of which adjacent pair to edit
 first changes the answer from *ya* to *iya*.
 
+The [word boundary proof](docs/whole-grammar.md#when-must-two-vowels-stay-separate)
+adds exceptions before those edits. It shows why a particle pronounced
+*u* can have one reading while the special particle *uñ*, pronounced the
+same way, has three before non-Vedic *iti*.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.

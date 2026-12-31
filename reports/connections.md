@@ -1,6 +1,6 @@
 # Connections between models
 
-4864 theorems link 993 modules, including 200 numbered modules. The list has 5829 checked pairs of dependencies, counting each theorem separately.
+4867 theorems link 993 modules, including 200 numbered modules. The list has 5832 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -30900,6 +30900,23 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Lineage](../Panini/Certified/Lineage.lean)  `Panini.Whole.WomenAfter.previous` → `Panini.Certified.Lineage.Clan`
 - [Panini.Whole.FamilyWomen](../Panini/Whole/FamilyWomen.lean)  `Panini.Whole.WomenAfter.previous` → `Panini.Whole.FamilyWomen.Spells`
+
+## [WordContact](../Panini/Whole/WordContact.lean)
+
+**`marked_kept`**  Every independently licensed marked word ends in a vowel protected at this actual following position.
+
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.WordContact.marked_kept` → `Panini.Certified.Hiatus.Letter.value`
+- [Panini.Certified.Opening](../Panini/Certified/Opening.lean)  `Panini.Whole.WordContact.marked_kept` → `Panini.Whole.WordContact.outcome_iff` → `Panini.Certified.Opening.Request.context`
+
+**`sound_complete`**  At a close boundary designation and Vedic protection precede the competition between glide and contraction.
+
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.WordContact.sound_complete` → `Panini.Whole.WordContact.step` → `Panini.Certified.Hiatus.Letter`
+- [Panini.Whole.IkChainSites](../Panini/Whole/IkChainSites.lean)  `Panini.Whole.WordContact.sound_complete` → `Panini.Whole.WordContact.Permitted` → `Panini.Whole.WordContact.Ordinary` → `Panini.Whole.IkChain.Proposal`
+
+**`no_pending_ik`**  A timed change exists at an unprotected ik final before every next vowel.
+
+- [Panini.Whole.IkChainSites](../Panini/Whole/IkChainSites.lean)  `Panini.Whole.WordContact.no_pending_ik` → `Panini.Whole.IkChain.Proposal`
+- [Panini.Whole.TimedIkChoice](../Panini/Whole/TimedIkChoice.lean)  `Panini.Whole.WordContact.no_pending_ik` → `Panini.Whole.TimedIk.Cause`
 
 ## [WordRetro](../Panini/Whole/WordRetro.lean)
 

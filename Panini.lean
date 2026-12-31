@@ -1,3 +1,4 @@
+import Panini.Whole.WordContact
 import Panini.Whole.IkChainSites
 import Panini.Whole.IkChainOrder
 import Panini.Whole.IkChainSearch
