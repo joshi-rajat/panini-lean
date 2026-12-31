@@ -585,6 +585,39 @@ each ending series. The exact number of participants, beneficiary
 evidence and location links can vary. A string outside this small
 language may be perfectly grammatical Sanskrit.
 
+## Can the nouns be derived in either order?
+
+For the three joined constructions above the shared inputs are already
+fixed. These include who acted, which relations a finite ending expresses,
+and which dependent claims compete at a common head. Give each noun two
+steps. First select its case and number. Then inflect it up to the point
+where the following word matters. The [transition system](../Panini/Whole/Stages.lean)
+keeps a record of both steps. Each step on a noun sees its own state
+and the fixed shared inputs. Only after all these steps do the word
+junctions read the resulting forms.
+
+For two nouns, finishing the first one before starting the second is
+legal. So is selecting both before inflecting either one. Inflecting a
+noun before its own case selection is impossible. Lean proves that
+[all six orders](../Panini/Whole/Schedules.lean) for two nouns and
+[all 90 orders](../Panini/Whole/ThreeStages.lean) for three preserve
+the same records. Every legal [partial schedule](../Panini/Whole/Continuation.lean)
+can finish at the records of the given reading. The total is always
+four steps or six steps respectively.
+
+| Construction | Spellings | Orders per spelling | Pairs |
+| --- | ---: | ---: | ---: |
+| Cooking | 40 | 6 | 240 |
+| Causative | 120 | 90 | 10,800 |
+| Place of eating | 36 | 6 | 216 |
+| Total | 196 | | 11,256 |
+
+The [inventory proof](../Panini/Whole/ReaderOrder.lean) counts a
+spelling together with an order of noun steps. The order within a
+step stays fixed. The [general interleaving theorem](../Panini/Whole/Interleave.lean)
+works for independently ranked transition systems. It makes no claim
+that competing grammatical rules on the same state commute.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

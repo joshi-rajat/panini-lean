@@ -77,6 +77,8 @@ ROOTS = (
      "1.4.45 1.4.49 1.4.54 2.3.68 3.2.102 3.4.76"),
     ("Phrases.complete", "From an unlabelled joined expression to a compatible replay",
      "1.3.74 1.4.45 1.4.55 2.3.68 3.1.26 3.2.102 3.4.76 4.1.2 8.2.30"),
+    ("Phrases.inventory_iff", "All noun schedules for the three phrase families",
+     "1.3.74 1.4.45 1.4.55 2.3.68 3.1.26 3.2.102 3.4.76 4.1.2 8.2.30"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

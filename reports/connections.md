@@ -1,6 +1,6 @@
 # Connections between models
 
-2859 theorems link 460 modules, including 200 numbered modules. The list has 3567 checked pairs of dependencies, counting each theorem separately.
+2870 theorems link 467 modules, including 200 numbered modules. The list has 3578 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18136,6 +18136,23 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Alternating](../Panini/Whole/Alternating.lean)  `Panini.Whole.Nouns.binds` → `Panini.Whole.Nouns.Legal` → `Panini.Whole.Alternating.original`
 - [Panini.Whole.Cases](../Panini/Whole/Cases.lean)  `Panini.Whole.Nouns.binds` → `Panini.Whole.Cases.Test`
 
+## [Continuation](../Panini/Whole/Continuation.lean)
+
+**`ordinary_prefix`**  Every legal partial schedule can reach the same two pre-pause histories as the accepted active or passive clause.
+
+- [Panini.Whole.Schedules](../Panini/Whole/Schedules.lean)  `Panini.Whole.Order.ordinary_prefix` → `Panini.Whole.Order.RestoresPair` → `Panini.Whole.Stages.both`
+- [Panini.Whole.Sentence](../Panini/Whole/Sentence.lean)  `Panini.Whole.Order.ordinary_prefix` → `Panini.Whole.Frame.Licensed`
+
+**`caused_prefix`**  Every independent noun prefix finishes in the same three records as a particular complete causative.
+
+- [Panini.Whole.CookClause](../Panini/Whole/CookClause.lean)  `Panini.Whole.Order.caused_prefix` → `Panini.Whole.Cooking.History`
+- [Panini.Whole.ThreeStages](../Panini/Whole/ThreeStages.lean)  `Panini.Whole.Order.caused_prefix` → `Panini.Whole.Order.RestoresThree` → `Panini.Whole.Stages.three`
+
+**`location_prefix`**  Relative order does not disturb the two dependent genitives or force a different pair of histories.
+
+- [Panini.Whole.MealPhrase](../Panini/Whole/MealPhrase.lean)  `Panini.Whole.Order.location_prefix` → `Panini.Whole.Meal.Input`
+- [Panini.Whole.Schedules](../Panini/Whole/Schedules.lean)  `Panini.Whole.Order.location_prefix` → `Panini.Whole.Order.RestoresPair` → `Panini.Whole.Stages.both`
+
 ## [Contrast](../Panini/Whole/Contrast.lean)
 
 **`agree`**  At fixed noun and number a single shared spelling forces equality of all alternatives in order.
@@ -18276,6 +18293,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.Designations](../Panini/Certified/Designations.lean)  `Panini.Whole.Instigation.finished` → `Panini.Whole.Instigation.Relates` → `Panini.Certified.Designations.Head`
 - [Panini.Whole.Causee](../Panini/Whole/Causee.lean)  `Panini.Whole.Instigation.finished` → `Panini.Whole.Causee.InputData`
 
+## [Interleave](../Panini/Whole/Interleave.lean)
+
+**`all_orders`**  Identify which concrete local histories and orders can be recovered from the full search of the product.
+
+- [Panini.Integration.Engine](../Panini/Integration/Engine.lean)  `Panini.Whole.Interleave.all_orders` → `Panini.Integration.Engine.System`
+- [Panini.Whole.Ranked](../Panini/Whole/Ranked.lean)  `Panini.Whole.Interleave.all_orders` → `Panini.Whole.Implements`
+
 ## [Joint](../Panini/Whole/Joint.lean)
 
 **`no_intersection`**  A simultaneous bundle cannot be implemented by intersecting the two ordinary unexpressed surface languages.
@@ -18399,6 +18423,23 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.ObjectsFromEvents.complete` → `Panini.Whole.ObjectsFromEvents.Supported` → `Panini.Certified.Relations.Appropriate`
 - [Panini.Whole.Object](../Panini/Whole/Object.lean)  `Panini.Whole.ObjectsFromEvents.complete` → `Panini.Whole.Objects.Allowed`
 
+## [Order](../Panini/Whole/Order.lean)
+
+**`ordinary`**  All six relative orders preserve each concrete simple clause, including passive and optional junctions.
+
+- [Panini.Whole.Schedules](../Panini/Whole/Schedules.lean)  `Panini.Whole.Order.ordinary` → `Panini.Whole.Stages.six`
+- [Panini.Whole.Sentence](../Panini/Whole/Sentence.lean)  `Panini.Whole.Order.ordinary` → `Panini.Whole.Frame.Record`
+
+**`caused`**  All ninety schedules give exactly the same licensed histories, with event, benefit, verb and word junctions fixed.
+
+- [Panini.Whole.CookClause](../Panini/Whole/CookClause.lean)  `Panini.Whole.Order.caused` → `Panini.Whole.Cooking.Evidence`
+- [Panini.Whole.ThreeStages](../Panini/Whole/ThreeStages.lean)  `Panini.Whole.Order.caused` → `Panini.Whole.Stages.Plan`
+
+**`location`**  Both dependents see the same case competition before their independent noun work is scheduled.
+
+- [Panini.Whole.MealPhrase](../Panini/Whole/MealPhrase.lean)  `Panini.Whole.Order.location` → `Panini.Whole.Meal.Input`
+- [Panini.Whole.Schedules](../Panini/Whole/Schedules.lean)  `Panini.Whole.Order.location` → `Panini.Whole.Stages.six`
+
 ## [Origin](../Panini/Whole/Origin.lean)
 
 **`material`**  Pass the actual retained jhi through the classification and class-sign decisions for bhū.
@@ -18443,6 +18484,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Derivation.VerbalStem](../Panini/Derivation/VerbalStem.lean)  `Panini.Whole.Frame.controls` → `Panini.Derivation.VerbalStem.Branch`
 - [Panini.Grammar.Personal](../Panini/Grammar/Personal.lean)  `Panini.Whole.Frame.controls` → `Panini.Grammar.Personal.Result.assigned`
+
+## [ReaderOrder](../Panini/Whole/ReaderOrder.lean)
+
+**`continues`**  Any prefix in the noun scheduler can reach the actual records returned by this reader.
+
+- [Panini.Whole.Continuation](../Panini/Whole/Continuation.lean)  `Panini.Whole.Phrases.continues` → `Panini.Whole.Order.caused_prefix`
+- [Panini.Whole.PhraseReplay](../Panini/Whole/PhraseReplay.lean)  `Panini.Whole.Phrases.continues` → `Panini.Whole.Phrases.Trail`
+
+**`schedule_iff`**  Recover all and only the possible noun schedules for a particular joined word and history.
+
+- [Panini.Whole.Order](../Panini/Whole/Order.lean)  `Panini.Whole.Phrases.schedule_iff` → `Panini.Whole.Order.Caused`
+- [Panini.Whole.PhraseReplay](../Panini/Whole/PhraseReplay.lean)  `Panini.Whole.Phrases.schedule_iff` → `Panini.Whole.Phrases.Trail`
 
 ## [Replay](../Panini/Whole/Replay.lean)
 
@@ -18510,6 +18563,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Lexical](../Panini/Whole/Lexical.lean)  `Panini.Whole.Participle.every_count` → `Panini.Whole.Lexical.Explanation`
 - [Panini.Whole.SatObject](../Panini/Whole/SatObject.lean)  `Panini.Whole.Participle.every_count` → `Panini.Whole.Participle.Object`
 
+## [Schedules](../Panini/Whole/Schedules.lean)
+
+**`scheduled`**  The exact local decisions survive every legal interleaving, including the two serial orders.
+
+- [Panini.Whole.Interleave](../Panini/Whole/Interleave.lean)  `Panini.Whole.Stages.scheduled` → `Panini.Whole.Interleave.Fits`
+- [Panini.Whole.Stages](../Panini/Whole/Stages.lean)  `Panini.Whole.Stages.scheduled` → `Panini.Whole.Stages.Phase`
+
 ## [Sentence](../Panini/Whole/Sentence.lean)
 
 **`projected`**  Projecting actual pre-pause paths recovers all earlier utterances in the same order with the same multiplicities.
@@ -18544,6 +18604,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Arguments](../Panini/Whole/Arguments.lean)  `Panini.Whole.Cooking.rows` → `Panini.Whole.Arguments.argument`
 - [Panini.Whole.Cooking](../Panini/Whole/Cooking.lean)  `Panini.Whole.Cooking.rows` → `Panini.Whole.Cooking.Domain`
+
+## [ThreeStages](../Panini/Whole/ThreeStages.lean)
+
+**`triple`**  The exact three local records survive each of the ninety possible orders and only those orders.
+
+- [Panini.Whole.Interleave](../Panini/Whole/Interleave.lean)  `Panini.Whole.Stages.triple` → `Panini.Whole.Interleave.Fits`
+- [Panini.Whole.Schedules](../Panini/Whole/Schedules.lean)  `Panini.Whole.Stages.triple` → `Panini.Whole.Stages.Result`
 
 ## [Unknown](../Panini/Whole/Unknown.lean)
 
