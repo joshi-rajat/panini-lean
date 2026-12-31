@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 13 selected theorems have paths to 44 distinct local rule proofs among 3,983 catalog entries.
+The 20 selected theorems have paths to 69 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -18,6 +18,13 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Histories recovered from the observed spelling | [`Lexical.replay_iff`](../Panini/Whole/Lexical.lean) | 18 |
 | Distinguishing covered extent from attainment | [`Extent.recover`](../Panini/Whole/Extent.lean) | 12 |
 | Property versus substance in a means expression | [`Means.reading`](../Panini/Whole/Means.lean) | 18 |
+| Event data, source and recipient | [`Participants.generated`](../Panini/Whole/Participants.lean) | 36 |
+| Prior expression after anger changes role | [`Promotion.anger_target`](../Panini/Whole/Marks.lean) | 27 |
+| Promoted location in posture and dwelling | [`Promotion.place`](../Panini/Whole/Marks.lean) | 28 |
+| Entry with a registered location | [`Entering.forms`](../Panini/Whole/Entering.lean) | 27 |
+| From ranked goals and effects to object cases | [`ObjectsFromEvents.complete`](../Panini/Whole/ObjectsFromEvents.lean) | 17 |
+| Alternative roles in a fixed-term exchange | [`Hire.hidden_iff`](../Panini/Whole/Hire.lean) | 27 |
+| Agent and object in the causative | [`Causee.distinguish`](../Panini/Whole/Causee.lean) | 28 |
 | Two nouns and a verb in a joined clause | [`Frame.certified`](../Panini/Whole/EndToEnd.lean) | 25 |
 
 ## What the numbers mean

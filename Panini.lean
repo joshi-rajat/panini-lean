@@ -1,3 +1,9 @@
+import Panini.Whole.Causee
+import Panini.Whole.CompetingRoles
+import Panini.Whole.Entering
+import Panini.Whole.Hire
+import Panini.Whole.Marks
+import Panini.Whole.ObjectsFromEvents
 import Panini.Whole.Explain
 import Panini.Whole.Extent
 import Panini.Whole.Means

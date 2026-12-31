@@ -98,6 +98,71 @@ this accepts exactly the histories the generator returns. The two
 procedures share some underlying tests. They do not constitute independent
 linguistic sources.
 
+## Where did the role come from?
+
+Consider a journey. Which participant is the destination, and was the
+road itself traversed? In the [object proof](../Panini/Whole/ObjectsFromEvents.lean),
+a principal's ordering identifies a desired participant. Another route
+uses an effect on an unintended participant that matches a normal effect
+on a chief goal. A third covers the eight-root reading of an unassigned
+second object. A qualifying unexpressed object goes through the same case
+exceptions and both noun families. A prior role designation and an
+earlier expression of a role are different tests.
+
+The [role procedure](../Panini/Whole/Designation.lean) takes a proposed
+event analysis, participant, expression record, noun and count. It
+checks which roles the supplied evidence licenses, then chooses case at
+that exact event, participant and role. Every retained role has a full
+continuation when the noun and count are admitted. The proof checks all
+six ordinary role types. It assumes a single outstanding relation for
+each candidate and no competing special case construction.
+
+* [Source and recipient](../Panini/Whole/Participants.lean) use facts
+  such as the direction of a teaching link, the first recorded appearance
+  sites, or the time of an earlier request. A reply simultaneous with the
+  supposed request fails the strict precedence check. These are separate
+  semantic inputs whose consistency with the lexicon is still open.
+* [Competing evidence](../Panini/Whole/CompetingRoles.lean) includes an
+  intentionally inconsistent test input. Independent root and sense fields
+  can supply two candidate roles. The diagnostic exposes the conflict even
+  when both interpretations give the same word. With no earlier marks this
+  happens exactly in the dual and plural. The test supplies no evidence
+  that the inconsistent combination is permissible Sanskrit.
+* [Changes of role](../Panini/Whole/Marks.lean) check earlier expression
+  after the change. For prefixed *krudh* in the directed anger example,
+  marking the old recipient leaves *rāmam* intact. Marking the new object
+  gives *rāmaḥ*. For the posture group it matters which preverb is closest.
+* [Entry into a place](../Panini/Whole/Entering.lean) exposes an input gap.
+  A graph can record a location without registering it as a participant.
+  In that case the local reading of 1.4.47 accepts a proposal that the
+  general reading of 1.4.45 cannot supply. The combined procedure checks
+  both. It proves that membership is precisely the missing condition for
+  a proposal already accepted by the specialized rule.
+* [A fixed-term exchange](../Panini/Whole/Hire.lean) and
+  [the causative](../Panini/Whole/Causee.lean) illustrate two kinds of
+  optionality. A maximally effective means can also be construed as
+  recipient under 1.4.44. The readings coincide only in the dual.
+  For the analyzed causee of *hṛ* or *kṛ* the two cases instead stay
+  distinguishable even with unknown noun and count. Both comparisons
+  assume no earlier expression. The simultaneous names in the separate
+  reading of *div* are checked at designation only. Realizing joint
+  names is still open.
+
+### Comparing roles for a fixed noun
+
+For one available entry and positive count, two case rows have disjoint
+spellings or the same alternatives in the same order. A single common
+spelling implies equality of both full lists. The [case proof](../Panini/Whole/Contrast.lean)
+checks the common suffix table for any ordinary base and the six listed
+entries. The [role proof](../Panini/Whole/RoleContrast.lean) first tests
+which earlier expressions match the role.
+
+| Number | Groups that share spellings within an entry |
+| --- | --- |
+| Singular | Nominative and accusative for neuter short-*a*. Ablative and genitive for the six *n* stems. |
+| Dual | Nominative and accusative. Instrumental, dative and ablative. Genitive and locative. |
+| Plural | Dative and ablative. Also nominative and accusative for neuter short-*a*. |
+
 ## From counts to a joined sentence
 
 The [cooking example](../Panini/Clause.lean) fixes a present-tense

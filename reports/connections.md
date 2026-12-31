@@ -1,6 +1,6 @@
 # Connections between models
 
-2810 theorems link 413 modules, including 200 numbered modules. The list has 3518 checked pairs of dependencies, counting each theorem separately.
+2821 theorems link 420 modules, including 200 numbered modules. The list has 3529 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18051,6 +18051,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Grammar.Scheduler](../Panini/Grammar/Scheduler.lean)  `Panini.Whole.Boundary.winner_iff` → `Panini.Whole.Boundary.Wins` → `Panini.Grammar.Scheduler.source`
 - [Panini.LiveBhis](../Panini/LiveBhis.lean)  `Panini.Whole.Boundary.winner_iff` → `Panini.Whole.Boundary.unique` → `Panini.Conflict.Transfer.Live.liveChoices`
 
+## [Causee](../Panini/Whole/Causee.lean)
+
+**`distinguish`**  The two unexpressed role branches cannot share a spelling even if the underlying nouns and raw counts are unknown.
+
+- [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.Causee.distinguish` → `Panini.Whole.Causee.InputData` → `Panini.Whole.Causee.InputData.mk` → `Panini.Certified.Relations.Addition`
+- [Panini.Whole.Ambiguity](../Panini/Whole/Ambiguity.lean)  `Panini.Whole.Causee.distinguish` → `Panini.Whole.CaseSets.separates`
+
 ## [Collision](../Panini/Whole/Collision.lean)
 
 **`collision_iff`**  Across different ordinary short-a stems the sole possible collision in the inverse is the masculine first singular versus fourth or fifth plural, with the specified displacement of the stem boundary.
@@ -18062,6 +18069,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Nouns](../Panini/Whole/Nouns.lean)  `Panini.Whole.Collision.known_count` → `Panini.Whole.Nouns.Entry`
 - [Panini.Whole.Unknown](../Panini/Whole/Unknown.lean)  `Panini.Whole.Collision.known_count` → `Panini.Whole.Unknown.Reading`
+
+## [CompetingRoles](../Panini/Whole/CompetingRoles.lean)
+
+**`hidden`**  The two candidate roles in a flagged record share a word precisely in the dual or plural with no earlier expressions.
+
+- [Panini.Whole.Participants](../Panini/Whole/Participants.lean)  `Panini.Whole.Participants.hidden` → `Panini.Whole.Participants.Data`
+- [Panini.Whole.RoleContrast](../Panini/Whole/RoleContrast.lean)  `Panini.Whole.Participants.hidden` → `Panini.Whole.Designation.Shares`
 
 ## [Construction](../Panini/Whole/Construction.lean)
 
@@ -18076,6 +18090,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Alternating](../Panini/Whole/Alternating.lean)  `Panini.Whole.Nouns.binds` → `Panini.Whole.Nouns.Legal` → `Panini.Whole.Alternating.original`
 - [Panini.Whole.Cases](../Panini/Whole/Cases.lean)  `Panini.Whole.Nouns.binds` → `Panini.Whole.Cases.Test`
+
+## [Contrast](../Panini/Whole/Contrast.lean)
+
+**`agree`**  At fixed noun and number a single shared spelling forces equality of all alternatives in order.
+
+- [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Contrast.agree` → `Panini.Whole.Contrast.key` → `Panini.Grammar.Paradigm.Gender.neuter`
+- [Panini.Whole.Alternating](../Panini/Whole/Alternating.lean)  `Panini.Whole.Contrast.agree` → `Panini.Whole.Contrast.exists_word` → `Panini.Whole.Alternating.has_number`
 
 ## [Counts](../Panini/Whole/Counts.lean)
 
@@ -18108,6 +18129,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.LocalWitness](../Panini/Whole/LocalWitness.lean)  `Panini.Whole.Frame.certified` → `Panini.Whole.Frame.checkedNoun` → `Panini.Whole.Evidence.prefixOK` → `Panini.Whole.Evidence.approve`
 - [Panini.Whole.Sentence](../Panini/Whole/Sentence.lean)  `Panini.Whole.Frame.certified` → `Panini.Whole.Frame.Licensed`
 
+## [Entering](../Panini/Whole/Entering.lean)
+
+**`gap`**  Exactly identify the missing membership premise at a location accepted by the specialized rule.
+
+- [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.Entering.gap` → `Panini.Whole.Entering.prior` → `Panini.Certified.Relations.Target.mk`
+- [Panini.Certified.UsageLimits](../Panini/Certified/UsageLimits.lean)  `Panini.Whole.Entering.gap` → `Panini.Certified.UsageLimits.Root`
+
+**`forms`**  A specialized entry decision is applied to an actual role candidate under its general prerequisite.
+
+- [Panini.Certified.UsageLimits](../Panini/Certified/UsageLimits.lean)  `Panini.Whole.Entering.forms` → `Panini.Whole.Entering.Data` → `Panini.Whole.Entering.Data.mk` → `Panini.Certified.UsageLimits.Action`
+- [Panini.Whole.Designation](../Panini/Whole/Designation.lean)  `Panini.Whole.Entering.forms` → `Panini.Whole.Designation.CaseFor`
+
 ## [Extent](../Panini/Whole/Extent.lean)
 
 **`recover`**  Within the extent construction the lone spelling determines the result condition even when the underlying nouns and counts are unknown.
@@ -18121,6 +18154,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Clause](../Panini/Clause.lean)  `Panini.Whole.Frame.actors` → `Panini.Clause.Reading`
 - [Panini.Whole.PrePause](../Panini/Whole/PrePause.lean)  `Panini.Whole.Frame.actors` → `Panini.Whole.Construction.Before`
+
+## [Hire](../Panini/Whole/Hire.lean)
+
+**`hidden_iff`**  Combine the positive ranking and fixed-term checks with the full surface comparison on any available entry.
+
+- [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.Hire.hidden_iff` → `Panini.Whole.Hire.Contract` → `Panini.Certified.Relations.Duration.fixed`
+- [Panini.Whole.RoleContrast](../Panini/Whole/RoleContrast.lean)  `Panini.Whole.Hire.hidden_iff` → `Panini.Whole.Designation.Shares`
 
 ## [Lexical](../Panini/Whole/Lexical.lean)
 
@@ -18145,6 +18185,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.Evidence.validates` → `Panini.Whole.Evidence.replay` → `Panini.Whole.Evidence.edge` → `Panini.Whole.Evidence.dental` → `Panini.Certified.ConsonantChoice.Contact.mk`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Evidence.validates` → `Panini.Whole.Nominal.History`
+
+## [Marks](../Panini/Whole/Marks.lean)
+
+**`anger_target`**  Keep the participant and event fixed while changing the name whose prior expression controls inflection.
+
+- [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.Promotion.anger_target` → `Panini.Whole.Promotion.Prefixed` → `Panini.Certified.Relations.Lexeme`
+- [Panini.Whole.Designation](../Panini/Whole/Designation.lean)  `Panini.Whole.Promotion.anger_target` → `Panini.Whole.Designation.Input`
+
+**`place`**  Check the nearest preverb and the support graph, then test prior expression on the promoted object.
+
+- [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.Promotion.place` → `Panini.Whole.Promotion.Ground` → `Panini.Certified.Relations.Principal`
+- [Panini.Whole.Designation](../Panini/Whole/Designation.lean)  `Panini.Whole.Promotion.place` → `Panini.Whole.Designation.CaseFor`
 
 ## [Means](../Panini/Whole/Means.lean)
 
@@ -18174,12 +18226,26 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Objects.complete` → `Panini.Certified.CaseAssignment.Clause`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Objects.complete` → `Panini.Whole.Nominal.History`
 
+## [ObjectsFromEvents](../Panini/Whole/ObjectsFromEvents.lean)
+
+**`complete`**  The same event and participant feed the object test, the three competing case rules, and the full inflection of either noun family.
+
+- [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.ObjectsFromEvents.complete` → `Panini.Whole.ObjectsFromEvents.Supported` → `Panini.Certified.Relations.Appropriate`
+- [Panini.Whole.Object](../Panini/Whole/Object.lean)  `Panini.Whole.ObjectsFromEvents.complete` → `Panini.Whole.Objects.Allowed`
+
 ## [Origin](../Panini/Whole/Origin.lean)
 
 **`material`**  Pass the actual retained jhi through the classification and class-sign decisions for bhū.
 
 - [Panini.Certified.PastStems](../Panini/Certified/PastStems.lean)  `Panini.Whole.Origin.material` → `Panini.Certified.PastStems.Marker.sap`
 - [Panini.Derivation.Markers](../Panini/Derivation/Markers.lean)  `Panini.Whole.Origin.material` → `Panini.Derivation.Markers.Reading.series`
+
+## [Participants](../Panini/Whole/Participants.lean)
+
+**`generated`**  Carry the supported source and recipient designations through the prior-expression test to exactly their complete noun histories.
+
+- [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.Participants.generated` → `Panini.Whole.Participants.Data` → `Panini.Whole.Participants.Data.mk` → `Panini.Certified.Relations.Cue`
+- [Panini.Whole.Designation](../Panini/Whole/Designation.lean)  `Panini.Whole.Participants.generated` → `Panini.Whole.Designation.CaseFor`
 
 ## [Predicate](../Panini/Whole/Predicate.lean)
 
@@ -18213,6 +18279,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Bhavanti](../Panini/Bhavanti.lean)  `Panini.Whole.Rewriting.execute` → `Panini.Bhavanti.Gate`
 - [Panini.Whole.Ranked](../Panini/Whole/Ranked.lean)  `Panini.Whole.Rewriting.execute` → `Panini.Whole.Implements.exact_runs`
+
+## [RoleContrast](../Panini/Whole/RoleContrast.lean)
+
+**`shares_iff`**  The criterion checks both grants and the cases at the actual marked slots before looking up the syncretism class.
+
+- [Panini.Whole.Contrast](../Panini/Whole/Contrast.lean)  `Panini.Whole.Designation.shares_iff` → `Panini.Whole.Contrast.analyze`
+- [Panini.Whole.Designation](../Panini/Whole/Designation.lean)  `Panini.Whole.Designation.shares_iff` → `Panini.Whole.Designation.Designator`
 
 ## [Sentence](../Panini/Whole/Sentence.lean)
 
