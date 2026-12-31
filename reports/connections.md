@@ -1,6 +1,6 @@
 # Connections between models
 
-2791 theorems link 396 modules, including 200 numbered modules. The list has 3496 checked pairs of dependencies, counting each theorem separately.
+2798 theorems link 402 modules, including 200 numbered modules. The list has 3503 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -17959,6 +17959,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Derivation.TwelveLower](../Panini/Derivation/TwelveLower.lean)  `Panini.TwelveMinimum.eleven` → `Panini.Derivation.TwelveLower.reverse_eleven`
 - [Panini.ElevenOrder](../Panini/ElevenOrder.lean)  `Panini.TwelveMinimum.eleven` → `Panini.ElevenOrder.dichotomy`
 
+## [Alternating](../Panini/Whole/Alternating.lean)
+
+**`visibility`**  In 28 cells the independent derivation with visibility agrees with the six-stem analysis for every count in the selected column.
+
+- [Panini.Derivation.StemAlternation](../Panini/Derivation/StemAlternation.lean)  `Panini.Whole.Alternating.visibility` → `Panini.Derivation.StemAlternation.An`
+- [Panini.Whole.An](../Panini/Whole/An.lean)  `Panini.Whole.Alternating.visibility` → `Panini.Whole.An.Choice`
+
 ## [Alternatives](../Panini/Whole/Alternatives.lean)
 
 **`dual_collision`**  Both instrumental and ablative histories survive the shared dual form, for either gender and any licensed stem.
@@ -18018,12 +18025,31 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Grammar.Scheduler](../Panini/Grammar/Scheduler.lean)  `Panini.Whole.Boundary.winner_iff` → `Panini.Whole.Boundary.Wins` → `Panini.Grammar.Scheduler.source`
 - [Panini.LiveBhis](../Panini/LiveBhis.lean)  `Panini.Whole.Boundary.winner_iff` → `Panini.Whole.Boundary.unique` → `Panini.Conflict.Transfer.Live.liveChoices`
 
+## [Collision](../Panini/Whole/Collision.lean)
+
+**`collision_iff`**  Across different ordinary short-a stems the sole possible collision in the inverse is the masculine first singular versus fourth or fifth plural, with the specified displacement of the stem boundary.
+
+- [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Collision.collision_iff` → `Panini.Grammar.Paradigm.Gender`
+- [Panini.Whole.Unknown](../Panini/Whole/Unknown.lean)  `Panini.Whole.Collision.collision_iff` → `Panini.Whole.Unknown.Reading`
+
+**`known_count`**  A single known cardinal count forces the same ordinary stem spelling in any pair of complete derivations, even with two different cases, genders or site conventions.
+
+- [Panini.Whole.Nouns](../Panini/Whole/Nouns.lean)  `Panini.Whole.Collision.known_count` → `Panini.Whole.Nouns.Entry`
+- [Panini.Whole.Unknown](../Panini/Whole/Unknown.lean)  `Panini.Whole.Collision.known_count` → `Panini.Whole.Unknown.Reading`
+
 ## [Construction](../Panini/Whole/Construction.lean)
 
 **`crosscheck`**  Keep each construction reading and both pause alternatives when projecting away the full nominal history.
 
 - [Panini.Derivation.CaseRealization](../Panini/Derivation/CaseRealization.lean)  `Panini.Whole.Construction.crosscheck` → `Panini.Derivation.CaseRealization.analyze`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Construction.crosscheck` → `Panini.Whole.Nominal.History`
+
+## [Context](../Panini/Whole/Context.lean)
+
+**`binds`**  Validate the affix actually used by either inflection strategy with the original rule query, including shared citations and produced alternatives.
+
+- [Panini.Whole.Alternating](../Panini/Whole/Alternating.lean)  `Panini.Whole.Nouns.binds` → `Panini.Whole.Nouns.Legal` → `Panini.Whole.Alternating.original`
+- [Panini.Whole.Cases](../Panini/Whole/Cases.lean)  `Panini.Whole.Nouns.binds` → `Panini.Whole.Cases.Test`
 
 ## [Counts](../Panini/Whole/Counts.lean)
 
@@ -18045,6 +18071,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Nominal.agreement` → `Panini.Grammar.Paradigm.derive?`
 - [Panini.Whole.Pass](../Panini/Whole/Pass.lean)  `Panini.Whole.Nominal.agreement` → `Panini.Whole.Pass`
+
+## [Nouns](../Panini/Whole/Nouns.lean)
+
+**`reverse`**  Recover the case and number of every generated word in either family, for all lexical entries and arbitrary natural counts.
+
+- [Panini.Whole.Alternating](../Panini/Whole/Alternating.lean)  `Panini.Whole.Nouns.reverse` → `Panini.Whole.Alternating.Input`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Nouns.reverse` → `Panini.Whole.Nominal.History`
 
 ## [Object](../Panini/Whole/Object.lean)
 
@@ -18099,6 +18132,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Nominal.edges_agree` → `Panini.Grammar.Paradigm.pause`
 - [Panini.PluralTrace](../Panini/PluralTrace.lean)  `Panini.Whole.Nominal.edges_agree` → `Panini.Conflict.Transfer.Trace.final_s`
+
+## [Unknown](../Panini/Whole/Unknown.lean)
+
+**`recall`**  Eighteen probes suffice to cover every compatible entry without a stem, gender or bound on the word length.
+
+- [Panini.Derivation.StemAlternation](../Panini/Derivation/StemAlternation.lean)  `Panini.Whole.Unknown.recall` → `Panini.Derivation.StemAlternation.An`
+- [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Unknown.recall` → `Panini.Grammar.Paradigm.Cell`
+
+**`all_analyses`**  The inverse with unknown lexical entry recovers precisely the completed histories allowed by this construction, with no bound on the count.
+
+- [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Unknown.all_analyses` → `Panini.Grammar.Paradigm.Cell`
+- [Panini.Whole.Context](../Panini/Whole/Context.lean)  `Panini.Whole.Unknown.all_analyses` → `Panini.Whole.Nouns.Context`
 
 ## [Visibility](../Panini/Whole/Visibility.lean)
 

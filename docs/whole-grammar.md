@@ -178,6 +178,38 @@ address. Lexical classification is supplied. The last column gives
 deliberately altered computations, without judging those strings in
 other contexts. General interaction between overlapping edits is open.
 
+## Recovering a stem from a word
+
+[Six alternating masculine nouns](../Panini/Whole/Alternating.lean)
+now use the same [case-selection interface](../Panini/Whole/Context.lean)
+as the two ordinary short-*a* paradigms. Their 126 cells cover *rājan*,
+*śvan*, *yuvan*, *ātman*, *pathin* and *mathin*. All 28 cells in the
+overlap with the visibility calculation agree. The separate proof
+retains both *rājñi* and *rājani* in the locative singular.
+
+The [inverse](../Panini/Whole/Unknown.lean) needs no supplied lemma,
+gender or case. Every ordinary ending in the model has between one and
+six characters. Trying six cuts with two genders and the six other
+lexical entries gives 18 probes regardless of word length. Every entry
+capable of producing the word is among those probes. The proof also
+checks the inverse after applying a construction's case restrictions.
+
+A word can suggest a plausible split at a place where there is no
+lexical boundary. For example *devebhyaḥ* admits dative or ablative
+plural of *deva*, as well as a masculine nominative singular if we
+allow *devebhya* as a stem. The latter is a mechanical possibility.
+The spelling test does not establish it as a dictionary entry. Given
+a dictionary, `Unknown.fromList` restricts the analyses to its entries.
+
+[Collision.collision_iff](../Panini/Whole/Collision.lean) proves that
+this is the only way two different ordinary short-*a* stem spellings
+can produce the same word in this model. The ending *-aḥ* is the
+only ending in either table that is a proper suffix of another,
+*-ebhyaḥ*. A known grammatical number therefore determines the
+ordinary stem spelling, even when the case and gender are both unknown.
+The qualification matters. For *pathaḥ*, the open spelling test admits
+a singular of *patha* alongside singular and plural readings of *pathin*.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
