@@ -1,6 +1,6 @@
 # Connections between models
 
-4869 theorems link 994 modules, including 200 numbered modules. The list has 5834 checked pairs of dependencies, counting each theorem separately.
+4871 theorems link 994 modules, including 200 numbered modules. The list has 5836 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -28308,6 +28308,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.EchoVowels](../Panini/Certified/EchoVowels.lean)  `Panini.Whole.ShortContact.sound_complete` → `Panini.Whole.ShortContact.realize` → `Panini.Whole.ShortContact.realize._proof_8` → `Panini.Whole.ShortContact.pending` → `Panini.Certified.EchoVowels.basicDa`
 - [Panini.Certified.Tense](../Panini/Certified/Tense.lean)  `Panini.Whole.ShortContact.sound_complete` → `Panini.Certified.Tense.Calendar.now`
+
+## [ShortGrant](../Panini/Whole/ShortGrant.lean)
+
+**`grants_iff`**  Both shortening tests read the actual following vowel and respect the designation already selected.
+
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.ShortGrant.grants_iff` → `Panini.Certified.Hiatus.Ak`
+- [Panini.Whole.TimedIkReplay](../Panini/Whole/TimedIkReplay.lean)  `Panini.Whole.ShortGrant.grants_iff` → `Panini.Whole.TimedIk.sameFamily`
+
+**`reasons_iff`**  A shortening reason survives just when the nine designation clauses admit an ordinary branch and its independent sound and morphological conditions hold.
+
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.ShortGrant.reasons_iff` → `Panini.Whole.ShortGrant.grants` → `Panini.Certified.Hiatus.beforeR`
+- [Panini.Whole.WordContact](../Panini/Whole/WordContact.lean)  `Panini.Whole.ShortGrant.reasons_iff` → `Panini.Whole.WordContact.Action`
 
 ## [ShortName](../Panini/Whole/ShortName.lean)
 

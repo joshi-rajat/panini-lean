@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 869 selected theorems have paths to 2678 distinct local rule proofs among 3,983 catalog entries.
+The 879 selected theorems have paths to 2679 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -15,12 +15,12 @@ Count each sūtra number once, even if several results use it. These percentages
 | 3 | 338 | 631 | 53.57% | 293 |
 | 4 | 635 | 635 | 100.00% | 0 |
 | 5 | 396 | 555 | 71.35% | 159 |
-| 6 | 394 | 736 | 53.53% | 342 |
+| 6 | 395 | 736 | 53.67% | 341 |
 | 7 | 242 | 438 | 55.25% | 196 |
 | 8 | 237 | 369 | 64.23% | 132 |
-| **All** | **2,678** | **3,983** | **67.24%** | **1,305** |
+| **All** | **2,679** | **3,983** | **67.26%** | **1,304** |
 
-The [remaining 1,305 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
+The [remaining 1,304 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -32,11 +32,11 @@ The [remaining 1,305 entries](whole-gaps.csv) already have local proofs. Each ro
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
-| 70% | 2,789 | 111 |
-| 75% | 2,988 | 310 |
-| 80% | 3,187 | 509 |
-| 90% | 3,585 | 907 |
-| 100% | 3,983 | 1,305 |
+| 70% | 2,789 | 110 |
+| 75% | 2,988 | 309 |
+| 80% | 3,187 | 508 |
+| 90% | 3,585 | 906 |
+| 100% | 3,983 | 1,304 |
 
 ### Does the rest of the library already use a missing proof?
 
@@ -50,7 +50,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 | Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 1.1 | 72 | 75 | 96.00% | 3 | 13 | [`WordContact.distinct_ik`](../Panini/Whole/WordContact.lean) |
+| 1.1 | 72 | 75 | 96.00% | 3 | 13 | [`ShortGrant.answers_unique`](../Panini/Whole/ShortGrant.lean) |
 | 1.2 | 38 | 73 | 52.05% | 35 | 8 | [`AccentQuantity.new_low`](../Panini/Whole/AccentQuantity.lean) |
 | 1.3 | 48 | 93 | 51.61% | 45 | 10 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) |
 | 1.4 | 103 | 110 | 93.64% | 7 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
@@ -70,7 +70,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 5.2 | 92 | 140 | 65.71% | 48 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
 | 5.3 | 104 | 119 | 87.39% | 15 | 21 | [`CaseChoice.complete`](../Panini/Whole/CaseChoice.lean) |
 | 5.4 | 90 | 160 | 56.25% | 70 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 114 | 223 | 51.12% | 109 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
+| 6.1 | 115 | 223 | 51.57% | 108 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
 | 6.2 | 105 | 199 | 52.76% | 94 | 13 | [`SchoolTone.complete`](../Panini/Whole/SchoolTone.lean) |
 | 6.3 | 70 | 139 | 50.36% | 69 | 9 | [`KinJoin.run_iff`](../Panini/Whole/KinJoin.lean) |
 | 6.4 | 105 | 175 | 60.00% | 70 | 10 | [`TeacherNasal.sound_complete`](../Panini/Whole/TeacherNasal.lean) |
@@ -971,6 +971,16 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Agreement between the combined and specialized two-word procedures | [`ContinueO.agreement`](../Panini/Whole/ContinueO.lean) | 11 |
 | Existence of an output exactly on the admitted inputs | [`ContinueO.productive`](../Panini/Whole/ContinueO.lean) | 9 |
 | Exactly when two different spellings remain after the pending action | [`ContinueO.distinguish`](../Panini/Whole/ContinueO.lean) | 11 |
+| Agreement on families for the designation and the vowel choice | [`ShortGrant.agrees`](../Panini/Whole/ShortGrant.lean) | 1 |
+| Comparing two optional shortening grounds at the actual source position | [`ShortGrant.grants_iff`](../Panini/Whole/ShortGrant.lean) | 3 |
+| A genuine ordinary alternative precedes optional shortening | [`ShortGrant.enabled`](../Panini/Whole/ShortGrant.lean) | 19 |
+| Which shortening reasons survive prior protection | [`ShortGrant.reasons_iff`](../Panini/Whole/ShortGrant.lean) | 21 |
+| When at least one shortening rule applies | [`ShortGrant.nonempty_iff`](../Panini/Whole/ShortGrant.lean) | 21 |
+| Every predicted junction including the shortened alternatives | [`ShortGrant.surfaces_exact`](../Panini/Whole/ShortGrant.lean) | 21 |
+| No duplicate answers after competing and overlapping grants | [`ShortGrant.answers_unique`](../Panini/Whole/ShortGrant.lean) | 19 |
+| No contraction or glide spells the shortened hiatus | [`ShortGrant.never_edit`](../Panini/Whole/ShortGrant.lean) | 3 |
+| When the ordinary route can duplicate a protected reading | [`ShortGrant.overlap`](../Panini/Whole/ShortGrant.lean) | 19 |
+| Exact conditions for a shortening grant to add no spelling | [`ShortGrant.collision`](../Panini/Whole/ShortGrant.lean) | 21 |
 
 ## What the numbers mean
 

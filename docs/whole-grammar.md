@@ -3598,6 +3598,36 @@ two-spelling case. Run `lake env lean --run tools/CheckContinueO.lean`
 for 192 comparison tests including wrong addressees and disconnected
 words.
 
+## When does another rule add no new spelling?
+
+The [shortening proof](../Panini/Whole/ShortGrant.lean) extends the
+single-boundary calculation for the seven *ik* endings. It retains the
+earlier choices and admits shortened hiatus only if the designation
+stage offers an ordinary branch. Here *hiatus* means that the two
+vowels stay separate. The first vowel takes its short form.
+
+* Rule 6.1.127 requires dissimilar vowels. An *s* marker on the right
+  or an obligatory compound blocks this option.
+* Rule 6.1.128 allows a short *ṛ* or *ḷ* on the right even for a
+  homogeneous pair or an obligatory compound. Long *ṝ* fails this test.
+
+There are two ways of counting a result twice. On the test input
+*ī + ṛ*, both rules can grant the same *i ṛ*. On *uñ + iti* the
+unprotected branch can optionally yield *u iti*, a spelling already
+present on the protected branch. The proof characterizes this latter
+collision exactly. It requires *uñ*, non-Vedic *iti*, no *s* marker
+and no obligatory compound. Four proposals then give three spellings.
+
+The output keeps both grounds available for inspection. The list of
+spellings contains every licensed result exactly once. This proof
+uses the project's readings in [Hiatus](../Panini/Certified/Hiatus.lean)
+at a single word boundary. The caller supplies markers and compound
+status. The preverb exception in 6.1.91, additional Vedic readings
+and extended vowels remain outside this calculation.
+
+Run `lake env lean --run tools/ShortGrant.lean` to check 1,092 contexts
+and the collision before *iti*.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
