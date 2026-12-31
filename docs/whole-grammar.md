@@ -771,6 +771,47 @@ relation is asserted between roots left separate.
 lake env lean --run tools/Grouping.lean
 ```
 
+## Can the ending settle the grouping?
+
+In one [controlled example](../Panini/Whole/CompoundDemo.lean), *deva*
+and *loka* can form a unit before joining *gaja*, or *deva* can attach
+to the unit *loka gaja*. Both give *devalokagajaḥ* in the nominative
+singular. In *devalokagajābhyām* there are six readings. Each grouping
+allows the instrumental, dative and ablative dual. These are test inputs
+with supplied meanings. Attestation remains a separate question.
+
+The [21-cell comparison](../Panini/Whole/CompoundCells.lean) checks an
+independent list of expected endings against the spelling, grouping,
+case and number generated in every cell. It gives **44 distinct rows**
+across **17 spellings**, with a proved maximum of six rows per spelling.
+There are two extra rows because either grouping allows both *-āt* and
+*-ād* at an ablative singular pause. This test has its own vocabulary
+and does not enter the 250-spelling phrase inventory.
+
+The [general result](../Panini/Whole/Bracketings.lean) holds for any
+length in this domain. Fix the lexical entries, context, external use
+and count. If a spelling and its final inflection history work with one
+complete grouping, **exactly all licensed complete groupings** work with
+that same history. Computing the final inflection once returns the same
+ordered list of answers as inflecting each tree separately. The
+[number of paths](../Panini/Whole/Multiplicity.lean) for an eligible
+input is the number of full groupings, doubled in the singular ablative.
+
+* [Stem construction](../Panini/Whole/CompoundText.lean) tests the SLP1
+  spelling against the IAST entry, checks each internal join and deletes
+  the two internal endings. Ordinary right-headed masculine and neuter
+  short-*a* stems have unchanged boundaries here. We restrict the initial
+  consonants and exclude *r*, *ṣ*, *ṛ* and *ṝ*. Special word formation,
+  retained endings, accent and changes of gender are outside this domain.
+* The [outer case](../Panini/Whole/OuterCase.lean) uses the role and
+  expression marks of the final referent, or a residual relation to a
+  governor outside the tree. The [derivation](../Panini/Whole/CompoundUse.lean)
+  also checks the raw count against the number supplied for the head.
+  Lean proves that every eligible input finishes and that each path
+  is licensed. A proposed path can be replayed directly.
+
+Run the grouping command above to see both kinds of ambiguity.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

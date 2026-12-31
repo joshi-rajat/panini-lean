@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 48 selected theorems have paths to 139 distinct local rule proofs among 3,983 catalog entries.
+The 52 selected theorems have paths to 139 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -54,6 +54,10 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | All segmentations and bracketings of a nominal sequence | [`Nested.exact_outputs`](../Panini/Whole/Grouping.lean) | 18 |
 | Bounding compound ambiguity by whole readings | [`Nested.ambiguity_bound`](../Panini/Whole/Meanings.lean) | 18 |
 | Reconstruction from meanings versus complete search | [`Nested.agrees`](../Panini/Whole/FastGrouping.lean) | 18 |
+| Ordering and deleting internal endings at arbitrary depth | [`CompoundText.build_iff`](../Panini/Whole/CompoundText.lean) | 27 |
+| Checking a grouping, case assignment and inflection together | [`CompoundText.checks`](../Panini/Whole/Bracketings.lean) | 44 |
+| Recovering every licensed grouping with the same final history | [`CompoundText.exact_ambiguity`](../Panini/Whole/Bracketings.lean) | 44 |
+| Counting inflected paths in terms of bracketings and pause alternatives | [`CompoundText.multiply`](../Panini/Whole/Multiplicity.lean) | 38 |
 
 ## What the numbers mean
 

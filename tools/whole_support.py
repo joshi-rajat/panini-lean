@@ -107,6 +107,14 @@ ROOTS = (
      "2.1.1 2.1.4 2.2.8 2.3.50"),
     ("Nested.agrees", "Reconstruction from meanings versus complete search",
      "1.2.46 2.1.1 2.1.3 2.1.4 2.1.11 2.1.22 2.2.8 2.3.46 2.3.50"),
+    ("CompoundText.build_iff", "Ordering and deleting internal endings at arbitrary depth",
+     "1.2.43 1.2.46 2.1.1 2.1.3 2.1.4 2.1.11 2.1.22 2.2.8 2.2.30 2.3.46 2.3.50 2.4.26 2.4.71 6.3.1 6.3.21 6.3.22 6.3.23 6.3.24"),
+    ("CompoundText.checks", "Checking a grouping, case assignment and inflection together",
+     "1.2.43 1.2.46 2.1.1 2.1.3 2.1.4 2.1.11 2.1.22 2.2.8 2.2.30 2.3.46 2.3.50 2.4.26 2.4.71 6.3.1 6.3.21 6.3.22 6.3.23 6.3.24 1.4.21 1.4.22 2.3.1 2.3.2 2.3.13 2.3.18 2.3.28 2.3.36 4.1.2 8.2.39 8.2.66 8.3.15 8.4.56"),
+    ("CompoundText.exact_ambiguity", "Recovering every licensed grouping with the same final history",
+     "2.1.1 2.2.8 2.3.50 2.4.71"),
+    ("CompoundText.multiply", "Counting inflected paths in terms of bracketings and pause alternatives",
+     "2.2.8 2.3.28 2.4.71 4.1.2 8.2.66 8.3.15"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

@@ -1,3 +1,4 @@
+import Panini.Whole.CompoundCells
 import Panini.Whole.Probes
 import Panini.Whole.Joined
 import Panini.Whole.Aka

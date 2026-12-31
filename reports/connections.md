@@ -1,6 +1,6 @@
 # Connections between models
 
-2889 theorems link 491 modules, including 200 numbered modules. The list has 3597 checked pairs of dependencies, counting each theorem separately.
+2893 theorems link 495 modules, including 200 numbered modules. The list has 3601 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18077,6 +18077,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Grammar.Scheduler](../Panini/Grammar/Scheduler.lean)  `Panini.Whole.Boundary.winner_iff` → `Panini.Whole.Boundary.Wins` → `Panini.Grammar.Scheduler.source`
 - [Panini.LiveBhis](../Panini/LiveBhis.lean)  `Panini.Whole.Boundary.winner_iff` → `Panini.Whole.Boundary.unique` → `Panini.Conflict.Transfer.Live.liveChoices`
 
+## [Bracketings](../Panini/Whole/Bracketings.lean)
+
+**`checks`**  Check one supplied tree and its outer case and inflection path against the shared generator for all raw counts.
+
+- [Panini.Whole.CompoundUse](../Panini/Whole/CompoundUse.lean)  `Panini.Whole.CompoundText.checks` → `Panini.Whole.CompoundText.Analysis`
+- [Panini.Whole.EndToEnd](../Panini/Whole/EndToEnd.lean)  `Panini.Whole.CompoundText.checks` → `Panini.Whole.Evidence.checkPath`
+
 ## [CausativePair](../Panini/Whole/CausativePair.lean)
 
 **`outputs`**  Characterize both spellings at once for arbitrary cardinalities, projecting away the role names only at the very end.
@@ -18116,6 +18123,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Participants](../Panini/Whole/Participants.lean)  `Panini.Whole.Participants.hidden` → `Panini.Whole.Participants.Data`
 - [Panini.Whole.RoleContrast](../Panini/Whole/RoleContrast.lean)  `Panini.Whole.Participants.hidden` → `Panini.Whole.Designation.Shares`
+
+## [CompoundText](../Panini/Whole/CompoundText.lean)
+
+**`build_iff`**  At every tree depth the licensed order, right-head gender and both internal deletions preserve the flattened spelling and its two encodings.
+
+- [Panini.Whole.Internal](../Panini/Whole/Internal.lean)  `Panini.Whole.CompoundText.build_iff` → `Panini.Whole.Internal.Mode`
+- [Panini.Whole.Nested](../Panini/Whole/Nested.lean)  `Panini.Whole.CompoundText.build_iff` → `Panini.Whole.Nested.Context`
+
+## [CompoundUse](../Panini/Whole/CompoundUse.lean)
+
+**`run_iff`**  The same occurrence and interpretation feed every internal genitive decision, stem construction, outer case and final inflection.
+
+- [Panini.Whole.FastGrouping](../Panini/Whole/FastGrouping.lean)  `Panini.Whole.CompoundText.run_iff` → `Panini.Whole.Nested.fast`
+- [Panini.Whole.OuterCase](../Panini/Whole/OuterCase.lean)  `Panini.Whole.CompoundText.run_iff` → `Panini.Whole.CompoundText.Admits`
 
 ## [Conjugate](../Panini/Whole/Conjugate.lean)
 
@@ -18464,6 +18485,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.MemberOrder.placement` → `Panini.Certified.Coordination.Class.tatpurusa`
 - [Panini.Certified.Quantity](../Panini/Certified/Quantity.lean)  `Panini.Whole.MemberOrder.placement` → `Panini.Whole.MemberOrder.determined` → `Panini.Certified.Quantity.nominated`
+
+## [Multiplicity](../Panini/Whole/Multiplicity.lean)
+
+**`multiply`**  Every accepted bracketing contributes one path, or two at singular ablative pause, with exactly the same spelling list for each.
+
+- [Panini.Whole.Bracketings](../Panini/Whole/Bracketings.lean)  `Panini.Whole.CompoundText.multiply` → `Panini.Whole.CompoundText.shared`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.CompoundText.multiply` → `Panini.Whole.CompoundText.finishes_once` → `Panini.Whole.Nominal.History`
 
 ## [Nested](../Panini/Whole/Nested.lean)
 

@@ -128,6 +128,11 @@ For longer nominal sequences, [the grouping proof](docs/whole-grammar.md#which-w
 checks every possible grouping under supplied dependency and meaning
 data. It covers arbitrary input lengths in this structural fragment.
 
+For ordinary short-*a* compounds with unchanged word boundaries, [the
+ending cannot resolve the grouping](docs/whole-grammar.md#can-the-ending-settle-the-grouping).
+In one three-word test, two groupings and three cases give six readings
+of *devalokagajābhyām*.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.
