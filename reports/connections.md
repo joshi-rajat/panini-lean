@@ -1,6 +1,6 @@
 # Connections between models
 
-2931 theorems link 532 modules, including 200 numbered modules. The list has 3639 checked pairs of dependencies, counting each theorem separately.
+2937 theorems link 537 modules, including 200 numbered modules. The list has 3645 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18091,6 +18091,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Instigation](../Panini/Whole/Instigation.lean)  `Panini.Whole.Instigation.outputs` → `Panini.Whole.Instigation.Branch`
 - [Panini.Whole.Parallel](../Panini/Whole/Parallel.lean)  `Panini.Whole.Instigation.outputs` → `Panini.Whole.Pass.both`
 
+## [CauseInterval](../Panini/Whole/CauseInterval.lean)
+
+**`valid`**  Check the distinct event occurrences, both causee classifications and both interval cases on either measure axis.
+
+- [Panini.Whole.Causee](../Panini/Whole/Causee.lean)  `Panini.Whole.Between.valid` → `Panini.Whole.Causee.InputData`
+- [Panini.Whole.Interval](../Panini/Whole/Interval.lean)  `Panini.Whole.Between.valid` → `Panini.Whole.Between.Pairs`
+
+**`exact_cube`**  Eight observable labels when both endpoints have the two causee readings. The middle label is the case of the interval.
+
+- [Panini.Whole.Causee](../Panini/Whole/Causee.lean)  `Panini.Whole.Between.exact_cube` → `Panini.Whole.Causee.InputData`
+- [Panini.Whole.IntervalWords](../Panini/Whole/IntervalWords.lean)  `Panini.Whole.Between.exact_cube` → `Panini.Whole.Between.Parsed`
+
 ## [Causee](../Panini/Whole/Causee.lean)
 
 **`distinguish`**  The two unexpressed role branches cannot share a spelling even if the underlying nouns and raw counts are unknown.
@@ -18401,6 +18413,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Extent.recover` → `Panini.Certified.CaseAssignment.Accomplished`
 - [Panini.Whole.Ambiguity](../Panini/Whole/Ambiguity.lean)  `Panini.Whole.Extent.recover` → `Panini.Whole.Extent.decoded` → `Panini.Whole.CaseSets.separates`
 
+## [ExtentScan](../Panini/Whole/ExtentScan.lean)
+
+**`equivalent`**  For any proposed affix, coverage by a sorted scan gives exactly the same case decision as listing all units.
+
+- [Panini.Whole.Extent](../Panini/Whole/Extent.lean)  `Panini.Whole.Measure.equivalent` → `Panini.Whole.Measure.fast` → `Panini.Whole.Extent.test`
+- [Panini.Whole.Measure](../Panini/Whole/Measure.lean)  `Panini.Whole.Measure.equivalent` → `Panini.Whole.Measure.Licenses` → `Panini.Whole.Measure.Full` → `Panini.Whole.Measure.Inside`
+
 ## [FastGrouping](../Panini/Whole/FastGrouping.lean)
 
 **`agrees`**  Reconstruction from each proposed meaning finds exactly the same full compounds with the same multiplicity as all shift-reduce histories.
@@ -18491,6 +18510,25 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.MemberOrder](../Panini/Whole/MemberOrder.lean)  `Panini.Whole.Internal.modes` → `Panini.Whole.Internal.Aligned` → `Panini.Whole.MemberOrder.Pair.left`
 - [Panini.Whole.Retention](../Panini/Whole/Retention.lean)  `Panini.Whole.Internal.modes` → `Panini.Whole.Internal.Aligned` → `Panini.Whole.Retention.Site.left`
+
+## [IntervalContrast](../Panini/Whole/IntervalContrast.lean)
+
+**`same_word`**  At a fixed entry and count the interval has a word in common with complete extent precisely at an attained result and the dual ablative.
+
+- [Panini.Whole.Contrast](../Panini/Whole/Contrast.lean)  `Panini.Whole.Between.same_word` → `Panini.Whole.Contrast.analyze`
+- [Panini.Whole.ExtentWords](../Panini/Whole/ExtentWords.lean)  `Panini.Whole.Between.same_word` → `Panini.Whole.Between.same_word._proof_2` → `Panini.Whole.Between.extent_iff` → `Panini.Whole.Between.extent_iff._proof_1` → `Panini.Whole.Measure.compare`
+
+## [IntervalWords](../Panini/Whole/IntervalWords.lean)
+
+**`checked`**  Replay the three inflections only against the prepared contexts of the selected role pair.
+
+- [Panini.Whole.Interval](../Panini/Whole/Interval.lean)  `Panini.Whole.Between.checked` → `Panini.Whole.Between.Pairs`
+- [Panini.Whole.Replay](../Panini/Whole/Replay.lean)  `Panini.Whole.Between.checked` → `Panini.Whole.Nouns.replay`
+
+**`decode`**  Even with the interval noun and number unknown, the middle spelling decides between the two case choices.
+
+- [Panini.Whole.Ambiguity](../Panini/Whole/Ambiguity.lean)  `Panini.Whole.Between.decode` → `Panini.Whole.CaseSets.excluded`
+- [Panini.Whole.Interval](../Panini/Whole/Interval.lean)  `Panini.Whole.Between.decode` → `Panini.Whole.Between.Pairs`
 
 ## [Joined](../Panini/Whole/Joined.lean)
 

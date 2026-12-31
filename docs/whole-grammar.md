@@ -1044,6 +1044,38 @@ The four-stem regression test compares 94 readings across 86 spellings
 and six rejected controls. Its examples are constructed checks on the
 stated interpretations. They are not a corpus evaluation.
 
+## Extent and interval between participants
+
+The [extent scan](../Panini/Whole/ExtentScan.lean) accepts evidence
+in half-open segments of discrete time or distance. Evidence must
+cover every unit of a nonempty range for the same subject. Sorting
+the segments and scanning for the first uncovered unit gives the
+[same ordered histories](../Panini/Whole/ExtentWords.lean) as listing
+every unit, even with overlaps and gaps. Attainment requires evidence
+both of ending and of success for that action. A [test](../Panini/Whole/IntervalSamples.lean)
+spans a trillion units and leaves a gap at unit 20 for one subject
+despite coverage there by another.
+
+For 2.3.7 the [interval](../Panini/Whole/Interval.lean) instead needs
+two distinct role occurrences. A role occurrence identifies the event,
+the participant and the role. Different roles of one participant at one
+event require explicit evidence that both hold together. Event and
+participant identity and the measuring relation are supplied. No
+chronology or length is inferred. The output is three separately
+inflected words arranged as endpoint, measure, endpoint.
+
+For the same available noun, count and axis, an admitted interval
+and an admitted extent [share a spelling](../Panini/Whole/IntervalContrast.lean)
+exactly when the count is two, the action attained its result and
+the interval uses the ablative. The extent then takes the instrumental.
+For example, both can give *māsābhyām*. When the two events are
+distinct, both causees allow either role under 1.4.53 and neither
+role is already expressed, [eight combinations](../Panini/Whole/CauseInterval.lean)
+of the two roles and the intervening case can be recovered from the
+three forms. The example with two months gives eight distinct triples.
+With a singular measure it gives twelve spellings for the same eight
+combinations.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

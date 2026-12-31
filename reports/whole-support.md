@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 76 selected theorems have paths to 177 distinct local rule proofs among 3,983 catalog entries.
+The 79 selected theorems have paths to 178 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -82,6 +82,9 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Pre-sandhi agreement on dvis, tris and pañcakṛtvas | [`Repetition.agrees`](../Panini/Whole/CountCompare.lean) | 9 |
 | Every counted adverb can extend to a noun reading | [`Repetition.every_branch`](../Panini/Whole/TimeCase.lean) | 34 |
 | Exactly when the two time expressions coincide | [`Repetition.both_iff`](../Panini/Whole/TimeReader.lean) | 32 |
+| Recover attainment from extent inflection on interval evidence | [`Measure.achievement`](../Panini/Whole/ExtentWords.lean) | 12 |
+| Characterize when extent and interval readings share a spelling | [`Between.same_word`](../Panini/Whole/IntervalContrast.lean) | 28 |
+| Recover eight combinations at two independent causative events | [`Between.exact_cube`](../Panini/Whole/CauseInterval.lean) | 29 |
 
 ## What the numbers mean
 

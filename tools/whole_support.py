@@ -163,6 +163,12 @@ ROOTS = (
      "1.1.38 2.3.64 2.4.82 5.4.17 5.4.18 5.4.19 5.4.20"),
     ("Repetition.both_iff", "Exactly when the two time expressions coincide",
      "1.1.38 1.3.2 1.3.3 1.3.9 2.3.36 2.3.64 2.4.82 5.4.17 5.4.18"),
+    ("Measure.achievement", "Recover attainment from extent inflection on interval evidence",
+     "2.3.5 2.3.6"),
+    ("Between.same_word", "Characterize when extent and interval readings share a spelling",
+     "2.3.5 2.3.6 2.3.7"),
+    ("Between.exact_cube", "Recover eight combinations at two independent causative events",
+     "1.4.52 1.4.53 1.4.54 2.3.7"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
