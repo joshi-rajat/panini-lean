@@ -1,3 +1,5 @@
+import Panini.Whole.CliticSamples
+import Panini.Whole.CliticLanguage
 import Panini.Whole.Headings
 import Panini.Whole.PersonalReader
 import Panini.Whole.PlutaSamples

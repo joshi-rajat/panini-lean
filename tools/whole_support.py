@@ -221,6 +221,17 @@ ROOTS = (
      "7.1.30 7.2.90 7.2.91 8.2.23"),
     ("Personal.sound", "All case ambiguities of independent full pronouns",
      "7.1.29 7.1.30 7.2.88 7.2.90 8.2.23"),
+    ("Clitic.certified", "Whole personal pronoun, its pitch and the short substitute",
+     "6.1.211 6.1.212 7.1.27 7.2.90 7.2.95 7.2.96 8.1.16 8.1.17 8.1.18 "
+     "8.1.20 8.1.21 8.1.22 8.1.23 8.1.24 8.1.25 8.1.26 8.1.72 8.1.73 8.1.74"),
+    ("Clitic.inventory", "All attainable pronoun spellings in any fixed context",
+     "6.1.211 6.1.212 8.1.20 8.1.21 8.1.22 8.1.23 8.1.24 8.1.25 8.1.26"),
+    ("Clitic.maximum", "At most three ordinary cells per spelling with context",
+     "7.1.30 7.2.90 8.1.20 8.1.21 8.1.22 8.1.23 8.1.24 8.1.25 8.1.26"),
+    ("Clitic.common_output", "Which object cases agree even in pitch",
+     "2.3.2 2.3.12 2.3.14 7.2.90 8.1.20 8.1.21 8.1.22 8.1.23 8.1.24 8.1.25 8.1.26"),
+    ("Clitic.same_language", "When all surface forms fail to distinguish different permissions",
+     "2.3.2 2.3.12 2.3.14 7.2.90 8.1.20 8.1.21 8.1.22 8.1.23 8.1.24 8.1.25 8.1.26"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

@@ -1381,6 +1381,64 @@ stems and endings. Add `-- --vedic` to change the nominative dual or
 `-- yuvābhyām tava` to read spellings. The `--check-all` test compares
 3,528 ordered pairs within the two grids.
 
+## Which pronoun can an earlier word change?
+
+A [sentence derivation](../Panini/Whole/CliticSentence.lean) starts
+with a personal pronoun in ordinary usage. It checks the full form,
+then applies 8.1.20–26 to the effective left context. The original
+suffix is overt. If the full form survives, final cluster reduction
+applies. The outputs precede external sandhi, so *vas*, *nas* and
+full forms with final *s* retain that sound.
+
+The short forms are available only in the accusative, dative and
+genitive after a word that counts and outside both metrical openings.
+The [two prohibitions](../Panini/Whole/CliticContext.lean) distinguish
+a direct link to *ca*, *vā*, *ha*, *aha* or *eva* from a direct or
+mediated link to an expression of nonvisual cognition. Either block
+forces the full form. Otherwise the short form is required, with
+the full form also available immediately after a noninitial nominative
+outside anaphoric repetition. This follows the first supplement for
+8.1.26 used in the local interpretation.
+
+The [word-pitch check](../Panini/Whole/CliticPitch.lean) derives the
+initial high of full *tava*, *mama*, *tubhyam* and *mahyam* under
+6.1.211–212. For other full forms the input supplies a pitch per vowel.
+Each substitute has one low vowel, including *nau*. The spelling reader
+quantifies over compatible input pitches. Treating a synthetic contour
+as a test input does not establish an independently valid accent.
+
+| Fixed context | Cell and form choices | Spellings | One cell | Two cells | Three cells |
+|---|---:|---:|---:|---:|---:|
+| Full forms only | 42 | 34 | 28 | 4 | 2 |
+| Mandatory shortening where eligible | 42 | 30 | 22 | 4 | 4 |
+| Optional shortening where eligible | 60 | 42 | 30 | 6 | 6 |
+
+[Lean checks the counts](../Panini/Whole/CliticCounts.lean). Each of
+the last three columns counts spellings with that many analyses within
+this 42-cell grid. The reader identifies the speaker or hearer and
+number in a short form. A singular distinguishes accusative from
+the other two cases. The dual and plural merge all three. Try
+`lake env lean --run tools/Clitics.lean -- vām yuvām yuvābhyām te`.
+
+### What can a destination pronoun tell us about case?
+
+Take a bodily motion with the hearers as its object and destination.
+Our [constructed dual example](../Panini/Whole/CliticSamples.lean)
+allows accusative *yuvām* and dative *yuvābhyām* in initial position.
+With mandatory shortening both give *vām*. With optional shortening
+there are three spellings. Each history retains its case.
+
+[The comparison theorem](../Panini/Whole/CliticLanguage.lean) considers
+two ordinary object analyses with the same person, positive count,
+sentence context and compatible input contours for both cases. They
+can license the accusative, the dative, or both. The sets of all
+spelling and pitch outputs agree exactly when the permissions agree
+or shortening is mandatory in the dual or plural. One shared spelling
+alone is weaker. This statement concerns the target pronoun only.
+The event analysis, identity of the object, path list and purpose links
+are inputs. A comparison of whole utterances would require generating
+the other words and checking that these analyses can co-occur with them.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

@@ -1,6 +1,6 @@
 # Connections between models
 
-2961 theorems link 567 modules, including 200 numbered modules. The list has 3669 checked pairs of dependencies, counting each theorem separately.
+2966 theorems link 575 modules, including 200 numbered modules. The list has 3674 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18177,6 +18177,41 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Citation](../Panini/Whole/Citation.lean)  `Panini.Whole.Citation.transmitted` → `Panini.Whole.Citation.Form.read`
 - [Panini.Whole.EvidenceRow](../Panini/Whole/EvidenceRow.lean)  `Panini.Whole.Citation.transmitted` → `Panini.Whole.Citation.Allowed`
+
+## [CliticGoverned](../Panini/Whole/CliticGoverned.lean)
+
+**`governed_iff`**  Preserve the exact case citation and the entire history through the short-form decision.
+
+- [Panini.Whole.CliticSentence](../Panini/Whole/CliticSentence.lean)  `Panini.Whole.Clitic.governed_iff` → `Panini.Whole.Clitic.Allows`
+- [Panini.Whole.PersonalWords](../Panini/Whole/PersonalWords.lean)  `Panini.Whole.Clitic.governed_iff` → `Panini.Whole.Personal.CellOf`
+
+## [CliticLanguage](../Panini/Whole/CliticLanguage.lean)
+
+**`same_language`**  Recover both case permissions from all possible word and pitch outputs except for obligatory shortening in dual and plural.
+
+- [Panini.Whole.CliticGrid](../Panini/Whole/CliticGrid.lean)  `Panini.Whole.Clitic.same_language` → `Panini.Whole.Clitic.Merged` → `Panini.Whole.Clitic.Mode`
+- [Panini.Whole.CliticMotion](../Panini/Whole/CliticMotion.lean)  `Panini.Whole.Clitic.same_language` → `Panini.Whole.Clitic.Motion`
+
+## [CliticMotion](../Panini/Whole/CliticMotion.lean)
+
+**`destination`**  Characterize the shared spelling of the two cases for an object of bodily motion, including the intervening ellipsis rule.
+
+- [Panini.Whole.CliticReading](../Panini/Whole/CliticReading.lean)  `Panini.Whole.Clitic.destination` → `Panini.Whole.Clitic.Collide`
+- [Panini.Whole.Object](../Panini/Whole/Object.lean)  `Panini.Whole.Clitic.destination` → `Panini.Whole.Objects.Destination`
+
+## [CliticReading](../Panini/Whole/CliticReading.lean)
+
+**`shared`**  Classify all common spellings of two personal pronoun cells in a fixed sentence context.
+
+- [Panini.Whole.CliticSentence](../Panini/Whole/CliticSentence.lean)  `Panini.Whole.Clitic.shared` → `Panini.Whole.Clitic.separate`
+- [Panini.Whole.PersonalReader](../Panini/Whole/PersonalReader.lean)  `Panini.Whole.Clitic.shared` → `Panini.Whole.Personal.standard`
+
+## [CliticSentence](../Panini/Whole/CliticSentence.lean)
+
+**`certified`**  Combine personal pronoun edits with word pitch, effective position, shortening and both prohibitions.
+
+- [Panini.Whole.CliticContext](../Panini/Whole/CliticContext.lean)  `Panini.Whole.Clitic.certified` → `Panini.Whole.Clitic.Form`
+- [Panini.Whole.CliticPitch](../Panini/Whole/CliticPitch.lean)  `Panini.Whole.Clitic.certified` → `Panini.Whole.Clitic.Compatible`
 
 ## [Coarguments](../Panini/Whole/Coarguments.lean)
 

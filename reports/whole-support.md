@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 104 selected theorems have paths to 270 distinct local rule proofs among 3,983 catalog entries.
+The 109 selected theorems have paths to 279 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -110,6 +110,11 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Full personal pronouns with three independently replayed edits | [`Personal.certified`](../Panini/Whole/PersonalWords.lean) | 23 |
 | All suffix pairs that conceal differing pronoun stems | [`Personal.contact`](../Panini/Whole/PersonalComparison.lean) | 20 |
 | All case ambiguities of independent full pronouns | [`Personal.sound`](../Panini/Whole/PersonalReader.lean) | 20 |
+| Whole personal pronoun, its pitch and the short substitute | [`Clitic.certified`](../Panini/Whole/CliticSentence.lean) | 38 |
+| All attainable pronoun spellings in any fixed context | [`Clitic.inventory`](../Panini/Whole/CliticGrid.lean) | 38 |
+| At most three ordinary cells per spelling with context | [`Clitic.maximum`](../Panini/Whole/CliticCounts.lean) | 38 |
+| Which object cases agree even in pitch | [`Clitic.common_output`](../Panini/Whole/CliticMotion.lean) | 42 |
+| When all surface forms fail to distinguish different permissions | [`Clitic.same_language`](../Panini/Whole/CliticLanguage.lean) | 42 |
 
 ## What the numbers mean
 
