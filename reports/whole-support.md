@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 94 selected theorems have paths to 235 distinct local rule proofs among 3,983 catalog entries.
+The 98 selected theorems have paths to 246 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -100,6 +100,10 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Sharp limit on effective-context histories | [`Calls.bound`](../Panini/Whole/AddressPaths.lean) | 3 |
 | Every possible pitch from two tests of the left context | [`Calls.quick_iff`](../Panini/Whole/AddressQuick.lean) | 15 |
 | When the visibility choice changes what is heard | [`Calls.contrast`](../Panini/Whole/AddressDifference.lean) | 15 |
+| Derive weight from quantity and the actual right context | [`Pluta.weights`](../Panini/Whole/PlutaWeight.lean) | 4 |
+| Distant call from word formation to the choice of a carrier | [`Pluta.certified`](../Panini/Whole/PlutaCall.lean) | 23 |
+| When protraction erases a difference of pitch | [`Pluta.indistinguishable`](../Panini/Whole/PlutaAudible.lean) | 23 |
+| Three morae without the split or its dependent glide | [`Pluta.timing`](../Panini/Whole/PlutaDuration.lean) | 26 |
 
 ## What the numbers mean
 

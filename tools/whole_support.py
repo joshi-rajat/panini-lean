@@ -199,6 +199,15 @@ ROOTS = (
      "6.1.198 8.1.19 8.1.55 8.1.72 8.1.73 8.1.74"),
     ("Calls.contrast", "When the visibility choice changes what is heard",
      "6.1.198 8.1.19 8.1.55 8.1.72 8.1.73 8.1.74"),
+    ("Pluta.weights", "Derive weight from quantity and the actual right context",
+     "1.2.27 1.4.10 1.4.11 1.4.12"),
+    ("Pluta.certified", "Distant call from word formation to the choice of a carrier",
+     "1.2.27 1.4.10 1.4.11 1.4.12 2.3.47 6.1.198 8.1.19 8.1.72 8.1.73 8.1.74 "
+     "8.2.82 8.2.84 8.2.85 8.2.86"),
+    ("Pluta.indistinguishable", "When protraction erases a difference of pitch",
+     "1.4.10 1.4.11 1.4.12 8.1.19 8.2.82 8.2.84 8.2.85 8.2.86"),
+    ("Pluta.timing", "Three morae without the split or its dependent glide",
+     "1.2.27 1.4.10 1.4.11 1.4.12 8.2.82 8.2.84 8.2.85 8.2.86 8.2.106 8.2.107 8.2.108"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

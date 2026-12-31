@@ -1,6 +1,6 @@
 # Connections between models
 
-2955 theorems link 558 modules, including 200 numbered modules. The list has 3663 checked pairs of dependencies, counting each theorem separately.
+2958 theorems link 562 modules, including 200 numbered modules. The list has 3666 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18908,6 +18908,27 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Counts](../Panini/Whole/Counts.lean)  `Panini.Whole.Phrases.unified` → `Panini.Whole.Frame.Counts`
 - [Panini.Whole.MealInverse](../Panini/Whole/MealInverse.lean)  `Panini.Whole.Phrases.unified` → `Panini.Whole.Meal.Reading`
+
+## [PlutaAudible](../Panini/Whole/PlutaAudible.lean)
+
+**`indistinguishable`**  A different incoming pitch is erased precisely by lengthening the first vowel, provided the lengthening patterns agree.
+
+- [Panini.Whole.AddressDifference](../Panini/Whole/AddressDifference.lean)  `Panini.Whole.Pluta.indistinguishable` → `Panini.Whole.Calls.unique_word`
+- [Panini.Whole.PlutaCall](../Panini/Whole/PlutaCall.lean)  `Panini.Whole.Pluta.indistinguishable` → `Panini.Whole.Pluta.Allows`
+
+## [PlutaCall](../Panini/Whole/PlutaCall.lean)
+
+**`certified`**  Connect the word, pitch history, vowel-to-phone scan and the choice of where to prolong a distant call.
+
+- [Panini.Whole.AddressSentence](../Panini/Whole/AddressSentence.lean)  `Panini.Whole.Pluta.certified` → `Panini.Whole.Calls.Allows`
+- [Panini.Whole.PlutaHail](../Panini/Whole/PlutaHail.lean)  `Panini.Whole.Pluta.certified` → `Panini.Whole.Pluta.Pair`
+
+## [PlutaFinal](../Panini/Whole/PlutaFinal.lean)
+
+**`resolve`**  Resolve the sentence-final default against the one-position options for calls requiring extra effort.
+
+- [Panini.Certified.WordEndings](../Panini/Certified/WordEndings.lean)  `Panini.Whole.Pluta.resolve` → `Panini.Certified.WordEndings.Last`
+- [Panini.Whole.PlutaChoices](../Panini/Whole/PlutaChoices.lean)  `Panini.Whole.Pluta.resolve` → `Panini.Whole.Pluta.Edit`
 
 ## [Pool](../Panini/Whole/Pool.lean)
 

@@ -1258,6 +1258,59 @@ compares the two methods on 2,400 contexts and checks a synthetic
 independent derivations of the prior words, connected phonetics and
 any other competing accent grounds.
 
+## Calling from a distance
+
+A [second derivation](../Panini/Whole/PlutaCall.lean) continues every
+earlier accent history of an ordinary sentence-final address that needs
+extra effort to be heard. The intermediate-distance exception is
+[inactive](../Panini/Whole/PlutaHail.lean) here. The request supplies
+zero or one separate address particle *he* or *hai*, its pitch and its
+location among the earlier words. A second particle or unmarked
+occurrence of either reserved key is outside the domain.
+
+* With a particle the pluta (a vowel held for three morae) goes there.
+  The name keeps its sentence accent.
+* With no particle the default is a high pluta on the last vowel of
+  the name. The eastern reading permits that position, any eligible
+  earlier heavy vowel, or the unchanged word. It excludes nonfinal
+  short vocalic *ṛ* and *ḷ*, even before a consonant cluster.
+
+The [scan](../Panini/Whole/PlutaReading.lean) takes a pitch for each
+vowel and records the remaining phones after that vowel. It reads
+the number of consonants before the next vowel from those phones.
+The [weight proof](../Panini/Whole/PlutaWeight.lean) checks the
+quantity, whether there is a cluster and whether the vowel counts as
+heavy. For example *devadatta* has eligible *e*, the *a* before *tt*
+and the last *a*. Counting IAST letters would mistake *kh* for two
+consonants even when it represents an aspirated stop.
+
+Lean checks [every alternative](../Panini/Whole/PlutaChoices.lean).
+With k eligible positions the eastern rule at an eligible name gives
+exactly k + 1 distinct vowel sequences for one input contour. At most
+one vowel is prolonged across both words. The [timing proof](../Panini/Whole/PlutaDuration.lean)
+checks three morae, including the 1+2 internal timing for *ai* and *au*.
+The separate split under 8.2.107 is blocked in distant address, so its
+dependent glide cannot arise under 8.2.108.
+
+**When do different histories sound alike?** Compare two results of
+one fixed request. They have the same spelling, vowel lengths and
+pitches [if and only if](../Panini/Whole/PlutaAudible.lean) their
+prolonged positions match and either their prior pitches agree or the
+first vowel of the name is prolonged. Only the first pitch can differ
+beforehand, and prolonging that vowel gives it high pitch on both paths.
+
+Run `lake env lean --run tools/Address.lean -- --far`. The constructed
+example of *brāhmaṇāḥ* before the more specific *vaiyākaraṇāḥ*
+gives two possible incoming contours. Each admits four choices.
+Lengthening *ai* first gives the same result on both paths. The
+[eight histories have seven distinct outputs](../Panini/Whole/PlutaSamples.lean).
+An additional 342 checks compare the input and output histories.
+This model compares the ordered vowels and the unaccented spelling.
+It does not model detailed acoustic realization, Vedic recitation,
+other reasons to prolong a vowel or arbitrary interactions across
+sentence boundaries. The choice of readings and the constructed
+examples still require independent linguistic review.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
