@@ -1,4 +1,5 @@
 import Panini.Whole.Explain
+import Panini.Whole.SatReader
 
 /-!
 Inspect all case and number readings of one or more words at pause.
@@ -36,18 +37,29 @@ private def details (w : String) : Nouns.History → String
     let joint := spell (t.left ++ t.right)
     s!"    selected {branch} · graded {graded} · before pause {joint} → {w}"
 
-private def showWord (trace : Bool) (w : String) : IO Unit := do
-  let rows := Explain.histories w
-  IO.println s!"{w}  ({rows.length})"
+private def showWord (trace : Bool) (w : String) (title : String)
+    (rows : List Lexical.Explanation)
+    (valid : Unknown.Reading → Nouns.History → Bool) : IO Unit := do
+  IO.println s!"{w}{title}  ({rows.length})"
   for (r,h) in rows do
-    unless Explain.valid w r h do throw (IO.userError s!"Invalid record for {w}")
+    unless valid r h do throw (IO.userError s!"Invalid record for {w}")
     let (e,c,n) := r
     IO.println s!"  {e.stem} · {family e} · {caseName c} {number n} · {Nouns.citation h}"
     if trace then IO.println (details w h)
 
 def main (args : List String) : IO Unit := do
   IO.println "This model proposes ordinary stems by spelling. Check those against a dictionary."
-  let words := args.filter (· != "--trace")
-  let defaults := ["rāmābhyām","devebhyaḥ","rājabhiḥ","pathaḥ","rāmāt","phalaiḥ"]
+  let compare := args.contains "--participles"
+  let words := args.filter fun a => a != "--trace" && a != "--participles"
+  let defaults := if compare then ["rājñaḥ","rājānam","rāmasya","rāmeṇa"]
+    else ["rāmābhyām","devebhyaḥ","rājabhiḥ","pathaḥ","rāmāt","phalaiḥ"]
+  if compare then
+    IO.println "Object of dviṣ with śatṛ. The two contexts differ in the source of the participle."
   for w in (if words.isEmpty then defaults else words) do
-    showWord (args.contains "--trace") w
+    if compare then
+      for (title,i) in [(" · direct", Participle.direct),
+          (" · replacing laṭ", Participle.substituted)] do
+        showWord (args.contains "--trace") w title
+          (Participle.histories i w) (Participle.valid i w)
+    else
+      showWord (args.contains "--trace") w "" (Explain.histories w) (Explain.valid w)

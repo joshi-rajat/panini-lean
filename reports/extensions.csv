@@ -2759,8 +2759,10 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 3.2.125,B045,Panini.Certified.KrtQualifications,Panini.Certified.KrtQualifications.exactVocative,A first-case addressee requires the corresponding sat replacement of laṭ,no,
 3.2.125,B045,Panini.Derivation.ParticipleChoice,Panini.Derivation.ParticipleChoice.replacement_eq,Address licenses the middle substitute in first-case agreement.,yes,B045
 3.2.125,B045,Panini.Derivation.Participles,Panini.Derivation.Participles.offers_eq,Address restores the replacements in the first case only for the same participant.,yes,B009 B010 B011 B012 B018 B045 B061
+3.2.125,B045,Panini.Whole.SatChoice,Panini.Whole.Participle.stay_iff,Compulsory replacement is tested on the competing sat proposal before deciding whether laṭ can survive.,no,
 3.2.126,B045,Panini.Certified.KrtQualifications,Panini.Certified.KrtQualifications.exactMarking,Require sat in place of laṭ when this action identifies or causes another action,no,
 3.2.126,B045,Panini.Derivation.ParticipleChoice,Panini.Derivation.ParticipleChoice.replacement_eq,"In the same-subject link, only a sign or cause directed to an action licenses śānac.",yes,B045
+3.2.126,B045,Panini.Whole.SatChoice,Panini.Whole.Participle.stay_iff,The directed event relation can remove the first-case finite alternative even without a vocative.,no,
 3.2.127,B045,Panini.Certified.Tense,Panini.Certified.Tense.exactSat,Exactly śatṛ and śānac receive the name sat whatever their origin.,no,
 3.2.127,B045,Panini.Derivation.ParticipleChoice,Panini.Derivation.ParticipleChoice.barred_iff,Direct śatṛ and replacement śānac are sat. Ordinary direct śānan and cānaś are not.,yes,B022 B045
 3.2.127,B045,Panini.Derivation.Participles,Panini.Derivation.Participles.recover_pada,Both laṭ substitutes are sat at these agreement sites.,yes,B018 B045

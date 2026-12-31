@@ -1,6 +1,6 @@
 # Connections between models
 
-2836 theorems link 438 modules, including 200 numbered modules. The list has 3544 checked pairs of dependencies, counting each theorem separately.
+2847 theorems link 449 modules, including 200 numbered modules. The list has 3555 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -17959,6 +17959,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Derivation.TwelveLower](../Panini/Derivation/TwelveLower.lean)  `Panini.TwelveMinimum.eleven` → `Panini.Derivation.TwelveLower.reverse_eleven`
 - [Panini.ElevenOrder](../Panini/ElevenOrder.lean)  `Panini.TwelveMinimum.eleven` → `Panini.ElevenOrder.dichotomy`
 
+## [AccGen](../Panini/Whole/AccGen.lean)
+
+**`exact_clashes`**  Even with unknown stems, simultaneous genitive and accusative force one lexical identity, singular genitive and plural accusative.
+
+- [Panini.Whole.Bound](../Panini/Whole/Bound.lean)  `Panini.Whole.Dependent.exact_clashes` → `Panini.Whole.Capacity.alternating`
+- [Panini.Whole.Capacity](../Panini/Whole/Capacity.lean)  `Panini.Whole.Dependent.exact_clashes` → `Panini.Whole.Capacity.cover` → `Panini.Whole.Capacity.Code`
+
+**`six_words`**  The only case ambiguity at fixed kṛt evidence occurs under the optional object veto on six spellings.
+
+- [Panini.Whole.Bound](../Panini/Whole/Bound.lean)  `Panini.Whole.Dependent.six_words` → `Panini.Whole.Dependent.six_only` → `Panini.Whole.Dependent.exact_clashes` → `Panini.Whole.Capacity.alternating`
+- [Panini.Whole.DependentInverse](../Panini/Whole/DependentInverse.lean)  `Panini.Whole.Dependent.six_words` → `Panini.Whole.Dependent.Ambiguous`
+
 ## [Agreement](../Panini/Whole/Agreement.lean)
 
 **`controls`**  Prove the complete person, series, occurrence and citation tests for an arbitrary counted party with one possible pronoun.
@@ -18169,6 +18181,30 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Integration.NumberCase](../Panini/Integration/NumberCase.lean)  `Panini.Whole.Frame.full` → `Panini.Whole.Frame.joined` → `Panini.Whole.Frame.reading` → `Panini.Whole.Frame.parse` → `Panini.Clause.parse` → `Panini.Integration.NumberCase.number?`
 - [Panini.Whole.Sentence](../Panini/Whole/Sentence.lean)  `Panini.Whole.Frame.full` → `Panini.Whole.Frame.Licensed`
 
+## [Dependent](../Panini/Whole/Dependent.lean)
+
+**`gen_iff`**  Apply priority and both vetoes to the ordinary proposal while leaving the two independent restorations intact.
+
+- [Panini.Certified.CaseOptions](../Panini/Certified/CaseOptions.lean)  `Panini.Whole.Dependent.gen_iff` → `Panini.Certified.CaseOptions.Action`
+- [Panini.Certified.Genitives](../Panini/Certified/Genitives.lean)  `Panini.Whole.Dependent.gen_iff` → `Panini.Certified.Genitives.Dependents`
+
+**`total`**  Whatever the genitive decision, the surviving choices have exactly the usual lexical and count requirements.
+
+- [Panini.Whole.Arguments](../Panini/Whole/Arguments.lean)  `Panini.Whole.Dependent.total` → `Panini.Whole.Dependent.Row` → `Panini.Whole.Arguments.row`
+- [Panini.Whole.Context](../Panini/Whole/Context.lean)  `Panini.Whole.Dependent.total` → `Panini.Whole.Nouns.Context`
+
+## [DependentInverse](../Panini/Whole/DependentInverse.lean)
+
+**`seen`**  Search over lexical analyses and counts, retaining the actual histories licensed by the head.
+
+- [Panini.Whole.CaseSets](../Panini/Whole/CaseSets.lean)  `Panini.Whole.Dependent.seen` → `Panini.Whole.CaseSets.possible`
+- [Panini.Whole.Dependent](../Panini/Whole/Dependent.lean)  `Panini.Whole.Dependent.seen` → `Panini.Whole.Dependent.Facts`
+
+**`ambiguity`**  Distinct case histories at a fixed head and role require the optional object ban and actual genitive/accusative overlap.
+
+- [Panini.Whole.Ambiguity](../Panini/Whole/Ambiguity.lean)  `Panini.Whole.Dependent.ambiguity` → `Panini.Whole.Dependent.no_agent` → `Panini.Whole.CaseSets.excluded`
+- [Panini.Whole.Dependent](../Panini/Whole/Dependent.lean)  `Panini.Whole.Dependent.ambiguity` → `Panini.Whole.Dependent.Eligible`
+
 ## [Distinguish](../Panini/Whole/Distinguish.lean)
 
 **`shared`**  With lexical entry and number unknown on each side, reduce equality of outputs for two number-independent policies to two compatible cases.
@@ -18364,6 +18400,39 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Contrast](../Panini/Whole/Contrast.lean)  `Panini.Whole.Designation.shares_iff` → `Panini.Whole.Contrast.analyze`
 - [Panini.Whole.Designation](../Panini/Whole/Designation.lean)  `Panini.Whole.Designation.shares_iff` → `Panini.Whole.Designation.Designator`
+
+## [SatBound](../Panini/Whole/SatBound.lean)
+
+**`sharp`**  Bound the number of replayable analyses for any spelling and characterize every case of equality.
+
+- [Panini.Whole.Bound](../Panini/Whole/Bound.lean)  `Panini.Whole.Participle.sharp` → `Panini.Whole.Participle.upper` → `Panini.Whole.Capacity.alternating`
+- [Panini.Whole.SatReader](../Panini/Whole/SatReader.lean)  `Panini.Whole.Participle.sharp` → `Panini.Whole.Participle.aligned`
+
+## [SatChoice](../Panini/Whole/SatChoice.lean)
+
+**`replace_iff`**  Select the pada-specific replacement and test its sat designation on the same sign.
+
+- [Panini.Certified.KrtQualifications](../Panini/Certified/KrtQualifications.lean)  `Panini.Whole.Participle.replace_iff` → `Panini.Certified.KrtQualifications.Agreement`
+- [Panini.Certified.Tense](../Panini/Certified/Tense.lean)  `Panini.Whole.Participle.replace_iff` → `Panini.Certified.Tense.SatLaw`
+
+## [SatObject](../Panini/Whole/SatObject.lean)
+
+**`form`**  Use the source of sat and the earlier expression record in deriving the object noun.
+
+- [Panini.Whole.Dependent](../Panini/Whole/Dependent.lean)  `Panini.Whole.Participle.form` → `Panini.Whole.Participle.permits` → `Panini.Whole.Dependent.Facts`
+- [Panini.Whole.SatChoice](../Panini/Whole/SatChoice.lean)  `Panini.Whole.Participle.form` → `Panini.Whole.Participle.Allowed` → `Panini.Whole.Participle.Ready` → `Panini.Whole.Participle.Origin.Legal` → `Panini.Whole.Participle.Replaces`
+
+**`ambiguous`**  Exact case ambiguity after checking the governing participle and the object history.
+
+- [Panini.Certified.Habitual](../Panini/Certified/Habitual.lean)  `Panini.Whole.Participle.ambiguous` → `Panini.Whole.Participle.Origin.independent` → `Panini.Certified.Habitual.Query`
+- [Panini.Whole.AccGen](../Panini/Whole/AccGen.lean)  `Panini.Whole.Participle.ambiguous` → `Panini.Whole.Dependent.clashes`
+
+## [SatReader](../Panini/Whole/SatReader.lean)
+
+**`every_count`**  A recovered object history replays at exactly the compatible cardinalities in the original grammar.
+
+- [Panini.Whole.Lexical](../Panini/Whole/Lexical.lean)  `Panini.Whole.Participle.every_count` → `Panini.Whole.Lexical.Explanation`
+- [Panini.Whole.SatObject](../Panini/Whole/SatObject.lean)  `Panini.Whole.Participle.every_count` → `Panini.Whole.Participle.Object`
 
 ## [Sentence](../Panini/Whole/Sentence.lean)
 

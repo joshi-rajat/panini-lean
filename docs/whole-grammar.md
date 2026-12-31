@@ -467,6 +467,57 @@ gender and count.
   histories that both produce *alpābhyām*. Reading the lemma from the
   entry prevents the permission for *alpa* from carrying over to *phala*.
 
+## Does the origin of a participle matter?
+
+The same affix, *śatṛ*, can arise from a direct prescription or replace
+*laṭ*. The [replacement proof](../Panini/Whole/SatChoice.lean) tests
+the intended agreement, a possible addressee, and directed links to
+other actions. A qualifying link or address can remove the alternative
+of keeping the finite form. [Both sources](../Panini/Whole/SatObject.lean)
+receive the designation *sat*. The source still matters later.
+
+Try this comparison with the root *dviṣ* in the enemy reading. The
+first input proposes direct attachment by 3.2.131. The second proposes
+a participle replacing *laṭ* under first-case agreement with an addressee.
+Both inputs identify a separate object with no earlier expression.
+
+```sh
+lake env lean --run tools/Noun.lean -- --participles --trace rājñaḥ rājānam
+```
+
+| Object at pause | Direct *śatṛ* | Replacing *laṭ* |
+| --- | --- | --- |
+| *rājñaḥ* | Accusative plural or genitive singular of *rājan* | Accusative plural of *rājan* |
+| *rājānam* | Three accusative singular candidates | The same three candidates |
+
+The second line includes the listed *rājan* and two hypothetical
+ordinary analyses of *rājāna*, one per gender. Only the first line
+is ambiguous in case. Each printed history passes the [replay
+test](../Panini/Whole/SatReader.lean).
+
+* With the head, role and prior expression evidence fixed, the
+  [case proof](../Panini/Whole/DependentInverse.lean) allows distinct
+  cases on the same spelling only for the optional object prohibition
+  of 2.3.69. The [overlap proof](../Panini/Whole/AccGen.lean) gives
+  the complete list of spellings in the noun model. They are *rājñaḥ*,
+  *śunaḥ*, *yūnaḥ*, *ātmanaḥ*, *pathaḥ* and *mathaḥ*. In every pair
+  the lexical entry agrees. The genitive is singular and the accusative
+  is plural.
+* The [upper bound](../Panini/Whole/SatBound.lean) on object histories
+  for either admitted participial input is three. Exactly *rājānam*,
+  *śvānam*, *yuvānam*, *ātmānam*, *panthānam* and *manthānam* attain it.
+  These statements include all ordinary candidates of arbitrary length.
+
+The underlying [case procedure](../Panini/Whole/Dependent.lean) starts
+with a supplied technical analysis of a kṛt head. It checks the ordinary
+genitive, priority among coarguments under the same predicate, independent
+present and locus *kta* grants, the two prohibitions, and the *kṛtya*
+alternative (2.3.65–71). If no genitive survives, the ordinary expression
+and case tests supply the other case. This models only the stated
+interactions. The reader checks the proposed source and inflects the
+object. It does not generate the finished participle or infer its meaning
+from an unannotated sentence.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

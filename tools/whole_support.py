@@ -60,6 +60,14 @@ ROOTS = (
      "7.1.3 7.2.116 7.3.84 8.2.66 8.3.17 8.3.22"),
     ("Cooking.shared", "When two causative events can give the same sentence",
      "1.3.74 1.3.77 1.4.54 1.4.55 2.3.1 3.1.26 3.1.32"),
+    ("Dependent.form", "Genitive competition, vetoes and restorations",
+     "2.3.1 2.3.2 2.3.18 2.3.65 2.3.66 2.3.67 2.3.68 2.3.69 2.3.70 2.3.71"),
+    ("Participle.stay_iff", "When the finite alternative survives",
+     "3.2.124 3.2.125 3.2.126"),
+    ("Participle.certified", "The origin of sat and the case of its object",
+     "2.3.2 2.3.65 2.3.69 3.2.124 3.2.125 3.2.126 3.2.127 3.2.131 4.1.2"),
+    ("Participle.every_count", "Replay an object analysis at every compatible count",
+     "1.4.103 1.4.104 2.3.69 3.2.127 3.2.131"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
