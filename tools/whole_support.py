@@ -253,6 +253,14 @@ ROOTS = (
      "8.1.28 8.1.35 8.1.56 8.1.66"),
     ("CausalHi.spectrum", "All possible counts from retuning one fully flexible series",
      "8.1.28 8.1.35 8.1.56 8.1.66"),
+    ("Manye.exact", "Teasing and serious singular endings, junctions and accent",
+     "1.4.105 1.4.106 1.4.107 3.4.78 3.4.79 3.4.80 6.1.97 8.1.28 8.1.46 8.1.51"),
+    ("Manye.identical", "Ending-based participants can mask the special accent rule",
+     "1.4.106 3.4.79 3.4.80 6.1.97 8.1.46 8.1.51"),
+    ("Manye.separates", "Conditions distinguishing the special rule on discourse participants",
+     "1.4.106 3.4.79 3.4.80 6.1.97 8.1.46 8.1.51"),
+    ("Manye.reads", "Recover a joking or serious reading from two word forms",
+     "1.4.106 3.4.79 3.4.80 6.1.97 8.1.46 8.1.51"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

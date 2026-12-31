@@ -1,3 +1,10 @@
+import Panini.Whole.ManyePair
+import Panini.Whole.ManyeWords
+import Panini.Whole.ManyeSite
+import Panini.Whole.ManyeRun
+import Panini.Whole.ManyeMotion
+import Panini.Whole.ManyeCompare
+import Panini.Whole.ManyeRead
 import Panini.Whole.HiMasks
 import Panini.Whole.HiGuard
 import Panini.Whole.HiJoint

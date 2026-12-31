@@ -1575,6 +1575,48 @@ pattern from a constructed stress test. The test suite compares
 1,044 lookups with enumeration and checks the last index and first
 out-of-range index on 80 members.
 
+## Does the future ending explain the accent in *ehi manye*?
+
+Compare the two singular middle constructions in the local readings
+of 1.4.106 and 8.1.46. [The input](../Panini/Whole/ManyePair.lean)
+associates the original speaker with the action and the hearer with
+*man* of the divādi class. The associations must match the roles
+expressed by the endings. The present and future bases *manya* and
+*bhokṣya*, the invitation *ehi* and the discourse force are inputs.
+
+| Reading | Verb of thinking | Future | Treatment under 46 |
+|---|---|---|---|
+| Teasing | manye | bhokṣyase | Retain |
+| Serious | manyase | bhokṣye | Lower on this ground |
+
+The [ending calculation](../Panini/Whole/ManyeWords.lean) applies
+3.4.79–80 and checks internal *a + e* under 6.1.97. The
+[utterance](../Panini/Whole/ManyeRun.lean) has adjacent *ehi* and the
+form of *man*, followed by intervening material and the future.
+After visibility the immediate predecessor of the future must be
+nonfinite. The input supplies the intrinsic pitch of the future.
+This ordinary branch leaves the accent of the other words open.
+
+[Compare two experiments](../Panini/Whole/ManyeCompare.lean) that
+both keep the person exchange and omit the special accent operation.
+
+* If we infer the expressed participant from the new ending, the
+  future in the teasing reading shares the hearer with *ehi*. The
+  motion-command rule 8.1.51 then protects it. Lean proves equality
+  of the full output lists for every input to this branch.
+* If we retain the original speaker as the expressed participant,
+  the *ehi* link supplies no such protection. The sets of pitches
+  differ exactly for a valid teasing reading with a non-low vowel
+  and no other mandatory protection. With independent *yat* they
+  agree. Optional *aho* can leave one shared pitch and one difference.
+
+These alternatives test the sensitivity to how the two rules share
+participant information. The spelling pair alone identifies which
+reading produced it here. The comparison does not settle the intended
+participant analysis or make a general claim about the necessity of
+8.1.46. Try `lake env lean --run tools/Manye.lean`, or add
+`-- manye bhokṣyase` to inspect just that pair.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

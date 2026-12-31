@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 118 selected theorems have paths to 319 distinct local rule proofs among 3,983 catalog entries.
+The 122 selected theorems have paths to 322 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -124,6 +124,10 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | A unique lookup index for each correlated finite pitch pattern | [`CausalHi.retrieve`](../Panini/Whole/HiFast.lean) | 43 |
 | An upper gap once one member has a fixed contour | [`CausalHi.gap_bound`](../Panini/Whole/HiBounds.lean) | 43 |
 | All possible counts from retuning one fully flexible series | [`CausalHi.spectrum`](../Panini/Whole/HiSpectrum.lean) | 43 |
+| Teasing and serious singular endings, junctions and accent | [`Manye.exact`](../Panini/Whole/ManyeRun.lean) | 56 |
+| Ending-based participants can mask the special accent rule | [`Manye.identical`](../Panini/Whole/ManyeCompare.lean) | 56 |
+| Conditions distinguishing the special rule on discourse participants | [`Manye.separates`](../Panini/Whole/ManyeCompare.lean) | 56 |
+| Recover a joking or serious reading from two word forms | [`Manye.reads`](../Panini/Whole/ManyeRead.lean) | 56 |
 
 ## What the numbers mean
 
