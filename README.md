@@ -82,6 +82,14 @@ A [second checker](Panini/Whole/Replay.lean) takes a proposed noun history
 and verifies its intermediate decisions directly.
 [See a worked example, the exact scope and the remaining gaps](docs/whole-grammar.md).
 
+### Who gets the benefit?
+
+Take a god who has a boy cook fruit. In [one reading of the causative
+rules](docs/whole-grammar.md#when-two-agents-appear-in-one-sentence),
+*pācayati* is possible when the god does not receive the main benefit.
+It is also possible when he does and the benefit is explicitly stated.
+Lean checks exactly when two such inputs can give the same sentence.
+
 ### What can a word tell us on its own?
 
 In the two ordinary short-*a* paradigms and six listed nouns ending in

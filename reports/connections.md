@@ -1,6 +1,6 @@
 # Connections between models
 
-2826 theorems link 425 modules, including 200 numbered modules. The list has 3534 checked pairs of dependencies, counting each theorem separately.
+2836 theorems link 438 modules, including 200 numbered modules. The list has 3544 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18030,6 +18030,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Batch.B018](../Panini/Batch/B018.lean)  `Panini.Whole.Nominal.recitations` → `Panini.Whole.Nominal.cellIndex` → `Panini.Batch.B018.Vacana`
 - [Panini.Certified.Feminines](../Panini/Certified/Feminines.lean)  `Panini.Whole.Nominal.recitations` → `Panini.Certified.Feminines.index`
 
+## [Benefit](../Panini/Whole/Benefit.lean)
+
+**`series_iff`**  Evaluate the two local benefit tests and the transitive causative choice on one instigator and event.
+
+- [Panini.Batch.B012](../Panini/Batch/B012.lean)  `Panini.Whole.Cooking.series_iff` → `Panini.Batch.B012.Fruit`
+- [Panini.Certified.ActiveChoice](../Panini/Certified/ActiveChoice.lean)  `Panini.Whole.Cooking.series_iff` → `Panini.Certified.ActiveChoice.benefitMiddle`
+
 ## [Bhu](../Panini/Whole/Bhu.lean)
 
 **`full`**  Check the lexical entry and agreement, the two marker logs, each successive list of pieces and the final transcription.
@@ -18084,6 +18091,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Participants](../Panini/Whole/Participants.lean)  `Panini.Whole.Participants.hidden` → `Panini.Whole.Participants.Data`
 - [Panini.Whole.RoleContrast](../Panini/Whole/RoleContrast.lean)  `Panini.Whole.Participants.hidden` → `Panini.Whole.Designation.Shares`
 
+## [Conjugate](../Panini/Whole/Conjugate.lean)
+
+**`edited`**  Check both vowel sites on the actual inputs and outputs of the inherited stem builder.
+
+- [Panini.Certified.VerbAlternation](../Panini/Certified/VerbAlternation.lean)  `Panini.Whole.Cooking.edited` → `Panini.Certified.VerbAlternation.Penult`
+- [Panini.Derivation.SecondaryRoots](../Panini/Derivation/SecondaryRoots.lean)  `Panini.Whole.Cooking.edited` → `Panini.Derivation.SecondaryRoots.Tense.present`
+
+**`replacements`**  Test middle ṭi replacement before the plural jh edit on the ending actually used.
+
+- [Panini.Certified.AgreementEndings](../Panini/Certified/AgreementEndings.lean)  `Panini.Whole.Cooking.replacements` → `Panini.Certified.AgreementEndings.Ask`
+- [Panini.Certified.EndingChanges](../Panini/Certified/EndingChanges.lean)  `Panini.Whole.Cooking.replacements` → `Panini.Certified.EndingChanges.DefaultChange`
+
 ## [Construction](../Panini/Whole/Construction.lean)
 
 **`crosscheck`**  Keep each construction reading and both pause alternatives when projecting away the full nominal history.
@@ -18104,6 +18123,44 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Contrast.agree` → `Panini.Whole.Contrast.key` → `Panini.Grammar.Paradigm.Gender.neuter`
 - [Panini.Whole.Alternating](../Panini/Whole/Alternating.lean)  `Panini.Whole.Contrast.agree` → `Panini.Whole.Contrast.exists_word` → `Panini.Whole.Alternating.has_number`
+
+## [CookBoundary](../Panini/Whole/CookBoundary.lean)
+
+**`short_iff`**  Check that the r used before b has ru origin and participates in the short a branch.
+
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.Cooking.short_iff` → `Panini.Certified.Hiatus.RSite`
+- [Panini.Certified.Pause](../Panini/Certified/Pause.lean)  `Panini.Whole.Cooking.short_iff` → `Panini.Certified.Pause.Ru`
+
+**`long_iff`**  Check the s, ru, y and deletion sites for the plural instigator before b.
+
+- [Panini.Certified.Pause](../Panini/Certified/Pause.lean)  `Panini.Whole.Cooking.long_iff` → `Panini.Certified.Pause.Ru`
+- [Panini.Certified.Sibilants](../Panini/Certified/Sibilants.lean)  `Panini.Whole.Cooking.long_iff` → `Panini.Certified.Sibilants.AllSpec`
+
+## [CookClause](../Panini/Whole/CookClause.lean)
+
+**`replay_iff`**  Replay three actual pre-pause histories and the selected finite word, then test their joins.
+
+- [Panini.Whole.CookBoundary](../Panini/Whole/CookBoundary.lean)  `Panini.Whole.Cooking.replay_iff` → `Panini.Whole.Cooking.Reading`
+- [Panini.Whole.EndToEnd](../Panini/Whole/EndToEnd.lean)  `Panini.Whole.Cooking.replay_iff` → `Panini.Whole.Frame.checkedNoun`
+
+**`certified`**  Tie the instigator’s agreement to three noun histories, a benefit-sensitive finite series and the joined output.
+
+- [Panini.Whole.Conjugate](../Panini/Whole/Conjugate.lean)  `Panini.Whole.Cooking.certified` → `Panini.Whole.Cooking.Edits`
+- [Panini.Whole.ThreeNouns](../Panini/Whole/ThreeNouns.lean)  `Panini.Whole.Cooking.certified` → `Panini.Whole.Cooking.causer`
+
+## [CookInverse](../Panini/Whole/CookInverse.lean)
+
+**`shared`**  The exact overlap criterion for arbitrary events includes both optional series and all three raw counts.
+
+- [Panini.Whole.CookClause](../Panini/Whole/CookClause.lean)  `Panini.Whole.Cooking.shared` → `Panini.Whole.Cooking.History`
+- [Panini.Whole.Counts](../Panini/Whole/Counts.lean)  `Panini.Whole.Cooking.shared` → `Panini.Whole.Frame.Same`
+
+## [Cooking](../Panini/Whole/Cooking.lean)
+
+**`admitted`**  The link to this very cook supplies the independent actor required for the causative and matches the three participant checks.
+
+- [Panini.Certified.RootFormation](../Panini/Certified/RootFormation.lean)  `Panini.Whole.Cooking.admitted` → `Panini.Whole.Cooking.ni` → `Panini.Certified.RootFormation.Affix.nic`
+- [Panini.Whole.Instigation](../Panini/Whole/Instigation.lean)  `Panini.Whole.Cooking.admitted` → `Panini.Whole.Instigation.Event.base`
 
 ## [Counts](../Panini/Whole/Counts.lean)
 
@@ -18335,6 +18392,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Nominal.edges_agree` → `Panini.Grammar.Paradigm.pause`
 - [Panini.PluralTrace](../Panini/PluralTrace.lean)  `Panini.Whole.Nominal.edges_agree` → `Panini.Conflict.Transfer.Trace.final_s`
+
+## [ThreeNouns](../Panini/Whole/ThreeNouns.lean)
+
+**`rows`**  In a valid event only one of the two agents has its own prior expression.
+
+- [Panini.Whole.Arguments](../Panini/Whole/Arguments.lean)  `Panini.Whole.Cooking.rows` → `Panini.Whole.Arguments.argument`
+- [Panini.Whole.Cooking](../Panini/Whole/Cooking.lean)  `Panini.Whole.Cooking.rows` → `Panini.Whole.Cooking.Domain`
 
 ## [Unknown](../Panini/Whole/Unknown.lean)
 

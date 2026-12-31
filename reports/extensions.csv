@@ -774,6 +774,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 1.3.74,B012,Panini.Derivation.SecondaryRoots,Panini.Derivation.SecondaryRoots.cause_forms,The causer's benefit controls the series for this original transitive input.,yes,B012 B018 B031 B033 B035 B061 B063 B126 B127 B128 B153 B170 B175
 1.3.74,B012,Panini.Derivation.VoiceAlternatives,Panini.Derivation.VoiceAlternatives.causative_middle,For ṇic on transitive pac the middle remains available exactly at the earlier beneficiary test.,yes,B009 B011 B012 B018
 1.3.74,B012,Panini.Derivation.VoiceBeneficiary,Panini.Derivation.VoiceBeneficiary.middle_iff,The supplied transitive ṇic kṛ reading retains the agent-benefit ground even without repetition.,yes,B011 B012 B014 B018 B061 B062
+1.3.74,B012,Panini.Whole.Benefit,Panini.Whole.Cooking.benefit,Compute the benefit to the instigator rather than that to the earlier actor of the simple event.,no,B015 B016 B017 B018
 1.3.75,B012,Panini.Certified.ActiveChoice,Panini.Certified.ActiveChoice.exactYam,"Sam, ud or āṅ with yam qualify for the verbal benefit grant outside the grantha domain.",no,B016 B017
 1.3.75,B012,Panini.Derivation.VoiceAlternatives,Panini.Derivation.VoiceAlternatives.sensitive_iff,Transitive yam responds to the result only for three prefixes outside grantha.,yes,B009 B012
 1.3.75,B012,Panini.Derivation.VoiceContext,Panini.Derivation.VoiceContext.yam_priority,"The text exclusion and principal result condition affect transitive sam, ud and āṅ uses. The early āṅ grant takes precedence.",yes,B009 B011 B012 B018
@@ -794,6 +795,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 1.3.77,B012,Panini.Derivation.VoiceSense,Panini.Derivation.VoiceSense.two_series,An explicit benefit sign creates a second choice only at the two represented fruit sites and only after a local residual.,yes,B010 B011 B012 B018
 1.3.77,B012,Panini.Grammar.Personal,Panini.Grammar.Personal.cooking_choices,A word signalling agent benefit adds the parasmai branch while retaining the middle.,yes,B009 B010 B011 B012 B018 B061
 1.3.77,B012,Panini.Pac,Panini.Pac.direct,Explicit self-benefit admits both series for every modeled agent in both moods.,yes,B009 B010 B011 B012 B014 B018 B035 B061 B062 B126 B127 B128 B156 B159 B168 B174 B175 B188 B191
+1.3.77,B012,Panini.Whole.Benefit,Panini.Whole.Cooking.explicit,"A cue must match the same result, event and instigator as the principal benefit.",no,B015 B016 B017 B018
 1.3.78,B012,Panini.Certified.RemainingVoices,Panini.Certified.RemainingVoices.exactResidual,Parasmaipada by default only for a true agent when no earlier middle ground remains effective.,no,B016 B017
 1.3.78,B012,Panini.Derivation.Markers,Panini.Derivation.Markers.fixed_series,Bare bhū in this agentive fragment has no recorded middle condition. Edh and śī keep the middle even when another receives the benefit.,yes,B008 B011 B012 B018
 1.3.78,B012,Panini.Derivation.VoiceAlternatives,Panini.Derivation.VoiceAlternatives.residual_iff,"With agreement, the lone parasmai ending requires a kartari reading and no surviving middle license.",yes,B009 B012 B014 B018 B061 B062
@@ -2110,6 +2112,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 3.1.26,B033,Panini.Derivation.ModalParticles,Panini.Derivation.ModalParticles.stem_steps,Causative ṇic follows yaj.,yes,B033 B035 B126 B166 B170 B175 B194
 3.1.26,B033,Panini.Derivation.PerfectChoices,Panini.Derivation.PerfectChoices.change_reading,Causative pac selects ṇic and replaces the simple perfect option by all five continuous ām spellings in the active reading.,yes,B004 B005 B011 B033 B061 B063 B123 B126 B155 B163 B164 B165 B172 B175 B179 B180 B188 B191 B192 B200
 3.1.26,B033,Panini.Derivation.SecondaryRoots,Panini.Derivation.SecondaryRoots.cause_forms,The transitive causative of pac takes ṇic and lengthens the penultimate vowel before present realization.,yes,B012 B018 B031 B033 B035 B061 B063 B126 B127 B128 B153 B170 B175
+3.1.26,B033,Panini.Whole.Cooking,Panini.Whole.Cooking.ni_iff,The dependency arrows in the two inputs have opposite orientation. Reverse them when testing the independence of the actor of pac.,no,B015 B016
 3.1.27,B033,Panini.Certified.RootFormation,Panini.Certified.RootFormation.exactYak,"Give yak for the verbal use of every member of kaṇḍvādi, excluding nominal homonyms.",no,
 3.1.27,B033,Panini.Derivation.SecondaryRoots,Panini.Derivation.SecondaryRoots.verbal_yak,"Only the verbal homonym of kaṇḍū receives yak, with both attested present series under their respective readings.",yes,B012 B018 B031 B033 B035 B061 B063 B126 B127 B128 B153 B170 B175
 3.1.28,B033,Panini.Certified.RootFormation,Panini.Certified.RootFormation.exactAya,"Give āya on all five lexical entries in the specified senses, restricting paṇ to praise.",no,
@@ -2127,6 +2130,7 @@ sutra,original_batch,module,theorem,scope,reaches_original_batch,all_batch_depen
 3.1.32,B033,Panini.Derivation.DerivationalBase,Panini.Derivation.DerivationalBase.wish_eq,A selected ṇic stem passes the dhātu check for a subsequent desiderative construction,yes,B032 B033 B034
 3.1.32,B033,Panini.Derivation.PerfectChoices,Panini.Derivation.PerfectChoices.derived_dispatch,"Every selected sanādi is a dhātu, including one on a nominal base, and requires ām in the modeled perfect.",yes,B011 B033
 3.1.32,B033,Panini.Derivation.SecondaryRoots,Panini.Derivation.SecondaryRoots.accepts_future,A retained secondary suffix gives a dhātu eligible for tāsi.,yes,B031 B033 B063
+3.1.32,B033,Panini.Whole.Cooking,Panini.Whole.Cooking.status,The exact same ṇic history grants dhātu status before present-class operations.,no,
 3.1.33,B033,Panini.Certified.RootFormation,Panini.Certified.RootFormation.exactFuture,Insert sya before lṛṭ and lṛṅ and tāsi before luṭ while retaining the complete root.,no,
 3.1.33,B033,Panini.Derivation.FutureSpeech,Panini.Derivation.FutureSpeech.paradigm,For aniṭ pac only sya yields the retroflex and tāsi supplies the common third singular.,yes,B031 B033 B035 B049 B062 B158 B168 B187 B194
 3.1.33,B033,Panini.Derivation.ModalParticles,Panini.Derivation.ModalParticles.spelling,Third singular sya and tāsi outcomes of causal yaj.,yes,B031 B033 B035 B055 B062 B126 B127 B154 B158 B166 B168 B170 B175 B194

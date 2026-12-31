@@ -1,6 +1,6 @@
 # Aṣṭādhyāyī proof index
 
-**3,983 of 3,983 references** have at least one verified claim. The index links to **10,623 distinct Lean theorems** across 200 numbered modules and the separate case studies.
+**3,983 of 3,983 references** have at least one verified claim. The index links to **10,627 distinct Lean theorems** across 200 numbered modules and the separate case studies.
 
 **3,983 of 3,983 have a certified local reading (100.00%).** **3,983** have [additional checks](extensions.md) beyond the initial studies. Additional checks alone cannot confer certification.
 

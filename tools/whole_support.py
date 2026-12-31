@@ -54,6 +54,12 @@ ROOTS = (
      "1.4.23 1.4.52 1.4.53 1.4.54 1.4.55 2.3.1 2.3.2 2.3.18 2.3.46"),
     ("Frame.certified", "Two nouns and a verb in a joined clause",
      "1.4.21 1.4.22 1.4.108 2.3.1 2.3.2 2.3.18 3.4.78 4.1.2"),
+    ("Cooking.certified", "From instigation and benefit to a joined causative",
+     "1.3.74 1.3.77 1.4.23 1.4.54 1.4.55 1.4.108 2.3.1 2.3.2 2.3.18 2.3.46 "
+     "3.1.26 3.1.32 3.4.78 3.4.79 4.1.2 6.1.78 6.1.87 6.1.114 "
+     "7.1.3 7.2.116 7.3.84 8.2.66 8.3.17 8.3.22"),
+    ("Cooking.shared", "When two causative events can give the same sentence",
+     "1.3.74 1.3.77 1.4.54 1.4.55 2.3.1 3.1.26 3.1.32"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

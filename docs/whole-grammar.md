@@ -179,8 +179,8 @@ together. The alternative causee roles remain separate.
 It covers all licensed pairs, with independent counts, and can recover
 the causee role from the second word across the supported families.
 The active example gives (*devaḥ*, *rāmeṇa*) and (*devaḥ*, *rāmam*).
-These are pairs of isolated forms. Deriving the causative verb and
-resolving the junctions would be needed for a complete sentence.
+These are pairs of isolated forms. The four-word example below uses a
+different root with a fixed role for the person prompted.
 
 ### Comparing roles for a fixed noun
 
@@ -248,6 +248,49 @@ including overlapping speaker and addressee evidence. The theorem
 establishes a unique pair of **marked endings**. Recognizing teasing
 in discourse, deriving complete quoted verbs and joining the quotation
 remain open. The caller supplies the construction and the two verb series.
+
+## When two agents appear in one sentence
+
+Take *devo bālena phalaṃ pācayati*, “The god has the boy cook fruit.”
+Spaces here aid reading. The program checks the joined string. It
+considers both word-final nasal alternatives before *p*. The noun
+*deva* names the instigator and *bāla* names the original cook.
+
+1. [Check the event](../Panini/Whole/Cooking.lean). The instigator
+   prompted this cook. The cook acted independently in the earlier
+   event. The fruit was already its object. All three participants are
+   distinct and linked to the outer event.
+2. [Assign case](../Panini/Whole/ThreeNouns.lean). The active verb
+   expresses the instigator, leaving the cook in the instrumental and
+   the fruit in the accusative. Only the instigator controls agreement.
+3. [Check the benefit](../Panini/Whole/Benefit.lean). For the singular
+   the choice is *pācayati* if the instigator has no recorded principal
+   benefit, *pācayate* if he has one and it is implicit, and either form
+   if a cue explicitly matches one such result. A cue about another
+   result, person or event does not suffice.
+4. [Build the verb](../Panini/Whole/Conjugate.lean) and
+   [join the words](../Panini/Whole/CookBoundary.lean). The proof checks
+   *pac → pāc → pāci → pāce → pācaya*, six third-person present forms
+   and the resulting junctions. The plural *devās* before *b* is
+   checked along one path through *ru*, *y* and loss of *y*.
+
+The [forward theorem](../Panini/Whole/CookClause.lean) ranges over
+arbitrary event records and counts. Each admitted reading reaches every
+spelling in a separate table. A second procedure checks a supplied
+history. A zero count or an inadmissible event yields no derivation.
+
+The [inverse theorem](../Panini/Whole/CookInverse.lean) distinguishes
+54 combinations of three grammatical numbers and two ending series
+across 120 distinct spellings. Two admitted inputs share a spelling
+exactly when the three numbers agree pairwise and either the principal
+benefit tests agree or at least one has a matching cue. Thus even a
+correct analysis of the ending can leave the beneficiary uncertain.
+
+This result is confined to transitive *pac* with these three nouns in
+this order and the active agent reading. The cues, event links, lexical
+identities and lack of speaker or addressee pronouns are supplied. A cue
+is evidence in the input, never a fifth spoken word in the output.
+The proof does not enumerate every intermediate pronunciation history.
 
 ## Repeated steps and the timing of *jhi*
 
