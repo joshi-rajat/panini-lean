@@ -1,3 +1,15 @@
+import Panini.Whole.NearSource
+import Panini.Whole.NearRepeat
+import Panini.Whole.NearGlide
+import Panini.Whole.NearAdhas
+import Panini.Whole.NearSoft
+import Panini.Whole.NearBoundary
+import Panini.Whole.NearAcc
+import Panini.Whole.NearGrammar
+import Panini.Whole.NearSplit
+import Panini.Whole.NearInverse
+import Panini.Whole.NearMeaning
+import Panini.Whole.NearExamples
 import Panini.Whole.RuView
 import Panini.Whole.RuRoute
 import Panini.Whole.RuCompetition

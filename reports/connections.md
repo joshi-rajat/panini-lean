@@ -1,6 +1,6 @@
 # Connections between models
 
-2974 theorems link 584 modules, including 200 numbered modules. The list has 3682 checked pairs of dependencies, counting each theorem separately.
+2976 theorems link 586 modules, including 200 numbered modules. The list has 3684 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18790,6 +18790,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Bracketings](../Panini/Whole/Bracketings.lean)  `Panini.Whole.CompoundText.multiply` → `Panini.Whole.CompoundText.shared`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.CompoundText.multiply` → `Panini.Whole.CompoundText.finishes_once` → `Panini.Whole.Nominal.History`
+
+## [NearAdhas](../Panini/Whole/NearAdhas.lean)
+
+**`adhas`**  A second occurrence made low by repetition supplies the vowel required by the Yajus protection, with a separate protection within a single ṛc quarter.
+
+- [Panini.Whole.NearRepeat](../Panini/Whole/NearRepeat.lean)  `Panini.Whole.Near.adhas` → `Panini.Whole.Near.Input`
+- [Panini.Whole.RuGrammar](../Panini/Whole/RuGrammar.lean)  `Panini.Whole.Near.adhas` → `Panini.Whole.Ru.actual`
+
+## [NearInverse](../Panini/Whole/NearInverse.lean)
+
+**`inverse`**  Invert the full proximity phrase without a word boundary, noun entry or number.
+
+- [Panini.Whole.NearGrammar](../Panini/Whole/NearGrammar.lean)  `Panini.Whole.Near.inverse` → `Panini.Whole.Near.Licenses`
+- [Panini.Whole.Unknown](../Panini/Whole/Unknown.lean)  `Panini.Whole.Near.inverse` → `Panini.Whole.Unknown.Reading`
 
 ## [Nested](../Panini/Whole/Nested.lean)
 

@@ -1908,6 +1908,45 @@ new hiatus created by glide deletion. Pluta, other final vowels, other
 word-specific exceptions, further visarga changes and accent realization
 remain outside this stage.
 
+## Two contacts in expressions of proximity
+
+The [Kāśikā and Nyāsa on 8.1.7](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.1.7.htm)
+distinguish nearness in time or space from a mere vertical relation.
+The Nyāsa cites a supplementary rule for the accusative dependent of
+these three repeated words. `Near` keeps it as a switch. Without it,
+doubling can still succeed but this construction cannot license a noun.
+
+* Start with a request for a directional adverb (5.3.27, 31, 39, 40)
+  or lexical *adhi*. The selected word must be *upari*, *adhi* or
+  *adhas* with a contour of the right length. Longer alternatives
+  such as *upariṣṭāt* do not pass. The repeated word has a low second
+  copy (8.1.1–3, 7). The initial contour is supplied.
+* For free, unprotected words the model permits hiatus or a glide
+  between the copies ending in *i*. The joined *uparyupari grāmam*
+  and *adhyadhi grāmam* match the commentary. The hiatus readings
+  from 6.1.127 need separate review. Repeated *adhas* instead feeds
+  two final-s contacts. The first gives *adho ’dhas* unless the second
+  *a* survives in one ṛc quarter or under the modeled Yajus conditions
+  (the derived low pitch and following *dh* matter). Before the noun,
+  the second *adhas* gives *adho* on a haś onset, as in *adho ’dho nagaram*.
+  Other noun onsets are outside this pass.
+* `Near.productive` characterizes success for arbitrary counts and all
+  supported noun entries. `Near.inverse` recovers the adverb spelling
+  and every noun and number reading given the particle request, recitation
+  and supplement. The display drops accents, spaces and avagraha.
+  With a fixed noun and count, two productive readings share a spelling
+  exactly when their adverbs agree and, for *adhas*, their decisions
+  about retaining the second *a* agree. Then their output sets coincide.
+  The spelling alone cannot distinguish temporal from spatial intent.
+* The commentary's *uparyupari duḥkham* exercises both contacts with
+  an already inflected word. The ordinary noun alphabet rejects internal
+  ḥ. This test explicitly records the limit of that noun pass.
+
+Run `lake env lean --run tools/Near.lean` for examples. The automated
+check tries 1,344 contexts with and without the supplement. 360 produce
+outputs with it. Of 600 output checks, 280 have several noun analyses.
+These counts describe the grid, including repeated spellings.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

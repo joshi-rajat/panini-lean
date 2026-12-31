@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 152 selected theorems have paths to 382 distinct local rule proofs among 3,983 catalog entries.
+The 157 selected theorems have paths to 387 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -158,6 +158,11 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | Recover the unchanged body even with unknown visibility and priority | [`Ru.collision`](../Panini/Whole/RuExtract.lean) | 24 |
 | Five ordinary noun candidates suffice before a known next word | [`Ru.Noun.inverse`](../Panini/Whole/RuInverse.lean) | 27 |
 | Positive and contrasting role histories in a connected spelling | [`Ru.Noun.histories`](../Panini/Whole/RuTests.lean) | 34 |
+| Pitch of the second adhas and preservation at the internal contact | [`Near.adhas`](../Panini/Whole/NearAdhas.lean) | 32 |
+| Glides or hiatus and two edits to repeated adhas before a soft onset | [`Near.surface`](../Panini/Whole/NearBoundary.lean) | 36 |
+| Exactly when a proximity phrase with accusative dependent is productive | [`Near.productive`](../Panini/Whole/NearGrammar.lean) | 41 |
+| Identify the repeated adverb and recover the noun across both contacts | [`Near.inverse`](../Panini/Whole/NearInverse.lean) | 41 |
+| Which licensed proximity readings with the same noun can share a spelling | [`Near.distinguish`](../Panini/Whole/NearMeaning.lean) | 41 |
 
 ## What the numbers mean
 

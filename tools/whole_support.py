@@ -323,6 +323,16 @@ ROOTS = (
      "1.4.21 1.4.22 4.1.2 6.1.113 6.1.114 8.2.66"),
     ("Ru.Noun.histories", "Positive and contrasting role histories in a connected spelling",
      "2.3.1 2.3.46 4.1.2 6.1.113 8.2.66"),
+    ("Near.adhas", "Pitch of the second adhas and preservation at the internal contact",
+     "6.1.113 6.1.115 6.1.120 8.1.3 8.2.66"),
+    ("Near.surface", "Glides or hiatus and two edits to repeated adhas before a soft onset",
+     "6.1.77 6.1.113 6.1.114 6.1.127 8.1.7"),
+    ("Near.productive", "Exactly when a proximity phrase with accusative dependent is productive",
+     "1.4.21 1.4.22 4.1.2 5.3.27 5.3.31 5.3.39 5.3.40 8.1.1 8.1.2 8.1.3 8.1.7"),
+    ("Near.inverse", "Identify the repeated adverb and recover the noun across both contacts",
+     "4.1.2 6.1.77 6.1.113 6.1.114 8.1.7 8.2.66"),
+    ("Near.distinguish", "Which licensed proximity readings with the same noun can share a spelling",
+     "6.1.115 6.1.120 8.1.7"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
