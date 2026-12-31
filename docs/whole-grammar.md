@@ -3103,6 +3103,53 @@ compares two readings of a first member before *vana*.
 compares an optional nasal with an obligatory insertion in a different
 compound. Each file identifies its own inputs and restrictions.
 
+## How many divisions remain after erasing the clause breaks?
+
+The input here is a sequence of independently pronounced drinking
+clauses from the preceding experiment. Join their spellings literally.
+There is no extra sound change at the join. A division records the
+positions of clause breaks, so two genders for an object still give
+one division if the breaks agree.
+
+In the open vocabulary a pair of clauses can always pass as one.
+The first subject and last verb phrase stay in place. Everything
+between them can go into a single invented object.
+[The converse argument](../Panini/Whole/StreamCutMiddle.lean) is more
+delicate. When two different places both divide the spelling into
+licensed halves, the interval between those places is itself licensed.
+The proof checks that a legal beginning and ending cannot overlap.
+Together these results give [an exact count](../Panini/Whole/StreamCutCount.lean).
+An accepted string with *k* possible breaks has exactly 2^*k* divisions.
+A rejected string has none.
+
+A dictionary of object bases can rule out invented words. Storing
+*jal* for *jala* illustrates the convention of dropping the last *a*.
+[Uniqueness](../Panini/Whole/StreamCutBook.lean) follows if no stored
+base can hide a join. Two separate sufficient conditions are that all
+bases have fewer than 20 characters, or that none contains *ī*. A
+synthetic two-entry dictionary with a base of length 20 allows two
+divisions of the same string. This threshold depends on this spelling
+convention and the available subjects and endings.
+
+For **any** dictionary, a [table of suffix counts](../Panini/Whole/StreamCutTable.lean)
+and an [indexed reader](../Panini/Whole/StreamCutIndex.lean) count and
+retrieve precisely the possible divisions. Both recurse on a shorter
+list of potential cuts. Run `lake env lean --run tools/StreamCut.lean -- --check-all`.
+For 32 repetitions of *gomatījalaṃpibatyatra*, the unrestricted count
+is 2,147,483,648. A synthetic dictionary allowing single clauses and
+merged pairs gives 3,524,578. Restricting the objects to *jala* and
+*dugdha* leaves just one division.
+
+### Chapter three choices with consequences later in the derivation
+
+[PerfectPast](../Panini/Whole/PerfectPast.lean) follows the Vedic choice
+of participle into consonant replacement and object case.
+[ChangeKrt](../Panini/Whole/ChangeKrt.lean) compares two readings of an
+instrument formation when an earlier suffix has disappeared.
+[SleepKrt](../Panini/Whole/SleepKrt.lean) tests how number and the next
+sound affect the final consonant. These are separate domains. Passing
+the clause division tests makes no claim about those constructions.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

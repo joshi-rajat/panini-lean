@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 630 selected theorems have paths to 2394 distinct local rule proofs among 3,983 catalog entries.
+The 681 selected theorems have paths to 2478 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,15 +10,15 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 229 | 351 | 65.24% | 122 |
-| 2 | 143 | 268 | 53.36% | 125 |
-| 3 | 267 | 631 | 42.31% | 364 |
+| 1 | 231 | 351 | 65.81% | 120 |
+| 2 | 144 | 268 | 53.73% | 124 |
+| 3 | 331 | 631 | 52.46% | 300 |
 | 4 | 628 | 635 | 98.90% | 7 |
 | 5 | 394 | 555 | 70.99% | 161 |
-| 6 | 347 | 736 | 47.15% | 389 |
-| 7 | 191 | 438 | 43.61% | 247 |
-| 8 | 195 | 369 | 52.85% | 174 |
-| **All** | **2,394** | **3,983** | **60.11%** | **1,589** |
+| 6 | 350 | 736 | 47.55% | 386 |
+| 7 | 203 | 438 | 46.35% | 235 |
+| 8 | 197 | 369 | 53.39% | 172 |
+| **All** | **2,478** | **3,983** | **62.21%** | **1,505** |
 
 ### Milestones for dependency paths
 
@@ -30,22 +30,22 @@ Count each sūtra number once, even if several results use it. These percentages
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
-| 70% | 2,789 | 395 |
-| 75% | 2,988 | 594 |
-| 80% | 3,187 | 793 |
-| 90% | 3,585 | 1,191 |
-| 100% | 3,983 | 1,589 |
+| 70% | 2,789 | 311 |
+| 75% | 2,988 | 510 |
+| 80% | 3,187 | 709 |
+| 90% | 3,585 | 1,107 |
+| 100% | 3,983 | 1,505 |
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **32** each reach at least one local proof in every chapter. Together their paths reach **213** different entries. The largest single set among them contains **126** entries.
+Among the selected theorems, **47** each reach at least one local proof in every chapter. Together their paths reach **213** different entries. The largest single set among them contains **126** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
 | Example result | Theorems with this set | Local proofs | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
-| [`Liquid.exact`](../Panini/Whole/LiquidRun.lean) | 8 | 104 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 14 |
+| [`Liquid.exact`](../Panini/Whole/LiquidRun.lean) | 23 | 104 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 14 |
 | [`Carrier.exact`](../Panini/Whole/CarrierClause.lean) | 4 | 100 | 59 | 8 | 7 | 7 | 9 | 4 | 4 | 2 |
 | [`Quench.exact`](../Panini/Whole/QuenchRun.lean) | 8 | 84 | 13 | 7 | 4 | 1 | 21 | 20 | 6 | 12 |
 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) | 4 | 75 | 29 | 7 | 11 | 1 | 5 | 10 | 1 | 11 |
@@ -684,6 +684,57 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Varying the number of courses in an altar | [`SacredLength.sound_complete`](../Panini/Whole/SacredLength.lean) | 31 |
 | Keeping the genitive also activates the accent prohibition | [`ChildTone.retained_peak`](../Panini/Whole/ChildTone.lean) | 25 |
 | Why the proposal for yuvan cannot license kumāra | [`YoungTone.no_yuvan`](../Panini/Whole/YoungTone.lean) | 1 |
+| One valid clause without any supplied boundary | [`StreamCut.read`](../Panini/Whole/StreamCutFrame.lean) | 104 |
+| Necessary and sufficient conditions on the two ends and the middle | [`StreamCut.frame`](../Panini/Whole/StreamCutFrame.lean) | 104 |
+| How the spelling guard can mistake two clauses for one | [`StreamCut.append`](../Panini/Whole/StreamCutFrame.lean) | 104 |
+| The interval between two different valid cuts can be read on its own | [`StreamCut.middle`](../Panini/Whole/StreamCutMiddle.lean) | 104 |
+| Every ordered subset of permitted cuts gives a legal division | [`StreamCut.complete`](../Panini/Whole/StreamCutCount.lean) | 104 |
+| The exact number of divisions without listing them | [`StreamCut.exact_count`](../Panini/Whole/StreamCutCount.lean) | 104 |
+| How dictionary restrictions prevent accidental mergers | [`StreamCut.atomic`](../Panini/Whole/StreamCutMerge.lean) | 104 |
+| Every indivisible reading must take every possible cut | [`StreamCut.finest`](../Panini/Whole/StreamCutFinest.lean) | 104 |
+| The only possible dictionary division under a lexical restriction | [`StreamCut.unique`](../Panini/Whole/StreamCutBook.lean) | 104 |
+| Bases shorter than twenty characters force the division | [`StreamCut.lengths`](../Panini/Whole/StreamCutBook.lean) | 104 |
+| A long vowel exclusion that works without a length bound | [`StreamCut.alphabet`](../Panini/Whole/StreamCutBook.lean) | 104 |
+| A two-entry dictionary at the threshold that loses uniqueness | [`StreamCut.limit`](../Panini/Whole/StreamCutBook.lean) | 104 |
+| Bearer change and the nine present cells for color | [`AgentWish.sound_complete`](../Panini/Whole/AgentWish.lean) | 15 |
+| Internal objects and the shape of the denominative | [`MouthVerb.sound_complete`](../Panini/Whole/MouthVerb.lean) | 18 |
+| Incidental objects and identity of the bearer | [`ChangeVerb.words_iff`](../Panini/Whole/ChangeVerb.lean) | 24 |
+| Retaining or losing āya with a feminine action suffix | [`YakVerb.sound_complete`](../Panini/Whole/YakVerb.lean) | 25 |
+| Weight after insertion and a blocked perfect | [`PerfectAm.output_iff`](../Panini/Whole/PerfectAm.lean) | 26 |
+| Prefixed and bare śliṣ in the active aorist | [`WitnessKsa.run_iff`](../Panini/Whole/WitnessKsa.lean) | 14 |
+| Desire and repetition in the middle aorist of kam | [`WitnessCan.output_iff`](../Panini/Whole/WitnessCan.lean) | 33 |
+| Five root endings and a past event | [`WitnessAn.output_iff`](../Panini/Whole/WitnessAn.lean) | 24 |
+| Two choices for the object-like agent | [`ActObject.complete`](../Panini/Whole/ActObject.lean) | 21 |
+| Implicit cause and passive in the plural present | [`BanTheme.words_iff`](../Panini/Whole/BanTheme.lean) | 24 |
+| One or two objects and a restriction on yam or gam | [`LipYat.complete`](../Panini/Whole/LipYat.lean) | 12 |
+| Timing distinguishes upasaryā from upasāryā | [`KillingYat.complete`](../Panini/Whole/KillingYat.lean) | 11 |
+| Choosing the form of transitive mṛj | [`CleanYa.complete`](../Panini/Whole/CleanYa.lean) | 13 |
+| Competing prefixes in a Vedic taking construction | [`RiverYa.complete`](../Panini/Whole/RiverYa.lean) | 51 |
+| Brick and object evidence for unprefixed ciñ | [`AltarYa.complete`](../Panini/Whole/AltarYa.lean) | 35 |
+| Descriptive and naming uses of vijighra | [`GivingStem.sound_complete`](../Panini/Whole/GivingStem.lean) | 17 |
+| Two occupational stems through a further feminine choice | [`SingerStem.sound_complete`](../Panini/Whole/SingerStem.lean) | 19 |
+| An internal ending disappears before the change of ā | [`StandingKrt.sound_complete`](../Panini/Whole/StandingKrt.lean) | 47 |
+| An object or anterior ādāya before ṭa | [`AlmsKrt.sound_complete`](../Panini/Whole/AlmsKrt.lean) | 27 |
+| The type of bearer in lifting with hṛ | [`FruitKrt.sound_complete`](../Panini/Whole/FruitKrt.lean) | 16 |
+| A live theme prevents the wrong grade of tud | [`BankKrt.sound_complete`](../Panini/Whole/BankKrt.lean) | 19 |
+| The case of vāc in two readings of yam | [`SilentKrt.sound_complete`](../Panini/Whole/SilentKrt.lean) | 20 |
+| How an erased cvi can change an instrument form | [`ChangeKrt.sound_complete`](../Panini/Whole/ChangeKrt.lean) | 14 |
+| Milk and wish through kap and ṭāp | [`FoodKrt.words_iff`](../Panini/Whole/FoodKrt.lean) | 13 |
+| The sound of an animal and pitch of the resulting comparison | [`OpinionKrt.sound_complete`](../Panini/Whole/OpinionKrt.lean) | 5 |
+| The hand line and the locative of patighnī | [`OmenKrt.sound_complete`](../Panini/Whole/OmenKrt.lean) | 33 |
+| Censure and a protected vowel in three object constructions | [`CensureKrt.sound_complete`](../Panini/Whole/CensureKrt.lean) | 25 |
+| The effect of inserted t in the instrumental of rājakṛtvan | [`RoyalPast.sound_complete`](../Panini/Whole/RoyalPast.lean) | 26 |
+| A Vedic participle and its governed object | [`PerfectPast.sound_complete`](../Panini/Whole/PerfectPast.lean) | 33 |
+| Recollection and alternatives for a shared past event | [`RecalledPast.surface_iff`](../Panini/Whole/RecalledPast.lean) | 26 |
+| Nanu or separate particles before a first-person report | [`EarlierParticle.surface_iff`](../Panini/Whole/EarlierParticle.lean) | 17 |
+| Praise, case and word contact for arh | [`PraiseKrt.sound_complete`](../Panini/Whole/PraiseKrt.lean) | 22 |
+| Feminine agents with a preceding word | [`WantKrt.sound_complete`](../Panini/Whole/WantKrt.lean) | 30 |
+| Presence of pra and the feminine form of ju | [`FeelingKrt.sound_complete`](../Panini/Whole/FeelingKrt.lean) | 20 |
+| Velar and palatal endings in svapnaj and tṛṣṇaj | [`SleepKrt.sound_complete`](../Panini/Whole/SleepKrt.lean) | 8 |
+| Agent or means at a word boundary for pavitra | [`SacredKrt.sound_complete`](../Panini/Whole/SacredKrt.lean) | 37 |
+| Exact division counts for arbitrary dictionaries | [`StreamCut.counted`](../Panini/Whole/StreamCutTable.lean) | 104 |
+| Retrieving any allowed division by its position | [`StreamCut.reachable`](../Panini/Whole/StreamCutIndex.lean) | 104 |
+| When the table agrees with the unique reader | [`StreamCut.clean`](../Panini/Whole/StreamCutIndex.lean) | 104 |
 
 ## What the numbers mean
 
