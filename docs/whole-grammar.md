@@ -51,6 +51,37 @@ Agreement with that code is a consistency check. The separately stated
 conditions and the explicit pre-pause table are the specification being
 checked. They still need independent Sanskrit review.
 
+## Where did the case come from?
+
+A [construction](../Panini/Whole/Construction.lean) now supplies possible
+cases from an analyzed context. Every allowed choice at an admitted count
+and stem extends to a complete history. The [citation proof](../Panini/Whole/Cases.lean)
+checks the suffix actually attached in that history. Knowing just the
+spelling *bhyām* cannot distinguish instrumental, dative and ablative dual.
+
+* [Ordinary arguments](../Panini/Whole/Arguments.lean) carry an event,
+  participant, role and record of earlier expressions. If the only
+  outstanding relation is already conveyed elsewhere, the noun has only
+  its intrinsic content left to express. This gives the first case.
+* [Object exceptions](../Panini/Whole/Object.lean) distinguish adding a
+  choice from replacing the default. In the bodily motion example
+  *grāmam* and *grāmāya* are available when the target is a destination.
+  Marking that same target as a path traversed removes the dative.
+  An omitted goal verb in the separate purpose construction requires
+  the dative. A marked offering register adds a case choice only. The
+  ordinary spelling stage does not establish a Vedic realization.
+* [Separation](../Panini/Whole/Alternatives.lean) with a licensed
+  *vinā*, *pṛthak* or *nānā* link gives four histories at the singular
+  and three each at the dual and plural. In the dual, instrumental and
+  ablative each give the same form, e.g. *rāmābhyām*. A second example
+  shows how a directed disregard relation can add a genitive reading
+  with the same dual spelling as the locative.
+
+These are separate constructions. The input fixes the kind of construction,
+who is involved, and the relevant facts about them. The negative controls
+in [Examples](../Panini/Whole/Examples.lean) change event identifiers,
+purpose links, path membership and expression records one at a time.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

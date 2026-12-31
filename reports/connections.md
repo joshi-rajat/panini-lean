@@ -1,6 +1,6 @@
 # Connections between models
 
-2773 theorems link 380 modules, including 200 numbered modules. The list has 3478 checked pairs of dependencies, counting each theorem separately.
+2778 theorems link 383 modules, including 200 numbered modules. The list has 3483 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -17959,6 +17959,25 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Derivation.TwelveLower](../Panini/Derivation/TwelveLower.lean)  `Panini.TwelveMinimum.eleven` → `Panini.Derivation.TwelveLower.reverse_eleven`
 - [Panini.ElevenOrder](../Panini/ElevenOrder.lean)  `Panini.TwelveMinimum.eleven` → `Panini.ElevenOrder.dichotomy`
 
+## [Alternatives](../Panini/Whole/Alternatives.lean)
+
+**`dual_collision`**  Both instrumental and ablative histories survive the shared dual form, for either gender and any licensed stem.
+
+- [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Alternatives.dual_collision` → `Panini.Certified.CaseAssignment.Graph`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Alternatives.dual_collision` → `Panini.Whole.Construction.Path` → `Panini.Whole.Nominal.History`
+
+## [Arguments](../Panini/Whole/Arguments.lean)
+
+**`ordinary_exact`**  Route a single argument through the expression test, five case prescriptions and the first-case rule.
+
+- [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Arguments.ordinary_exact` → `Panini.Certified.CaseAssignment.Argument`
+- [Panini.Certified.CaseOptions](../Panini/Certified/CaseOptions.lean)  `Panini.Whole.Arguments.ordinary_exact` → `Panini.Certified.CaseOptions.Content`
+
+**`ordinary_word`**  From an arbitrary role and history of prior expressions to exactly the corresponding case, count and complete isolated word.
+
+- [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Arguments.ordinary_word` → `Panini.Certified.CaseAssignment.Argument`
+- [Panini.Whole.Construction](../Panini/Whole/Construction.lean)  `Panini.Whole.Arguments.ordinary_word` → `Panini.Whole.Construction.Input`
+
 ## [Attachment](../Panini/Whole/Attachment.lean)
 
 **`recitations`**  Compare the triplet table and grammatical ordering at each individual position.
@@ -17973,12 +17992,26 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Grammar.Scheduler](../Panini/Grammar/Scheduler.lean)  `Panini.Whole.Boundary.winner_iff` → `Panini.Whole.Boundary.Wins` → `Panini.Grammar.Scheduler.source`
 - [Panini.LiveBhis](../Panini/LiveBhis.lean)  `Panini.Whole.Boundary.winner_iff` → `Panini.Whole.Boundary.unique` → `Panini.Conflict.Transfer.Live.liveChoices`
 
+## [Construction](../Panini/Whole/Construction.lean)
+
+**`crosscheck`**  Keep each construction reading and both pause alternatives when projecting away the full nominal history.
+
+- [Panini.Derivation.CaseRealization](../Panini/Derivation/CaseRealization.lean)  `Panini.Whole.Construction.crosscheck` → `Panini.Derivation.CaseRealization.analyze`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Construction.crosscheck` → `Panini.Whole.Nominal.History`
+
 ## [Nominal](../Panini/Whole/Nominal.lean)
 
 **`agreement`**  All words agree in order and multiplicity, even when either the spelling or the count is rejected.
 
 - [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Nominal.agreement` → `Panini.Grammar.Paradigm.derive?`
 - [Panini.Whole.Pass](../Panini/Whole/Pass.lean)  `Panini.Whole.Nominal.agreement` → `Panini.Whole.Pass`
+
+## [Object](../Panini/Whole/Object.lean)
+
+**`complete`**  The same event, matching role, omitted verb and traversed path conditions survive all the way through final spelling and inverse lookup.
+
+- [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.Objects.complete` → `Panini.Certified.CaseAssignment.Clause`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Objects.complete` → `Panini.Whole.Nominal.History`
 
 ## [Resolution](../Panini/Whole/Resolution.lean)
 
