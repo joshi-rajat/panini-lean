@@ -1,6 +1,6 @@
 # Connections between models
 
-4848 theorems link 982 modules, including 200 numbered modules. The list has 5813 checked pairs of dependencies, counting each theorem separately.
+4858 theorems link 988 modules, including 200 numbered modules. The list has 5823 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -29821,6 +29821,70 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Adverbs](../Panini/Certified/Adverbs.lean)  `Panini.Whole.TimeWord.complete` → `Panini.Whole.TimeWord.trace_iff` → `Panini.Whole.TimeWord.join` → `Panini.Whole.TimeWord.Ending.visible` → `Panini.Certified.Adverbs.Tail`
 - [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.TimeWord.complete` → `Panini.Whole.TimeWord.trace_iff` → `Panini.Whole.TimeWord.join` → `Panini.Whole.TimeWord.merge` → `Panini.Certified.Sandhi.internal`
+
+## [TimedIkChoice](../Panini/Whole/TimedIkChoice.lean)
+
+**`sound_complete`**  Exactly the competing glide or contraction survives the timed scope test and homogeneous override.
+
+- [Panini.Whole.TimedIkContact](../Panini/Whole/TimedIkContact.lean)  `Panini.Whole.TimedIk.sound_complete` → `Panini.Whole.TimedIk.Left`
+- [Panini.Whole.TimedIkLaws](../Panini/Whole/TimedIkLaws.lean)  `Panini.Whole.TimedIk.sound_complete` → `Panini.Whole.TimedIk.first`
+
+## [TimedIkCompare](../Panini/Whole/TimedIkCompare.lean)
+
+**`as_class`**  The two liquid inputs to the contact survive exactly the same selected inventory tests.
+
+- [Panini.Whole.RecitalFamily](../Panini/Whole/RecitalFamily.lean)  `Panini.Whole.TimedIk.as_class` → `Panini.Whole.Recital.exchange`
+- [Panini.Whole.TimedIkPlace](../Panini/Whole/TimedIkPlace.lean)  `Panini.Whole.TimedIk.as_class` → `Panini.Whole.TimedIk.inGroup`
+
+**`failure`**  Classifying the input and then discarding its identity changes precisely these joined vowel contacts.
+
+- [Panini.Whole.TimedIkChoice](../Panini/Whole/TimedIkChoice.lean)  `Panini.Whole.TimedIk.failure` → `Panini.Whole.TimedIk.Cause`
+- [Panini.Whole.TimedIkContact](../Panini/Whole/TimedIkContact.lean)  `Panini.Whole.TimedIk.failure` → `Panini.Whole.TimedIk.Left`
+
+## [TimedIkContact](../Panini/Whole/TimedIkContact.lean)
+
+**`contact_iff`**  The saṃhitā heading retains a singleton proposal at exactly the half-mātrā contact and in precisely the inherited section.
+
+- [Panini.Certified.LexicalChanges](../Panini/Certified/LexicalChanges.lean)  `Panini.Whole.TimedIk.contact_iff` → `Panini.Certified.LexicalChanges.AtContact`
+- [Panini.Certified.Person](../Panini/Certified/Person.lean)  `Panini.Whole.TimedIk.contact_iff` → `Panini.Certified.Person.Contact`
+
+## [TimedIkLaws](../Panini/Whole/TimedIkLaws.lean)
+
+**`slide_iff`**  The glide surviving the place comparison agrees with the ordered correspondence on every ik phone.
+
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.TimedIk.slide_iff` → `Panini.Certified.Sandhi.BeforeVowel`
+- [Panini.Whole.TimedIkContact](../Panini/Whole/TimedIkContact.lean)  `Panini.Whole.TimedIk.slide_iff` → `Panini.Whole.TimedIk.Left`
+
+## [TimedIkPlace](../Panini/Whole/TimedIkPlace.lean)
+
+**`lookup`**  Compare the shorter source list with literal membership before assigning the closest glide.
+
+- [Panini.Whole.RecitalFamily](../Panini/Whole/RecitalFamily.lean)  `Panini.Whole.TimedIk.lookup` → `Panini.Whole.Recital.exchange`
+- [Panini.Whole.RecitalShort](../Panini/Whole/RecitalShort.lean)  `Panini.Whole.TimedIk.lookup` → `Panini.Whole.Recital.computed`
+
+**`closest`**  Derive the surviving candidates from place profiles of the original sounds.
+
+- [Panini.Certified.Interpretation](../Panini/Certified/Interpretation.lean)  `Panini.Whole.TimedIk.closest` → `Panini.Certified.Interpretation.Contest`
+- [Panini.Whole.RecitalShort](../Panini/Whole/RecitalShort.lean)  `Panini.Whole.TimedIk.closest` → `Panini.Whole.TimedIk.lookup` → `Panini.Whole.Recital.computed`
+
+## [TimedIkReplay](../Panini/Whole/TimedIkReplay.lean)
+
+**`offer`**  A licensed glide is the unique nearest member of the original yaṇ range for this pair of vowels.
+
+- [Panini.Whole.Recital](../Panini/Whole/Recital.lean)  `Panini.Whole.TimedIk.offer` → `Panini.Whole.TimedIk.Listed` → `Panini.Whole.Recital.closing`
+- [Panini.Whole.TimedIkPlace](../Panini/Whole/TimedIkPlace.lean)  `Panini.Whole.TimedIk.offer` → `Panini.Whole.TimedIk.contest`
+
+**`replay_iff`**  Check the displaced suggestion as well as the emitted span using the independent homogeneity test.
+
+- [Panini.Certified.Opening](../Panini/Certified/Opening.lean)  `Panini.Whole.TimedIk.replay_iff` → `Panini.Whole.TimedIk.sameFamily` → `Panini.Certified.Opening.comparable`
+- [Panini.Whole.TimedIkChoice](../Panini/Whole/TimedIkChoice.lean)  `Panini.Whole.TimedIk.replay_iff` → `Panini.Whole.TimedIk.Cause`
+
+## [TimedIkSides](../Panini/Whole/TimedIkSides.lean)
+
+**`shared_iff`**  Derive both constituent views and one pronunciation from the winning timed contraction.
+
+- [Panini.Certified.VowelJunctions](../Panini/Certified/VowelJunctions.lean)  `Panini.Whole.TimedIk.shared_iff` → `Panini.Whole.TimedIk.requested` → `Panini.Certified.VowelJunctions.Both.mk`
+- [Panini.Whole.TimedIkReplay](../Panini/Whole/TimedIkReplay.lean)  `Panini.Whole.TimedIk.shared_iff` → `Panini.Whole.TimedIk.History`
 
 ## [TooFew](../Panini/Whole/TooFew.lean)
 

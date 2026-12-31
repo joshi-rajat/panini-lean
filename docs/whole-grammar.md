@@ -3438,6 +3438,51 @@ or a historical change to the recitation.
 Run `lake env lean --run tools/Recital.lean` to compare the 1,722
 membership answers and repeat them with an invalid closing letter.
 
+## What does a sound-group lookup forget?
+
+*Ṛ* and *ḷ* belong to exactly the same groups in the chosen inventory.
+That makes them interchangeable as keys for asking about membership.
+Can a program also forget which one was spoken? Compare these four
+constructed contacts.
+
+| First vowel | Next vowel | Result in the two-rule model |
+| --- | --- | --- |
+| *ṛ* | *a* | *ra* |
+| *ḷ* | *a* | *la* |
+| *ṛ* | *ṛ* | *ṝ* |
+| *ḷ* | *ṛ* | *ṝ* |
+
+The [glide proposal](../Panini/Whole/TimedIkPlace.lean) takes the
+possible replacements from the shorter table and compares each to the
+**original vowel** by place of articulation (1.1.50). It finds the
+same glide as the ordered table of 6.1.77. A [timing check](../Panini/Whole/TimedIkContact.lean)
+uses the two successive vowel events to establish the half-mātrā gap
+(1.4.109) and the inherited condition of 6.1.72. At that gap the
+[later contraction](../Panini/Whole/TimedIkChoice.lean) under 6.1.101
+wins exactly when the vowels share a family. Otherwise the glide wins.
+The procedure returns no edit at other gaps.
+
+The [history](../Panini/Whole/TimedIkReplay.lean) retains the glide
+proposal even after contraction. The [joined span](../Panini/Whole/TimedIkSides.lean)
+puts a contracted vowel at the edge of each constituent but pronounces
+it once, preserving arbitrary surrounding material (6.1.84–85).
+
+The [comparison proof](../Panini/Whole/TimedIkCompare.lean) describes
+every error caused by changing input *ḷ* to *ṛ*. At close contact the
+answer changes before every vowel except *ṛ*, *ṝ* and *ḷ*. That gives
+10 differences across 91 vowel pairs. Conversely, the program can
+identify all seven possible first vowels by comparing outputs before
+*a* at two fixed times. At a single fixed time one of the two lengths
+cannot be in contact, leaving at least two inputs indistinguishable.
+
+These are formal probes of two rules on ordinary vowels. They assume
+the given segmentation and clock. They exclude other lexical and affix
+exceptions, protected hiatus, extended vowels and supplementary short
+liquid outcomes. They are not tests on recorded speech.
+
+Run `lake env lean --run tools/TimedIk.lean` for the four examples or
+add `--check-all` to compare all 91 pairs and 182 changes of timing.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

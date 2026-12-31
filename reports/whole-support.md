@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 819 selected theorems have paths to 2670 distinct local rule proofs among 3,983 catalog entries.
+The 834 selected theorems have paths to 2672 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,17 +10,17 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 255 | 351 | 72.65% | 96 |
+| 1 | 256 | 351 | 72.93% | 95 |
 | 2 | 175 | 268 | 65.30% | 93 |
 | 3 | 338 | 631 | 53.57% | 293 |
 | 4 | 635 | 635 | 100.00% | 0 |
 | 5 | 396 | 555 | 71.35% | 159 |
-| 6 | 392 | 736 | 53.26% | 344 |
+| 6 | 393 | 736 | 53.40% | 343 |
 | 7 | 242 | 438 | 55.25% | 196 |
 | 8 | 237 | 369 | 64.23% | 132 |
-| **All** | **2,670** | **3,983** | **67.03%** | **1,313** |
+| **All** | **2,672** | **3,983** | **67.09%** | **1,311** |
 
-The [remaining 1,313 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
+The [remaining 1,311 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -32,11 +32,11 @@ The [remaining 1,313 entries](whole-gaps.csv) already have local proofs. Each ro
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
-| 70% | 2,789 | 119 |
-| 75% | 2,988 | 318 |
-| 80% | 3,187 | 517 |
-| 90% | 3,585 | 915 |
-| 100% | 3,983 | 1,313 |
+| 70% | 2,789 | 117 |
+| 75% | 2,988 | 316 |
+| 80% | 3,187 | 515 |
+| 90% | 3,585 | 913 |
+| 100% | 3,983 | 1,311 |
 
 ### Does the rest of the library already use a missing proof?
 
@@ -50,7 +50,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 | Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 1.1 | 66 | 75 | 88.00% | 9 | 10 | [`PronounVeto.complete`](../Panini/Whole/PronounVeto.lean) |
+| 1.1 | 67 | 75 | 89.33% | 8 | 10 | [`PronounVeto.complete`](../Panini/Whole/PronounVeto.lean) |
 | 1.2 | 38 | 73 | 52.05% | 35 | 8 | [`AccentQuantity.new_low`](../Panini/Whole/AccentQuantity.lean) |
 | 1.3 | 48 | 93 | 51.61% | 45 | 10 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) |
 | 1.4 | 103 | 110 | 93.64% | 7 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
@@ -70,7 +70,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 5.2 | 92 | 140 | 65.71% | 48 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
 | 5.3 | 104 | 119 | 87.39% | 15 | 21 | [`CaseChoice.complete`](../Panini/Whole/CaseChoice.lean) |
 | 5.4 | 90 | 160 | 56.25% | 70 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 112 | 223 | 50.22% | 111 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
+| 6.1 | 113 | 223 | 50.67% | 110 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
 | 6.2 | 105 | 199 | 52.76% | 94 | 13 | [`SchoolTone.complete`](../Panini/Whole/SchoolTone.lean) |
 | 6.3 | 70 | 139 | 50.36% | 69 | 9 | [`KinJoin.run_iff`](../Panini/Whole/KinJoin.lean) |
 | 6.4 | 105 | 175 | 60.00% | 70 | 10 | [`TeacherNasal.sound_complete`](../Panini/Whole/TeacherNasal.lean) |
@@ -921,6 +921,21 @@ The table groups theorems with exactly the same set of local dependencies and li
 | The lower bound with joint treatment | [`Recital.lower`](../Panini/Whole/RecitalBudget.lean) | 2 |
 | The 42 sound positions and 14 markers attain the new bound | [`Recital.optimum`](../Panini/Whole/RecitalShort.lean) | 2 |
 | Where family expansion cannot preserve a literal lookup | [`Recital.boundary`](../Panini/Whole/RecitalBoundary.lean) | 2 |
+| Answers from the compressed table at an actual substitution site | [`TimedIk.lookup`](../Panini/Whole/TimedIkPlace.lean) | 1 |
+| Articulatory place chooses the nearest yaṇ alternative | [`TimedIk.closest`](../Panini/Whole/TimedIkPlace.lean) | 2 |
+| A unique place winner for every ik representative | [`TimedIk.winner`](../Panini/Whole/TimedIkPlace.lean) | 2 |
+| Timing a proposed edit within the inherited section | [`TimedIk.contact_iff`](../Panini/Whole/TimedIkContact.lean) | 2 |
+| Independent agreement with the glide correspondence | [`TimedIk.slide_iff`](../Panini/Whole/TimedIkLaws.lean) | 2 |
+| Identifying the later contraction from the two vowel families | [`TimedIk.stretch_iff`](../Panini/Whole/TimedIkLaws.lean) | 1 |
+| Exact surviving step after a timed glide or contraction | [`TimedIk.sound_complete`](../Panini/Whole/TimedIkChoice.lean) | 5 |
+| Every eligible timed junction has a continuation | [`TimedIk.total`](../Panini/Whole/TimedIkChoice.lean) | 3 |
+| Only one surviving pair of rule and output at this junction | [`TimedIk.unique`](../Panini/Whole/TimedIkChoice.lean) | 5 |
+| Normalizing the vowel keeps all chosen class tests invariant | [`TimedIk.as_class`](../Panini/Whole/TimedIkCompare.lean) | 1 |
+| When forgetting the original liquid changes the emitted phones | [`TimedIk.failure`](../Panini/Whole/TimedIkCompare.lean) | 3 |
+| Recovering any of the seven source phones using two timing probes | [`TimedIk.two_tests`](../Panini/Whole/TimedIkCompare.lean) | 3 |
+| Why one timing probe cannot recover every source phone | [`TimedIk.one_test`](../Panini/Whole/TimedIkCompare.lean) | 3 |
+| Recovering a displaced glide along with the actual output | [`TimedIk.replay_iff`](../Panini/Whole/TimedIkReplay.lean) | 8 |
+| A single pronounced replacement at two constituent edges | [`TimedIk.shared_iff`](../Panini/Whole/TimedIkSides.lean) | 10 |
 
 ## What the numbers mean
 

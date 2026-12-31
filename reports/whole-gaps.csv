@@ -6,7 +6,6 @@ sutra,module,certificate
 1.1.18,Panini.Certified.Opening,Panini.Certified.Opening.exactNasalU
 1.1.19,Panini.Certified.Opening,Panini.Certified.Opening.exactLocative
 1.1.21,Panini.Certified.PronounScope,Panini.Certified.PronounScope.exactTransfer
-1.1.50,Panini.Certified.Interpretation,Panini.Certified.Interpretation.exactClosest
 1.1.54,Panini.Certified.Technical,Panini.Certified.Technical.exactInitial
 1.2.2,Panini.Certified.Retention,Panini.Certified.Retention.exactVij
 1.2.3,Panini.Certified.Retention,Panini.Certified.Retention.exactUrnu
@@ -682,7 +681,6 @@ sutra,module,certificate
 6.1.62,Panini.Certified.LexicalChanges,Panini.Certified.LexicalChanges.exactHeadVowel
 6.1.63,Panini.Certified.LexicalChanges,Panini.Certified.LexicalChanges.exactWeak
 6.1.70,Panini.Certified.VedicLoss,Panini.Certified.VedicLoss.exactShortShi
-6.1.72,Panini.Certified.LexicalChanges,Panini.Certified.LexicalChanges.exactContactScope
 6.1.91,Panini.Certified.Sandhi,Panini.Certified.Sandhi.exactRootR
 6.1.92,Panini.Certified.Sandhi,Panini.Certified.Sandhi.exactDerivedR
 6.1.96,Panini.Certified.Sandhi,Panini.Certified.Sandhi.exactUs
