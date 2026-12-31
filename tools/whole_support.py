@@ -377,6 +377,18 @@ ROOTS = (
      "1.4.59 2.3.1 2.4.72 3.1.68 3.4.69 4.1.2 6.1.89 7.3.84 8.1.4 8.2.66 8.3.23 8.3.37 8.4.59"),
     ("Approach.count", "Distinct spellings of one action clause and exact conditions for eight",
      "1.3.78 2.3.1 6.1.89 8.1.4 8.2.66 8.3.37"),
+    ("Line.all_orders", "Every order visiting the n sites once yields the entire same language at final as",
+     "6.1.114 8.2.66 8.3.15 8.3.34 8.3.35 8.3.36 8.3.37 8.4.40 8.4.41"),
+    ("Line.per_word", "Exact factorial multiplicity of each attainable unspaced spelling in arbitrary length runs",
+     "6.1.114 8.2.66 8.3.37"),
+    ("Line.line_counts", "The exact number of texts and complete histories from the list of initial onsets",
+     "6.1.114 8.2.66 8.3.37"),
+    ("Line.exact", "Check a schedule and text from proposed stems through case selection and all boundary moves",
+     "2.3.46 4.1.2 6.1.114 8.2.66 8.3.37"),
+    ("Line.arbitrary", "Direct access by output index and edit order without exhaustive derivation search",
+     "6.1.114 8.2.66 8.3.37"),
+    ("Line.invisible_run", "Arbitrarily many unchanged printed lines before the final change at pause",
+     "8.2.66 8.3.34 8.3.36"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

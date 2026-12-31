@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 179 selected theorems have paths to 399 distinct local rule proofs among 3,983 catalog entries.
+The 185 selected theorems have paths to 399 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -185,6 +185,12 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | The shared action reading, actual noun histories and common agreement yield exactly the four grammatical words | [`Approach.audit`](../Panini/Whole/ApproachEvidence.lean) | 40 |
 | Distribute one action over the targets and join the full sentence with all three licensed contacts | [`Approach.exact`](../Panini/Whole/ApproachSurface.lean) | 70 |
 | Distinct spellings of one action clause and exact conditions for eight | [`Approach.count`](../Panini/Whole/ApproachGrammar.lean) | 70 |
+| Every order visiting the n sites once yields the entire same language at final as | [`Line.all_orders`](../Panini/Whole/LineSchedule.lean) | 30 |
+| Exact factorial multiplicity of each attainable unspaced spelling in arbitrary length runs | [`Line.per_word`](../Panini/Whole/LineFactorial.lean) | 30 |
+| The exact number of texts and complete histories from the list of initial onsets | [`Line.line_counts`](../Panini/Whole/LineBound.lean) | 30 |
+| Check a schedule and text from proposed stems through case selection and all boundary moves | [`Line.exact`](../Panini/Whole/LineCheck.lean) | 34 |
+| Direct access by output index and edit order without exhaustive derivation search | [`Line.arbitrary`](../Panini/Whole/LineIndex.lean) | 30 |
+| Arbitrarily many unchanged printed lines before the final change at pause | [`Line.invisible_run`](../Panini/Whole/LineWitness.lean) | 30 |
 
 ## What the numbers mean
 

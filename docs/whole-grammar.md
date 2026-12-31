@@ -2182,6 +2182,57 @@ preverbs. Of 8,464 synthetic inputs, 4,356 are admitted, giving 8,000
 outputs counted across inputs and 49 eight-output cases. A further
 1,518 tests vary the first two phones and the later ending.
 
+## Resolving word endings in any order
+
+Suppose a program stops when one more edit leaves the spelling
+unchanged. Before *t*, the underlying *as* may go through visarga
+and return to *as*. The site is settled, although the printed letters
+are unchanged. A second site can still need work.
+
+`Line.silent` characterizes exactly where such a move is possible under
+the preceding contact rules. The site must be pending, with *s*, *t*
+or *th* next and no sibilant immediately after that. In a nonempty
+line of **n** words up to **n − 1** successive initial edits can be
+invisible. `Line.limit` proves the upper bound. `Line.invisible_run`
+constructs complete runs attaining it at every positive length. A
+line of 100 t-initial test words exhibits 99 edits before the first
+visible change.
+
+The inputs are ordinary consonant-initial masculine short-a stems,
+singular and nominative on intrinsic content, in continuous contact
+with pause at the last word. The program runs nominal selection
+before scheduling. One move resolves a whole word ending using
+`Ru` and `Khar` with the standard ranking. The schedule can choose
+any unresolved position. It cannot reorder the internal rules of a
+move. This is a pronunciation experiment on supplied analyses, with
+no claim that arbitrary lists make meaningful Sanskrit utterances.
+
+* `Line.moves` proves that a move removes just its own position.
+  `Line.no_loop` excludes infinite executions. The rank is the number
+  of pending positions. This argument survives invisible moves.
+* `Line.all_orders` and `Line.unique` show that any permutation of the
+  positions can be paired with any attainable spelling, in exactly
+  one labelled boundary history. The first two phones determining
+  each contact remain equivalent even when a neighboring ending has
+  already changed. Inputs can have any finite length.
+* For **k** optional sites there are exactly **2ᵏ** distinct continuous
+  texts. Count the stems after the first that begin with a sibilant
+  or *k kh p ph* without a following sibilant. At the right edge
+  pause leaves no choice. `Line.per_word` proves **n!** histories for
+  every admitted spelling. `Line.line_counts` proves the total
+  **2ᵏ × n!** for exhaustive search. `Line.sharp` realizes the maximum
+  of **2ⁿ⁻¹** texts for positive n.
+* `Line.exact` relates the executable checker to an independent
+  spelling table. `Line.check` compares every reconstructed trace
+  with the exhaustive engine. `Line.arbitrary` proves direct access
+  by zero-based spelling index and position order. Neither lookup
+  nor replay builds the complete list of texts or histories.
+
+`lake env lean --run tools/Line.lean` displays two orders as
+successive traces. Check mode replays 965 exhaustive histories over
+86 lines, checks failed requests and addresses three readings of a
+100-position example with 2⁹⁹ possible outputs.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
