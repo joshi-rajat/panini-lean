@@ -3052,6 +3052,57 @@ verb. Other links bring [the end of a stem](../Panini/Whole/LastWord.lean)
 up to a following word and carry [the number of a plant group](../Panini/Whole/GroupRole.lean)
 through case selection and pronunciation.
 
+## Can the reader find the object without word breaks?
+
+Try *gomatījalaṃpibatyatra*. In the controlled example, the owner
+of cows drinks water here. The reader recovers *gomatī*, *jalam*,
+*pibati* and *atra* from a single string. It does not receive the
+stem, the possession label or the adverb.
+
+The [case tests](../Panini/Whole/LiquidRoles.lean) check the possessor
+against the person expressed by the verb. The object is accusative
+singular. The [two contacts](../Panini/Whole/LiquidContact.lean)
+produce four possible spellings for a fixed input.
+
+| Treatment of the object ending | With hiatus | With a glide |
+| --- | --- | --- |
+| Anusvāra | *gomatījalaṃpibatiatra* | *gomatījalaṃpibatyatra* |
+| Labial nasal | *gomatījalampibatiatra* | *gomatījalampibatyatra* |
+
+This uses the [final m rule](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.3.23.htm),
+[the choice at a word end](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.59.htm)
+and the [vowel option](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.127.htm)
+under the assumptions of DrinkGrade. The four strings are model predictions.
+
+The [generator](../Panini/Whole/LiquidRun.lean) accepts one feminine
+possessor from three descriptions and one singular short-*a* object
+with a base beginning in *j* or *d*. The predicate is present ‘drink’
+followed by *atra* or *adhunā*. The [reader](../Panini/Whole/LiquidSplit.lean)
+uses the first and last characters to choose two cuts and checks the
+entire spelling. The object can have any length in the supported alphabet.
+
+[Replay](../Panini/Whole/LiquidReplay.lean) proves that every accepted
+spelling has a generating input. The possession description, object
+base, adverb and both contact choices are determined. The object gender
+remains ambiguous because masculine and neuter short-*a* nouns have the
+same accusative singular ending. Real lexical entries and meanings are
+outside this test. It assumes one clause and stops before additional
+optional sound changes.
+
+Run `lake env lean --run tools/Liquid.lean` for the four spellings.
+The checks include a synthetic object containing a sequence resembling
+the verb and adverb one hundred times.
+
+### Compounds and their pronunciation
+
+[SchoolTone](../Panini/Whole/SchoolTone.lean) asks which accent survives
+after a pupil suffix disappears. [ForestTone](../Panini/Whole/ForestTone.lean)
+compares two readings of a first member before *vana*.
+[HeartWord](../Panini/Whole/HeartWord.lean) carries competing treatments of
+*suhṛdaya* to the nominative. [NightWord](../Panini/Whole/NightWord.lean)
+compares an optional nasal with an obligatory insertion in a different
+compound. Each file identifies its own inputs and restrictions.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

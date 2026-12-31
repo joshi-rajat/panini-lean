@@ -1,6 +1,6 @@
 # Connections between models
 
-4061 theorems link 848 modules, including 200 numbered modules. The list has 4910 checked pairs of dependencies, counting each theorem separately.
+4201 theorems link 863 modules, including 200 numbered modules. The list has 5083 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -17959,6 +17959,28 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Derivation.TwelveLower](../Panini/Derivation/TwelveLower.lean)  `Panini.TwelveMinimum.eleven` → `Panini.Derivation.TwelveLower.reverse_eleven`
 - [Panini.ElevenOrder](../Panini/ElevenOrder.lean)  `Panini.TwelveMinimum.eleven` → `Panini.ElevenOrder.dichotomy`
 
+## [AbhiTone](../Panini/Whole/AbhiTone.lean)
+
+**`complete`**  The exclusion and reference readings veto the same particle occurrence before its obligatory prādi compound could acquire a pitch.
+
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.AbhiTone.complete` → `Panini.Certified.Coordination.Plan`
+- [Panini.Certified.Person](../Panini/Certified/Person.lean)  `Panini.Whole.AbhiTone.complete` → `Panini.Whole.AbhiTone.enter` → `Panini.Whole.AbhiTone.pair` → `Panini.Whole.AbhiTone.governs` → `Panini.Certified.Person.Clause.excluding`
+
+**`complete`**  Carry the actual nipāta designation to the retention proposal for the joined nominal pair.
+
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.AbhiTone.complete` → `Panini.Whole.AbhiTone.enter` → `Panini.Whole.AbhiTone.retain` → `Panini.Certified.FirstAccent.Plan.retain`
+- [Panini.Whole.PrefixStack](../Panini/Whole/PrefixStack.lean)  `Panini.Whole.AbhiTone.complete` → `Panini.Whole.AbhiTone.enter` → `Panini.Whole.AbhiTone.pair` → `Panini.Whole.Stack.key`
+
+**`complete`**  The mukha rules override both lexical peaks but the extension to the plough meaning defeats retention only after apa.
+
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.AbhiTone.complete` → `Panini.Whole.AbhiTone.enter` → `Panini.Whole.AbhiTone.retain` → `Panini.Certified.FirstAccent.Plan.retain`
+- [Panini.Certified.PitchExceptions](../Panini/Certified/PitchExceptions.lean)  `Panini.Whole.AbhiTone.complete` → `Panini.Whole.AbhiTone.choose` → `Panini.Whole.AbhiTone.special` → `Panini.Certified.PitchExceptions.Ask`
+
+**`complete`**  The winning primary vowel on the joined stem determines whether a dependent fall and level tail remain in its distinct recitation.
+
+- [Panini.Certified.PitchExceptions](../Panini/Certified/PitchExceptions.lean)  `Panini.Whole.AbhiTone.complete` → `Panini.Whole.AbhiTone.choose` → `Panini.Whole.AbhiTone.special` → `Panini.Certified.PitchExceptions.Ask`
+- [Panini.Derivation.RecitedAccent](../Panini/Derivation/RecitedAccent.lean)  `Panini.Whole.AbhiTone.complete` → `Panini.Derivation.RecitedAccent.Line`
+
 ## [AbstractName](../Panini/Whole/AbstractName.lean)
 
 **`loss_iff`**  Exactly the two non-Vedic vati origins trigger luk of the next sup, independently of all inner layers.
@@ -18688,6 +18710,33 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.EnaStem](../Panini/Whole/EnaStem.lean)  `Panini.Whole.BloodPair.slots` → `Panini.Whole.EnaStem.Reading`
 - [Panini.Whole.FamilySurvivor](../Panini/Whole/FamilySurvivor.lean)  `Panini.Whole.BloodPair.slots` → `Panini.Whole.FamilySurvivor.Trace`
 
+## [BodyCase](../Panini/Whole/BodyCase.lean)
+
+**`offer_iff`**  Only the positive maximal means whose own role remains open receives the third case at this singular slot.
+
+- [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.BodyCase.offer_iff` → `Panini.Certified.CaseAssignment.Argument`
+- [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.BodyCase.offer_iff` → `Panini.Certified.Relations.Scale`
+
+**`candidate_iff`**  Feed the assigned index and the same dependency into the kta compound, checking both token identities and the semantic unit.
+
+- [Panini.Certified.AttestedLimits](../Panini/Certified/AttestedLimits.lean)  `Panini.Whole.BodyCase.candidate_iff` → `Panini.Whole.BodyCase.Linked` → `Panini.Certified.AttestedLimits.Suffix`
+- [Panini.Whole.Attachment](../Panini/Whole/Attachment.lean)  `Panini.Whole.BodyCase.candidate_iff` → `Panini.Whole.BodyCase.offer` → `Panini.Whole.Nominal.acceptsNumber`
+
+**`priority`**  Both slots are subject to general luk. Only descriptive manas actually loses its left ending.
+
+- [Panini.Certified.CaseRetention](../Panini/Certified/CaseRetention.lean)  `Panini.Whole.BodyCase.priority` → `Panini.Whole.BodyCase.spare` → `Panini.Certified.CaseRetention.Mode.preserve`
+- [Panini.Certified.RootChanges](../Panini/Certified/RootChanges.lean)  `Panini.Whole.BodyCase.priority` → `Panini.Certified.RootChanges.GrCase.third`
+
+**`junction`**  The surviving instrumental supplies ā. Only its absence exposes final as to ru, haś and guṇa before the actual second member.
+
+- [Panini.Certified.CaseRetention](../Panini/Certified/CaseRetention.lean)  `Panini.Whole.BodyCase.junction` → `Panini.Whole.BodyCase.spare` → `Panini.Certified.CaseRetention.Mode.preserve`
+- [Panini.Whole.RuFinish](../Panini/Whole/RuFinish.lean)  `Panini.Whole.BodyCase.junction` → `Panini.Whole.Ru.Site`
+
+**`run_iff`**  Recover the means, compound licensing and surviving case history behind each finished spelling, in both directions.
+
+- [Panini.Certified.AttestedLimits](../Panini/Certified/AttestedLimits.lean)  `Panini.Whole.BodyCase.run_iff` → `Panini.Whole.BodyCase.Members.right` → `Panini.Certified.AttestedLimits.Use`
+- [Panini.Whole.RuGrammar](../Panini/Whole/RuGrammar.lean)  `Panini.Whole.BodyCase.run_iff` → `Panini.Whole.BodyCase.finish` → `Panini.Whole.Ru.grammar`
+
 ## [BodyEnd](../Panini/Whole/BodyEnd.lean)
 
 **`replay`**  Use the actual edited member to select the internal a contraction or u to v change, allowing retained dhanus only on the naming branch.
@@ -18962,6 +19011,28 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.AccentRemainders](../Panini/Certified/AccentRemainders.lean)  `Panini.Whole.ChargeJoin.run_iff` → `Panini.Certified.AccentRemainders.compound`
 - [Panini.Whole.GodsTone](../Panini/Whole/GodsTone.lean)  `Panini.Whole.ChargeJoin.run_iff` → `Panini.Whole.GodsTone.Pair`
 
+## [ChildTone](../Panini/Whole/ChildTone.lean)
+
+**`forms_iff`**  Only a supported genitive licenses a compound and its member identities then fix the internal ending.
+
+- [Panini.Whole.Residual](../Panini/Whole/Residual.lean)  `Panini.Whole.ChildTone.forms_iff` → `Panini.Whole.ChildTone.Eligible` → `Panini.Whole.Residual.Connects`
+- [Panini.Whole.Retention](../Panini/Whole/Retention.lean)  `Panini.Whole.ChildTone.forms_iff` → `Panini.Whole.Retention.choices`
+
+**`written`**  The joint ur source surviving loss of s cannot trigger the regular ṣ rule, leaving the lexical bhrātṛ exception decisive.
+
+- [Panini.Certified.Sibilants](../Panini/Certified/Sibilants.lean)  `Panini.Whole.ChildTone.written` → `Panini.Whole.ChildTone.exceptional` → `Panini.Certified.Sibilants.Lexical.mk`
+- [Panini.Whole.WordRetro](../Panini/Whole/WordRetro.lean)  `Panini.Whole.ChildTone.written` → `Panini.Whole.WordRetro.reduceCase`
+
+**`finish_iff`**  Resolve the inner accent against its lexical prohibition and the general last vowel of the realized compound.
+
+- [Panini.Certified.AccentRemainders](../Panini/Certified/AccentRemainders.lean)  `Panini.Whole.ChildTone.finish_iff` → `Panini.Whole.ChildTone.base` → `Panini.Certified.AccentRemainders.Built.elsewhere`
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.ChildTone.finish_iff` → `Panini.Whole.ChildTone.pitch` → `Panini.Whole.ChildTone.candidate` → `Panini.Certified.FinalAccent.Mode.rightFirst`
+
+**`run_iff`**  A supported compound and its surviving genitive determine exactly the stem and winning peak in every trace.
+
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.ChildTone.run_iff` → `Panini.Whole.ChildTone.finish` → `Panini.Whole.ChildTone.pitch` → `Panini.Whole.ChildTone.candidate` → `Panini.Certified.FinalAccent.Mode.rightFirst`
+- [Panini.Whole.Residual](../Panini/Whole/Residual.lean)  `Panini.Whole.ChildTone.run_iff` → `Panini.Whole.ChildTone.Eligible` → `Panini.Whole.Residual.Connects`
+
 ## [Citation](../Panini/Whole/Citation.lean)
 
 **`equivalent`**  Three generated SLP1 rows with the final visarga flag decode to precisely the actual inflected words at every grammatical number.
@@ -19082,6 +19153,38 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.CliticContext](../Panini/Whole/CliticContext.lean)  `Panini.Whole.Clitic.certified` → `Panini.Whole.Clitic.Form`
 - [Panini.Whole.CliticPitch](../Panini/Whole/CliticPitch.lean)  `Panini.Whole.Clitic.certified` → `Panini.Whole.Clitic.Compatible`
 
+## [ClothTone](../Panini/Whole/ClothTone.lean)
+
+**`form_iff`**  One pair yields exactly the admissible nominal comparison, commendation or independently licensed ku construction.
+
+- [Panini.Certified.CaseCompounds](../Panini/Certified/CaseCompounds.lean)  `Panini.Whole.ClothTone.form_iff` → `Panini.Whole.ClothTone.commends` → `Panini.Certified.CaseCompounds.Domain.shared`
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.ClothTone.form_iff` → `Panini.Whole.ClothTone.modifies` → `Panini.Certified.Coordination.particleRun`
+
+**`winner_iff`**  The ku retention defeats a competing head peak. Only a qualifying nominal simile can displace the ordinary final peak to the first vowel of the cloth word.
+
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.ClothTone.winner_iff` → `Panini.Whole.ClothTone.strict` → `Panini.Certified.FinalAccent.Mode.rightFirst`
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.ClothTone.winner_iff` → `Panini.Whole.ClothTone.preserved` → `Panini.Certified.FirstAccent.Case.none`
+
+**`run_iff`**  Carry the actual comparison or praise analysis to the accented spelling, displacing the compound-final candidate only on the supported special branches.
+
+- [Panini.Certified.AccentRemainders](../Panini/Certified/AccentRemainders.lean)  `Panini.Whole.ClothTone.run_iff` → `Panini.Certified.AccentRemainders.compound`
+- [Panini.Certified.CaseCompounds](../Panini/Certified/CaseCompounds.lean)  `Panini.Whole.ClothTone.run_iff` → `Panini.Whole.ClothTone.form` → `Panini.Whole.ClothTone.commends` → `Panini.Certified.CaseCompounds.Domain.shared`
+
+**`complete`**  Remove the internal trace and characterize the three effective pitches directly by dependency, comparison and praise evidence.
+
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.ClothTone.complete` → `Panini.Whole.ClothTone.grammar` → `Panini.Whole.ClothTone.run` → `Panini.Whole.ClothTone.form` → `Panini.Whole.ClothTone.modifies` → `Panini.Certified.Coordination.particleRun`
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.ClothTone.complete` → `Panini.Whole.ClothTone.grammar` → `Panini.Whole.ClothTone.run_iff` → `Panini.Whole.ClothTone.winner_iff` → `Panini.Whole.ClothTone.strict` → `Panini.Certified.FinalAccent.Mode.rightFirst`
+
+**`pronounceable`**  Each generated tier attaches to exactly the vowels of the surviving stem and supplies an actual connected accent window.
+
+- [Panini.Derivation.RecitedAccent](../Panini/Derivation/RecitedAccent.lean)  `Panini.Whole.ClothTone.pronounceable` → `Panini.Derivation.RecitedAccent.Input`
+- [Panini.Derivation.WordAccent](../Panini/Derivation/WordAccent.lean)  `Panini.Whole.ClothTone.pronounceable` → `Panini.Derivation.WordAccent.nuclei_count`
+
+**`heard_iff`**  In any of the four recitation schools the measured peak at the initial vowel of the cloth word diagnoses the licensed and appropriately qualified simile.
+
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.ClothTone.heard_iff` → `Panini.Whole.ClothTone.grammar` → `Panini.Whole.ClothTone.run_iff` → `Panini.Whole.ClothTone.winner_iff` → `Panini.Whole.ClothTone.strict` → `Panini.Certified.FinalAccent.Mode.rightFirst`
+- [Panini.Derivation.RecitedAccent](../Panini/Derivation/RecitedAccent.lean)  `Panini.Whole.ClothTone.heard_iff` → `Panini.Derivation.RecitedAccent.Input`
+
 ## [Coarguments](../Panini/Whole/Coarguments.lean)
 
 **`double_forms`**  Under the same governor two genitives are derivable precisely through the independent kta restorations and the two concrete nominal analyses.
@@ -19188,6 +19291,28 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.Directive.spells_iff` → `Panini.Whole.Directive.join` → `Panini.Certified.Sandhi.basicGuna`
 - [Panini.Whole.HiChoice](../Panini/Whole/HiChoice.lean)  `Panini.Whole.Directive.spells_iff` → `Panini.Whole.Directive.productive`
+
+## [CompanionWord](../Panini/Whole/CompanionWord.lean)
+
+**`priority`**  The same overt compound with an elided instrumental supplies both candidates. Only a name of that whole for this principal defeats retention.
+
+- [Panini.Certified.WordJoins](../Panini/Certified/WordJoins.lean)  `Panini.Whole.CompanionWord.priority` → `Panini.Whole.CompanionWord.special` → `Panini.Certified.WordJoins.Frame`
+- [Panini.Whole.HiddenJoin](../Panini/Whole/HiddenJoin.lean)  `Panini.Whole.CompanionWord.priority` → `Panini.Whole.HiddenJoin.Joint`
+
+**`contact`**  The same measured member boundary gives either one long vowel or compulsory cch after short a. Both treatments preserve all material before that vowel.
+
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.CompanionWord.contact` → `Panini.Whole.CompanionWord.cluster` → `Panini.Certified.Sandhi.Letter`
+- [Panini.Whole.TukJoin](../Panini/Whole/TukJoin.lean)  `Panini.Whole.CompanionWord.contact` → `Panini.Whole.TukJoin.Host`
+
+**`exact_run`**  A surviving compound candidate supplies the left edge for audible tuk while the vowel branch contracts aśvattha.
+
+- [Panini.Whole.HiddenJoin](../Panini/Whole/HiddenJoin.lean)  `Panini.Whole.CompanionWord.exact_run` → `Panini.Whole.HiddenJoin.Joint`
+- [Panini.Whole.TukJoin](../Panini/Whole/TukJoin.lean)  `Panini.Whole.CompanionWord.exact_run` → `Panini.Whole.CompanionWord.surface` → `Panini.Whole.TukJoin.Host.edge`
+
+**`exact_run`**  Restricting the name to sá before vowel merger prevents the extra ha from entering the resulting stem.
+
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.CompanionWord.exact_run` → `Panini.Whole.CompanionWord.surface` → `Panini.Whole.CompanionWord.merge` → `Panini.Certified.Sandhi.Letter`
+- [Panini.Certified.WordJoins](../Panini/Certified/WordJoins.lean)  `Panini.Whole.CompanionWord.exact_run` → `Panini.Whole.CompanionWord.offer` → `Panini.Whole.CompanionWord.special` → `Panini.Certified.WordJoins.Frame`
 
 ## [CompetingRoles](../Panini/Whole/CompetingRoles.lean)
 
@@ -19763,6 +19888,33 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.KrtFormation](../Panini/Certified/KrtFormation.lean)  `Panini.Whole.DigStem.complete` → `Panini.Certified.KrtFormation.Role`
 - [Panini.Certified.LexicalChanges](../Panini/Certified/LexicalChanges.lean)  `Panini.Whole.DigStem.complete` → `Panini.Whole.DigStem.result` → `Panini.Whole.DigStem.decideEdits` → `Panini.Certified.LexicalChanges.krtT`
 
+## [DirectionName](../Panini/Whole/DirectionName.lean)
+
+**`override_iff`**  The supported genitive pupil interpretation supplies both requirements of the school accent even when the corresponding text has identical letters.
+
+- [Panini.Certified.FurtherPitch](../Panini/Certified/FurtherPitch.lean)  `Panini.Whole.DirectionName.override_iff` → `Panini.Certified.FurtherPitch.Claim`
+- [Panini.Whole.Belonging](../Panini/Whole/Belonging.lean)  `Panini.Whole.DirectionName.override_iff` → `Panini.Whole.DirectionName.criteria` → `Panini.Whole.DirectionName.school` → `Panini.Whole.Belonging.opens`
+
+**`override_iff`**  Contrast a literary topic with a text named for its teacher across the same two directional accents.
+
+- [Panini.Certified.FurtherPitch](../Panini/Certified/FurtherPitch.lean)  `Panini.Whole.DirectionName.override_iff` → `Panini.Certified.FurtherPitch.Claim`
+- [Panini.Certified.RegionalSense](../Panini/Certified/RegionalSense.lean)  `Panini.Whole.DirectionName.override_iff` → `Panini.Whole.DirectionName.criteria` → `Panini.Whole.DirectionName.tale` → `Panini.Certified.RegionalSense.composed`
+
+**`complete`**  Only the modifier-first branch on the very qualified occurrence enters the two special final-vowel tests.
+
+- [Panini.Certified.CompoundScope](../Panini/Certified/CompoundScope.lean)  `Panini.Whole.DirectionName.complete` → `Panini.Whole.DirectionName.admission` → `Panini.Certified.CompoundScope.placeFirst`
+- [Panini.Certified.FurtherPitch](../Panini/Certified/FurtherPitch.lean)  `Panini.Whole.DirectionName.complete` → `Panini.Whole.DirectionName.PitchAt` → `Panini.Certified.FurtherPitch.Info.b`
+
+**`complete`**  Realize the ordered pair whose full vowel count supplies the default accent as one nominative at pause.
+
+- [Panini.Whole.GodsTone](../Panini/Whole/GodsTone.lean)  `Panini.Whole.DirectionName.complete` → `Panini.Whole.GodsTone.Tier`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.DirectionName.complete` → `Panini.Whole.Nominal.History`
+
+**`visible_iff`**  After erasing the trace, the first member's last high recovers either the direct school association or the literary theme.
+
+- [Panini.Certified.FurtherPitch](../Panini/Certified/FurtherPitch.lean)  `Panini.Whole.DirectionName.visible_iff` → `Panini.Whole.DirectionName.PitchAt` → `Panini.Certified.FurtherPitch.Info.b`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.DirectionName.visible_iff` → `Panini.Whole.Nominal.History`
+
 ## [DirectionTone](../Panini/Whole/DirectionTone.lean)
 
 **`complete`**  Compute exactly when a qualified external-referent compound loses first-member accent to the ear, name, horn or negative prescriptions, retaining all other vowel positions.
@@ -19847,6 +19999,28 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DivSpan](../Panini/Whole/DivSpan.lean)  `Panini.Whole.DivSpan.exhaustive_tests` → `Panini.Whole.DivSpan.Scene`
 - [Panini.Whole.ScoreErrors](../Panini/Whole/ScoreErrors.lean)  `Panini.Whole.DivSpan.exhaustive_tests` → `Panini.Whole.Stake.Subset`
 
+## [DivineTone](../Panini/Whole/DivineTone.lean)
+
+**`nested_iff`**  Test the suṭ form after dental deletion as the whole key for the internal double retention.
+
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.DivineTone.nested_iff` → `Panini.Certified.FinalAccent.Assign`
+- [Panini.Certified.LengthConditions](../Panini/Certified/LengthConditions.lean)  `Panini.Whole.DivineTone.nested_iff` → `Panini.Certified.LengthConditions.sut`
+
+**`background_valid`**  Check the final accent against the surviving phoneme string on both sides of the ānaṅ veto.
+
+- [Panini.Certified.AccentRemainders](../Panini/Certified/AccentRemainders.lean)  `Panini.Whole.DivineTone.background_valid` → `Panini.Certified.AccentRemainders.Built`
+- [Panini.Whole.KinJoin](../Panini/Whole/KinJoin.lean)  `Panini.Whole.DivineTone.background_valid` → `Panini.Whole.KinJoin.audible`
+
+**`sound_complete`**  Feed the winning dvandva order and the actual partner through the low-initial prohibition, including Pūṣan and the unedited Vāyu.
+
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.DivineTone.sound_complete` → `Panini.Certified.FinalAccent.Pitch`
+- [Panini.Whole.KinJoin](../Panini/Whole/KinJoin.lean)  `Panini.Whole.DivineTone.sound_complete` → `Panini.Whole.KinJoin.Audible`
+
+**`sound_complete`**  Place both inner peaks of the licensed Bṛhaspati name in the outer reading.
+
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.DivineTone.sound_complete` → `Panini.Certified.FinalAccent.Pitch`
+- [Panini.Certified.LengthConditions](../Panini/Certified/LengthConditions.lean)  `Panini.Whole.DivineTone.sound_complete` → `Panini.Whole.DivineTone.formed` → `Panini.Whole.DivineTone.prepare` → `Panini.Whole.DivineTone.nested` → `Panini.Certified.LengthConditions.sut`
+
 ## [DrinkGrade](../Panini/Whole/DrinkGrade.lean)
 
 **`source`**  Filter the spatial and temporal derivations by the initial vowel and recover the exact right remainder of each.
@@ -19885,6 +20059,50 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.VowelJunctions](../Panini/Certified/VowelJunctions.lean)  `Panini.Whole.DualVowel.sound_complete` → `Panini.Whole.DualVowel.grammar` → `Panini.Whole.DualVowel.junction` → `Panini.Whole.DualVowel.finish` → `Panini.Certified.VowelJunctions.CaseSite`
 - [Panini.Whole.Attachment](../Panini/Whole/Attachment.lean)  `Panini.Whole.DualVowel.sound_complete` → `Panini.Whole.DualVowel.License` → `Panini.Whole.DualVowel.Attached` → `Panini.Whole.DualVowel.Fits` → `Panini.Whole.Nominal.Numbered`
+
+## [DueCase](../Panini/Whole/DueCase.lean)
+
+**`start_iff`**  The numbered dependent picked by the paradigm must head the subordinate slot of this specific obligatory name.
+
+- [Panini.Certified.CaseCompounds](../Panini/Certified/CaseCompounds.lean)  `Panini.Whole.DueCase.start_iff` → `Panini.Certified.CaseCompounds.Result`
+- [Panini.Whole.Attachment](../Panini/Whole/Attachment.lean)  `Panini.Whole.DueCase.start_iff` → `Panini.Whole.Nominal.Affixed`
+
+**`priority`**  A narrower removal defeats the general name grant precisely when one of the three pairwise restrictions fails.
+
+- [Panini.Certified.CaseRetention](../Panini/Certified/CaseRetention.lean)  `Panini.Whole.DueCase.priority` → `Panini.Whole.DueCase.grant` → `Panini.Certified.CaseRetention.Frame`
+- [Panini.Whole.Retention](../Panini/Whole/Retention.lean)  `Panini.Whole.DueCase.priority` → `Panini.Whole.DueCase.grant` → `Panini.Whole.Retention.heading`
+
+**`finish_eq`**  Both internal slots admit luk. Only a protected first slot runs through nominal resolution, supplying e instead of the bare a at the junction.
+
+- [Panini.Whole.KeptCase](../Panini/Whole/KeptCase.lean)  `Panini.Whole.DueCase.finish_eq` → `Panini.Whole.KeptCase.deletion`
+- [Panini.Whole.Resolution](../Panini/Whole/Resolution.lean)  `Panini.Whole.DueCase.finish_eq` → `Panini.Whole.Nominal.Tail`
+
+**`run_iff`**  Given two analysed members the effective case choice determines the legal joint replacement and the whole resulting stem.
+
+- [Panini.Certified.CaseRetention](../Panini/Certified/CaseRetention.lean)  `Panini.Whole.DueCase.run_iff` → `Panini.Whole.DueCase.start` → `Panini.Certified.CaseRetention.consonants`
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.DueCase.run_iff` → `Panini.Whole.DueCase.finish` → `Panini.Whole.DueCase.emit` → `Panini.Whole.DueCase.join` → `Panini.Whole.DueCase.expand` → `Panini.Certified.Sandhi.Letter`
+
+## [DueTone](../Panini/Whole/DueTone.lean)
+
+**`form_iff`**  A single directed nominal dependency licenses the subordinate's genitive and supports the very same ordered tatpuruṣa proposal.
+
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.DueTone.form_iff` → `Panini.Whole.GenitiveJoin.Barred`
+- [Panini.Whole.Residual](../Panini/Whole/Residual.lean)  `Panini.Whole.DueTone.form_iff` → `Panini.Whole.Residual.Connects`
+
+**`due_iff`**  The inherited initial target is licensed precisely for a gift to this genitive recipient prescribed on that occasion.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.DueTone.due_iff` → `Panini.Certified.CompoundPitch.Accent`
+- [Panini.Certified.FurtherPitch](../Panini/Certified/FurtherPitch.lean)  `Panini.Whole.DueTone.due_iff` → `Panini.Whole.DueTone.inherited` → `Panini.Certified.FurtherPitch.Direction`
+
+**`run_iff`**  The direction of genitive dependence fixes whether the horse can be a customary payment or is the dependent before the supervisor.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.DueTone.run_iff` → `Panini.Whole.DueTone.background` → `Panini.Certified.CompoundPitch.Beat`
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.DueTone.run_iff` → `Panini.Whole.DueTone.form` → `Panini.Whole.GenitiveJoin.joined`
+
+**`run_iff`**  A licensed final or initial high crosses a low plus low junction at the actual member boundary, retaining one primary peak on the contracted stem.
+
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.DueTone.run_iff` → `Panini.Certified.Sandhi.homogeneous`
+- [Panini.Whole.GodsTone](../Panini/Whole/GodsTone.lean)  `Panini.Whole.DueTone.run_iff` → `Panini.Whole.GodsTone.background`
 
 ## [DutyName](../Panini/Whole/DutyName.lean)
 
@@ -20613,6 +20831,38 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Nested](../Panini/Whole/Nested.lean)  `Panini.Whole.Nested.all_forests` → `Panini.Whole.Nested.Context`
 - [Panini.Whole.Stack](../Panini/Whole/Stack.lean)  `Panini.Whole.Nested.all_forests` → `Panini.Whole.Nested.Forest`
 
+## [ForestTone](../Panini/Whole/ForestTone.lean)
+
+**`particle_iff`**  The actual non-substantive particle supplies the prādi entry to a nonfinite connected pair, subject to the occurrence-specific veto.
+
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.ForestTone.particle_iff` → `Panini.Certified.Coordination.Class.tatpurusa`
+- [Panini.Whole.PrefixStack](../Panini/Whole/PrefixStack.lean)  `Panini.Whole.ForestTone.particle_iff` → `Panini.Whole.ForestTone.registered` → `Panini.Whole.Stack.Token.mk`
+
+**`accepts_iff`**  Test the expanded modifier and external relation separately from the locative dependence of the first-principal adverb.
+
+- [Panini.Certified.CompoundScope](../Panini/Certified/CompoundScope.lean)  `Panini.Whole.ForestTone.accepts_iff` → `Panini.Certified.CompoundScope.Related`
+- [Panini.Whole.FinalKap](../Panini/Whole/FinalKap.lean)  `Panini.Whole.ForestTone.accepts_iff` → `Panini.Whole.FinalKap.Valid`
+
+**`complete`**  Form the actual prādi tatpuruṣa before extending the forest accent beyond the preceding possessive scope.
+
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.ForestTone.complete` → `Panini.Whole.ForestTone.Formation` → `Panini.Certified.Coordination.Compatible`
+- [Panini.Certified.PitchExceptions](../Panini/Certified/PitchExceptions.lean)  `Panini.Whole.ForestTone.complete` → `Panini.Whole.ForestTone.promotes` → `Panini.Certified.PitchExceptions.Ask`
+
+**`complete`**  A temporary or expressly excluded limb on a licensed external reading keeps the previous accent.
+
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.ForestTone.complete` → `Panini.Whole.ForestTone.continues` → `Panini.Whole.ForestTone.retains` → `Panini.Certified.FirstAccent.Plan.retain`
+- [Panini.Whole.FinalKap](../Panini/Whole/FinalKap.lean)  `Panini.Whole.ForestTone.complete` → `Panini.Whole.ForestTone.Formation` → `Panini.Whole.FinalKap.Valid`
+
+**`complete`**  The locative adverb in the order antar plus vana reaches the ṇ change on the same primary tier.
+
+- [Panini.Certified.ClusterChanges](../Panini/Certified/ClusterChanges.lean)  `Panini.Whole.ForestTone.complete` → `Panini.Whole.ForestTone.spell` → `Panini.Certified.ClusterChanges.forestTen`
+- [Panini.Certified.CompoundScope](../Panini/Certified/CompoundScope.lean)  `Panini.Whole.ForestTone.complete` → `Panini.Whole.ForestTone.Formation` → `Panini.Certified.CompoundScope.Related`
+
+**`forest_iff`**  Across all surviving analyses the high is on the last vowel of the actual retroflexed stem.
+
+- [Panini.Certified.ClusterChanges](../Panini/Certified/ClusterChanges.lean)  `Panini.Whole.ForestTone.forest_iff` → `Panini.Whole.ForestTone.forest_iff._proof_5` → `Panini.Whole.ForestTone.complete` → `Panini.Whole.ForestTone.spell` → `Panini.Certified.ClusterChanges.forestTen`
+- [Panini.Certified.PitchExceptions](../Panini/Certified/PitchExceptions.lean)  `Panini.Whole.ForestTone.forest_iff` → `Panini.Whole.ForestTone.forest_iff._proof_5` → `Panini.Whole.ForestTone.complete` → `Panini.Whole.ForestTone.promotes` → `Panini.Certified.PitchExceptions.Ask`
+
 ## [Frame](../Panini/Whole/Frame.lean)
 
 **`actors`**  The new branch uses the affix being edited before pause. It agrees with the earlier reconstruction by case and number at all six actor cells.
@@ -20795,6 +21045,38 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Bound](../Panini/Whole/Bound.lean)  `Panini.Whole.GenLoc.recover` → `Panini.Whole.Capacity.alternating`
 - [Panini.Whole.Capacity](../Panini/Whole/Capacity.lean)  `Panini.Whole.GenLoc.recover` → `Panini.Whole.Capacity.cover` → `Panini.Whole.Capacity.Code`
 
+## [GenderBase](../Panini/Whole/GenderBase.lean)
+
+**`licence_iff`**  Characterize the same retained marked aṇ from two distinct case and sense histories.
+
+- [Panini.Whole.DyeCalendar](../Panini/Whole/DyeCalendar.lean)  `Panini.Whole.GenderBase.licence_iff` → `Panini.Whole.DyeCalendar.Request`
+- [Panini.Whole.Residence](../Panini/Whole/Residence.lean)  `Panini.Whole.GenderBase.licence_iff` → `Panini.Whole.Residence.Input`
+
+**`priority`**  The realized aṇ supplies a principal suffixal a on which both ṭāp and ṅīp have grounds, and ṅīp wins.
+
+- [Panini.Whole.AgeStem](../Panini/Whole/AgeStem.lean)  `Panini.Whole.GenderBase.priority` → `Panini.Whole.AgeStem.Choice`
+- [Panini.Whole.VrddhiStem](../Panini/Whole/VrddhiStem.lean)  `Panini.Whole.GenderBase.priority` → `Panini.Whole.VrddhiStem.Product.base`
+
+**`edit_iff`**  An actual shared nominative pair licenses the proposal. Only the non-dye history with ṇ restores the feminine first member.
+
+- [Panini.Certified.CompoundLimits](../Panini/Certified/CompoundLimits.lean)  `Panini.Whole.GenderBase.edit_iff` → `Panini.Whole.GenderBase.compound` → `Panini.Certified.CompoundLimits.Group`
+- [Panini.Certified.WordJoins](../Panini/Certified/WordJoins.lean)  `Panini.Whole.GenderBase.edit_iff` → `Panini.Certified.WordJoins.agreement`
+
+**`pause`**  A subordinate final feminine ā permits the actual surviving inner spelling to enter the short-a nominative.
+
+- [Panini.Certified.WordIdentity](../Panini/Certified/WordIdentity.lean)  `Panini.Whole.GenderBase.pause` → `Panini.Whole.GenderBase.finalCheck` → `Panini.Certified.WordIdentity.Edit.short`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.GenderBase.pause` → `Panini.Whole.Nominal.History`
+
+**`sound_complete`**  The same aṇ history selects the graded short-a stem, its feminine and the outcome of the compound restriction at pause.
+
+- [Panini.Certified.WordJoins](../Panini/Certified/WordJoins.lean)  `Panini.Whole.GenderBase.sound_complete` → `Panini.Whole.GenderBase.edit` → `Panini.Certified.WordJoins.agreement`
+- [Panini.Whole.VrddhiStem](../Panini/Whole/VrddhiStem.lean)  `Panini.Whole.GenderBase.sound_complete` → `Panini.Whole.GenderBase.Graded` → `Panini.Whole.VrddhiStem.Realization`
+
+**`sound_complete`**  Resolve the first-member feminine priority before the independent right-edge shortening and singular ending.
+
+- [Panini.Whole.AgeStem](../Panini/Whole/AgeStem.lean)  `Panini.Whole.GenderBase.sound_complete` → `Panini.Whole.AgeStem.Choice`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.GenderBase.sound_complete` → `Panini.Whole.GenderBase.finish` → `Panini.Whole.Nominal.History`
+
 ## [GenderJoin](../Panini/Whole/GenderJoin.lean)
 
 **`actions_iff`**  Coreference enabling the compound also licenses puṃvat, with distinct outcomes for the two svāṅga endings and the same marked possessive.
@@ -20917,6 +21199,43 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.AgentNouns](../Panini/Certified/AgentNouns.lean)  `Panini.Whole.GoingKrt.complete` → `Panini.Whole.GoingKrt.Common` → `Panini.Certified.AgentNouns.Meaning`
 - [Panini.Certified.StemElisions](../Panini/Certified/StemElisions.lean)  `Panini.Whole.GoingKrt.complete` → `Panini.Whole.GoingKrt.completes` → `Panini.Whole.GoingKrt.realize` → `Panini.Whole.GoingKrt.right` → `Panini.Certified.StemElisions.Affix.sounds`
+
+## [GoldTone](../Panini/Whole/GoldTone.lean)
+
+**`source_iff`**  The two histories assign different primary accents to the very two positions available for retention.
+
+- [Panini.Certified.AccentBases](../Panini/Certified/AccentBases.lean)  `Panini.Whole.GoldTone.source_iff` → `Panini.Certified.AccentBases.Ask`
+- [Panini.Certified.PitchConditions](../Panini/Certified/PitchConditions.lean)  `Panini.Whole.GoldTone.source_iff` → `Panini.Certified.PitchConditions.Falling`
+
+**`both_genitive`**  A common referent defeats 2.2.8 while mutual narrowing still permits the modifier construction.
+
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.GoldTone.both_genitive` → `Panini.Whole.GenitiveJoin.Barred`
+- [Panini.Whole.GodsTone](../Panini/Whole/GodsTone.lean)  `Panini.Whole.GoldTone.both_genitive` → `Panini.Whole.GoldTone.choose` → `Panini.Whole.GoldTone.qualify` → `Panini.Whole.GodsTone.Reading.attribute`
+
+**`retain_iff`**  The designation of the admitted pair selects opposite retention environments for the title heads and pratyenas.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.GoldTone.retain_iff` → `Panini.Certified.CompoundPitch.Accent.earlier`
+- [Panini.Certified.Quantity](../Panini/Certified/Quantity.lean)  `Panini.Whole.GoldTone.retain_iff` → `Panini.Whole.GoldTone.classified` → `Panini.Whole.GoldTone.shared` → `Panini.Certified.Quantity.Group.mk`
+
+**`special_eq`**  The first two pitch slots carry the winning lexical contour, including the final svarita of ārya.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.GoldTone.special_eq` → `Panini.Certified.CompoundPitch.Pitch`
+- [Panini.Certified.PitchConditions](../Panini/Certified/PitchConditions.lean)  `Panini.Whole.GoldTone.special_eq` → `Panini.Whole.GoldTone.lexical` → `Panini.Whole.GoldTone.source` → `Panini.Certified.PitchConditions.falling`
+
+**`run_iff`**  Both lexical proposals compete with the certified compound-final contour only after the two occurrences qualify to form a compound.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.GoldTone.run_iff` → `Panini.Certified.CompoundPitch.Pitch`
+- [Panini.Whole.GodsTone](../Panini/Whole/GodsTone.lean)  `Panini.Whole.GoldTone.run_iff` → `Panini.Whole.GodsTone.Tier`
+
+**`run_iff`**  The surviving genitive analysis loses the title option but opens the pratyenas exception.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.GoldTone.run_iff` → `Panini.Certified.CompoundPitch.Pitch`
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.GoldTone.run_iff` → `Panini.Whole.GoldTone.choose` → `Panini.Whole.GoldTone.relate` → `Panini.Whole.GenitiveJoin.joined`
+
+**`run_iff`**  Surviving rāja- bears the very same two pitch slots as lexical rājan, independently of which contour wins.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.GoldTone.run_iff` → `Panini.Certified.CompoundPitch.Pitch`
+- [Panini.Certified.WordEndings](../Panini/Certified/WordEndings.lean)  `Panini.Whole.GoldTone.run_iff` → `Panini.Certified.WordEndings.Nominal.front`
 
 ## [GomatiWord](../Panini/Whole/GomatiWord.lean)
 
@@ -21110,6 +21429,28 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.HalfJoin.derivation_iff` → `Panini.Whole.HalfJoin.grammar` → `Panini.Whole.HalfJoin.finish` → `Panini.Whole.HalfJoin.results` → `Panini.Whole.HalfJoin.realize` → `Panini.Whole.HalfJoin.meet` → `Panini.Certified.Sandhi.beforeVowel`
 - [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.HalfJoin.derivation_iff` → `Panini.Whole.HalfJoin.grammar` → `Panini.Whole.HalfJoin.formation` → `Panini.Whole.HalfJoin.forms` → `Panini.Whole.HalfJoin.ready` → `Panini.Whole.GenitiveJoin.plans`
 
+## [HamletTone](../Panini/Whole/HamletTone.lean)
+
+**`forms_iff`**  The same directed dependency must express a residual connection and survive the genitive exclusions, including coreference.
+
+- [Panini.Certified.CaseOptions](../Panini/Certified/CaseOptions.lean)  `Panini.Whole.HamletTone.forms_iff` → `Panini.Certified.CaseOptions.Dependency`
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.HamletTone.forms_iff` → `Panini.Whole.GenitiveJoin.Barred`
+
+**`priority`**  Residences block initial high before grāma alone. The ghoṣa grant does not inherit that restriction.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.HamletTone.priority` → `Panini.Certified.CompoundPitch.Accent.earlier`
+- [Panini.Certified.FurtherPitch](../Panini/Certified/FurtherPitch.lean)  `Panini.Whole.HamletTone.priority` → `Panini.Whole.HamletTone.hamlet` → `Panini.Certified.FurtherPitch.Claim.mk`
+
+**`run_iff`**  The surviving genitive readings alone enter the regular final accent assignment on the corresponding name.
+
+- [Panini.Certified.AccentRemainders](../Panini/Certified/AccentRemainders.lean)  `Panini.Whole.HamletTone.run_iff` → `Panini.Whole.HamletTone.histories` → `Panini.Certified.AccentRemainders.compound`
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.HamletTone.run_iff` → `Panini.Whole.HamletTone.histories` → `Panini.Whole.HamletTone.forms` → `Panini.Whole.GenitiveJoin.joined`
+
+**`run_iff`**  Effective priority selects the actual IAST vowel in each compound, with the surrounding letters preserved.
+
+- [Panini.Certified.FurtherPitch](../Panini/Certified/FurtherPitch.lean)  `Panini.Whole.HamletTone.run_iff` → `Panini.Whole.HamletTone.output` → `Panini.Whole.HamletTone.resolve` → `Panini.Whole.HamletTone.hamlet` → `Panini.Certified.FurtherPitch.Claim.mk`
+- [Panini.Whole.KeeperTone](../Panini/Whole/KeeperTone.lean)  `Panini.Whole.HamletTone.run_iff` → `Panini.Whole.HamletTone.Surface` → `Panini.Whole.KeeperTone.Printed`
+
 ## [HanStem](../Panini/Whole/HanStem.lean)
 
 **`active_iff`**  An object attached to this occurrence defeats the āṅ grant and reopens the agent residual.
@@ -21160,6 +21501,38 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.SightSentence](../Panini/Whole/SightSentence.lean)  `Panini.Whole.Hearing.recover` → `Panini.Whole.Sight.Means`
 - [Panini.Whole.Unknown](../Panini/Whole/Unknown.lean)  `Panini.Whole.Hearing.recover` → `Panini.Whole.Hearing.parse` → `Panini.Whole.Unknown.unique`
+
+## [HeartWord](../Panini/Whole/HeartWord.lean)
+
+**`select_iff`**  The retained non-friend compound can now supply the brāhmaṇādi special on a state reading.
+
+- [Panini.Whole.AbstractName](../Panini/Whole/AbstractName.lean)  `Panini.Whole.HeartWord.select_iff` → `Panini.Whole.HeartWord.special` → `Panini.Whole.AbstractName.ranked`
+- [Panini.Whole.FinalKap](../Panini/Whole/FinalKap.lean)  `Panini.Whole.HeartWord.select_iff` → `Panini.Whole.HeartWord.bare` → `Panini.Whole.FinalKap.Input`
+
+**`select_iff`**  The other reading requires a fresh expressed relation and the retained member on that same compound.
+
+- [Panini.Whole.Belonging](../Panini/Whole/Belonging.lean)  `Panini.Whole.HeartWord.select_iff` → `Panini.Whole.HeartWord.ordinary` → `Panini.Whole.Belonging.Ground`
+- [Panini.Whole.FinalKap](../Panini/Whole/FinalKap.lean)  `Panini.Whole.HeartWord.select_iff` → `Panini.Whole.HeartWord.bare` → `Panini.Whole.FinalKap.Input`
+
+**`graded_eq`**  The general first-vowel proposal succeeds even with hṛd but only the two-target proposal survives there.
+
+- [Panini.Certified.InitialGrade](../Panini/Certified/InitialGrade.lean)  `Panini.Whole.HeartWord.graded_eq` → `Panini.Certified.InitialGrade.HeartSite`
+- [Panini.Certified.VerbAlternation](../Panini/Certified/VerbAlternation.lean)  `Panini.Whole.HeartWord.graded_eq` → `Panini.Certified.VerbAlternation.Site`
+
+**`stem_eq`**  Loss applies on the singly graded branch, preserving the y before the incoming ya.
+
+- [Panini.Certified.InitialGrade](../Panini/Certified/InitialGrade.lean)  `Panini.Whole.HeartWord.stem_eq` → `Panini.Whole.HeartWord.graded` → `Panini.Certified.InitialGrade.HeartSite`
+- [Panini.Certified.StemEndings](../Panini/Certified/StemEndings.lean)  `Panini.Whole.HeartWord.stem_eq` → `Panini.Certified.StemEndings.Junction`
+
+**`finish_iff`**  Only genuine hṛd outcomes acquire the second grade. The direct aṇ and ṣyañ offer different sets of members.
+
+- [Panini.Certified.InitialGrade](../Panini/Certified/InitialGrade.lean)  `Panini.Whole.HeartWord.finish_iff` → `Panini.Whole.HeartWord.decline` → `Panini.Whole.HeartWord.stem` → `Panini.Whole.HeartWord.graded` → `Panini.Certified.InitialGrade.HeartSite`
+- [Panini.Certified.WordJoins](../Panini/Certified/WordJoins.lean)  `Panini.Whole.HeartWord.finish_iff` → `Panini.Whole.HeartWord.admitEdge` → `Panini.Certified.WordJoins.form`
+
+**`complete`**  The two suffix environments produce exactly the three cited neuter nominatives, with their semantic conditions recovered.
+
+- [Panini.Certified.WordJoins](../Panini/Certified/WordJoins.lean)  `Panini.Whole.HeartWord.complete` → `Panini.Whole.HeartWord.grammar` → `Panini.Whole.HeartWord.spelling` → `Panini.Whole.HeartWord.finish` → `Panini.Whole.HeartWord.admitEdge` → `Panini.Certified.WordJoins.form`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.HeartWord.complete` → `Panini.Whole.HeartWord.grammar` → `Panini.Whole.HeartWord.spelling` → `Panini.Whole.HeartWord.finish` → `Panini.Whole.HeartWord.decline` → `Panini.Whole.Nominal.History`
 
 ## [HiChoice](../Panini/Whole/HiChoice.lean)
 
@@ -21527,6 +21900,48 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.Retroflexion](../Panini/Certified/Retroflexion.lean)  `Panini.Whole.KinJoin.run_iff` → `Panini.Whole.KinJoin.write` → `Panini.Whole.KinJoin.contact` → `Panini.Whole.KinJoin.sharp` → `Panini.Certified.Retroflexion.fire`
 - [Panini.Certified.WordJoins](../Panini/Certified/WordJoins.lean)  `Panini.Whole.KinJoin.run_iff` → `Panini.Whole.KinJoin.Title` → `Panini.Whole.KinJoin.Family` → `Panini.Certified.WordJoins.FinalR`
 
+## [KinMeasure](../Panini/Whole/KinMeasure.lean)
+
+**`form_iff`**  Use the governed third case on the actual linked first support of sadṛśa.
+
+- [Panini.Certified.CaseOptions](../Panini/Certified/CaseOptions.lean)  `Panini.Whole.KinMeasure.form_iff` → `Panini.Certified.CaseOptions.CompareWord`
+- [Panini.Certified.CompoundClass](../Panini/Certified/CompoundClass.lean)  `Panini.Whole.KinMeasure.form_iff` → `Panini.Whole.KinMeasure.third` → `Panini.Certified.CompoundClass.Analysis`
+
+**`form_iff`**  The other supplied case must pass the genitive restrictions with the same referents.
+
+- [Panini.Certified.CaseOptions](../Panini/Certified/CaseOptions.lean)  `Panini.Whole.KinMeasure.form_iff` → `Panini.Certified.CaseOptions.CompareWord`
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.KinMeasure.form_iff` → `Panini.Whole.KinMeasure.sixth` → `Panini.Whole.GenitiveJoin.joined`
+
+**`retained_feminine`**  On surviving genitives only the feminine inventory can pass a retained ṅas into the pitch calculation.
+
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.KinMeasure.retained_feminine` → `Panini.Whole.KinMeasure.form` → `Panini.Whole.KinMeasure.sixth` → `Panini.Whole.GenitiveJoin.joined`
+- [Panini.Whole.Retention](../Panini/Whole/Retention.lean)  `Panini.Whole.KinMeasure.retained_feminine` → `Panini.Whole.KinMeasure.retained` → `Panini.Whole.Retention.choices`
+
+**`resolve_iff`**  When ṅas survives, the precompound acute is established on the vowel after yaṇ before preservation.
+
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.KinMeasure.resolve_iff` → `Panini.Certified.FirstAccent.AtEnd`
+- [Panini.Certified.PitchConditions](../Panini/Certified/PitchConditions.lean)  `Panini.Whole.KinMeasure.resolve_iff` → `Panini.Whole.KinMeasure.same_index` → `Panini.Whole.KinMeasure.shift` → `Panini.Certified.PitchConditions.Glide`
+
+**`resolve_iff`**  Compete with the actual last vowel of the realized pair after the two grounds for retention have been tested.
+
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.KinMeasure.resolve_iff` → `Panini.Certified.FirstAccent.AtEnd`
+- [Panini.Whole.FirstTone](../Panini/Whole/FirstTone.lean)  `Panini.Whole.KinMeasure.resolve_iff` → `Panini.Whole.FirstTone.Input`
+
+**`run_iff`**  The commendatory order results in a final high even with a second member spelled sadṛśa.
+
+- [Panini.Certified.CaseCompounds](../Panini/Certified/CaseCompounds.lean)  `Panini.Whole.KinMeasure.run_iff` → `Panini.Whole.KinMeasure.form` → `Panini.Whole.KinMeasure.praised` → `Panini.Certified.CaseCompounds.Domain.shared`
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.KinMeasure.run_iff` → `Panini.Certified.FirstAccent.Contour`
+
+**`run_iff`**  Genitive invective changes the actual first member and supplies the following weak ending for promotion.
+
+- [Panini.Certified.PitchConditions](../Panini/Certified/PitchConditions.lean)  `Panini.Whole.KinMeasure.run_iff` → `Panini.Whole.KinMeasure.resolve_iff` → `Panini.Whole.KinMeasure.same_index` → `Panini.Whole.KinMeasure.shift` → `Panini.Certified.PitchConditions.Glide`
+- [Panini.Whole.Retention](../Panini/Whole/Retention.lean)  `Panini.Whole.KinMeasure.run_iff` → `Panini.Whole.KinMeasure.retained` → `Panini.Whole.Retention.choices`
+
+**`run_iff`**  Both independently governed cases reach the same high index even when the retained segments differ.
+
+- [Panini.Certified.CaseOptions](../Panini/Certified/CaseOptions.lean)  `Panini.Whole.KinMeasure.run_iff` → `Panini.Whole.KinMeasure.form_iff` → `Panini.Certified.CaseOptions.CompareWord`
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.KinMeasure.run_iff` → `Panini.Certified.FirstAccent.Contour`
+
 ## [KinName](../Panini/Whole/KinName.lean)
 
 **`displaced`**  Resolve ordinary aṇ on the actual genitive occurrence using all and only the kin grants generated for it.
@@ -21831,6 +22246,32 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Nonfinite](../Panini/Certified/Nonfinite.lean)  `Panini.Whole.LinkedTime.trace_iff` → `Panini.Whole.LinkedTime.License` → `Panini.Certified.Nonfinite.Companion`
 - [Panini.Certified.VerbAlternation](../Panini/Certified/VerbAlternation.lean)  `Panini.Whole.LinkedTime.trace_iff` → `Panini.Whole.LinkedTime.realizePass` → `Panini.Whole.LinkedTime.realize` → `Panini.Certified.VerbAlternation.Suffix.text`
+
+## [LiquidContact](../Panini/Whole/LiquidContact.lean)
+
+**`contact`**  A p survives both right-hand treatments and licenses both realizations of the case ending at its left.
+
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.Liquid.contact` → `Panini.Whole.Liquid.grants` → `Panini.Certified.Consonants.NasalSite`
+- [Panini.Certified.Sibilants](../Panini/Certified/Sibilants.lean)  `Panini.Whole.Liquid.contact` → `Panini.Whole.Liquid.grants` → `Panini.Certified.Sibilants.Contact`
+
+## [LiquidReplay](../Panini/Whole/LiquidReplay.lean)
+
+**`recover`**  All and only the matching grammatical inputs can yield a given continuous spelling.
+
+- [Panini.Whole.LiquidRun](../Panini/Whole/LiquidRun.lean)  `Panini.Whole.Liquid.recover` → `Panini.Whole.Liquid.Describes`
+- [Panini.Whole.LiquidSplit](../Panini/Whole/LiquidSplit.lean)  `Panini.Whole.Liquid.recover` → `Panini.Whole.Liquid.parse`
+
+## [LiquidRun](../Panini/Whole/LiquidRun.lean)
+
+**`exact`**  One singular controller governs both the feminine description and the joined finite word.
+
+- [Panini.Whole.DrinkGrade](../Panini/Whole/DrinkGrade.lean)  `Panini.Whole.Liquid.exact` → `Panini.Whole.DrinkGrade.run`
+- [Panini.Whole.GomatiWord](../Panini/Whole/GomatiWord.lean)  `Panini.Whole.Liquid.exact` → `Panini.Whole.Gomati.Item.expected`
+
+**`exact`**  The actual final m of the inflected object supplies the intermediate nasal of the contact.
+
+- [Panini.Whole.CommandEdge](../Panini/Whole/CommandEdge.lean)  `Panini.Whole.Liquid.exact` → `Panini.Whole.Liquid.contact` → `Panini.Whole.Oblation.nasal`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.Liquid.exact` → `Panini.Whole.Liquid.targets` → `Panini.Whole.Nominal.History`
 
 ## [LivingKrt](../Panini/Whole/LivingKrt.lean)
 
@@ -22403,6 +22844,38 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.CompoundClass](../Panini/Certified/CompoundClass.lean)  `Panini.Whole.MeasureJoin.complete` → `Panini.Certified.CompoundClass.Result`
 - [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.MeasureJoin.complete` → `Panini.Whole.MeasureJoin.leftText_eq` → `Panini.Certified.ConsonantChoice.Contact`
 
+## [MeasureTone](../Panini/Whole/MeasureTone.lean)
+
+**`pitch_source`**  The first vowel of itra is medial in aritra, while the retained va of kvan leaves its n marker available to move the peak to the beginning of aśva.
+
+- [Panini.Certified.AccentBases](../Panini/Certified/AccentBases.lean)  `Panini.Whole.MeasureTone.pitch_source` → `Panini.Certified.AccentBases.Ask`
+- [Panini.Certified.RootFormation](../Panini/Certified/RootFormation.lean)  `Panini.Whole.MeasureTone.pitch_source` → `Panini.Certified.RootFormation.Accent`
+
+**`measures_iff`**  The ṛ instrument must first admit itra, and even a matching standard cannot enter this path with a coreferential genitive.
+
+- [Panini.Certified.RecurringActs](../Panini/Certified/RecurringActs.lean)  `Panini.Whole.MeasureTone.measures_iff` → `Panini.Whole.MeasureTone.Delimits` → `Panini.Certified.RecurringActs.Time`
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.MeasureTone.measures_iff` → `Panini.Whole.GenitiveJoin.Barred`
+
+**`prepare_iff`**  Genitive and commendatory apposition require opposite reference relations and produce different accent environments.
+
+- [Panini.Certified.CaseCompounds](../Panini/Certified/CaseCompounds.lean)  `Panini.Whole.MeasureTone.prepare_iff` → `Panini.Whole.MeasureTone.praises` → `Panini.Certified.CaseCompounds.Domain.shared`
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.MeasureTone.prepare_iff` → `Panini.Whole.MeasureTone.measures` → `Panini.Whole.GenitiveJoin.joined`
+
+**`render_iff`**  A qualified 6.2.4 proposal displaces the tested compound final high and reaches exactly the corresponding overt vowels.
+
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.MeasureTone.render_iff` → `Panini.Whole.MeasureTone.selected` → `Panini.Certified.FirstAccent.Contour`
+- [Panini.Derivation.WordAccent](../Panini/Derivation/WordAccent.lean)  `Panini.Whole.MeasureTone.render_iff` → `Panini.Derivation.WordAccent.Reading`
+
+**`sound_complete`**  The ṛ instrument's itra passes its medial high to a genitive standard of depth. The nominal praise analysis instead demands a final high.
+
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.MeasureTone.sound_complete` → `Panini.Whole.MeasureTone.Retain` → `Panini.Certified.FirstAccent.Contour`
+- [Panini.Certified.RecurringActs](../Panini/Certified/RecurringActs.lean)  `Panini.Whole.MeasureTone.sound_complete` → `Panini.Whole.MeasureTone.leftStem` → `Panini.Certified.RecurringActs.Time`
+
+**`sound_complete`**  Only a joined, non-coreferential genitive with the corresponding span or ration displaces the ordinary final accent in this fragment.
+
+- [Panini.Whole.FirstTone](../Panini/Whole/FirstTone.lean)  `Panini.Whole.MeasureTone.sound_complete` → `Panini.Whole.FirstTone.Input`
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.MeasureTone.sound_complete` → `Panini.Whole.MeasureTone.grammar` → `Panini.Whole.MeasureTone.formation` → `Panini.Whole.MeasureTone.prepare` → `Panini.Whole.MeasureTone.measures` → `Panini.Whole.GenitiveJoin.joined`
+
 ## [MemberOrder](../Panini/Whole/MemberOrder.lean)
 
 **`placement`**  The case used to cite the genitive in 2.2.8 fixes the first occurrence and the complete order even among arbitrary proposed member lists.
@@ -22426,6 +22899,45 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.OriginSense](../Panini/Certified/OriginSense.lean)  `Panini.Whole.MiddleRegion.complete` → `Panini.Certified.OriginSense.Action`
 - [Panini.Certified.RegionalDerivation](../Panini/Certified/RegionalDerivation.lean)  `Panini.Whole.MiddleRegion.complete` → `Panini.Whole.MiddleRegion.Input` → `Panini.Whole.MiddleRegion.Input.mk` → `Panini.Certified.RegionalDerivation.Division`
+
+## [MindTone](../Panini/Whole/MindTone.lean)
+
+**`priority`**  For an exclusion compound the licensed initial particle accent yields to the kūla group, with only the contracted outer am surviving.
+
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.MindTone.priority` → `Panini.Whole.MindTone.selected` → `Panini.Certified.FinalAccent.Pitch`
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.MindTone.priority` → `Panini.Certified.FirstAccent.Contour`
+
+**`complete`**  Only the actual joined branch of the governed ablative receives a whole-word score, while the external ablative remains separate.
+
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.MindTone.complete` → `Panini.Whole.MindTone.finish` → `Panini.Whole.MindTone.selected` → `Panini.Certified.FinalAccent.Pitch`
+- [Panini.Whole.LimitJoin](../Panini/Whole/LimitJoin.lean)  `Panini.Whole.MindTone.complete` → `Panini.Whole.LimitJoin.Domain`
+
+## [MixedTone](../Panini/Whole/MixedTone.lean)
+
+**`shared_tier`**  The exception and the ordinary final proposal address the same slots, including a preverb vowel.
+
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.MixedTone.shared_tier` → `Panini.Certified.FinalAccent.Frame.left`
+- [Panini.Whole.FirstTone](../Panini/Whole/FirstTone.lean)  `Panini.Whole.MixedTone.shared_tier` → `Panini.Whole.FirstTone.Aligned`
+
+**`winner_iff`**  Resolve the marked instrumental peak against actual deficiency, kalaha and unprefixed non-compact miśra.
+
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.MixedTone.winner_iff` → `Panini.Whole.MixedTone.raised` → `Panini.Certified.FinalAccent.Pitch`
+- [Panini.Whole.FirstTone](../Panini/Whole/FirstTone.lean)  `Panini.Whole.MixedTone.winner_iff` → `Panini.Whole.FirstTone.Member.count`
+
+**`displaces`**  The final prescription strictly changes the successful first-member proposal.
+
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.MixedTone.displaces` → `Panini.Whole.MixedTone.raised` → `Panini.Certified.FinalAccent.Pitch`
+- [Panini.Whole.FirstTone](../Panini/Whole/FirstTone.lean)  `Panini.Whole.MixedTone.displaces` → `Panini.Whole.FirstTone.Aligned`
+
+**`exact_run`**  Both formation choices survive, only the joined one admits a 153 or 154 override.
+
+- [Panini.Certified.CompoundClass](../Panini/Certified/CompoundClass.lean)  `Panini.Whole.MixedTone.exact_run` → `Panini.Whole.MixedTone.Eligible` → `Panini.Certified.CompoundClass.triplet`
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.MixedTone.exact_run` → `Panini.Whole.MixedTone.winner` → `Panini.Whole.MixedTone.raised` → `Panini.Certified.FinalAccent.Pitch`
+
+**`complete`**  Determine all overt stems and contours or separate supports from original suP, links and meanings.
+
+- [Panini.Certified.CompoundClass](../Panini/Certified/CompoundClass.lean)  `Panini.Whole.MixedTone.complete` → `Panini.Whole.MixedTone.Eligible` → `Panini.Certified.CompoundClass.triplet`
+- [Panini.Whole.FirstTone](../Panini/Whole/FirstTone.lean)  `Panini.Whole.MixedTone.complete` → `Panini.Whole.FirstTone.Member.count`
 
 ## [MoodAugment](../Panini/Whole/MoodAugment.lean)
 
@@ -22521,6 +23033,23 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.ClusterChanges](../Panini/Certified/ClusterChanges.lean)  `Panini.Whole.NameN.exact_run` → `Panini.Whole.NameN.Choose` → `Panini.Whole.NameN.Reaches` → `Panini.Certified.ClusterChanges.Cause`
 - [Panini.Whole.CompoundEnd](../Panini/Whole/CompoundEnd.lean)  `Panini.Whole.NameN.exact_run` → `Panini.Whole.CompoundEnd.Edge`
+
+## [NameTone](../Panini/Whole/NameTone.lean)
+
+**`priority`**  An eligible act count displaces the licensed first accent. Otherwise the original first accent survives, including with kap.
+
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.NameTone.priority` → `Panini.Whole.NameTone.fallback` → `Panini.Certified.FirstAccent.Case.none`
+- [Panini.Certified.PitchExceptions](../Panini/Certified/PitchExceptions.lean)  `Panini.Whole.NameTone.priority` → `Panini.Whole.NameTone.form` → `Panini.Certified.PitchExceptions.Counting`
+
+**`sound_complete`**  Derive lexical prathama or an actual tīya ordinal from the count, then place the primary pitch on the selected member of the joined compound.
+
+- [Panini.Certified.PitchExceptions](../Panini/Certified/PitchExceptions.lean)  `Panini.Whole.NameTone.sound_complete` → `Panini.Whole.NameTone.branch` → `Panini.Whole.NameTone.accent` → `Panini.Whole.NameTone.form` → `Panini.Certified.PitchExceptions.Counting`
+- [Panini.Whole.Appetite](../Panini/Whole/Appetite.lean)  `Panini.Whole.NameTone.sound_complete` → `Panini.Whole.NameTone.prepare` → `Panini.Whole.Appetite.innerPlan`
+
+**`sound_complete`**  Only licensed compound endings can carry the retained contour when the exception fails.
+
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.NameTone.sound_complete` → `Panini.Whole.NameTone.branch` → `Panini.Whole.NameTone.accent` → `Panini.Whole.NameTone.fallback` → `Panini.Certified.FirstAccent.Case.none`
+- [Panini.Whole.FinalKap](../Panini/Whole/FinalKap.lean)  `Panini.Whole.NameTone.sound_complete` → `Panini.Whole.NameTone.branch` → `Panini.Whole.NameTone.survives` → `Panini.Whole.FinalKap.Input`
 
 ## [NamedPair](../Panini/Whole/NamedPair.lean)
 
@@ -22738,6 +23267,58 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.CitedRun](../Panini/Whole/CitedRun.lean)  `Panini.Whole.Citation.gained` → `Panini.Whole.Citation.Input`
 - [Panini.Whole.CitedWord](../Panini/Whole/CitedWord.lean)  `Panini.Whole.Citation.gained` → `Panini.Whole.Citation.form`
+
+## [NightWord](../Panini/Whole/NightWord.lean)
+
+**`designated`**  The bearer identity limits the set of grants whose locative term can designate this very dependent.
+
+- [Panini.Certified.ClassMarkers](../Panini/Certified/ClassMarkers.lean)  `Panini.Whole.NightWord.designated` → `Panini.Certified.ClassMarkers.Case`
+- [Panini.Certified.RecurringActs](../Panini/Certified/RecurringActs.lean)  `Panini.Whole.NightWord.designated` → `Panini.Whole.NightWord.grant` → `Panini.Certified.RecurringActs.attach`
+
+**`formation`**  The locus route and the two judgment routes fix the same nonfinite order, even with no realized right case.
+
+- [Panini.Certified.AgentNouns](../Panini/Certified/AgentNouns.lean)  `Panini.Whole.NightWord.formation` → `Panini.Whole.NightWord.mention` → `Panini.Whole.NightWord.grant` → `Panini.Certified.AgentNouns.attach`
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.NightWord.formation` → `Panini.Certified.Coordination.Compatible`
+
+**`exposed_iff`**  The ordered compound puts the left suP inside a stem exactly on successful formation.
+
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.NightWord.exposed_iff` → `Panini.Certified.Coordination.Governor`
+- [Panini.Certified.RootChanges](../Panini/Certified/RootChanges.lean)  `Panini.Whole.NightWord.exposed_iff` → `Panini.Certified.RootChanges.Container`
+
+**`right_eq`**  The grade or the internal śyan contact belongs to the same taught suffix whose hidden kh will govern the other member.
+
+- [Panini.Derivation.Habitual](../Panini/Derivation/Habitual.lean)  `Panini.Whole.NightWord.right_eq` → `Panini.Derivation.Habitual.Homonym`
+- [Panini.Derivation.Markers](../Panini/Derivation/Markers.lean)  `Panini.Whole.NightWord.right_eq` → `Panini.Derivation.Markers.accounting`
+
+**`optional_iff`**  A kṛt designation alone is insufficient for optional mum because the erased kh excludes one of the three derivatives.
+
+- [Panini.Certified.Obligation](../Panini/Certified/Obligation.lean)  `Panini.Whole.NightWord.optional_iff` → `Panini.Whole.NightWord.classified` → `Panini.Certified.Obligation.Affix`
+- [Panini.Certified.WordJoins](../Panini/Certified/WordJoins.lean)  `Panini.Whole.NightWord.optional_iff` → `Panini.Certified.WordJoins.Family`
+
+**`contraction`**  The monosyllabic am grant supplies the status needed to contract o and the new a while retaining the new m.
+
+- [Panini.Certified.NominalBases](../Panini/Certified/NominalBases.lean)  `Panini.Whole.NightWord.contraction` → `Panini.Certified.NominalBases.Augment.out`
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.NightWord.contraction` → `Panini.Certified.Sandhi.AccO`
+
+**`priority`**  Two khit inputs meet the ordinary mum test but only go supplies an overriding am. Non-khit rātri offers both first members.
+
+- [Panini.Certified.NominalBases](../Panini/Certified/NominalBases.lean)  `Panini.Whole.NightWord.priority` → `Panini.Certified.NominalBases.am`
+- [Panini.Certified.WordJoins](../Panini/Certified/WordJoins.lean)  `Panini.Whole.NightWord.priority` → `Panini.Certified.WordJoins.Khit.out`
+
+**`sounds_eq`**  Test the actual c or m onset of the derived right member before printing the two nasal alternatives.
+
+- [Panini.Whole.CommandEdge](../Panini/Whole/CommandEdge.lean)  `Panini.Whole.NightWord.sounds_eq` → `Panini.Whole.Oblation.nasal`
+- [Panini.Whole.TimeEdge](../Panini/Whole/TimeEdge.lean)  `Panini.Whole.NightWord.sounds_eq` → `Panini.Whole.Repetition.normalized`
+
+**`run_iff`**  Self-attribution opens the compulsory nasal branch while leaving the optional rātri branch of ṇini intact.
+
+- [Panini.Certified.RecurringActs](../Panini/Certified/RecurringActs.lean)  `Panini.Whole.NightWord.run_iff` → `Panini.Whole.NightWord.exposed` → `Panini.Whole.NightWord.governor` → `Panini.Whole.NightWord.mention` → `Panini.Whole.NightWord.grant` → `Panini.Certified.RecurringActs.attach`
+- [Panini.Certified.WordJoins](../Panini/Certified/WordJoins.lean)  `Panini.Whole.NightWord.run_iff` → `Panini.Whole.NightWord.lefts` → `Panini.Certified.WordJoins.Khit.out`
+
+**`run_iff`**  A single authorized compound carries go through am and the nasal contact without reusing the original accusative.
+
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.NightWord.run_iff` → `Panini.Whole.NightWord.exposed` → `Panini.Certified.Coordination.Governor`
+- [Panini.Certified.NominalBases](../Panini/Certified/NominalBases.lean)  `Panini.Whole.NightWord.run_iff` → `Panini.Whole.NightWord.lefts` → `Panini.Certified.NominalBases.am`
 
 ## [NisthaBlock](../Panini/Whole/NisthaBlock.lean)
 
@@ -22997,6 +23578,23 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.KrtQualifications](../Panini/Certified/KrtQualifications.lean)  `Panini.Whole.OfferingKrt.words_iff` → `Panini.Whole.OfferingKrt.grammar` → `Panini.Whole.OfferingKrt.first` → `Panini.Whole.OfferingKrt.first._proof_3` → `Panini.Whole.OfferingKrt.offered` → `Panini.Certified.KrtQualifications.carrying`
 - [Panini.Certified.RecurringActs](../Panini/Certified/RecurringActs.lean)  `Panini.Whole.OfferingKrt.words_iff` → `Panini.Whole.OfferingKrt.grammar` → `Panini.Whole.OfferingKrt.first` → `Panini.Whole.OfferingKrt.first._proof_3` → `Panini.Whole.OfferingKrt.priority` → `Panini.Whole.OfferingKrt.overrideGrant` → `Panini.Certified.RecurringActs.Query`
+
+## [OneWord](../Panini/Whole/OneWord.lean)
+
+**`special_iff`**  Guṇa and marker loss give peṣam before the lexical test. The han transformation yields ghātam outside that list.
+
+- [Panini.Certified.WordJoins](../Panini/Certified/WordJoins.lean)  `Panini.Whole.OneWord.special_iff` → `Panini.Certified.WordJoins.Family.other`
+- [Panini.Derivation.NamulObjects](../Panini/Derivation/NamulObjects.lean)  `Panini.Whole.OneWord.special_iff` → `Panini.Derivation.NamulObjects.Root.grasp`
+
+**`sound_complete`**  The actual verbal history and instrumental paraphrase supply the immediate lexical junction before 6.3.58.
+
+- [Panini.Certified.WordJoins](../Panini/Certified/WordJoins.lean)  `Panini.Whole.OneWord.sound_complete` → `Panini.Whole.OneWord.grammar` → `Panini.Whole.OneWord.pronunciation` → `Panini.Whole.OneWord.read_iff` → `Panini.Whole.OneWord.compound_eq` → `Panini.Whole.OneWord.substitute` → `Panini.Certified.WordJoins.Family.other`
+- [Panini.Whole.ToolKrt](../Panini/Whole/ToolKrt.lean)  `Panini.Whole.OneWord.sound_complete` → `Panini.Whole.ToolKrt.Frame`
+
+**`sound_complete`**  The m of the graded compound feeds the two p-contact spellings only on the piṣ branch.
+
+- [Panini.Derivation.NamulObjects](../Panini/Derivation/NamulObjects.lean)  `Panini.Whole.OneWord.sound_complete` → `Panini.Whole.OneWord.grammar` → `Panini.Whole.OneWord.pronunciation` → `Panini.Whole.OneWord.read` → `Panini.Whole.OneWord.compound` → `Panini.Derivation.NamulObjects.Frame.instrument`
+- [Panini.Whole.PairBoundary](../Panini/Whole/PairBoundary.lean)  `Panini.Whole.OneWord.sound_complete` → `Panini.Whole.OneWord.grammar` → `Panini.Whole.OneWord.pronunciation` → `Panini.Whole.OneWord.read_iff` → `Panini.Whole.OneWord.nasals` → `Panini.Whole.Pairs.nasalTest`
 
 ## [OptionScope](../Panini/Whole/OptionScope.lean)
 
@@ -23602,6 +24200,33 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.CityTone](../Panini/Whole/CityTone.lean)  `Panini.Whole.PlaceRead.readback` → `Panini.Whole.CityTone.Derives`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.PlaceRead.readback` → `Panini.Whole.Nominal.History`
 
+## [PlayTone](../Panini/Whole/PlayTone.lean)
+
+**`genitive_iff`**  A named game or turn must actually issue a derivative before its unexpressed object receives the genitive at the chosen number.
+
+- [Panini.Certified.ActionNames](../Panini/Certified/ActionNames.lean)  `Panini.Whole.PlayTone.genitive_iff` → `Panini.Whole.PlayTone.licensed` → `Panini.Certified.ActionNames.namedFeminine`
+- [Panini.Certified.Genitives](../Panini/Certified/Genitives.lean)  `Panini.Whole.PlayTone.genitive_iff` → `Panini.Certified.Genitives.Dependents`
+
+**`joins_iff`**  Only linked distinct object and activity occurrences with the actual genitive and distinct referents reach this tatpuruṣa.
+
+- [Panini.Certified.Genitives](../Panini/Certified/Genitives.lean)  `Panini.Whole.PlayTone.joins_iff` → `Panini.Whole.PlayTone.pair` → `Panini.Whole.PlayTone.genitive` → `Panini.Certified.Genitives.Dependents`
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.PlayTone.joins_iff` → `Panini.Whole.GenitiveJoin.Barred`
+
+**`retained_eq`**  The genitive object supplies a kāraka. Retaining the kṛt contour places the peak three vowels from the end for ṇvul and at the end for ṇvuc.
+
+- [Panini.Certified.AccentBases](../Panini/Certified/AccentBases.lean)  `Panini.Whole.PlayTone.retained_eq` → `Panini.Whole.PlayTone.lexical` → `Panini.Certified.AccentBases.Ask.mk`
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.PlayTone.retained_eq` → `Panini.Certified.FinalAccent.Assign`
+
+**`special_iff`**  Among these two uses only the compulsory object compound supplies the game condition. Regional origin remains an independent test.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.PlayTone.special_iff` → `Panini.Certified.CompoundPitch.Accent.initial`
+- [Panini.Whole.GenitiveJoin](../Panini/Whole/GenitiveJoin.lean)  `Panini.Whole.PlayTone.special_iff` → `Panini.Whole.PlayTone.free` → `Panini.Whole.GenitiveJoin.phrase`
+
+**`run_iff`**  The lost marker and the obligation to compound jointly distinguish three placements of the written acute in five lexical frames.
+
+- [Panini.Certified.ActionRelations](../Panini/Certified/ActionRelations.lean)  `Panini.Whole.PlayTone.run_iff` → `Panini.Whole.PlayTone.priority` → `Panini.Certified.ActionRelations.Gender`
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.PlayTone.run_iff` → `Panini.Whole.PlayTone.expected` → `Panini.Certified.CompoundPitch.Region`
+
 ## [PlutaAudible](../Panini/Whole/PlutaAudible.lean)
 
 **`indistinguishable`**  A different incoming pitch is erased precisely by lengthening the first vowel, provided the lengthening patterns agree.
@@ -24198,6 +24823,78 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Bhavanti](../Panini/Bhavanti.lean)  `Panini.Whole.Rewriting.execute` → `Panini.Bhavanti.Gate`
 - [Panini.Whole.Ranked](../Panini/Whole/Ranked.lean)  `Panini.Whole.Rewriting.execute` → `Panini.Whole.Implements.exact_runs`
 
+## [RiderTone](../Panini/Whole/RiderTone.lean)
+
+**`grant_iff`**  The generated seventh and fifth cases license the same past derivative with a genus restriction only on the source.
+
+- [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.RiderTone.grant_iff` → `Panini.Certified.CaseAssignment.Argument.target`
+- [Panini.Certified.Tense](../Panini/Certified/Tense.lean)  `Panini.Whole.RiderTone.grant_iff` → `Panini.Certified.Tense.Base.mk`
+
+**`designation`**  Both metalinguistic locatives require the licensed nominal to govern this exact jan occurrence.
+
+- [Panini.Certified.ClassMarkers](../Panini/Certified/ClassMarkers.lean)  `Panini.Whole.RiderTone.designation` → `Panini.Certified.ClassMarkers.Case`
+- [Panini.Certified.Tense](../Panini/Certified/Tense.lean)  `Panini.Whole.RiderTone.designation` → `Panini.Certified.Tense.Ending`
+
+**`right_eq`**  The shared ḍa analysis licenses removal of an, even at a non-bha root.
+
+- [Panini.Certified.StemElisions](../Panini/Certified/StemElisions.lean)  `Panini.Whole.RiderTone.right_eq` → `Panini.Certified.StemElisions.Affix.marks`
+- [Panini.Whole.GoingKrt](../Panini/Whole/GoingKrt.lean)  `Panini.Whole.RiderTone.right_eq` → `Panini.Whole.GoingKrt.Affix`
+
+**`right_eq`**  Check the proposed split of jan before using its residue as the pitch-bearing member.
+
+- [Panini.Certified.StemElisions](../Panini/Certified/StemElisions.lean)  `Panini.Whole.RiderTone.right_eq` → `Panini.Certified.StemElisions.Affix.marks`
+- [Panini.Derivation.PastNominals](../Panini/Derivation/PastNominals.lean)  `Panini.Whole.RiderTone.right_eq` → `Panini.Derivation.PastNominals.ja`
+
+**`formation`**  A genuine governed word is required in addition to the nonfinite semantic dependency.
+
+- [Panini.Certified.ClassMarkers](../Panini/Certified/ClassMarkers.lean)  `Panini.Whole.RiderTone.formation` → `Panini.Certified.ClassMarkers.designate`
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.RiderTone.formation` → `Panini.Certified.Coordination.Compatible`
+
+**`loss_iff`**  It is the compulsory compound plan that makes this very suP internal.
+
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.RiderTone.loss_iff` → `Panini.Whole.RiderTone.formed` → `Panini.Certified.Coordination.Governor`
+- [Panini.Certified.RootChanges](../Panini/Certified/RootChanges.lean)  `Panini.Whole.RiderTone.loss_iff` → `Panini.Certified.RootChanges.Container`
+
+**`preserves_iff`**  The right derivative retains its own accent only in a successfully assembled upapada tatpuruṣa before the two exceptions.
+
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.RiderTone.preserves_iff` → `Panini.Certified.FinalAccent.Assign`
+- [Panini.Certified.RootChanges](../Panini/Certified/RootChanges.lean)  `Panini.Whole.RiderTone.preserves_iff` → `Panini.Certified.RootChanges.internalLuk`
+
+**`initial_iff`**  Test the final vowel and lexical exceptions before the actual result of ṭi deletion.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.RiderTone.initial_iff` → `Panini.Certified.CompoundPitch.Accent.initial`
+- [Panini.Certified.StemElisions](../Panini/Certified/StemElisions.lean)  `Panini.Whole.RiderTone.initial_iff` → `Panini.Whole.RiderTone.right` → `Panini.Certified.StemElisions.Affix.sounds`
+
+**`inner_iff`**  The penultimate placement requires a nonempty low prefix inside the member preceding derived ja.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.RiderTone.inner_iff` → `Panini.Certified.CompoundPitch.Beat`
+- [Panini.Certified.StemElisions](../Panini/Certified/StemElisions.lean)  `Panini.Whole.RiderTone.inner_iff` → `Panini.Whole.RiderTone.right_eq` → `Panini.Certified.StemElisions.Affix.marks`
+
+**`written`**  Locate the winning high vowel in the actual joined IAST text after the jan cut, leaving every other letter intact.
+
+- [Panini.Certified.StemElisions](../Panini/Certified/StemElisions.lean)  `Panini.Whole.RiderTone.written` → `Panini.Whole.RiderTone.right` → `Panini.Certified.StemElisions.Affix.sounds`
+- [Panini.Whole.KeeperTone](../Panini/Whole/KeeperTone.lean)  `Panini.Whole.RiderTone.written` → `Panini.Whole.KeeperTone.Printed`
+
+**`sound_complete`**  From the past event and case relation recover exactly the licensed accent and spelling, including all rejection branches.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.RiderTone.sound_complete` → `Panini.Whole.RiderTone.priority` → `Panini.Certified.CompoundPitch.Pitch`
+- [Panini.Certified.Tense](../Panini/Certified/Tense.lean)  `Panini.Whole.RiderTone.sound_complete` → `Panini.Whole.RiderTone.Domain` → `Panini.Whole.RiderTone.Eligible` → `Panini.Certified.Tense.Past`
+
+**`sound_complete`**  The nonfinite tatpuruṣa licenses the background kṛt accent against which the two exceptions are resolved.
+
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.RiderTone.sound_complete` → `Panini.Whole.RiderTone.preserves` → `Panini.Whole.RiderTone.frame` → `Panini.Whole.RiderTone.internal` → `Panini.Whole.RiderTone.formed` → `Panini.Certified.Coordination.Governor`
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.RiderTone.sound_complete` → `Panini.Whole.RiderTone.preserves` → `Panini.Certified.FinalAccent.Mode.natural`
+
+**`sound_complete`**  The only vowel remaining in the kṛt member is the initial vowel of audible a.
+
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.RiderTone.sound_complete` → `Panini.Whole.RiderTone.preserves` → `Panini.Certified.FinalAccent.Mode.natural`
+- [Panini.Certified.RootFormation](../Panini/Certified/RootFormation.lean)  `Panini.Whole.RiderTone.sound_complete` → `Panini.Whole.RiderTone.preserves` → `Panini.Whole.RiderTone.frame` → `Panini.Whole.RiderTone.lexical` → `Panini.Certified.RootFormation.Accent`
+
+**`sound_complete`**  Count blocks the long-final proposal and both special placements displace the kṛt pitch.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.RiderTone.sound_complete` → `Panini.Whole.RiderTone.priority` → `Panini.Certified.CompoundPitch.Pitch`
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.RiderTone.sound_complete` → `Panini.Whole.RiderTone.preserves` → `Panini.Certified.FinalAccent.Mode.natural`
+
 ## [RoadJoin](../Panini/Whole/RoadJoin.lean)
 
 **`offer_iff`**  Resolve vowel-initial kat against the specialized heads and meanings while retaining it as the third uṣṇa reading.
@@ -24307,6 +25004,28 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.ExtentScan](../Panini/Whole/ExtentScan.lean)  `Panini.Whole.RushKrt.complete` → `Panini.Whole.RushKrt.case_iff` → `Panini.Whole.Measure.Full`
 - [Panini.Whole.Source](../Panini/Whole/Source.lean)  `Panini.Whole.RushKrt.complete` → `Panini.Whole.RushKrt.case_iff` → `Panini.Whole.Source.test`
+
+## [SacredLength](../Panini/Whole/SacredLength.lean)
+
+**`launch_iff`**  The same reference agreement licenses the first-member realization and controls an actual residual compound proposal with the naming veto.
+
+- [Panini.Certified.WordJoins](../Panini/Certified/WordJoins.lean)  `Panini.Whole.SacredLength.launch_iff` → `Panini.Whole.SacredLength.launched` → `Panini.Whole.SacredLength.first` → `Panini.Certified.WordJoins.FQuery.f`
+- [Panini.Whole.FinalKap](../Panini/Whole/FinalKap.lean)  `Panini.Whole.SacredLength.launch_iff` → `Panini.Whole.FinalKap.Trace`
+
+**`priority`**  Exactly the lengthening branch triggers both the short proposal on audible ka and protection of the long vowel by the marked suffix.
+
+- [Panini.Certified.FirstMembers](../Panini/Certified/FirstMembers.lean)  `Panini.Whole.SacredLength.priority` → `Panini.Whole.SacredLength.long` → `Panini.Certified.FirstMembers.fireAltar`
+- [Panini.Certified.InitialGrade](../Panini/Certified/InitialGrade.lean)  `Panini.Whole.SacredLength.priority` → `Panini.Certified.InitialGrade.source`
+
+**`pausal`**  Preserve the effective quantity through nominal s and the ru to visarga change on the other side of the selected suffix.
+
+- [Panini.Certified.InitialGrade](../Panini/Certified/InitialGrade.lean)  `Panini.Whole.SacredLength.pausal` → `Panini.Whole.SacredLength.body_eq` → `Panini.Certified.InitialGrade.source`
+- [Panini.Whole.FinalLoss](../Panini/Whole/FinalLoss.lean)  `Panini.Whole.SacredLength.pausal` → `Panini.Whole.FinalLoss.pause`
+
+**`sound_complete`**  Invert every joined analysis to obtain the actual inherited length, the surviving ending and the full spoken word from the possession facts.
+
+- [Panini.Certified.FirstMembers](../Panini/Certified/FirstMembers.lean)  `Panini.Whole.SacredLength.sound_complete` → `Panini.Whole.SacredLength.grammar` → `Panini.Whole.SacredLength.sounds` → `Panini.Whole.SacredLength.pronounce` → `Panini.Whole.SacredLength.long` → `Panini.Certified.FirstMembers.fireAltar`
+- [Panini.Whole.FinalKap](../Panini/Whole/FinalKap.lean)  `Panini.Whole.SacredLength.sound_complete` → `Panini.Whole.SacredLength.grammar` → `Panini.Whole.SacredLength.compound` → `Panini.Whole.SacredLength.launch` → `Panini.Whole.FinalKap.Trace`
 
 ## [SaleContact](../Panini/Whole/SaleContact.lean)
 
@@ -24497,6 +25216,33 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.RegionalDerivation](../Panini/Certified/RegionalDerivation.lean)  `Panini.Whole.SchoolStudy.effect_iff` → `Panini.Whole.SchoolStudy.Restricted` → `Panini.Certified.RegionalDerivation.Continuation`
 - [Panini.Certified.Schools](../Panini/Certified/Schools.lean)  `Panini.Whole.SchoolStudy.effect_iff` → `Panini.Whole.SchoolStudy.Eligible` → `Panini.Certified.Schools.Study`
+
+## [SchoolTone](../Panini/Whole/SchoolTone.lean)
+
+**`available_iff`**  The head of the promulgation must be the actual accusative whose study derivative loses aṇ before joining.
+
+- [Panini.Certified.RegionalSense](../Panini/Certified/RegionalSense.lean)  `Panini.Whole.SchoolTone.available_iff` → `Panini.Whole.SchoolTone.Named` → `Panini.Certified.RegionalSense.Expounded`
+- [Panini.Whole.SchoolStudy](../Panini/Whole/SchoolStudy.lean)  `Panini.Whole.SchoolTone.available_iff` → `Panini.Whole.SchoolTone.Studies` → `Panini.Whole.SchoolStudy.Eligible`
+
+**`collective_iff`**  Study provenance on both sides is necessary before proximity can displace enumeration.
+
+- [Panini.Certified.CompoundGender](../Panini/Certified/CompoundGender.lean)  `Panini.Whole.SchoolTone.collective_iff` → `Panini.Certified.CompoundGender.Entry`
+- [Panini.Whole.SchoolStudy](../Panini/Whole/SchoolStudy.lean)  `Panini.Whole.SchoolTone.collective_iff` → `Panini.Whole.SchoolTone.Source` → `Panini.Whole.SchoolTone.Studies` → `Panini.Whole.SchoolStudy.Eligible`
+
+**`wins_iff`**  Silent aṇ on the two linked study objects yields the student denotations for 6.2.36. Titles alone do not suffice.
+
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.SchoolTone.wins_iff` → `Panini.Certified.FirstAccent.Clan.other`
+- [Panini.Whole.SchoolStudy](../Panini/Whole/SchoolStudy.lean)  `Panini.Whole.SchoolTone.wins_iff` → `Panini.Whole.SchoolTone.Studies` → `Panini.Whole.SchoolStudy.Eligible`
+
+**`complete`**  A valid coordinated final high survives exactly when the two title histories do not jointly force pupil retention.
+
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.SchoolTone.complete` → `Panini.Whole.SchoolTone.wins` → `Panini.Certified.FirstAccent.keepSeries`
+- [Panini.Whole.GodsTone](../Panini/Whole/GodsTone.lean)  `Panini.Whole.SchoolTone.complete` → `Panini.Whole.GodsTone.Choice`
+
+**`complete`**  The noncollective construction gives the nominative grammar the sum of the referents of both supported members.
+
+- [Panini.Certified.CompoundGender](../Panini/Certified/CompoundGender.lean)  `Panini.Whole.SchoolTone.complete` → `Panini.Whole.SchoolTone.admitPair` → `Panini.Whole.SchoolTone.collective` → `Panini.Certified.CompoundGender.Query.mk`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.SchoolTone.complete` → `Panini.Whole.Nominal.History`
 
 ## [ScoreErrors](../Panini/Whole/ScoreErrors.lean)
 
@@ -25226,6 +25972,43 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.AccentBases](../Panini/Certified/AccentBases.lean)  `Panini.Whole.ThalIt.complete` → `Panini.Whole.ThalIt.accent` → `Panini.Whole.ThalIt.patterns` → `Panini.Certified.AccentBases.Form.itAug`
 - [Panini.Certified.AugmentChoices](../Panini/Certified/AugmentChoices.lean)  `Panini.Whole.ThalIt.complete` → `Panini.Certified.AugmentChoices.Text`
 
+## [ThighTone](../Panini/Whole/ThighTone.lean)
+
+**`admitted_iff`**  The very tokens standing in an external relation must admit anatomical ṣac outside the special ac inventory.
+
+- [Panini.Whole.CompoundEnd](../Panini/Whole/CompoundEnd.lean)  `Panini.Whole.ThighTone.admitted_iff` → `Panini.Whole.CompoundEnd.Ground.limb`
+- [Panini.Whole.FinalKap](../Panini/Whole/FinalKap.lean)  `Panini.Whole.ThighTone.admitted_iff` → `Panini.Whole.FinalKap.Input.a`
+
+**`cit_iff`**  The retained marker of the same realized ṣac places the default high on the suffix vowel after the stem cut.
+
+- [Panini.Certified.AccentBases](../Panini/Certified/AccentBases.lean)  `Panini.Whole.ThighTone.cit_iff` → `Panini.Certified.AccentBases.Ask`
+- [Panini.Whole.CompoundEnd](../Panini/Whole/CompoundEnd.lean)  `Panini.Whole.ThighTone.cit_iff` → `Panini.Whole.ThighTone.form` → `Panini.Whole.CompoundEnd.Edge`
+
+**`contours_iff`**  The realized limb affix licenses the final and inherited contours, with the kra exclusion affecting retention alone.
+
+- [Panini.Certified.PitchExceptions](../Panini/Certified/PitchExceptions.lean)  `Panini.Whole.ThighTone.contours_iff` → `Panini.Certified.PitchExceptions.Kra`
+- [Panini.Whole.CompoundEnd](../Panini/Whole/CompoundEnd.lean)  `Panini.Whole.ThighTone.contours_iff` → `Panini.Whole.ThighTone.admitted` → `Panini.Whole.CompoundEnd.Ground.limb`
+
+**`contours_iff`**  The Vedic token group contributes a possible high on sakth itself, distinct from the surviving suffix vowel.
+
+- [Panini.Certified.AccentDomains](../Panini/Certified/AccentDomains.lean)  `Panini.Whole.ThighTone.contours_iff` → `Panini.Whole.ThighTone.accepts` → `Panini.Certified.AccentDomains.Veda.recite`
+- [Panini.Whole.FinalKap](../Panini/Whole/FinalKap.lean)  `Panini.Whole.ThighTone.contours_iff` → `Panini.Whole.FinalKap.Input.a`
+
+**`complete`**  Only the high on the first a of saktha puts the second a within reach of the school-dependent outer veto.
+
+- [Panini.Certified.AccentDomains](../Panini/Certified/AccentDomains.lean)  `Panini.Whole.ThighTone.complete` → `Panini.Whole.ThighTone.contours` → `Panini.Whole.ThighTone.accepts` → `Panini.Certified.AccentDomains.Veda.recite`
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.ThighTone.complete` → `Panini.Whole.ThighTone.onFinal` → `Panini.Certified.Consonants.pitchRun`
+
+**`complete`**  Retaining the first member leaves two lows in the suffix complex, so the final vowel cannot undergo dependent svarita.
+
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.ThighTone.complete` → `Panini.Whole.ThighTone.onFinal` → `Panini.Certified.Consonants.pitchRun`
+- [Panini.Certified.PitchExceptions](../Panini/Certified/PitchExceptions.lean)  `Panini.Whole.ThighTone.complete` → `Panini.Certified.PitchExceptions.Kra`
+
+**`heard_iff`**  Characterize all audible final accents of an anatomical sakthi bahuvrīhi by the left ending, register, connected next nucleus and school.
+
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.ThighTone.heard_iff` → `Panini.Whole.ThighTone.grammar` → `Panini.Whole.ThighTone.complete` → `Panini.Whole.ThighTone.onFinal` → `Panini.Certified.Consonants.pitchRun`
+- [Panini.Whole.CompoundEnd](../Panini/Whole/CompoundEnd.lean)  `Panini.Whole.ThighTone.heard_iff` → `Panini.Whole.ThighTone.grammar` → `Panini.Whole.ThighTone.complete` → `Panini.Whole.ThighTone.contours` → `Panini.Whole.ThighTone.admitted` → `Panini.Whole.CompoundEnd.Ground.limb`
+
 ## [ThreeNouns](../Panini/Whole/ThreeNouns.lean)
 
 **`rows`**  In a valid event only one of the two agents has its own prior expression.
@@ -25246,6 +26029,53 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.ScoreForms](../Panini/Whole/ScoreForms.lean)  `Panini.Whole.Stake.complete` → `Panini.Whole.Stake.Correct` → `Panini.Whole.Stake.Emits`
 - [Panini.Whole.StakeContest](../Panini/Whole/StakeContest.lean)  `Panini.Whole.Stake.complete` → `Panini.Whole.Stake.Faithful`
+
+## [TimeBirth](../Panini/Whole/TimeBirth.lean)
+
+**`dependency`**  The locative of this past birth supplies the referent of the locative term in the governing instruction.
+
+- [Panini.Certified.ClassMarkers](../Panini/Certified/ClassMarkers.lean)  `Panini.Whole.TimeBirth.dependency` → `Panini.Certified.ClassMarkers.Case`
+- [Panini.Certified.Tense](../Panini/Certified/Tense.lean)  `Panini.Whole.TimeBirth.dependency` → `Panini.Certified.Tense.Past`
+
+**`fits_iff`**  Require an actual bearer of the event at the same token admitted as the nonfinite compound dependent.
+
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.TimeBirth.fits_iff` → `Panini.Certified.Coordination.Compatible`
+- [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.TimeBirth.fits_iff` → `Panini.Certified.Relations.Principal`
+
+**`prepare_iff`**  Recover the original case and affix even in a derivation that will subsequently delete the ending.
+
+- [Panini.Whole.Arguments](../Panini/Whole/Arguments.lean)  `Panini.Whole.TimeBirth.prepare_iff` → `Panini.Whole.TimeBirth.row` → `Panini.Whole.Arguments.ordinary`
+- [Panini.Whole.Attachment](../Panini/Whole/Attachment.lean)  `Panini.Whole.TimeBirth.prepare_iff` → `Panini.Whole.Nominal.Affixed`
+
+**`head_eq`**  The ḍ marker deletes the final vowel and n of jan, leaving j for the audible a.
+
+- [Panini.Certified.StemElisions](../Panini/Certified/StemElisions.lean)  `Panini.Whole.TimeBirth.head_eq` → `Panini.Certified.StemElisions.Affix`
+- [Panini.Whole.GoingKrt](../Panini/Whole/GoingKrt.lean)  `Panini.Whole.TimeBirth.head_eq` → `Panini.Whole.GoingKrt.Affix`
+
+**`priority`**  The general deletion proposal succeeds at every internal site but survives exactly on the optional list.
+
+- [Panini.Certified.CaseRetention](../Panini/Certified/CaseRetention.lean)  `Panini.Whole.TimeBirth.priority` → `Panini.Whole.TimeBirth.fixed` → `Panini.Certified.CaseRetention.Mode.preserve`
+- [Panini.Certified.RootChanges](../Panini/Certified/RootChanges.lean)  `Panini.Whole.TimeBirth.priority` → `Panini.Certified.RootChanges.Container`
+
+**`endings_eq`**  A surviving ṅi is resolved to e before ja. Deletion instead leaves the entire short-a stem.
+
+- [Panini.Certified.CaseRetention](../Panini/Certified/CaseRetention.lean)  `Panini.Whole.TimeBirth.endings_eq` → `Panini.Whole.TimeBirth.fixed` → `Panini.Certified.CaseRetention.Mode.preserve`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.TimeBirth.endings_eq` → `Panini.Whole.TimeBirth.retention_eq` → `Panini.Whole.Nominal.resolve_outputs`
+
+**`stem_iff`**  Both inner histories require the same independently established past birth and directed nonfinite pair.
+
+- [Panini.Certified.CaseRetention](../Panini/Certified/CaseRetention.lean)  `Panini.Whole.TimeBirth.stem_iff` → `Panini.Whole.TimeBirth.invalid_stems` → `Panini.Whole.TimeBirth.endings` → `Panini.Whole.TimeBirth.fixed` → `Panini.Certified.CaseRetention.Mode.preserve`
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.TimeBirth.stem_iff` → `Panini.Whole.TimeBirth.invalid_stems` → `Panini.Whole.TimeBirth.prepare` → `Panini.Whole.TimeBirth.fits` → `Panini.Certified.Coordination.Governor`
+
+**`trace_word`**  The visible vowel at the first junction identifies the earlier suP decision even after the new outer inflection.
+
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.TimeBirth.trace_word` → `Panini.Whole.Nominal.History`
+- [Panini.Whole.Pass](../Panini/Whole/Pass.lean)  `Panini.Whole.TimeBirth.trace_word` → `Panini.Whole.Pass.outputs`
+
+**`complete`**  Recover past time and locative support even from the bare outcome, with the optionality reflected in complete words at pause.
+
+- [Panini.Certified.CaseRetention](../Panini/Certified/CaseRetention.lean)  `Panini.Whole.TimeBirth.complete` → `Panini.Whole.TimeBirth.outputs` → `Panini.Whole.TimeBirth.stems` → `Panini.Whole.TimeBirth.endings` → `Panini.Whole.TimeBirth.fixed` → `Panini.Certified.CaseRetention.Mode.preserve`
+- [Panini.Certified.Tense](../Panini/Certified/Tense.lean)  `Panini.Whole.TimeBirth.complete` → `Panini.Whole.TimeBirth.Domain` → `Panini.Certified.Tense.Past`
 
 ## [TimeCase](../Panini/Whole/TimeCase.lean)
 
@@ -25426,6 +26256,38 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.TukJoin.complete` → `Panini.Whole.TukJoin.History` → `Panini.Whole.TukJoin.Steps` → `Panini.Certified.Consonants.palSpec`
 - [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.TukJoin.complete` → `Panini.Whole.TukJoin.Domain` → `Panini.Certified.Sandhi.Long`
+
+## [TurnTone](../Panini/Whole/TurnTone.lean)
+
+**`joined_iff`**  Only the checked preverb attached to this event can supply the two nonfinite occurrences to the tatpuruṣa plan.
+
+- [Panini.Certified.Coordination](../Panini/Certified/Coordination.lean)  `Panini.Whole.TurnTone.joined_iff` → `Panini.Certified.Coordination.Class.tatpurusa`
+- [Panini.Whole.GatiNames](../Panini/Whole/GatiNames.lean)  `Panini.Whole.TurnTone.joined_iff` → `Panini.Whole.Gati.checked`
+
+**`admission`**  Only a linked agentive añc or the Vedic object of the covering action can supply the corresponding marked derivative.
+
+- [Panini.Certified.FutureActions](../Panini/Certified/FutureActions.lean)  `Panini.Whole.TurnTone.admission` → `Panini.Whole.TurnTone.Intent` → `Panini.Certified.FutureActions.Denotation`
+- [Panini.Certified.VerbScopes](../Panini/Certified/VerbScopes.lean)  `Panini.Whole.TurnTone.admission` → `Panini.Whole.TurnTone.licensed` → `Panini.Certified.VerbScopes.kvin`
+
+**`priority`**  Simultaneous peaks, retention before directional añc, and the ni and adhi extension take precedence over retaining the kṛt alone. Prati leaves the ordinary grant intact.
+
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.TurnTone.priority` → `Panini.Certified.FinalAccent.Mode.natural`
+- [Panini.Certified.FurtherPitch](../Panini/Certified/FurtherPitch.lean)  `Panini.Whole.TurnTone.priority` → `Panini.Certified.FurtherPitch.turnAlso`
+
+**`edge_eq`**  After the cluster loses c the remaining n can undergo ku by the surviving root's kvin history even though the original last consonant is gone.
+
+- [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.TurnTone.edge_eq` → `Panini.Certified.ConsonantChoice.Contact`
+- [Panini.Whole.FinalCluster](../Panini/Whole/FinalCluster.lean)  `Panini.Whole.TurnTone.edge_eq` → `Panini.Whole.FinalCluster.Cluster.before`
+
+**`realized`**  Only ni loses a high i before low a. Adhi loses a low i and the surviving high of prati belongs to añc itself.
+
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.TurnTone.realized` → `Panini.Whole.TurnTone.glide` → `Panini.Certified.Sandhi.Letter`
+- [Panini.Certified.WordEndings](../Panini/Certified/WordEndings.lean)  `Panini.Whole.TurnTone.realized` → `Panini.Certified.WordEndings.Vowel`
+
+**`complete`**  The surviving compound spelling and contour are paired with the same licensed kṛt and its pre-junction pitches.
+
+- [Panini.Certified.FurtherPitch](../Panini/Certified/FurtherPitch.lean)  `Panini.Whole.TurnTone.complete` → `Panini.Whole.TurnTone.singleton` → `Panini.Whole.TurnTone.priority` → `Panini.Certified.FurtherPitch.turnAlso`
+- [Panini.Whole.FinalCluster](../Panini/Whole/FinalCluster.lean)  `Panini.Whole.TurnTone.complete` → `Panini.Whole.TurnTone.singleton` → `Panini.Whole.TurnTone.realized` → `Panini.Whole.FinalCluster.spell`
 
 ## [TwoWomen](../Panini/Whole/TwoWomen.lean)
 
@@ -25839,6 +26701,43 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.Technical](../Panini/Certified/Technical.lean)  `Panini.Whole.VrddhiStem.twin_iff` → `Panini.Whole.VrddhiStem.finish` → `Panini.Certified.Technical.prevent`
 - [Panini.Whole.Descendant](../Panini/Whole/Descendant.lean)  `Panini.Whole.VrddhiStem.twin_iff` → `Panini.Whole.Descendant.Both`
 
+## [WaterTone](../Panini/Whole/WaterTone.lean)
+
+**`assemble_iff`**  The optional inner instrumental must support the expanded modifier of the very same water attribution.
+
+- [Panini.Certified.CompoundClass](../Panini/Certified/CompoundClass.lean)  `Panini.Whole.WaterTone.assemble_iff` → `Panini.Whole.FirstTone.Formation` → `Panini.Certified.CompoundClass.supported`
+- [Panini.Whole.FirstTone](../Panini/Whole/FirstTone.lean)  `Panini.Whole.WaterTone.assemble_iff` → `Panini.Whole.FirstTone.Formation`
+
+**`move_iff`**  The inherited final position applies only to water whose licensed modifier contains the suppressed inner predicate.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.WaterTone.move_iff` → `Panini.Certified.CompoundPitch.Accent.final`
+- [Panini.Certified.FurtherPitch](../Panini/Certified/FurtherPitch.lean)  `Panini.Whole.WaterTone.move_iff` → `Panini.Certified.FurtherPitch.Direction`
+
+**`priority`**  Of the two licensed positions only the special one survives on a mixed reading.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.WaterTone.priority` → `Panini.Certified.CompoundPitch.Pitch`
+- [Panini.Whole.FirstTone](../Panini/Whole/FirstTone.lean)  `Panini.Whole.WaterTone.priority` → `Panini.Whole.WaterTone.Formed` → `Panini.Whole.FirstTone.Formation`
+
+**`ready_iff`**  Both competing pitch sites precede the same a plus u contact in the joined reading.
+
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.WaterTone.ready_iff` → `Panini.Certified.Sandhi.A`
+- [Panini.Whole.FirstTone](../Panini/Whole/FirstTone.lean)  `Panini.Whole.WaterTone.ready_iff` → `Panini.Whole.WaterTone.Formed` → `Panini.Whole.FirstTone.Formation`
+
+**`two`**  The high on the first member makes both high and independent svarita possible on the fused o.
+
+- [Panini.Certified.CompoundPitch](../Panini/Certified/CompoundPitch.lean)  `Panini.Whole.WaterTone.two` → `Panini.Whole.WaterTone.priority` → `Panini.Certified.CompoundPitch.Pitch`
+- [Panini.Certified.WordEndings](../Panini/Certified/WordEndings.lean)  `Panini.Whole.WaterTone.two` → `Panini.Whole.WaterTone.choices` → `Panini.Certified.WordEndings.Tone.high`
+
+**`run_iff`**  Linked instrumental evidence can license two tones at the contracted vowel, while a temperature quality leaves the last a high.
+
+- [Panini.Certified.CompoundClass](../Panini/Certified/CompoundClass.lean)  `Panini.Whole.WaterTone.run_iff` → `Panini.Whole.WaterTone.Domain` → `Panini.Whole.WaterTone.Formed` → `Panini.Whole.FirstTone.Formation` → `Panini.Certified.CompoundClass.supported`
+- [Panini.Certified.WordEndings](../Panini/Certified/WordEndings.lean)  `Panini.Whole.WaterTone.run_iff` → `Panini.Whole.WaterTone.choices` → `Panini.Certified.WordEndings.Tone.high`
+
+**`complete`**  Exactly the spelled, contracted water stems and their admissible primary contours.
+
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.WaterTone.complete` → `Panini.Whole.WaterTone.derive` → `Panini.Whole.WaterTone.run` → `Panini.Whole.WaterTone.ready` → `Panini.Certified.Sandhi.basicGuna`
+- [Panini.Certified.WordEndings](../Panini/Certified/WordEndings.lean)  `Panini.Whole.WaterTone.complete` → `Panini.Whole.WaterTone.derive` → `Panini.Whole.WaterTone.run` → `Panini.Whole.WaterTone.choices` → `Panini.Certified.WordEndings.Tone.high`
+
 ## [WeakGrade](../Panini/Whole/WeakGrade.lean)
 
 **`grade_iff`**  Final i loss feeds the single-consonant exception that removes au for ūrṇu but leaves it obligatory for yu.
@@ -26107,6 +27006,38 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Derivation.Feminine](../Panini/Derivation/Feminine.lean)  `Panini.Whole.YaWitness.collision` → `Panini.Whole.YaWitness.surface` → `Panini.Derivation.Feminine.tail`
 - [Panini.Derivation.KyapSelection](../Panini/Derivation/KyapSelection.lean)  `Panini.Whole.YaWitness.collision` → `Panini.Derivation.KyapSelection.solar_ambiguity`
+
+## [YoungTone](../Panini/Whole/YoungTone.lean)
+
+**`lexical_iff`**  The exposed a of ac counts as the last vowel while the removed c is still visible to the accent rule.
+
+- [Panini.Certified.AccentBases](../Panini/Certified/AccentBases.lean)  `Panini.Whole.YoungTone.lexical_iff` → `Panini.Certified.AccentBases.Ask`
+- [Panini.Whole.SuffixPitch](../Panini/Whole/SuffixPitch.lean)  `Panini.Whole.YoungTone.lexical_iff` → `Panini.Whole.SuffixPitch.Log.marks`
+
+**`class_iff`**  The gendered list and an attested modifier furnish two different sources of the same co-referential class.
+
+- [Panini.Certified.CaseCompounds](../Panini/Certified/CaseCompounds.lean)  `Panini.Whole.YoungTone.class_iff` → `Panini.Whole.YoungTone.Listed` → `Panini.Certified.CaseCompounds.Gender`
+- [Panini.Whole.FirstTone](../Panini/Whole/FirstTone.lean)  `Panini.Whole.YoungTone.class_iff` → `Panini.Whole.YoungTone.Qualified` → `Panini.Whole.FirstTone.Input.a`
+
+**`class_iff`**  Classify the two original referents only after the ordered tatpuruṣa is licensed.
+
+- [Panini.Certified.CaseCompounds](../Panini/Certified/CaseCompounds.lean)  `Panini.Whole.YoungTone.class_iff` → `Panini.Whole.YoungTone.Listed` → `Panini.Certified.CaseCompounds.Gender`
+- [Panini.Certified.Quantity](../Panini/Certified/Quantity.lean)  `Panini.Whole.YoungTone.class_iff` → `Panini.Certified.Quantity.Group`
+
+**`move_iff`**  The only eligible pair that can move the third-vowel accent has the independently warranted pratyenas reading.
+
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.YoungTone.move_iff` → `Panini.Certified.FirstAccent.Case`
+- [Panini.Certified.Quantity](../Panini/Certified/Quantity.lean)  `Panini.Whole.YoungTone.move_iff` → `Panini.Certified.Quantity.karmadharaya`
+
+**`exact_run`**  The general compound peak gives way to retention and then, only with a qualified pratyenas, obligatory relocation.
+
+- [Panini.Certified.FirstAccent](../Panini/Certified/FirstAccent.lean)  `Panini.Whole.YoungTone.exact_run` → `Panini.Certified.FirstAccent.AtStart`
+- [Panini.Whole.FirstTone](../Panini/Whole/FirstTone.lean)  `Panini.Whole.YoungTone.exact_run` → `Panini.Whole.FirstTone.Input.a`
+
+**`exact_run`**  The high derived from ac survives on the third vowel for exactly the cited-gender śramaṇādi branch.
+
+- [Panini.Certified.AccentBases](../Panini/Certified/AccentBases.lean)  `Panini.Whole.YoungTone.exact_run` → `Panini.Whole.YoungTone.original` → `Panini.Certified.AccentBases.Ask.mk`
+- [Panini.Certified.CaseCompounds](../Panini/Certified/CaseCompounds.lean)  `Panini.Whole.YoungTone.exact_run` → `Panini.Certified.CaseCompounds.Gender`
 
 ## [YuVuStem](../Panini/Whole/YuVuStem.lean)
 

@@ -1,7 +1,7 @@
 """Small dependency graphs that make false positives and losses observable."""
 import unittest
 
-from whole_support import audit, witnesses, chapter_counts, milestones
+from whole_support import audit, witnesses, chapter_counts, milestones, spanning_groups
 
 
 class Support(unittest.TestCase):
@@ -41,6 +41,16 @@ class Support(unittest.TestCase):
                          [(1, 1, 2), (2, 0, 1), (8, 1, 1)])
         with self.assertRaisesRegex(ValueError, "Unknown catalog reference"):
             chapter_counts(refs, ["2.1.2"])
+
+    def test_spanning_requires_one_theorem_and_collapses_equal_sets(self):
+        refs = ["1.1.1", "1.1.2", "8.4.1"]
+        inputs = {"a": ("left", refs[:2]), "b": ("right", refs[2:])}
+        self.assertEqual(spanning_groups(refs, inputs), {})
+        inputs.update({"c": ("one", refs), "d": ("two", refs[::-1]),
+                       "e": ("narrow", refs[1:])})
+        self.assertEqual(spanning_groups(refs, inputs), {
+            frozenset(refs): ["c", "d"], frozenset(refs[1:]): ["e"]})
+        self.assertEqual(spanning_groups([], {"none": ("empty", [])}), {})
 
     def test_milestones_require_reaching_the_actual_threshold(self):
         rows = list(milestones(3983, 437))

@@ -196,6 +196,12 @@ shows why checking the interpretation matters. An earlier version passed
 Lean but missed an exception in the commentary. We corrected the
 derivation and kept the earlier prediction for comparison.
 
+Try [a sentence without spaces](docs/whole-grammar.md#can-the-reader-find-the-object-without-word-breaks).
+The proof recovers *gomatī*, *jalam*, *pibati* and *atra* from
+*gomatījalaṃpibatyatra* in a small, explicitly defined construction.
+The [chapter breakdown](reports/whole-support.md#which-individual-results-draw-on-all-eight-chapters)
+shows when a single theorem uses local results from all eight chapters.
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.

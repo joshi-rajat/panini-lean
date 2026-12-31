@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 590 selected theorems have paths to 2308 distinct local rule proofs among 3,983 catalog entries.
+The 630 selected theorems have paths to 2394 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -11,14 +11,14 @@ Count each sūtra number once, even if several results use it. These percentages
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
 | 1 | 229 | 351 | 65.24% | 122 |
-| 2 | 136 | 268 | 50.75% | 132 |
-| 3 | 257 | 631 | 40.73% | 374 |
+| 2 | 143 | 268 | 53.36% | 125 |
+| 3 | 267 | 631 | 42.31% | 364 |
 | 4 | 628 | 635 | 98.90% | 7 |
 | 5 | 394 | 555 | 70.99% | 161 |
-| 6 | 288 | 736 | 39.13% | 448 |
-| 7 | 188 | 438 | 42.92% | 250 |
-| 8 | 188 | 369 | 50.95% | 181 |
-| **All** | **2,308** | **3,983** | **57.95%** | **1,675** |
+| 6 | 347 | 736 | 47.15% | 389 |
+| 7 | 191 | 438 | 43.61% | 247 |
+| 8 | 195 | 369 | 52.85% | 174 |
+| **All** | **2,394** | **3,983** | **60.11%** | **1,589** |
 
 ### Milestones for dependency paths
 
@@ -29,8 +29,26 @@ Count each sūtra number once, even if several results use it. These percentages
 | 30% | 1,195 | 0 |
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
-| 75% | 2,988 | 680 |
-| 100% | 3,983 | 1,675 |
+| 60% | 2,390 | 0 |
+| 70% | 2,789 | 395 |
+| 75% | 2,988 | 594 |
+| 80% | 3,187 | 793 |
+| 90% | 3,585 | 1,191 |
+| 100% | 3,983 | 1,589 |
+
+## Which individual results draw on all eight chapters?
+
+Among the selected theorems, **32** each reach at least one local proof in every chapter. Together their paths reach **213** different entries. The largest single set among them contains **126** entries.
+
+The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
+
+| Example result | Theorems with this set | Local proofs | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
+| [`Liquid.exact`](../Panini/Whole/LiquidRun.lean) | 8 | 104 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 14 |
+| [`Carrier.exact`](../Panini/Whole/CarrierClause.lean) | 4 | 100 | 59 | 8 | 7 | 7 | 9 | 4 | 4 | 2 |
+| [`Quench.exact`](../Panini/Whole/QuenchRun.lean) | 8 | 84 | 13 | 7 | 4 | 1 | 21 | 20 | 6 | 12 |
+| [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) | 4 | 75 | 29 | 7 | 11 | 1 | 5 | 10 | 1 | 11 |
 
 ## Selected theorems
 
@@ -626,6 +644,46 @@ Count each sūtra number once, even if several results use it. These percentages
 | Feminine ending and loss in the two readings of sūrya | [`YaWitness.losses`](../Panini/Whole/YaWitness.lean) | 2 |
 | When recitation counts as doing something wrong again | [`BenefitWitness.ledger_agrees`](../Panini/Whole/BenefitWitness.lean) | 1 |
 | When a stem vowel is lost while an augment survives | [`AoristWitness.loss_iff`](../Panini/Whole/AoristWitness.lean) | 1 |
+| Two case decisions and two contacts in a continuous sentence | [`Liquid.exact`](../Panini/Whole/LiquidRun.lean) | 104 |
+| The permitted inputs to the drinking construction | [`Liquid.progress`](../Panini/Whole/LiquidRun.lean) | 104 |
+| The object form leaves gender unresolved | [`Liquid.genders`](../Panini/Whole/LiquidRun.lean) | 104 |
+| All lexical and contextual inputs behind an unsegmented spelling | [`Liquid.recover`](../Panini/Whole/LiquidReplay.lean) | 104 |
+| Construct a grammatical input from the spelling and either gender | [`Liquid.replay`](../Panini/Whole/LiquidReplay.lean) | 104 |
+| Complete recognition without a proposed object or adverb | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) | 104 |
+| Which lexical choices are fixed by the complete spelling | [`Liquid.same`](../Panini/Whole/LiquidReplay.lean) | 104 |
+| Exactly four distinct spellings for every admitted input | [`Liquid.four`](../Panini/Whole/LiquidReplay.lean) | 104 |
+| Genitive measure and preservation of the first accent | [`MeasureTone.sound_complete`](../Panini/Whole/MeasureTone.lean) | 16 |
+| Resemblance to either parent and genitive evidence | [`KinMeasure.run_iff`](../Panini/Whole/KinMeasure.lean) | 24 |
+| Youth and qualification under two formation paths | [`YoungTone.exact_run`](../Panini/Whole/YoungTone.lean) | 10 |
+| Pupil suffix loss and the order of school names | [`SchoolTone.complete`](../Panini/Whole/SchoolTone.lean) | 45 |
+| Two high vowels across a glide or boundary | [`TurnTone.complete`](../Panini/Whole/TurnTone.lean) | 57 |
+| Apposition, genitive and final nasal loss | [`GoldTone.run_iff`](../Panini/Whole/GoldTone.lean) | 27 |
+| Genitive and vowel contraction before the accent of duty | [`DueTone.run_iff`](../Panini/Whole/DueTone.lean) | 18 |
+| Region and genitive conditions in names of games | [`PlayTone.run_iff`](../Panini/Whole/PlayTone.lean) | 17 |
+| Birth after twelve possible first members | [`RiderTone.sound_complete`](../Panini/Whole/RiderTone.lean) | 12 |
+| Village resident and proprietor readings | [`HamletTone.run_iff`](../Panini/Whole/HamletTone.lean) | 15 |
+| Ellipsis of miśra, vowel fusion and accent | [`WaterTone.complete`](../Panini/Whole/WaterTone.lean) | 12 |
+| Direction and school evidence through the nominative | [`DirectionName.complete`](../Panini/Whole/DirectionName.lean) | 13 |
+| Exclusion with pari or apa | [`MindTone.complete`](../Panini/Whole/MindTone.lean) | 30 |
+| Praise and comparison in cloth compounds | [`ClothTone.spoken_iff`](../Panini/Whole/ClothTone.lean) | 7 |
+| Genitive retention and the prohibition on a son compound | [`ChildTone.run_iff`](../Panini/Whole/ChildTone.lean) | 23 |
+| Association and vowel loss in five Indra pairs | [`DivineTone.sound_complete`](../Panini/Whole/DivineTone.lean) | 12 |
+| Pitch distinguishes overt and implicit mixture | [`MixedTone.complete`](../Panini/Whole/MixedTone.lean) | 8 |
+| Three positions of an ordinal in a possessive compound | [`NameTone.sound_complete`](../Panini/Whole/NameTone.lean) | 25 |
+| Two readings before vana and the spelling of its nasal | [`ForestTone.complete`](../Panini/Whole/ForestTone.lean) | 10 |
+| Nominal prefix accent and a relational restriction | [`AbhiTone.sound_complete`](../Panini/Whole/AbhiTone.lean) | 8 |
+| Possession, stem change and the pitch of saktha | [`ThighTone.complete`](../Panini/Whole/ThighTone.lean) | 25 |
+| Instrumental of the means or mind before a past participle | [`BodyCase.run_iff`](../Panini/Whole/BodyCase.lean) | 35 |
+| Retained case before a lexical name and the following vowel | [`DueCase.run_iff`](../Panini/Whole/DueCase.lean) | 10 |
+| Locative retention in the description of birth | [`TimeBirth.complete`](../Panini/Whole/TimeBirth.lean) | 21 |
+| Place and dye with the same feminine markers | [`GenderBase.sound_complete`](../Panini/Whole/GenderBase.lean) | 83 |
+| Alternatives for the last member of suhṛdaya | [`HeartWord.complete`](../Panini/Whole/HeartWord.lean) | 52 |
+| The role of water in a grinding construction | [`OneWord.sound_complete`](../Panini/Whole/OneWord.lean) | 44 |
+| Night and the availability of nasal insertion | [`NightWord.outputs_iff`](../Panini/Whole/NightWord.lean) | 14 |
+| Shared participation through naming and later contact | [`CompanionWord.exact_run`](../Panini/Whole/CompanionWord.lean) | 17 |
+| Varying the number of courses in an altar | [`SacredLength.sound_complete`](../Panini/Whole/SacredLength.lean) | 31 |
+| Keeping the genitive also activates the accent prohibition | [`ChildTone.retained_peak`](../Panini/Whole/ChildTone.lean) | 25 |
+| Why the proposal for yuvan cannot license kumāra | [`YoungTone.no_yuvan`](../Panini/Whole/YoungTone.lean) | 1 |
 
 ## What the numbers mean
 
