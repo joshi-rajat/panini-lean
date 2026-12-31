@@ -104,6 +104,17 @@ For *rājñaḥ* in one object construction, the choice between a singular
 genitive and a plural accusative depends on how the governing participle was formed.
 [Compare the two derivations](docs/whole-grammar.md#does-the-origin-of-a-participle-matter).
 
+### Can we read a whole phrase?
+
+For three fixed constructions, the [phrase reader](tools/Phrase.lean)
+accepts 196 joined spellings. It finds the construction and grammatical
+numbers from the string alone and replays one compatible derivation.
+[See what remains unknown](docs/whole-grammar.md#reading-a-joined-expression).
+
+```sh
+lake env lean --run tools/Phrase.lean -- devobālenaphalaṃpācayate
+```
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.

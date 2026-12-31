@@ -553,6 +553,38 @@ word order and an unaccented spelling convention. The earlier
 object implicit for the locus reading. The broader linguistic question
 of which readings are acceptable in a text remains open.
 
+## Reading a joined expression
+
+The [reader](../Panini/Whole/Phrases.lean) takes a continuous IAST string.
+The caller supplies no count, voice, or choice of construction.
+
+| Construction | Readings | Joined spellings |
+| --- | ---: | ---: |
+| Cooking in either voice | 18 | 40 |
+| Causative of cooking in either ending series | 54 | 120 |
+| Place of eating with two overt dependents | 27 | 36 |
+| Total | 99 | 196 |
+
+The vocabularies and word order make the three families distinguishable
+at the start of the string. Within each family the table has no repeated
+spelling. Lean proves that these tables account for every output of the
+corresponding derivations over raw inputs. It also constructs a compatible
+input for every row. The [replay proof](../Panini/Whole/PhraseReplay.lean)
+returns exactly one example for each admitted spelling and an empty list
+for every other string.
+
+```sh
+lake env lean --run tools/Phrase.lean -- bālaḥphalaṃpacati devobālenaphalaṃpācayate devadattasyaudanasyabhuktam
+lake env lean --run tools/Phrase.lean -- --check-all
+```
+
+The reader prints the nouns before their final junctions. For example,
+*devas* and *bālena* give *devobālena* in the second example.
+The replay uses three for a plural and a representative event for
+each ending series. The exact number of participants, beneficiary
+evidence and location links can vary. A string outside this small
+language may be perfectly grammatical Sanskrit.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

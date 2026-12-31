@@ -1,6 +1,6 @@
 # Connections between models
 
-2855 theorems link 457 modules, including 200 numbered modules. The list has 3563 checked pairs of dependencies, counting each theorem separately.
+2859 theorems link 460 modules, including 200 numbered modules. The list has 3567 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18412,6 +18412,30 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.Participants.generated` → `Panini.Whole.Participants.Data` → `Panini.Whole.Participants.Data.mk` → `Panini.Certified.Relations.Cue`
 - [Panini.Whole.Designation](../Panini/Whole/Designation.lean)  `Panini.Whole.Participants.generated` → `Panini.Whole.Designation.CaseFor`
+
+## [PhraseReplay](../Panini/Whole/PhraseReplay.lean)
+
+**`validates`**  Check every component of a supplied history without looking it up in the combined list.
+
+- [Panini.Whole.CookClause](../Panini/Whole/CookClause.lean)  `Panini.Whole.Phrases.validates` → `Panini.Whole.Phrases.Trail.reading` → `Panini.Whole.Cooking.History`
+- [Panini.Whole.MealPhrase](../Panini/Whole/MealPhrase.lean)  `Panini.Whole.Phrases.validates` → `Panini.Whole.Phrases.Trail.reading` → `Panini.Whole.Meal.Record`
+
+**`complete`**  A word belongs to the language of the supplied input exactly when a replayed history recovers a compatible reading.
+
+- [Panini.Whole.EndToEnd](../Panini/Whole/EndToEnd.lean)  `Panini.Whole.Phrases.complete` → `Panini.Whole.Phrases.verify` → `Panini.Whole.Frame.checkedNoun`
+- [Panini.Whole.Phrases](../Panini/Whole/Phrases.lean)  `Panini.Whole.Phrases.complete` → `Panini.Whole.Phrases.Fits`
+
+## [Phrases](../Panini/Whole/Phrases.lean)
+
+**`inverse`**  Across all three joined constructions, each supported spelling recovers one reading even when the family is not given.
+
+- [Panini.Whole.CookInverse](../Panini/Whole/CookInverse.lean)  `Panini.Whole.Phrases.inverse` → `Panini.Whole.Phrases.all` → `Panini.Whole.Cooking.all`
+- [Panini.Whole.MealInverse](../Panini/Whole/MealInverse.lean)  `Panini.Whole.Phrases.inverse` → `Panini.Whole.Phrases.all` → `Panini.Whole.Meal.Reading`
+
+**`unified`**  The same criterion characterizes the generated strings across raw counts, event evidence and all three interpretations.
+
+- [Panini.Whole.Counts](../Panini/Whole/Counts.lean)  `Panini.Whole.Phrases.unified` → `Panini.Whole.Frame.Counts`
+- [Panini.Whole.MealInverse](../Panini/Whole/MealInverse.lean)  `Panini.Whole.Phrases.unified` → `Panini.Whole.Meal.Reading`
 
 ## [Predicate](../Panini/Whole/Predicate.lean)
 

@@ -75,6 +75,8 @@ ROOTS = (
      "3.1.93 3.2.102 3.4.76 4.1.2 6.1.88 8.2.30 8.2.36 8.2.66 8.3.15 8.3.23 8.4.55 8.4.59"),
     ("Meal.shared", "Three recoverable numbers in the joined place phrase",
      "1.4.45 1.4.49 1.4.54 2.3.68 3.2.102 3.4.76"),
+    ("Phrases.complete", "From an unlabelled joined expression to a compatible replay",
+     "1.3.74 1.4.45 1.4.55 2.3.68 3.1.26 3.2.102 3.4.76 4.1.2 8.2.30"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
