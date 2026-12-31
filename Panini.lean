@@ -1,3 +1,13 @@
+import Panini.Whole.VerseContact
+import Panini.Whole.VerseCount
+import Panini.Whole.VerseLine
+import Panini.Whole.VerseSearch
+import Panini.Whole.VersePositions
+import Panini.Whole.VerseCollision
+import Panini.Whole.VerseTally
+import Panini.Whole.VerseExamples
+import Panini.Whole.VerseSlide
+import Panini.Whole.VerseSpelling
 import Panini.Whole.EchoPair
 import Panini.Whole.EchoAddress
 import Panini.Whole.EchoTracks

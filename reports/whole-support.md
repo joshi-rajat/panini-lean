@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 135 selected theorems have paths to 364 distinct local rule proofs among 3,983 catalog entries.
+The 140 selected theorems have paths to 369 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -141,6 +141,11 @@ Each row starts at a theorem. The [path table](whole-support.csv) gives one shor
 | At most one protraction of exactly three morae per repeated call | [`Echo.duration`](../Panini/Whole/EchoDuration.lean) | 21 |
 | Overlap of length and pitch readings for differing attitudes | [`Echo.compare`](../Panini/Whole/EchoPitch.lean) | 19 |
 | Recover phone spelling, stem, number and attitude with one replay | [`Echo.complete_reader`](../Panini/Whole/EchoAmbiguity.lean) | 19 |
+| Check the realized metre from the actual internal repetition boundary | [`Verse.scansion`](../Panini/Whole/VerseLine.lean) | 12 |
+| Count once to find every possible repetition site in order | [`Verse.identical`](../Panini/Whole/VersePositions.lean) | 12 |
+| No further metrical repetition from any resulting scan | [`Verse.finished`](../Panini/Whole/VersePositions.lean) | 12 |
+| When the two metrical readings differ about eligibility | [`Verse.disagreement`](../Panini/Whole/VerseTally.lean) | 12 |
+| All pairs of distinct verse positions giving one spelling | [`Verse.ambiguity`](../Panini/Whole/VerseSpelling.lean) | 12 |
 
 ## What the numbers mean
 

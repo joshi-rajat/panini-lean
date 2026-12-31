@@ -1750,6 +1750,49 @@ deliberately ambiguous grid have more than one SLP1 parse. These
 are tests of the interpretation and decoder, with no assertion
 that each parse is a lexical entry or an attested utterance.
 
+## Can one tell where a verse was filled?
+
+[Verse](../Panini/Whole/VerseSearch.lean) searches an arbitrary list of
+SLP1 chunks for one application of 8.1.6. Candidate particles have supplied
+lexical identities, incoming contours and recitation modes. Other chunks,
+including unmarked homographs, stay fixed. One repetition must complete
+an ṛc quarter. No combination of individually insufficient repetitions
+is licensed here.
+
+[The junction checks](../Panini/Whole/VerseContact.lean) distinguish
+the two original tokens from the sequence used in counting syllables.
+Connected *upa + upa* gives *upopa*. Its *o* belongs to both constituents
+and is pronounced once. The ṣatva and tuk views retain the original
+*a* and *u*. For *sam + sam*, the first *m* gives anusvāra before *s*
+with no corresponding nasal substitute. The *d* of *ud* remains voiced.
+The pre-junction copies have their own accent tracks, with the second low.
+The model fixes the outer boundaries and omits post-merger pitch and other
+independent phonetic operations. Separate scansion retains both tokens.
+
+The earlier one-syllable reading in B181 agrees except for separately
+scanned *upa* with a deficit of one or two. It accepts a one-syllable
+deficit, while [the recitation-sensitive test](../Panini/Whole/VerseTally.lean)
+requires two. [Counting the original line once](../Panini/Whole/VersePositions.lean)
+recovers all the positions in the same order as full derivation. Each
+position occurs at most once. Each successful output reaches the target
+and admits no further metrical repetition at that target.
+
+[Verse.ambiguity](../Panini/Whole/VerseSpelling.lean) characterizes two
+different valid sites in one input, ignoring accents. With scan-unit
+boundaries, the results agree exactly when both readings are separate
+and the two particles and all intervening units have the same spelling.
+After removing boundaries, the sites must use the same particle and
+each must produce two literal copies. The intervening letters must
+spell zero or more copies of the same particle, regardless of how
+they are divided. In particular *prapra pra pra* and *pra pra prapra*
+are distinguishable only while the boundaries are visible.
+
+Run `lake env lean --run tools/Verse.lean` for examples. The
+`--check-all` test checks 2,304 synthetic inputs and the position
+search on a 1,000-token line. Among 450 two-site cases, 8 give the same
+sequence of scan units and 35 the same continuous spelling. These are
+controlled tests of the stated model.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

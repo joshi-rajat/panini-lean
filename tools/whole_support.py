@@ -288,6 +288,16 @@ ROOTS = (
      "8.1.1 8.1.2 8.1.3 8.1.8 8.2.95 8.2.103"),
     ("Echo.complete_reader", "Recover phone spelling, stem, number and attitude with one replay",
      "2.3.47 6.1.198 8.1.1 8.1.2 8.1.3 8.1.8 8.2.95 8.2.103"),
+    ("Verse.scansion", "Check the realized metre from the actual internal repetition boundary",
+     "6.1.84 6.1.85 6.1.86 6.1.87 8.1.1 8.1.2 8.1.3 8.1.6 8.2.39 8.3.23 8.4.58 8.4.59"),
+    ("Verse.identical", "Count once to find every possible repetition site in order",
+     "6.1.87 8.1.6 8.3.23"),
+    ("Verse.finished", "No further metrical repetition from any resulting scan",
+     "6.1.87 8.1.6"),
+    ("Verse.disagreement", "When the two metrical readings differ about eligibility",
+     "6.1.87 8.1.6"),
+    ("Verse.ambiguity", "All pairs of distinct verse positions giving one spelling",
+     "6.1.87 8.1.6 8.3.23"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
