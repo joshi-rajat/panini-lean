@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 862 selected theorems have paths to 2678 distinct local rule proofs among 3,983 catalog entries.
+The 869 selected theorems have paths to 2678 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -964,6 +964,13 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Every entitled decision on ik has a surface form | [`WordContact.realized_ik`](../Panini/Whole/WordContact.lean) | 19 |
 | One or three results on the seven ik endings | [`WordContact.ik_count`](../Panini/Whole/WordContact.lean) | 19 |
 | The three spellings are distinct | [`WordContact.distinct_ik`](../Panini/Whole/WordContact.lean) | 19 |
+| General designation outcomes on an analyzed particle or singular address | [`ContinueO.shapes`](../Panini/Whole/ContinueO.lean) | 2 |
+| Exact protected and pending alternatives from the common boundary procedure | [`ContinueO.actions`](../Panini/Whole/ContinueO.lean) | 4 |
+| Handoff to the o rule family yields a complete surface | [`ContinueO.complete_branch`](../Panini/Whole/ContinueO.lean) | 5 |
+| Soundness and completeness of both branches after handoff | [`ContinueO.checked`](../Panini/Whole/ContinueO.lean) | 9 |
+| Agreement between the combined and specialized two-word procedures | [`ContinueO.agreement`](../Panini/Whole/ContinueO.lean) | 11 |
+| Existence of an output exactly on the admitted inputs | [`ContinueO.productive`](../Panini/Whole/ContinueO.lean) | 9 |
+| Exactly when two different spellings remain after the pending action | [`ContinueO.distinguish`](../Panini/Whole/ContinueO.lean) | 11 |
 
 ## What the numbers mean
 

@@ -3545,6 +3545,26 @@ Run `lake env lean --run tools/WordContact.lean` for the contrast.
 Add `--check-all` to test 546 tagged boundaries, Vedic *āṅ* against
 plain *ā* before all 13 vowels and the three *uñ* readings.
 
+## Completing an open o boundary
+
+The [combined derivation](../Panini/Whole/ContinueO.lean) takes the
+previous boundary decisions for particles ending in *o* and singular
+addresses derived from short *u*. It uses the actual ending and the
+identity of the following word. A protected *o* stays in place. The
+open branch goes to 6.1.109 or 6.1.78 in the [specialized procedure](../Panini/Whole/ProtectedO.lean).
+
+For every request, including rejected requests, the two procedures
+agree on membership of each pair of designation and full spelling.
+They can enumerate the results in opposite orders. Two distinct
+spellings occur exactly for an admitted singular address before
+non-Vedic *iti*. For example, *vāyo iti* and *vāyaviti* are both
+available there. Only *vāyaviti* remains for Vedic *iti*.
+
+The input domain and stopping point are those of the specialized
+procedure. This covers *iti*, *idam* and *atra*, before any later
+loss of *v*. Other kinds of pending boundary still need their own
+continuations.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

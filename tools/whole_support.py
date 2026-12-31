@@ -1743,6 +1743,20 @@ ROOTS = (
      "1.1.9 1.1.11 1.1.12 1.1.13 1.1.14 1.1.15 1.1.16 1.1.17 1.1.18 1.1.19 1.1.50 1.1.69 1.1.71 1.4.109 6.1.72 6.1.77 6.1.101 6.1.125 6.1.126"),
     ("WordContact.distinct_ik", "The three spellings are distinct",
      "1.1.9 1.1.11 1.1.12 1.1.13 1.1.14 1.1.15 1.1.16 1.1.17 1.1.18 1.1.19 1.1.50 1.1.69 1.1.71 1.4.109 6.1.72 6.1.77 6.1.101 6.1.125 6.1.126"),
+    ("ContinueO.shapes", "General designation outcomes on an analyzed particle or singular address",
+     "2.3.49 7.3.108"),
+    ("ContinueO.actions", "Exact protected and pending alternatives from the common boundary procedure",
+     "2.3.49 6.1.125 6.1.126 7.3.108"),
+    ("ContinueO.complete_branch", "Handoff to the o rule family yields a complete surface",
+     "2.3.49 6.1.78 6.1.109 6.1.125 7.3.108"),
+    ("ContinueO.checked", "Soundness and completeness of both branches after handoff",
+     "1.3.2 1.3.9 2.3.49 6.1.69 6.1.78 6.1.109 6.1.125 6.1.126 7.3.108"),
+    ("ContinueO.agreement", "Agreement between the combined and specialized two-word procedures",
+     "1.1.15 1.1.16 1.3.2 1.3.9 2.3.49 6.1.69 6.1.78 6.1.109 6.1.125 6.1.126 7.3.108"),
+    ("ContinueO.productive", "Existence of an output exactly on the admitted inputs",
+     "1.3.2 1.3.9 2.3.49 6.1.69 6.1.78 6.1.109 6.1.125 6.1.126 7.3.108"),
+    ("ContinueO.distinguish", "Exactly when two different spellings remain after the pending action",
+     "1.1.15 1.1.16 1.3.2 1.3.9 2.3.49 6.1.69 6.1.78 6.1.109 6.1.125 6.1.126 7.3.108"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

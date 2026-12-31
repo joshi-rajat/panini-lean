@@ -1,6 +1,6 @@
 # Connections between models
 
-4867 theorems link 993 modules, including 200 numbered modules. The list has 5832 checked pairs of dependencies, counting each theorem separately.
+4869 theorems link 994 modules, including 200 numbered modules. The list has 5834 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -20457,6 +20457,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.MealPhrase](../Panini/Whole/MealPhrase.lean)  `Panini.Whole.Order.location_prefix` → `Panini.Whole.Meal.Input`
 - [Panini.Whole.Schedules](../Panini/Whole/Schedules.lean)  `Panini.Whole.Order.location_prefix` → `Panini.Whole.Order.RestoresPair` → `Panini.Whole.Stages.both`
+
+## [ContinueO](../Panini/Whole/ContinueO.lean)
+
+**`actions`**  The common boundary procedure returns exactly the live branches of the specialized derivation.
+
+- [Panini.Whole.ProtectedO](../Panini/Whole/ProtectedO.lean)  `Panini.Whole.ContinueO.actions` → `Panini.Whole.ProtectedO.Domain`
+- [Panini.Whole.WordContact](../Panini/Whole/WordContact.lean)  `Panini.Whole.ContinueO.actions` → `Panini.Whole.WordContact.Action`
+
+**`checked`**  Completing the pending junction and reading the protected branch yields exactly the designated histories and both full words.
+
+- [Panini.Whole.ProtectedO](../Panini/Whole/ProtectedO.lean)  `Panini.Whole.ContinueO.checked` → `Panini.Whole.ProtectedO.Domain`
+- [Panini.Whole.WordContact](../Panini/Whole/WordContact.lean)  `Panini.Whole.ContinueO.checked` → `Panini.Whole.WordContact.Decision`
 
 ## [Contrast](../Panini/Whole/Contrast.lean)
 
