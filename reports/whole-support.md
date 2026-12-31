@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 430 selected theorems have paths to 1986 distinct local rule proofs among 3,983 catalog entries.
+The 476 selected theorems have paths to 2118 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,15 +10,15 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 156 | 351 | 44.44% | 195 |
-| 2 | 94 | 268 | 35.07% | 174 |
-| 3 | 118 | 631 | 18.70% | 513 |
+| 1 | 223 | 351 | 63.53% | 128 |
+| 2 | 130 | 268 | 48.51% | 138 |
+| 3 | 128 | 631 | 20.29% | 503 |
 | 4 | 628 | 635 | 98.90% | 7 |
-| 5 | 392 | 555 | 70.63% | 163 |
-| 6 | 266 | 736 | 36.14% | 470 |
-| 7 | 154 | 438 | 35.16% | 284 |
-| 8 | 178 | 369 | 48.24% | 191 |
-| **All** | **1,986** | **3,983** | **49.86%** | **1,997** |
+| 5 | 393 | 555 | 70.81% | 162 |
+| 6 | 275 | 736 | 37.36% | 461 |
+| 7 | 161 | 438 | 36.76% | 277 |
+| 8 | 180 | 369 | 48.78% | 189 |
+| **All** | **2,118** | **3,983** | **53.18%** | **1,865** |
 
 ### Milestones for dependency paths
 
@@ -28,9 +28,9 @@ Count each sūtra number once, even if several results use it. These percentages
 | 20% | 797 | 0 |
 | 30% | 1,195 | 0 |
 | 40% | 1,594 | 0 |
-| 50% | 1,992 | 6 |
-| 75% | 2,988 | 1,002 |
-| 100% | 3,983 | 1,997 |
+| 50% | 1,992 | 0 |
+| 75% | 2,988 | 870 |
+| 100% | 3,983 | 1,865 |
 
 ## Selected theorems
 
@@ -466,6 +466,52 @@ Count each sūtra number once, even if several results use it. These percentages
 | Consonant repetition after a vowel with school-specific choices | [`CopyStop.complete`](../Panini/Whole/CopyStop.lean) | 6 |
 | Dental alternatives in ud with sthā or stambh | [`LastContact.sound_complete`](../Panini/Whole/LastContact.lean) | 6 |
 | Inflecting ṣaṣ before a noun and resolving the dental contact | [`DentalJoin.complete`](../Panini/Whole/DentalJoin.lean) | 16 |
+| Actual agent expression and case choice for each of two nominal occurrences | [`Sight.names`](../Panini/Whole/SightRoles.lean) | 17 |
+| Two nouns and a present predicate with either participant as agent | [`Sight.exact`](../Panini/Whole/SightSentence.lean) | 36 |
+| Both directions of admission for either role assignment | [`Sight.progress`](../Panini/Whole/SightSentence.lean) | 36 |
+| Exactly which spellings allow the participants to exchange roles | [`Sight.reversal`](../Panini/Whole/SightRead.lean) | 36 |
+| Different number categories force a unique agent | [`Sight.verb_decides`](../Panini/Whole/SightRead.lean) | 36 |
+| Existence of an ambiguous sentence from the input alone | [`Sight.criterion`](../Panini/Whole/SightCriterion.lean) | 36 |
+| Complete role ambiguity test after one successful reading | [`Sight.every`](../Panini/Whole/SightTest.lean) | 36 |
+| Grade and cluster tests on kṛ and hṛ before three suffixes | [`VowelScope.complete`](../Panini/Whole/VowelScope.lean) | 14 |
+| Protected final o and the contact before iti | [`ProtectedO.realized`](../Panini/Whole/ProtectedO.lean) | 10 |
+| Ghu designation feeding the imperative before hi | [`GhuScope.sound_complete`](../Panini/Whole/GhuScope.lean) | 26 |
+| Pronoun status into actual plural affix competition | [`PronounVeto.complete`](../Panini/Whole/PronounVeto.lean) | 17 |
+| Optional designation and outer ending on a compound | [`OptionScope.complete`](../Panini/Whole/OptionScope.lean) | 22 |
+| Replacement site in active blessings | [`TargetChoice.path_exact`](../Panini/Whole/TargetChoice.lean) | 11 |
+| Visibility of the lost singular ending on ahan | [`InheritLoss.run_iff`](../Panini/Whole/InheritLoss.lean) | 16 |
+| Patronymic scope and suffix loss | [`SpanChoice.complete`](../Panini/Whole/SpanChoice.lean) | 11 |
+| Desiderative eligibility and the intervening material for eight roots | [`KitSan.run_iff`](../Panini/Whole/KitSan.lean) | 7 |
+| Denial of kit and grade in seven seṭ pairings | [`KitBlock.forms_iff`](../Panini/Whole/KitBlock.lean) | 5 |
+| Register and pitch exceptions in timed samples | [`AccentQuantity.complete`](../Panini/Whole/AccentQuantity.lean) | 7 |
+| Eligibility of ati and nis compounds with long final members | [`StemEligibility.run_iff`](../Panini/Whole/StemEligibility.lean) | 5 |
+| Two occurrences to a surviving dual across case rows | [`PairSurvivor.run_iff`](../Panini/Whole/PairSurvivor.lean) | 13 |
+| Kinship and the odana exception through a surviving dual | [`FamilySurvivor.run_iff`](../Panini/Whole/FamilySurvivor.lean) | 7 |
+| Five roots with prefix conditions and active or middle endings | [`PrefixVoice.run_iff`](../Panini/Whole/PrefixVoice.lean) | 24 |
+| Third singular forms of kram and the role of its preverb | [`StrideVoice.exact`](../Panini/Whole/StrideVoice.lean) | 24 |
+| Voice through paired finite endings for six roots | [`SanVoice.sound_complete`](../Panini/Whole/SanVoice.lean) | 22 |
+| Future insertion and second-person endings | [`SpecialVoice.complete`](../Panini/Whole/SpecialVoice.lean) | 14 |
+| Gender and stem designation through plural cells of śrī, bhrū and strī | [`StrongName.sound_complete`](../Panini/Whole/StrongName.lean) | 15 |
+| Measure compounds through their initial sounds and case | [`MeasureJoin.complete`](../Panini/Whole/MeasureJoin.lean) | 9 |
+| Boundary readings through a compound or separate ablative | [`LimitJoin.complete`](../Panini/Whole/LimitJoin.lean) | 27 |
+| Descriptive kta compounds after case selection | [`PartJoin.sound_complete`](../Panini/Whole/PartJoin.lean) | 18 |
+| Departure through ending loss or retention in compounds | [`SourceJoin.run_iff`](../Panini/Whole/SourceJoin.lean) | 16 |
+| Comparison with a genitive through pitch selection | [`ChargeJoin.run_iff`](../Panini/Whole/ChargeJoin.lean) | 21 |
+| Resolving mahat before the compound ending | [`PraiseJoin.exact_run`](../Panini/Whole/PraiseJoin.lean) | 34 |
+| Half and genitive readings against the same whole | [`HalfJoin.derivation_iff`](../Panini/Whole/HalfJoin.lean) | 42 |
+| Mutual combat through the surviving compound ending | [`BattleJoin.exact_run`](../Panini/Whole/BattleJoin.lean) | 9 |
+| Svasti and ordinary blessings with four head lemmas | [`AddressCase.sound_complete`](../Panini/Whole/AddressCase.lean) | 8 |
+| Genitive and locative of distinct individuals | [`SeparationCase.complete`](../Panini/Whole/SeparationCase.lean) | 11 |
+| Lunar suffix loss through agreement and outer case | [`StarCase.complete`](../Panini/Whole/StarCase.lean) | 26 |
+| Tree, grass and grain pairs through the choice of number | [`GroupCount.sound_complete`](../Panini/Whole/GroupCount.lean) | 11 |
+| Gender and inflection of padma and śaṅkha | [`GroupGender.exact`](../Panini/Whole/GroupGender.lean) | 6 |
+| Accusatives of simplex idam and etad with discourse evidence | [`EnaStem.complete`](../Panini/Whole/EnaStem.lean) | 8 |
+| Substitution in han with and without āṅ | [`HanStem.sound_complete`](../Panini/Whole/HanStem.lean) | 16 |
+| Effective plural descent names after suffix loss | [`LineageLoss.sound_complete`](../Panini/Whole/LineageLoss.lean) | 9 |
+| Separate and coordinated descent names through affix loss | [`PairLoss.sound_complete`](../Panini/Whole/PairLoss.lean) | 22 |
+| Third plural aorists through ending replacement and augment choice | [`SignLoss.run_iff`](../Panini/Whole/SignLoss.lean) | 16 |
+| Retaining the outer ending on two indeclinable compound types | [`EndingLoss.complete`](../Panini/Whole/EndingLoss.lean) | 17 |
+| Third-person middle forms of adhi with iṅ and a linked prohibition | [`StudyStem.output_iff`](../Panini/Whole/StudyStem.lean) | 16 |
 
 ## What the numbers mean
 

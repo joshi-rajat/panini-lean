@@ -186,6 +186,11 @@ repetition](Panini/Whole/TripReplay.lean), a written pair of identical
 forms can describe any number of episodes from two upward. Lean checks
 a reader that can build a matching history for every permitted count.
 
+Who sees whom in *rājānau bālau paśyataḥ*? With two kings and two
+boys, the [three-word reader](Panini/Whole/SightExamples.lean) permits
+either group as the subject. With one king and one boy the noun
+endings settle it. [See the criterion and examples](docs/whole-grammar.md#who-sees-whom).
+
 See [which local proofs support the connected derivations](reports/whole-support.md).
 The table traces Lean dependencies. The remaining work includes the
 interactions outside these examples and independent Sanskrit review.

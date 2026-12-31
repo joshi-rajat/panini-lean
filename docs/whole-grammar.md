@@ -2875,6 +2875,61 @@ conditions. [DentalJoin](../Panini/Whole/DentalJoin.lean) first generates
 the neighboring noun and then checks the dental contact. Each of these
 proofs specifies a restricted set of roots, meanings or environments.
 
+## Who sees whom?
+
+Hold the two noun entries and the two groups of referents fixed.
+Write the words separately with the form each would have at pause.
+Keep the noun order, allow either group to be the agent, and let the
+verb express the agent. In this small active construction both a
+wrong case and a wrong verbal ending can make a reading impossible.
+
+| Constructed test | Which group sees the other? |
+| --- | --- |
+| *rājā bālam paśyati* | The king |
+| *rājānam bālaḥ paśyati* | The boy |
+| *rājānau bālau paśyataḥ* | Either the two kings or the two boys |
+| *rājānau bālau paśyati* | Neither reading has a matching verb |
+| *rājānaḥ bālān paśyanti* | The kings |
+
+The third row allows both readings because the dual forms of both
+nouns are the same in the nominative and accusative, and the verb
+agrees with either group. This also explains why the fourth row fails.
+
+[The criterion](../Panini/Whole/SightTest.lean) applies to **every
+accepted triple** in the model. A second reading exists exactly when
+both groups have two members, or both nouns are neuter and the
+groups share a grammatical number. Three and five count as the same
+number for this purpose. With three kings and five boys the agreement
+alone would fit either group, but the noun cases distinguish them.
+
+[Roles](../Panini/Whole/SightRoles.lean) derives the cases from prior
+expression of the agent. [The sentence generator](../Panini/Whole/SightSentence.lean)
+uses the very same agent for the third-person ending and applies the
+pause change to final *s*. [The inverse](../Panini/Whole/SightRead.lean)
+tests both assignments. [The noun proof](../Panini/Whole/SightCriterion.lean)
+eliminates the spelling test using the two families of paradigms.
+
+The vocabulary permits ordinary masculine and neuter short-a nouns
+over the supported alphabet and six alternating stems. Predicates
+are the transitive readings of seeing, drinking and crossing in the
+active present. Two distinct participants, the time and the lexical
+analyses are supplied. The theorem tests grammatical agreement in this
+fragment. It does not infer who could plausibly drink or see whom,
+or handle connected pronunciation. These examples are constructed.
+Run `lake env lean --run tools/Sight.lean` to inspect the readings.
+
+### Earlier inputs that change the result
+
+Chapter 1 and 2 extensions bring designation, voice, compound and
+case choices to later stages of a derivation. For example
+[InheritLoss](../Panini/Whole/InheritLoss.lean) compares two ways an
+ending can disappear on *ahan*. [SanVoice](../Panini/Whole/SanVoice.lean)
+checks voice across a source and a derived verb. [SourceJoin](../Panini/Whole/SourceJoin.lean)
+follows the source relation through retention or deletion in a compound.
+[LineageLoss](../Panini/Whole/LineageLoss.lean) carries plural evidence
+to the actual surviving family stem. The examples use separate scopes
+and exclude other lexical and contextual alternatives.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
