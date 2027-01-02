@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,340 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,344 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -31,7 +31,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 1.1 | 75 | 75 | 100.00% | 0 | 18 | [`DeclFollow.exact`](../Panini/Whole/DeclFollow.lean) |
 | 1.2 | 73 | 73 | 100.00% | 0 | 18 | [`RetentionWindow.grade_iff`](../Panini/Whole/RetentionWindow.lean) |
 | 1.3 | 93 | 93 | 100.00% | 0 | 33 | [`VerbVoiceSelection.simple_iff`](../Panini/Whole/VerbVoiceSelection.lean) |
-| 1.4 | 110 | 110 | 100.00% | 0 | 51 | [`DeclFollow.exact`](../Panini/Whole/DeclFollow.lean) |
+| 1.4 | 110 | 110 | 100.00% | 0 | 58 | [`DeclInfer.exact`](../Panini/Whole/DeclInfer.lean) |
 | 2.1 | 72 | 72 | 100.00% | 0 | 30 | [`CaseHead.exact_run`](../Panini/Whole/CaseHead.lean) |
 | 2.2 | 38 | 38 | 100.00% | 0 | 18 | [`CompoundJoinOrder.orders_iff`](../Panini/Whole/CompoundJoinOrder.lean) |
 | 2.3 | 73 | 73 | 100.00% | 0 | 18 | [`CellEvidence.bound`](../Panini/Whole/CellEvidenceRead.lean) |
@@ -63,19 +63,20 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **127** each reach at least one local proof in every chapter. Together their paths reach **280** different entries. The largest single set among them contains **219** entries.
+Among the selected theorems, **131** each reach at least one local proof in every chapter. Together their paths reach **280** different entries. The largest single set among them contains **226** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
 | Example result | Theorems with this set | Local proofs | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [`DeclStory.exact`](../Panini/Whole/DeclStory.lean) | 3 | 226 | 85 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
 | [`DeclFollow.exact`](../Panini/Whole/DeclFollow.lean) | 1 | 219 | 78 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
 | [`TripFord.complete`](../Panini/Whole/TripFord.lean) | 1 | 152 | 64 | 9 | 19 | 7 | 9 | 13 | 12 | 19 |
 | [`TripContinuous.run_iff`](../Panini/Whole/TripContinuous.lean) | 3 | 130 | 64 | 9 | 8 | 7 | 9 | 9 | 9 | 15 |
 | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) | 2 | 121 | 15 | 7 | 15 | 7 | 31 | 21 | 9 | 16 |
 | [`DeclRecover.determine`](../Panini/Whole/DeclRecover.lean) | 3 | 121 | 27 | 7 | 15 | 1 | 22 | 22 | 9 | 18 |
-| [`DeclResolve.exact`](../Panini/Whole/DeclResolve.lean) | 4 | 114 | 34 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
+| [`DeclResolve.exact`](../Panini/Whole/DeclResolve.lean) | 5 | 114 | 34 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`DeclIntent.complete`](../Panini/Whole/DeclIntent.lean) | 5 | 112 | 32 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`DeclPair.preserves`](../Panini/Whole/DeclPair.lean) | 1 | 109 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 20 |
 | [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 20 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
@@ -1438,6 +1439,10 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Resolving roles before lexical expansion produces exactly the ranked reader's analyses on every valid schedule. | [`DeclPrune.generate`](../Panini/Whole/DeclPrune.lean) | 114 |
 | With the catalog priority, allowing only winning objects to mediate location gives the same indexed analyses even for cyclic event graphs. | [`DeclFeedback.exact`](../Panini/Whole/DeclFeedback.lean) | 114 |
 | Two complete passes in arbitrary orders settle the event roles for every reading of the clause under the catalog priority. | [`DeclSettle.exact`](../Panini/Whole/DeclSettle.lean) | 114 |
+| Every complete sequence of effective role changes from blank labels gives precisely the readings of the indexed text parser. | [`DeclChanges.exact`](../Panini/Whole/DeclChanges.lean) | 114 |
+| The sighting's patient must keep its actual identity in a third event whose roles settle under every maximal update sequence and whose text replays under every contact schedule. | [`DeclStory.exact`](../Panini/Whole/DeclStory.lean) | 226 |
+| Read the three texts without specifying the traveler, episode count, final controller or mention sequence, retaining exactly the histories with linked identities. | [`DeclStory.recover`](../Panini/Whole/DeclStory.lean) | 226 |
+| Infer the sighting's patient jointly with the traveler, episode count and third-clause analysis without assuming any of those choices. | [`DeclInfer.exact`](../Panini/Whole/DeclInfer.lean) | 226 |
 
 ## What the numbers mean
 

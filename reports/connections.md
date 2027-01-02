@@ -1,6 +1,6 @@
 # Connections between models
 
-5331 theorems link 1120 modules, including 200 numbered modules. The list has 6369 checked pairs of dependencies, counting each theorem separately.
+5336 theorems link 1123 modules, including 200 numbered modules. The list has 6374 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21271,6 +21271,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclEcho](../Panini/Whole/DeclEcho.lean)  `Panini.Whole.DeclBound.attained` → `Panini.Whole.DeclEcho.ambiguity`
 - [Panini.Whole.DeclInverse](../Panini/Whole/DeclInverse.lean)  `Panini.Whole.DeclBound.attained` → `Panini.Whole.DeclInverse.Realizes`
 
+## [DeclChanges](../Panini/Whole/DeclChanges.lean)
+
+**`bounded`**  In any update order from empty labels the event can change at most twice per roster entry.
+
+- [Panini.Whole.DeclFeedback](../Panini/Whole/DeclFeedback.lean)  `Panini.Whole.DeclChanges.bounded` → `Panini.Whole.DeclChanges.start` → `Panini.Whole.DeclFeedback.State`
+- [Panini.Whole.DeclSettle](../Panini/Whole/DeclSettle.lean)  `Panini.Whole.DeclChanges.bounded` → `Panini.Whole.DeclSettle.pass`
+
+**`exact`**  Arbitrarily ordered changes terminate and recover the parser's selected assignments without scheduled passes.
+
+- [Panini.Whole.DeclResolve](../Panini/Whole/DeclResolve.lean)  `Panini.Whole.DeclChanges.exact` → `Panini.Whole.DeclResolve.Resolved`
+- [Panini.Whole.DeclSettle](../Panini/Whole/DeclSettle.lean)  `Panini.Whole.DeclChanges.exact` → `Panini.Whole.DeclCycle.finalRole.eq_1`
+
 ## [DeclChunk](../Panini/Whole/DeclChunk.lean)
 
 **`continuation`**  The single nominal reader inverts an actual step of the contact pass with any encodable continuation.
@@ -21394,6 +21406,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclLine](../Panini/Whole/DeclLine.lean)  `Panini.Whole.DeclIdentity.complete` → `Panini.Whole.DeclLine.Frame`
 - [Panini.Whole.VerbTail](../Panini/Whole/VerbTail.lean)  `Panini.Whole.DeclIdentity.complete` → `Panini.Whole.VerbTail.read`
+
+## [DeclInfer](../Panini/Whole/DeclInfer.lean)
+
+**`exact`**  Every inferred patient recovers a compatible journey and a complete assignment of roles and mentions.
+
+- [Panini.Whole.DeclStory](../Panini/Whole/DeclStory.lean)  `Panini.Whole.DeclInfer.exact` → `Panini.Whole.DeclStory.History`
+- [Panini.Whole.TripFord](../Panini/Whole/TripFord.lean)  `Panini.Whole.DeclInfer.exact` → `Panini.Whole.TripFord.Report`
 
 ## [DeclIntent](../Panini/Whole/DeclIntent.lean)
 
@@ -21787,6 +21806,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.DeclStops.fromM_a` → `Panini.Certified.ConsonantChoice.Contact`
 - [Panini.Certified.Sibilants](../Panini/Certified/Sibilants.lean)  `Panini.Whole.DeclStops.fromM_a` → `Panini.Certified.Sibilants.Hal`
+
+## [DeclStory](../Panini/Whole/DeclStory.lean)
+
+**`exact`**  Third-clause role updates and contact schedules preserve the shared referent and lexical evidence recovered from a journey and sighting.
+
+- [Panini.Whole.DeclChanges](../Panini/Whole/DeclChanges.lean)  `Panini.Whole.DeclStory.exact` → `Panini.Whole.DeclStory.Settled` → `Panini.Whole.DeclChanges.Changes`
+- [Panini.Whole.TripFord](../Panini/Whole/TripFord.lean)  `Panini.Whole.DeclStory.exact` → `Panini.Whole.TripFord.Input`
+
+**`recover`**  Each returned interval of episode counts is paired with a resolved analysis of the third line.
+
+- [Panini.Whole.DeclRosterFilter](../Panini/Whole/DeclRosterFilter.lean)  `Panini.Whole.DeclStory.recover` → `Panini.Whole.DeclResolve.get` → `Panini.Whole.DeclRosterFilter.get`
+- [Panini.Whole.TripFord](../Panini/Whole/TripFord.lean)  `Panini.Whole.DeclStory.recover` → `Panini.Whole.TripFord.Input`
 
 ## [DeclSupply](../Panini/Whole/DeclSupply.lean)
 

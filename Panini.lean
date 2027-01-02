@@ -1,3 +1,6 @@
+import Panini.Whole.DeclInfer
+import Panini.Whole.DeclStory
+import Panini.Whole.DeclChanges
 import Panini.Whole.DeclSettle
 import Panini.Whole.DeclFeedback
 import Panini.Whole.DeclCycle

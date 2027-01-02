@@ -4443,6 +4443,48 @@ the objects. The second settles every remaining role. Extra visits
 cannot change the answers. Even in the catalog order a location
 visited before its supporting object can need the second pass.
 
+We can also start with no roles and repeatedly pick **any** participant
+whose current label needs changing. [DeclChanges](../Panini/Whole/DeclChanges.lean)
+proves that at most **2n actual changes** are possible for a roster of
+*n* entries. A winning object never loses that role. A location can
+therefore become available but cannot disappear. Once a role has been
+written it can need at most one correction. Idle visits do not count.
+The executable procedure records the participant changed at each step.
+
+## Can the third clause tell us who was seen?
+
+[DeclStory](../Panini/Whole/DeclStory.lean) replaces the free exchange
+of identities in the earlier three-clause experiment with an explicit
+event roster. It checks the actual person or group as well as the name.
+[DeclInfer](../Panini/Whole/DeclInfer.lean) then removes the sighting's
+patient from the input. Here is a test in which the spelling never changes.
+
+| Observation | Text |
+| --- | --- |
+| Journey | *gomatīpprakṛtyabhojaṃbhojav̐vrajati* |
+| Sighting | *gomattyavatārampaśyati* |
+| Third clause | *avatārovastāramatrapaśyati* |
+
+Participants 7 and 8 both carry the name *avatāra*. Either could be
+the actor in the third clause. Its first mention must be the participant
+seen in the second clause. The earlier journey and sighting share one
+traveler, and in this reading the observer cannot also be the person seen.
+
+| Evidence for the traveler | Possible people seen |
+| --- | --- |
+| 4 | 7 or 8 |
+| 7 | 8 |
+| 8 | 7 |
+
+There is a general test behind these examples. Take any two successful
+readings of the same input. Keep the traveler and episode count from
+the first. Take the person seen and the entire third-clause reading
+from the second. The combination works **exactly when the traveler
+and the person seen are different**. The proof keeps the earlier journey
+itself, including its schedule. It also checks that the new clause can
+be generated in every permissible order of its nominal contacts, and
+that every sequence of role changes run to completion gives its roles.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
