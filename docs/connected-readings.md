@@ -64,3 +64,25 @@ checks the specific priority between 6.2.173 and 174.
 of earlier accent proposals on dependent pitch. [DispositionName](../Panini/Whole/DispositionName.lean)
 shows when two Vedic histories can be distinguished by accent.
 The comparisons leave open conflicts across these groups.
+
+## Does the same vowel always signal the same suffix?
+
+For a masculine tool or site name with *ā* and *khan*, the
+[Kāśikā on 3.3.125](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.125.htm)
+gives two alternatives followed by four supplements. The
+[declension proof](../Panini/Whole/ToolNames.lean) uses the deleted
+marker to distinguish *ākhanaḥ* from *ākhānaḥ*. It tests all six names
+and the twelve results at pause for the ablative singular. With *ud* and
+*añc*, a water context instead blocks both *gha* and *ghañ*. The remaining
+*lyuṭ* route must pass its own test. For an arbitrary positive count the
+proof recovers the water condition and the required nasal marking from
+the surviving history. This inversion uses the recorded source of the
+word. It assumes the lexical identification of the two vessel stems.
+
+The [preverb](../Panini/Whole/PreverbReadings.lean) and
+[adverbial](../Panini/Whole/AdverbialChoice.lean) derivations follow
+the meaning of the base through a change or loss of its suffix.
+[ItArbitration](../Panini/Whole/ItArbitration.lean) derives choices about
+inserting *iṭ*, including vetoes and exceptions. [NamedSut](../Panini/Whole/NamedSut.lean)
+checks how grade and the change of *c* to *k* feed the accent test for
+*pāka*. Each of these arguments uses its own domain of analyzed inputs.
