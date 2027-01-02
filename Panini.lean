@@ -1,3 +1,4 @@
+import Panini.Whole.DeclUniform
 import Panini.Whole.DeclReportTests
 import Panini.Whole.DeclTwinChain
 import Panini.Whole.DeclTwinCount

@@ -1,6 +1,6 @@
 # Connections between models
 
-5368 theorems link 1152 modules, including 200 numbered modules. The list has 6406 checked pairs of dependencies, counting each theorem separately.
+5369 theorems link 1154 modules, including 200 numbered modules. The list has 6407 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -22046,6 +22046,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclFew](../Panini/Whole/DeclFew.lean)  `Panini.Whole.DeclTwo.ceiling` → `Panini.Whole.DeclFew.bound`
 - [Panini.Whole.DeclRefer](../Panini/Whole/DeclRefer.lean)  `Panini.Whole.DeclTwo.ceiling` → `Panini.Whole.DeclRefer.Disjoint`
+
+## [DeclUniform](../Panini/Whole/DeclUniform.lean)
+
+**`predicts`**  The answers in the interview with a total cost of 544 predict any new binary test of a set of reports.
+
+- [Panini.Whole.DeclReportTests](../Panini/Whole/DeclReportTests.lean)  `Panini.Whole.DeclUniform.predicts` → `Panini.Whole.DeclReportTests.Test`
+- [Panini.Whole.DeclSurvey](../Panini/Whole/DeclSurvey.lean)  `Panini.Whole.DeclUniform.predicts` → `Panini.Whole.DeclSurvey.Probe`
 
 ## [DeclUnique](../Panini/Whole/DeclUnique.lean)
 

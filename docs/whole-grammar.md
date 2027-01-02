@@ -4776,8 +4776,28 @@ With **equal weight on the 54 behaviors**, the same strategy
 [minimizes the average](../Panini/Whole/DeclMean.lean). Ten behaviors
 take five answers and 44 take six, a total of 314. No binary decision
 tree can use fewer in total, even if it can ask other questions or run
-longer than six steps on some inputs. Giving equal weight to all 96
-settings would be a different problem.
+longer than six steps on some inputs.
+
+With **equal weight on the 96 settings**, the 54 behaviors are no
+longer equally likely. Twenty-four occur once, 24 occur twice and
+six occur four times. The six-step tree uses 560 answers. A
+[different tree](../Panini/Whole/DeclUniform.lean) uses **544**,
+an average of 5⅔ per setting. It identifies the ranking behavior
+first. Then it tests the later river exception. Only a positive reply
+makes the sighting worth testing. This tree can take seven questions.
+
+To see why 544 is optimal, assign each setting a starting charge of
+eight, seven or six according to whether its behavior occurs once,
+twice or four times. The charges sum to 672. At depth *d*, a leaf
+can hold only settings of one behavior. For *d* from zero through
+seven, the total savings at that leaf cannot exceed 2^(7−d).
+Deeper leaves save nothing. Each branch splits this allowance in
+half, so the total saving is at most 128. That leaves at least
+672 − 128 = 544 answers. The proof allows any binary decision tree.
+The [independent count](../tools/test_interview.py) also compares
+the actual transcripts with a minimum-cost binary prefix code.
+Run `lake env lean --run tools/Interview.lean -- --uniform LUDI 01`
+to use the second strategy.
 
 Try `lake env lean --run tools/Interview.lean -- LUDI 01`.
 The order is highest first. The two bits refer to the sighting and

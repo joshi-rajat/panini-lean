@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,376 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,377 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -1480,6 +1480,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | An observed finite pitch contour filters the catalog histories of each linked event before composition, keeping each reading exactly when there is a compatible accent derivation. | [`DeclHeard.exact`](../Panini/Whole/DeclHeard.lean) | 268 |
 | With an unknown comparison actor, the reader uses each adjacent pair to interpret the heard finite-verb tones and retains exactly the compatible linked reports. | [`DeclAdjacent.exact`](../Panini/Whole/DeclAdjacent.lean) | 268 |
 | Seven fixed binary questions remain necessary even when each answer may be any property of the entire set of grammatical reports for one linked input. | [`DeclReportTests.lower`](../Panini/Whole/DeclReportTests.lean) | 135 |
+| The interview minimizing total cost across the 96 settings predicts every binary property of a future set of linked readings. | [`DeclUniform.predicts`](../Panini/Whole/DeclUniform.lean) | 29 |
 
 ## What the numbers mean
 
