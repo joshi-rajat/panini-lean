@@ -1,3 +1,6 @@
+import Panini.Whole.DeclTwinChain
+import Panini.Whole.DeclTwinCount
+import Panini.Whole.DeclAdjacent
 import Panini.Whole.DeclHeard
 import Panini.Whole.DeclHeardRelay
 import Panini.Whole.DeclPitchTrack

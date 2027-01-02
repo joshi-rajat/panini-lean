@@ -2767,6 +2767,8 @@ ROOTS = (
      "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.1.16 8.1.17 8.1.18 8.1.28 8.1.58 8.1.62 8.1.63 8.3.23 8.4.47"),
     ("DeclHeard.exact", "An observed finite pitch contour filters the catalog histories of each linked event before composition, keeping each reading exactly when there is a compatible accent derivation.",
      "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.1.16 8.1.17 8.1.18 8.1.28 8.1.58 8.1.62 8.1.63 8.3.23 8.4.47"),
+    ("DeclAdjacent.exact", "With an unknown comparison actor, the reader uses each adjacent pair to interpret the heard finite-verb tones and retains exactly the compatible linked reports.",
+     "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.1.16 8.1.17 8.1.18 8.1.28 8.1.58 8.1.62 8.1.63 8.3.23 8.4.47"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

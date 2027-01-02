@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,374 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,375 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -28,10 +28,10 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 | Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 1.1 | 75 | 75 | 100.00% | 0 | 18 | [`DeclAnchored.index`](../Panini/Whole/DeclAnchored.lean) |
+| 1.1 | 75 | 75 | 100.00% | 0 | 18 | [`DeclAdjacent.exact`](../Panini/Whole/DeclAdjacent.lean) |
 | 1.2 | 73 | 73 | 100.00% | 0 | 18 | [`RetentionWindow.grade_iff`](../Panini/Whole/RetentionWindow.lean) |
 | 1.3 | 93 | 93 | 100.00% | 0 | 33 | [`VerbVoiceSelection.simple_iff`](../Panini/Whole/VerbVoiceSelection.lean) |
-| 1.4 | 110 | 110 | 100.00% | 0 | 58 | [`DeclAnchored.index`](../Panini/Whole/DeclAnchored.lean) |
+| 1.4 | 110 | 110 | 100.00% | 0 | 58 | [`DeclAdjacent.exact`](../Panini/Whole/DeclAdjacent.lean) |
 | 2.1 | 72 | 72 | 100.00% | 0 | 30 | [`CaseHead.exact_run`](../Panini/Whole/CaseHead.lean) |
 | 2.2 | 38 | 38 | 100.00% | 0 | 18 | [`CompoundJoinOrder.orders_iff`](../Panini/Whole/CompoundJoinOrder.lean) |
 | 2.3 | 73 | 73 | 100.00% | 0 | 18 | [`CellEvidence.bound`](../Panini/Whole/CellEvidenceRead.lean) |
@@ -46,9 +46,9 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 4.4 | 144 | 144 | 100.00% | 0 | 41 | [`SpecialWork.complete`](../Panini/Whole/SpecialWork.lean) |
 | 5.1 | 136 | 136 | 100.00% | 0 | 23 | [`DistanceFee.complete`](../Panini/Whole/DistanceFee.lean) |
 | 5.2 | 140 | 140 | 100.00% | 0 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
-| 5.3 | 119 | 119 | 100.00% | 0 | 22 | [`DeclAnchored.index`](../Panini/Whole/DeclAnchored.lean) |
+| 5.3 | 119 | 119 | 100.00% | 0 | 22 | [`DeclAdjacent.exact`](../Panini/Whole/DeclAdjacent.lean) |
 | 5.4 | 160 | 160 | 100.00% | 0 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 223 | 223 | 100.00% | 0 | 25 | [`DeclAnchored.index`](../Panini/Whole/DeclAnchored.lean) |
+| 6.1 | 223 | 223 | 100.00% | 0 | 25 | [`DeclAdjacent.exact`](../Panini/Whole/DeclAdjacent.lean) |
 | 6.2 | 199 | 199 | 100.00% | 0 | 23 | [`FirstToneChoice.exact_run`](../Panini/Whole/FirstToneChoice.lean) |
 | 6.3 | 139 | 139 | 100.00% | 0 | 35 | [`StemJoining.contact_iff`](../Panini/Whole/StemJoining.lean) |
 | 6.4 | 175 | 175 | 100.00% | 0 | 12 | [`StemElisionChoice.medial_iff`](../Panini/Whole/StemElisionChoice.lean) |
@@ -63,13 +63,13 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **158** each reach at least one local proof in every chapter. Together their paths reach **322** different entries. The largest single set among them contains **268** entries.
+Among the selected theorems, **159** each reach at least one local proof in every chapter. Together their paths reach **322** different entries. The largest single set among them contains **268** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
 | Example result | Theorems with this set | Local proofs | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [`DeclPitchReport.standard`](../Panini/Whole/DeclPitchReport.lean) | 2 | 268 | 85 | 9 | 19 | 7 | 31 | 28 | 16 | 73 |
+| [`DeclPitchReport.standard`](../Panini/Whole/DeclPitchReport.lean) | 3 | 268 | 85 | 9 | 19 | 7 | 31 | 28 | 16 | 73 |
 | [`DeclPitchReport.exact`](../Panini/Whole/DeclPitchReport.lean) | 2 | 266 | 83 | 9 | 19 | 7 | 31 | 28 | 16 | 73 |
 | [`DeclStory.exact`](../Panini/Whole/DeclStory.lean) | 14 | 226 | 85 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
 | [`DeclJointPath.exact`](../Panini/Whole/DeclJointPath.lean) | 5 | 224 | 83 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
@@ -1478,6 +1478,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | When the support dependencies are acyclic the same pitch index is sound and complete for the readings surviving all terminal role schedules in the connected derivation. | [`DeclPitchReport.stable`](../Panini/Whole/DeclPitchReport.lean) | 266 |
 | In catalog order one index checks a journey and sighting, linked event interpretations, all schedules of contacts and the finite accents that the recovered actors permit. | [`DeclPitchReport.standard`](../Panini/Whole/DeclPitchReport.lean) | 268 |
 | An observed finite pitch contour filters the catalog histories of each linked event before composition, keeping each reading exactly when there is a compatible accent derivation. | [`DeclHeard.exact`](../Panini/Whole/DeclHeard.lean) | 268 |
+| With an unknown comparison actor, the reader uses each adjacent pair to interpret the heard finite-verb tones and retains exactly the compatible linked reports. | [`DeclAdjacent.exact`](../Panini/Whole/DeclAdjacent.lean) | 268 |
 
 ## What the numbers mean
 

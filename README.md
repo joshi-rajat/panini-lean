@@ -128,6 +128,12 @@ can also distinguish the two people in a constructed example. Move
 one particle next to the verb and that clue disappears. Try
 `lake env lean --run tools/Pitch.lean`.
 
+What if we know neither person's identity? In a
+[sequence of paired examples](docs/whole-grammar.md#what-if-neither-actor-is-known),
+pitch can tell us when the actor changed. Even perfect information
+about every change leaves two ways to assign the names. Try
+`lake env lean --run tools/Adjacent.lean`.
+
 ### Who sees whom?
 
 In one [test with two known nouns](docs/whole-grammar.md#does-joining-the-nouns-hide-the-agent),

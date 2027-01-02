@@ -4877,6 +4877,42 @@ count is exactly **2^m grammatical reports**. Intervening verbs retain
 the high. Run `lake env lean --run tools/Pitch.lean` to compare the
 eight and one readings of a seven-clause example.
 
+### What if neither actor is known?
+
+Suppose people 7 and 8 have the same name. Either can see person 9.
+In each new clause, the name of the person seen comes first. This
+keeps the link to 9 intact whichever namesake does the seeing. The
+[pairwise reader](../Panini/Whole/DeclAdjacent.lean) fills both actor
+slots from the two candidate readings. Each pair has its own local
+accent context. The example supplies the incoming pitch, the
+understood particle and a separated, emphatic *eva* for each pair.
+It assumes no single accent frame for the entire sequence.
+
+For a high-initial verb, a low output with understood *ca* requires
+a change of actor in this example. Low with *aha* requires the same
+actor. Preserving the high with *ca* leaves the choice open. So a
+change followed by a match allows **7, 8, 8** and **8, 7, 7**.
+Identifying 7 as the earlier traveller excludes 7 from the first
+actor position and leaves **8, 7, 7**.
+
+Lean checks the [transitions](../Panini/Whole/DeclTwinChain.lean)
+on the actual unspaced strings and proves the following
+[counts](../Panini/Whole/DeclTwinCount.lean) for any finite sequence
+of those three comparisons. Write *m* for the number left open.
+
+| Known evidence | Number of grammatical readings |
+| --- | ---: |
+| Neither endpoint identified | 2^(m+1) |
+| Only the last actor identified | 2^m |
+| Both identified, at least one comparison open | 2^(m−1) |
+| Both identified, no open comparisons | 1 if the endpoints agree with the changes, 0 otherwise |
+
+When every comparison is decisive, the two endpoints must be the
+same for an even number of changes and different for an odd number.
+The counts distinguish grammatical readings. Multiple histories of
+pitch that give the same evidence count once. Run
+`lake env lean --run tools/Adjacent.lean` for the three-clause example.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

@@ -1,6 +1,6 @@
 # Connections between models
 
-5366 theorems link 1150 modules, including 200 numbered modules. The list has 6404 checked pairs of dependencies, counting each theorem separately.
+5367 theorems link 1151 modules, including 200 numbered modules. The list has 6405 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21227,6 +21227,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.DebtStem.sound_complete` → `Panini.Whole.DebtStem.Input` → `Panini.Whole.DebtStem.Input.mk` → `Panini.Certified.ConsonantChoice.Ending`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.DebtStem.sound_complete` → `Panini.Whole.Nominal.History`
+
+## [DeclAdjacent](../Panini/Whole/DeclAdjacent.lean)
+
+**`exact`**  Each pair of adjacent grammatical readings supplies both actors for the pitch test.
+
+- [Panini.Whole.DeclChain](../Panini/Whole/DeclChain.lean)  `Panini.Whole.DeclAdjacent.exact` → `Panini.Whole.DeclChain.Follows`
+- [Panini.Whole.DeclHeard](../Panini/Whole/DeclHeard.lean)  `Panini.Whole.DeclAdjacent.exact` → `Panini.Whole.DeclAdjacent.Fit` → `Panini.Whole.DeclHeard.Fits`
 
 ## [DeclAgenda](../Panini/Whole/DeclAgenda.lean)
 
