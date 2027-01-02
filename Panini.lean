@@ -1,3 +1,9 @@
+import Panini.Whole.DeclSaved
+import Panini.Whole.DeclWave
+import Panini.Whole.DeclFiniteChanges
+import Panini.Whole.DeclStablePath
+import Panini.Whole.DeclDependency
+import Panini.Whole.DeclRevisit
 import Panini.Whole.DeclMean
 import Panini.Whole.DeclAdaptive
 import Panini.Whole.DeclFixedTests

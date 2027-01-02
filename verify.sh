@@ -130,6 +130,7 @@ lake env lean -DwarningAsError=true --run tools/Simultaneous.lean -- --check-all
 python3 tools/test_simultaneous.py .lake/simultaneous.tsv
 lake env lean -DwarningAsError=true --run tools/Interview.lean -- --check-all > .lake/interview.tsv
 python3 tools/test_interview.py .lake/interview.tsv
+lake env lean -DwarningAsError=true --run tools/Passes.lean -- --check-all
 lake env lean -DwarningAsError=true --run tools/ShortGrant.lean
 lake env lean -DwarningAsError=true --run tools/DivEdge.lean
 lake env lean -DwarningAsError=true --run tools/SutContact.lean

@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,363 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,368 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -63,14 +63,14 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **149** each reach at least one local proof in every chapter. Together their paths reach **280** different entries. The largest single set among them contains **226** entries.
+Among the selected theorems, **152** each reach at least one local proof in every chapter. Together their paths reach **280** different entries. The largest single set among them contains **226** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
 | Example result | Theorems with this set | Local proofs | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | [`DeclStory.exact`](../Panini/Whole/DeclStory.lean) | 14 | 226 | 85 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
-| [`DeclJointPath.exact`](../Panini/Whole/DeclJointPath.lean) | 4 | 224 | 83 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
+| [`DeclJointPath.exact`](../Panini/Whole/DeclJointPath.lean) | 5 | 224 | 83 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
 | [`DeclFollow.exact`](../Panini/Whole/DeclFollow.lean) | 1 | 219 | 78 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
 | [`TripFord.complete`](../Panini/Whole/TripFord.lean) | 1 | 152 | 64 | 9 | 19 | 7 | 9 | 13 | 12 | 19 |
 | [`DeclScopeChoice.independent`](../Panini/Whole/DeclScopeChoice.lean) | 2 | 135 | 32 | 7 | 15 | 1 | 31 | 22 | 9 | 18 |
@@ -79,7 +79,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) | 2 | 121 | 15 | 7 | 15 | 7 | 31 | 21 | 9 | 16 |
 | [`DeclRecover.determine`](../Panini/Whole/DeclRecover.lean) | 3 | 121 | 27 | 7 | 15 | 1 | 22 | 22 | 9 | 18 |
 | [`DeclResolve.exact`](../Panini/Whole/DeclResolve.lean) | 5 | 114 | 34 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
-| [`DeclIntent.complete`](../Panini/Whole/DeclIntent.lean) | 6 | 112 | 32 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
+| [`DeclIntent.complete`](../Panini/Whole/DeclIntent.lean) | 8 | 112 | 32 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`DeclPair.preserves`](../Panini/Whole/DeclPair.lean) | 1 | 109 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 20 |
 | [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 20 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 6 | 106 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 16 |
@@ -1464,6 +1464,11 @@ The table groups theorems with exactly the same set of local dependencies and li
 | A single strict acceptance at any priority makes an entire linked text independent of both lexical switches at every priority. | [`DeclScopeChoice.independent`](../Panini/Whole/DeclScopeChoice.lean) | 135 |
 | Every fixed list that identifies the joint priority and scope behavior from acceptance of linked texts contains at least seven questions. | [`DeclFixedTests.lower`](../Panini/Whole/DeclFixedTests.lean) | 135 |
 | The priority and scope representative decoded from at most six adaptive acceptance answers recovers all and only the original linked histories, including episode counts. | [`DeclInterview.transfer`](../Panini/Whole/DeclInterview.lean) | 224 |
+| On acyclic support graphs, every ranking and every sufficiently long sequence of complete passes yields exactly the text reader's simultaneous assignments for all overt mentions. | [`DeclRevisit.exact`](../Panini/Whole/DeclRevisit.lean) | 112 |
+| For any ranking on an acyclic support graph, every terminal assignment from arbitrary effective changes agrees with the simultaneous text reader. | [`DeclFiniteChanges.exact`](../Panini/Whole/DeclFiniteChanges.lean) | 112 |
+| On acyclic inputs, an order and lexical policy inferred from at most six answers recover precisely the linked histories that agree after every terminal sequence of effective role changes. | [`DeclStablePath.exact`](../Panini/Whole/DeclStablePath.lean) | 224 |
+| With location priority, an acyclic line of arbitrary length can still change after any prescribed number of complete passes. | [`DeclWave.unbounded`](../Panini/Whole/DeclWave.lean) | 5 |
+| Computing a role once per visit preserves the sharp reverse-pass bound on every nonempty line of controlled participants. | [`DeclSaved.sharp`](../Panini/Whole/DeclSaved.lean) | 5 |
 
 ## What the numbers mean
 

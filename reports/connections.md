@@ -1,6 +1,6 @@
 # Connections between models
 
-5355 theorems link 1141 modules, including 200 numbered modules. The list has 6393 checked pairs of dependencies, counting each theorem separately.
+5360 theorems link 1147 modules, including 200 numbered modules. The list has 6398 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21408,6 +21408,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclProfile](../Panini/Whole/DeclProfile.lean)  `Panini.Whole.DeclFeedback.exact` → `Panini.Whole.DeclProfile.profile`
 - [Panini.Whole.DeclResolve](../Panini/Whole/DeclResolve.lean)  `Panini.Whole.DeclFeedback.exact` → `Panini.Whole.DeclResolve.Resolved`
 
+## [DeclFiniteChanges](../Panini/Whole/DeclFiniteChanges.lean)
+
+**`exact`**  A terminal assignment can be compared with the simultaneous equations by replaying complete passes that do not change it.
+
+- [Panini.Whole.DeclChanges](../Panini/Whole/DeclChanges.lean)  `Panini.Whole.DeclFiniteChanges.exact` → `Panini.Whole.DeclChanges.Normal`
+- [Panini.Whole.DeclRevisit](../Panini/Whole/DeclRevisit.lean)  `Panini.Whole.DeclFiniteChanges.exact` → `Panini.Whole.DeclRevisit.exact`
+
 ## [DeclFixedTests](../Panini/Whole/DeclFixedTests.lean)
 
 **`lower`**  The lexical contrast separates the possible questions into two disjoint groups and forces different information bounds.
@@ -21803,6 +21810,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclOrders](../Panini/Whole/DeclOrders.lean)  `Panini.Whole.DeclResolve.universal` → `Panini.Whole.DeclOrders.Rank`
 - [Panini.Whole.DeclProbe](../Panini/Whole/DeclProbe.lean)  `Panini.Whole.DeclResolve.universal` → `Panini.Whole.DeclProbe.classify`
 
+## [DeclRevisit](../Panini/Whole/DeclRevisit.lean)
+
+**`exact`**  Acyclic support propagates fixed object decisions from earlier visits and gives exactly the same text analyses under every schedule.
+
+- [Panini.Whole.DeclDependency](../Panini/Whole/DeclDependency.lean)  `Panini.Whole.DeclRevisit.exact` → `Panini.Whole.DeclDependency.Acyclic`
+- [Panini.Whole.DeclJoint](../Panini/Whole/DeclJoint.lean)  `Panini.Whole.DeclRevisit.exact` → `Panini.Whole.DeclJoint.Joint`
+
 ## [DeclRiver](../Panini/Whole/DeclRiver.lean)
 
 **`observed`**  The lexical exception can change the entire list of reports, but cannot change the relative order or delete a proper nonempty subset.
@@ -21849,6 +21863,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclRoster](../Panini/Whole/DeclRoster.lean)  `Panini.Whole.DeclRosterRank.at_index` → `Panini.Whole.DeclRoster.Analysis`
 - [Panini.Whole.DeclStateRank](../Panini/Whole/DeclStateRank.lean)  `Panini.Whole.DeclRosterRank.at_index` → `_private.Panini.Whole.DeclRosterRank.0.Panini.Whole.DeclRosterRank.block_eq` → `Panini.Whole.DeclStateRank.exact`
+
+## [DeclSaved](../Panini/Whole/DeclSaved.lean)
+
+**`sharp`**  The saved updates terminate at the same first complete pass as the reference semantics.
+
+- [Panini.Whole.DeclChanges](../Panini/Whole/DeclChanges.lean)  `Panini.Whole.DeclSaved.sharp` → `Panini.Whole.DeclChanges.Normal`
+- [Panini.Whole.DeclWave](../Panini/Whole/DeclWave.lean)  `Panini.Whole.DeclSaved.sharp` → `Panini.Whole.DeclWave.afterPass`
 
 ## [DeclScopeChoice](../Panini/Whole/DeclScopeChoice.lean)
 
@@ -21917,6 +21938,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclClause](../Panini/Whole/DeclClause.lean)  `Panini.Whole.DeclSpectrum.possible_spectrum` → `Panini.Whole.DeclClause.Answer`
 - [Panini.Whole.DeclMultiplicity](../Panini/Whole/DeclMultiplicity.lean)  `Panini.Whole.DeclSpectrum.possible_spectrum` → `Panini.Whole.DeclSpectrum.spectrum` → `Panini.Whole.DeclSpectrum.measured` → `Panini.Whole.DeclMultiplicity.bases`
 
+## [DeclStablePath](../Panini/Whole/DeclStablePath.lean)
+
+**`exact`**  The inferred reader agrees with arbitrary terminal role updates for every later event in the linked text.
+
+- [Panini.Whole.DeclFiniteChanges](../Panini/Whole/DeclFiniteChanges.lean)  `Panini.Whole.DeclStablePath.exact` → `Panini.Whole.DeclStablePath.event` → `Panini.Whole.DeclFiniteChanges.exact`
+- [Panini.Whole.DeclInterview](../Panini/Whole/DeclInterview.lean)  `Panini.Whole.DeclStablePath.exact` → `Panini.Whole.DeclInterview.decode`
+
 ## [DeclStateRank](../Panini/Whole/DeclStateRank.lean)
 
 **`exact`**  Retrieve one accepted segmentation in the order of the filtered chart by skipping cuts and labels using successor-state counts.
@@ -21980,6 +22008,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.DeclVowel.table_iff` → `Panini.Whole.VowelEdge.Allows`
 - [Panini.Whole.VowelWritten](../Panini/Whole/VowelWritten.lean)  `Panini.Whole.DeclVowel.table_iff` → `Panini.Whole.VowelWritten.append`
+
+## [DeclWave](../Panini/Whole/DeclWave.lean)
+
+**`unbounded`**  Reverse visits at location priority transmit one dependency per pass, even without a cycle.
+
+- [Panini.Whole.DeclCoupled](../Panini/Whole/DeclCoupled.lean)  `Panini.Whole.DeclWave.unbounded` → `Panini.Whole.DeclCoupled.high`
+- [Panini.Whole.DeclRevisit](../Panini/Whole/DeclRevisit.lean)  `Panini.Whole.DeclWave.unbounded` → `Panini.Whole.DeclWave.bit` → `Panini.Whole.DeclWave.sweep` → `Panini.Whole.DeclRevisit.untouched`
 
 ## [DefaultAn](../Panini/Whole/DefaultAn.lean)
 

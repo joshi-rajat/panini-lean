@@ -2745,6 +2745,16 @@ ROOTS = (
      "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23"),
     ("DeclInterview.transfer", "The priority and scope representative decoded from at most six adaptive acceptance answers recovers all and only the original linked histories, including episode counts.",
      "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
+    ("DeclRevisit.exact", "On acyclic support graphs, every ranking and every sufficiently long sequence of complete passes yields exactly the text reader's simultaneous assignments for all overt mentions.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclFiniteChanges.exact", "For any ranking on an acyclic support graph, every terminal assignment from arbitrary effective changes agrees with the simultaneous text reader.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclStablePath.exact", "On acyclic inputs, an order and lexical policy inferred from at most six answers recover precisely the linked histories that agree after every terminal sequence of effective role changes.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
+    ("DeclWave.unbounded", "With location priority, an acyclic line of arbitrary length can still change after any prescribed number of complete passes.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54"),
+    ("DeclSaved.sharp", "Computing a role once per visit preserves the sharp reverse-pass bound on every nonempty line of controlled participants.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

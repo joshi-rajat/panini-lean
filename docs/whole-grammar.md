@@ -4778,6 +4778,56 @@ count and the same report at every index on every future input in this
 model. Nothing in this experiment establishes which settings historical
 grammarians intended.
 
+## How many times must the reader reconsider a role?
+
+A location can depend on which other participants won the object
+role. Draw an edge from a possible bearer to the location that it can
+support. Ignore edges starting at an independent principal. Such a
+person provides support regardless of the winning object labels.
+
+When the remaining graph has no directed cycle, all 24 rankings have
+a unique simultaneous solution for each fixed actor. With *N* entries
+on the participant list, including the actor, we get three guarantees.
+
+* After *N* rounds of [tightening the bounds](../Panini/Whole/DeclDependency.lean),
+  only one possible object set remains. This part of the solver needs
+  no branching.
+* Starting with any labels, [*N* complete passes](../Panini/Whole/DeclRevisit.lean)
+  suffice. Each pass must visit everyone. Order and repetitions are free.
+* Even if we have no planned passes, [fewer than 2^N actual changes](../Panini/Whole/DeclFiniteChanges.lean)
+  can occur. Among the people whose labels change, someone has no
+  changing predecessor and can change only once. Splitting there
+  leaves two shorter sequences on fewer people. This bound excludes
+  visits that leave the label unchanged.
+
+[The linked reader](../Panini/Whole/DeclStablePath.lean) agrees with
+the terminal labels of **every** such sequence when all the events
+after the sighting are acyclic. The proof includes existence of a
+terminating schedule for each event.
+
+There is no fixed number of passes that works on all acyclic inputs.
+Put location first and consider one actor and five controlled people
+who are all potential objects. Each can support the next person as a
+location. Start with no labels and visit from right to left. Read O
+as object and L as location.
+
+| Pass | Roles of the five people |
+| ---: | --- |
+| 1 | O O O O O |
+| 2 | O L L L L |
+| 3 | O L O O O |
+| 4 | O L O L L |
+| 5 | O L O L O |
+
+For *n* controlled people, [exactly *n* passes](../Panini/Whole/DeclWave.lean)
+are needed in this example, for every positive *n*. Run
+`lake env lean --run tools/Passes.lean` to see the five-person case.
+The [implementation](../Panini/Whole/DeclSaved.lean) stores each label
+at the time of the visit and agrees with the reference calculation
+for any visit sequence. These results concern the modeled role changes
+within one event. They leave termination for arbitrary grammatical
+rules open.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
