@@ -1,3 +1,11 @@
+import Panini.Whole.DeclSpectrum
+import Panini.Whole.DeclRefine
+import Panini.Whole.DeclOpenStops
+import Panini.Whole.DeclOpenS
+import Panini.Whole.DeclOpenVowel
+import Panini.Whole.DeclPhones
+import Panini.Whole.DeclOpen
+import Panini.Whole.DeclLine
 import Panini.Whole.DeclMultiplicity
 import Panini.Whole.DeclEvidence
 import Panini.Whole.DeclParty

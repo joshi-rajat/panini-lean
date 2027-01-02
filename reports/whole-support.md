@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,284 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,295 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -48,7 +48,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 5.2 | 140 | 140 | 100.00% | 0 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
 | 5.3 | 119 | 119 | 100.00% | 0 | 22 | [`DeclClause.alternatives`](../Panini/Whole/DeclClause.lean) |
 | 5.4 | 160 | 160 | 100.00% | 0 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 223 | 223 | 100.00% | 0 | 22 | [`DeclClause.alternatives`](../Panini/Whole/DeclClause.lean) |
+| 6.1 | 223 | 223 | 100.00% | 0 | 23 | [`DeclRefine.generated`](../Panini/Whole/DeclRefine.lean) |
 | 6.2 | 199 | 199 | 100.00% | 0 | 23 | [`FirstToneChoice.exact_run`](../Panini/Whole/FirstToneChoice.lean) |
 | 6.3 | 139 | 139 | 100.00% | 0 | 35 | [`StemJoining.contact_iff`](../Panini/Whole/StemJoining.lean) |
 | 6.4 | 175 | 175 | 100.00% | 0 | 12 | [`StemElisionChoice.medial_iff`](../Panini/Whole/StemElisionChoice.lean) |
@@ -63,7 +63,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **90** each reach at least one local proof in every chapter. Together their paths reach **273** different entries. The largest single set among them contains **152** entries.
+Among the selected theorems, **94** each reach at least one local proof in every chapter. Together their paths reach **273** different entries. The largest single set among them contains **152** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
@@ -73,8 +73,10 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`TripContinuous.run_iff`](../Panini/Whole/TripContinuous.lean) | 3 | 130 | 64 | 9 | 8 | 7 | 9 | 9 | 9 | 15 |
 | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) | 2 | 121 | 15 | 7 | 15 | 7 | 31 | 21 | 9 | 16 |
+| [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 1 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 6 | 106 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 16 |
-| [`DeclClause.inverse`](../Panini/Whole/DeclClause.lean) | 4 | 105 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 16 |
+| [`DeclRefine.possible_iff`](../Panini/Whole/DeclRefine.lean) | 2 | 106 | 27 | 7 | 4 | 1 | 22 | 23 | 6 | 16 |
+| [`DeclClause.inverse`](../Panini/Whole/DeclClause.lean) | 5 | 105 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 16 |
 | [`Liquid.exact`](../Panini/Whole/LiquidRun.lean) | 27 | 104 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 14 |
 | [`Carrier.exact`](../Panini/Whole/CarrierClause.lean) | 4 | 100 | 59 | 8 | 7 | 7 | 9 | 4 | 4 | 2 |
 | [`FordCounted.exact`](../Panini/Whole/FordCounted.lean) | 4 | 100 | 16 | 7 | 15 | 7 | 9 | 7 | 5 | 34 |
@@ -1375,6 +1377,17 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Characterize every alternative scene after a single successful reading. | [`DeclClause.alternatives`](../Panini/Whole/DeclClause.lean) | 105 |
 | A dual or plural finite word forces a unique stem spelling and grammatical number even when the noun and adverb are unsegmented. | [`DeclClause.nonsingular`](../Panini/Whole/DeclClause.lean) | 105 |
 | For either plural in ebhyo a longer nominative competes exactly when the verb is singular. | [`DeclClause.singular`](../Panini/Whole/DeclClause.lean) | 105 |
+| Determine all attainable counts of semantically licensed analyses for each transitive event and verbal number at a present time. | [`DeclSpectrum.possible_spectrum`](../Panini/Whole/DeclSpectrum.lean) | 105 |
+| Restrict short-a clause generation to neuter dual direct cases and singular locative with a supplied phone analysis | [`DeclRefine.possible_iff`](../Panini/Whole/DeclRefine.lean) | 106 |
+| Exact image of neuter e derivations among full short-a readings including the anusvāra exclusion | [`DeclRefine.generated`](../Panini/Whole/DeclRefine.lean) | 106 |
+| Resolve nominal m, n and t before short a with any remaining phones, preserving the rest of the following word. | [`DeclOpenStops.exact`](../Panini/Whole/DeclOpenStops.lean) | 6 |
+| Resolve five nominal s endings before any short-a onset, retaining the complete remainder and both ā spellings. | [`DeclOpenS.exact`](../Panini/Whole/DeclOpenS.lean) | 23 |
+| Every ordinary short-a continuation preserves the suffix table and its ordered alternatives through the whole following tail. | [`DeclOpenVowel.exact`](../Panini/Whole/DeclOpenVowel.lean) | 47 |
+| Restore any stem and check each open continuation against a history of the full vowel contact. | [`DeclOpenVowel.sound_complete`](../Panini/Whole/DeclOpenVowel.lean) | 25 |
+| Resolve every nominal ending before a short a with arbitrary remaining phones. | [`DeclOpen.contacts`](../Panini/Whole/DeclOpen.lean) | 76 |
+| For every stem and argument the whole material after the initial a survives every contact choice. | [`DeclOpen.exact`](../Panini/Whole/DeclOpen.lean) | 88 |
+| A right-to-left pass emits all and only the licensed products of contacts for an arbitrary finite argument list. | [`DeclLine.exact`](../Panini/Whole/DeclLine.lean) | 88 |
+| Recover the finite word and all admitted contacts in a clause with an arbitrary positive number of mentions. | [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 107 |
 
 ## What the numbers mean
 

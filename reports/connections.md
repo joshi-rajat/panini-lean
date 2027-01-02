@@ -1,6 +1,6 @@
 # Connections between models
 
-5260 theorems link 1065 modules, including 200 numbered modules. The list has 6297 checked pairs of dependencies, counting each theorem separately.
+5272 theorems link 1074 modules, including 200 numbered modules. The list has 6310 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21286,6 +21286,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.CellEvidenceRead](../Panini/Whole/CellEvidenceRead.lean)  `Panini.Whole.DeclEvidence.continue_pause` → `Panini.Whole.CellEvidence.read`
 - [Panini.Whole.DeclFixed](../Panini/Whole/DeclFixed.lean)  `Panini.Whole.DeclEvidence.continue_pause` → `Panini.Whole.DeclEvidence.membership` → `Panini.Whole.DeclFixed.search`
 
+## [DeclLine](../Panini/Whole/DeclLine.lean)
+
+**`exact`**  The sounds emitted at every inner contact provide the full input to the next outer one.
+
+- [Panini.Whole.DeclOpen](../Panini/Whole/DeclOpen.lean)  `Panini.Whole.DeclLine.exact` → `Panini.Whole.DeclLine.Segment` → `Panini.Whole.DeclOpen.Piece`
+- [Panini.Whole.DeclPhones](../Panini/Whole/DeclPhones.lean)  `Panini.Whole.DeclLine.exact` → `Panini.Whole.DeclLine.add` → `Panini.Whole.DeclPhones.choose`
+
+**`complete`**  One observed finite word must express the same agent at every supplied nominal occurrence.
+
+- [Panini.Whole.DeclOpen](../Panini/Whole/DeclOpen.lean)  `Panini.Whole.DeclLine.complete` → `Panini.Whole.DeclLine.Pieces` → `Panini.Whole.DeclLine.Segment` → `Panini.Whole.DeclOpen.Piece`
+- [Panini.Whole.VerbTail](../Panini/Whole/VerbTail.lean)  `Panini.Whole.DeclLine.complete` → `Panini.Whole.VerbTail.read`
+
 ## [DeclMultiplicity](../Panini/Whole/DeclMultiplicity.lean)
 
 **`local_size`**  Any one accepted cell fixes the number of readings at its own base.
@@ -21297,6 +21309,49 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclAmbiguity](../Panini/Whole/DeclAmbiguity.lean)  `Panini.Whole.DeclMultiplicity.size` → `Panini.Whole.DeclMultiplicity.shifted` → `Panini.Whole.DeclAmbiguity.Group`
 - [Panini.Whole.DeclParse](../Panini/Whole/DeclParse.lean)  `Panini.Whole.DeclMultiplicity.size` → `Panini.Whole.DeclParse.Reading`
+
+## [DeclOpen](../Panini/Whole/DeclOpen.lean)
+
+**`contacts`**  The complete cell calculation commutes with attaching any remainder of the following word.
+
+- [Panini.Whole.DeclOpenS](../Panini/Whole/DeclOpenS.lean)  `Panini.Whole.DeclOpen.contacts` → `Panini.Whole.DeclOpenS.core`
+- [Panini.Whole.DeclOpenVowel](../Panini/Whole/DeclOpenVowel.lean)  `Panini.Whole.DeclOpen.contacts` → `Panini.Whole.DeclOpenVowel.core`
+
+**`exact`**  Check a fully counted argument against the actual remaining sounds instead of a supplied word class.
+
+- [Panini.Whole.DeclBefore](../Panini/Whole/DeclBefore.lean)  `Panini.Whole.DeclOpen.exact` → `Panini.Whole.DeclOpen.inflect` → `Panini.Whole.DeclBefore.run`
+- [Panini.Whole.DeclParty](../Panini/Whole/DeclParty.lean)  `Panini.Whole.DeclOpen.exact` → `Panini.Whole.DeclParty.Coherent`
+
+## [DeclOpenS](../Panini/Whole/DeclOpenS.lean)
+
+**`exact`**  The shared onset admits both proposals after a and only y after ā. All later phones survive.
+
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.DeclOpenS.exact` → `Panini.Whole.DeclOpenS.full_eq` → `Panini.Whole.DeclOpenS.contact_eq` → `Panini.Whole.DeclOpenS.absorbed` → `Panini.Certified.Hiatus.Tone`
+- [Panini.Certified.Sibilants](../Panini/Certified/Sibilants.lean)  `Panini.Whole.DeclOpenS.exact` → `Panini.Whole.DeclOpenS.full_eq` → `Panini.Whole.DeclOpenS.contact_eq` → `Panini.Whole.DeclOpenS.marks_eq` → `Panini.Certified.Sibilants.Letter`
+
+**`exact`**  The tagged s can give a single o taking the next short a into pūrvarūpa even with an empty remainder.
+
+- [Panini.Certified.Pause](../Panini/Certified/Pause.lean)  `Panini.Whole.DeclOpenS.exact` → `Panini.Whole.DeclOpenS.full` → `Panini.Whole.DeclOpenS.contact` → `Panini.Whole.DeclSibilant.tag` → `Panini.Certified.Pause.RuQuery.mk`
+- [Panini.Whole.RuGrade](../Panini/Whole/RuGrade.lean)  `Panini.Whole.DeclOpenS.exact` → `Panini.Whole.DeclOpenS.full` → `Panini.Whole.DeclOpenS.contact` → `Panini.Whole.DeclOpenS.afterU` → `Panini.Whole.Ru.vowels`
+
+**`specialize`**  With the original two adverb tails all five routes and all rejected inputs agree.
+
+- [Panini.Whole.DeclSibilant](../Panini/Whole/DeclSibilant.lean)  `Panini.Whole.DeclOpenS.specialize` → `Panini.Whole.DeclSibilant.contact`
+- [Panini.Whole.VowelAdverb](../Panini/Whole/VowelAdverb.lean)  `Panini.Whole.DeclOpenS.specialize` → `Panini.Whole.DeclOpenS.specialize_contact` → `Panini.Whole.VowelAdverb.next`
+
+## [DeclOpenStops](../Panini/Whole/DeclOpenStops.lean)
+
+**`join_append`**  Once the next onset is known, extending its word preserves the choices for inflectional m, n and t.
+
+- [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.DeclOpenStops.join_append` → `Panini.Certified.ConsonantChoice.Contact`
+- [Panini.Certified.Sibilants](../Panini/Certified/Sibilants.lean)  `Panini.Whole.DeclOpenStops.join_append` → `Panini.Certified.Sibilants.Ac`
+
+## [DeclOpenVowel](../Panini/Whole/DeclOpenVowel.lean)
+
+**`sound_complete`**  The full left word and an arbitrary short-a continuation license exactly the restored spellings.
+
+- [Panini.Whole.DeclVowel](../Panini/Whole/DeclVowel.lean)  `Panini.Whole.DeclOpenVowel.sound_complete` → `Panini.Whole.DeclVowel.Suffix`
+- [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.DeclOpenVowel.sound_complete` → `Panini.Whole.VowelEdge.Allows`
 
 ## [DeclParse](../Panini/Whole/DeclParse.lean)
 
@@ -21334,6 +21389,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclContact](../Panini/Whole/DeclContact.lean)  `Panini.Whole.DeclReading.fixed` → `Panini.Whole.DeclReading.Realizes` → `Panini.Whole.DeclContact.run`
 - [Panini.Whole.DeclFixed](../Panini/Whole/DeclFixed.lean)  `Panini.Whole.DeclReading.fixed` → `Panini.Whole.DeclFixed.equivalence`
 
+## [DeclRefine](../Panini/Whole/DeclRefine.lean)
+
+**`generated`**  Lift a full written clause to the neuter e analysis exactly when its cell is shared and its base can be spelled with the available phones.
+
+- [Panini.Whole.DeclClause](../Panini/Whole/DeclClause.lean)  `Panini.Whole.DeclRefine.generated` → `Panini.Whole.DeclClause.Answer`
+- [Panini.Whole.VowelReadings](../Panini/Whole/VowelReadings.lean)  `Panini.Whole.DeclRefine.generated` → `Panini.Whole.VowelReadings.Answer`
+
 ## [DeclSibilant](../Panini/Whole/DeclSibilant.lean)
 
 **`exact`**  A tagged final s reaches u only after short a before the actual adverb onset.
@@ -21350,6 +21412,23 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.DeclSibilant.exact` → `Panini.Whole.DeclSibilant.contact` → `Panini.Whole.DeclSibilant.afterU` → `Panini.Whole.Ru.vowels` → `Panini.Whole.Ru.defaultO` → `Panini.Certified.Sandhi.endEng`
 - [Panini.Whole.VowelAdverb](../Panini/Whole/VowelAdverb.lean)  `Panini.Whole.DeclSibilant.exact` → `Panini.Whole.DeclSibilant.contact` → `Panini.Whole.DeclSibilant.afterU` → `Panini.Whole.VowelAdverb.next`
+
+## [DeclSpectrum](../Panini/Whole/DeclSpectrum.lean)
+
+**`size`**  One nominal analysis suffices to count every retained role and gender after agreement, including a possible second stem.
+
+- [Panini.Whole.DeclClause](../Panini/Whole/DeclClause.lean)  `Panini.Whole.DeclSpectrum.size` → `Panini.Whole.DeclClause.Answer`
+- [Panini.Whole.DeclMultiplicity](../Panini/Whole/DeclMultiplicity.lean)  `Panini.Whole.DeclSpectrum.size` → `Panini.Whole.DeclMultiplicity.bases`
+
+**`counted_iff`**  Count each possible tuple once even when several scenes witness it, with no readings at a nonpresent time.
+
+- [Panini.Whole.DeclClause](../Panini/Whole/DeclClause.lean)  `Panini.Whole.DeclSpectrum.counted_iff` → `Panini.Whole.DeclClause.Answer`
+- [Panini.Whole.VerbTail](../Panini/Whole/VerbTail.lean)  `Panini.Whole.DeclSpectrum.counted_iff` → `Panini.Whole.DeclClause.distinct` → `Panini.Whole.VerbTail.read`
+
+**`possible_spectrum`**  For each event and present agreement count, exactly these multiplicities of licensed answer tuples are attainable.
+
+- [Panini.Whole.DeclClause](../Panini/Whole/DeclClause.lean)  `Panini.Whole.DeclSpectrum.possible_spectrum` → `Panini.Whole.DeclClause.Answer`
+- [Panini.Whole.DeclMultiplicity](../Panini/Whole/DeclMultiplicity.lean)  `Panini.Whole.DeclSpectrum.possible_spectrum` → `Panini.Whole.DeclSpectrum.spectrum` → `Panini.Whole.DeclSpectrum.measured` → `Panini.Whole.DeclMultiplicity.bases`
 
 ## [DeclStops](../Panini/Whole/DeclStops.lean)
 

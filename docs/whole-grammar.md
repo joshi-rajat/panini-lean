@@ -3999,6 +3999,41 @@ the gender or a dictionary. [DeclClause](../Panini/Whole/DeclClause.lean)
 checks the correspondence with concrete scenes and the exact condition
 under which the longer spelling is possible.
 
+For this one-argument experiment, [DeclSpectrum](../Panini/Whole/DeclSpectrum.lean)
+gives all possible numbers of readings of the complete printed clause.
+The list is 0, 1, 2, 3, 5 and 6 with a singular verb. It is 0, 1, 2, 4
+and 6 with a dual or plural verb. Zero means the reader rejects the text.
+The [comparison with the earlier reader](../Panini/Whole/DeclRefine.lean)
+also isolates a difference in alphabets. The general stem checker accepts
+*ṃ*. In the three shared neuter cells, the earlier phone reader can
+recover a spelling precisely when the base excludes *ṃ*.
+
+## How does a whole list of arguments fit together?
+
+All three ending procedures can take a short *a* followed by **any
+sequence of supported phones**. Each procedure proves why it can leave
+that sequence intact. See [vowels](../Panini/Whole/DeclOpenVowel.lean),
+[final *s*](../Panini/Whole/DeclOpenS.lean) and
+[other consonants](../Panini/Whole/DeclOpenStops.lean).
+The [combined proof](../Panini/Whole/DeclOpen.lean) uses an actual
+count and case assignment to choose the ending.
+
+[DeclLine](../Panini/Whole/DeclLine.lean) takes a nonempty list of
+nominal mentions, one of the two adverbs and a verb at pause. Every
+noun after the first must begin in short *a*. It works from right
+to left. When the next junction needs phones, the program
+[chooses a segmentation](../Panini/Whole/DeclPhones.lean) of the
+entire material to its right. All permitted ways of dividing that
+material into phones give the same remaining text. The analysis of
+the contact still matters.
+
+The proof covers any finite number of mentions. Each valid partial
+spelling can be extended by the next valid noun. The same agent
+controls the active verb throughout. At this level the identities of
+nonagents are checked against the agent separately. The grammar does
+not decide discourse identity, the plausibility of an event, how many
+arguments a predicate takes or which word order to prefer.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
