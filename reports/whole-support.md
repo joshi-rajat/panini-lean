@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 910 selected theorems have paths to 2800 distinct local rule proofs among 3,983 catalog entries.
+The 936 selected theorems have paths to 3035 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -11,16 +11,16 @@ Count each sūtra number once, even if several results use it. These percentages
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
 | 1 | 261 | 351 | 74.36% | 90 |
-| 2 | 175 | 268 | 65.30% | 93 |
-| 3 | 429 | 631 | 67.99% | 202 |
+| 2 | 237 | 268 | 88.43% | 31 |
+| 3 | 524 | 631 | 83.04% | 107 |
 | 4 | 635 | 635 | 100.00% | 0 |
 | 5 | 398 | 555 | 71.71% | 157 |
-| 6 | 423 | 736 | 57.47% | 313 |
+| 6 | 501 | 736 | 68.07% | 235 |
 | 7 | 242 | 438 | 55.25% | 196 |
 | 8 | 237 | 369 | 64.23% | 132 |
-| **All** | **2,800** | **3,983** | **70.30%** | **1,183** |
+| **All** | **3,035** | **3,983** | **76.20%** | **948** |
 
-The [remaining 1,183 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
+The [remaining 948 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -33,10 +33,10 @@ The [remaining 1,183 entries](whole-gaps.csv) already have local proofs. Each ro
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
 | 70% | 2,789 | 0 |
-| 75% | 2,988 | 188 |
-| 80% | 3,187 | 387 |
-| 90% | 3,585 | 785 |
-| 100% | 3,983 | 1,183 |
+| 75% | 2,988 | 0 |
+| 80% | 3,187 | 152 |
+| 90% | 3,585 | 550 |
+| 100% | 3,983 | 948 |
 
 ### Does the rest of the library already use a missing proof?
 
@@ -54,14 +54,14 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 1.2 | 38 | 73 | 52.05% | 35 | 8 | [`AccentQuantity.new_low`](../Panini/Whole/AccentQuantity.lean) |
 | 1.3 | 48 | 93 | 51.61% | 45 | 10 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) |
 | 1.4 | 103 | 110 | 93.64% | 7 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
-| 2.1 | 31 | 72 | 43.06% | 41 | 7 | [`ChargeJoin.run_iff`](../Panini/Whole/ChargeJoin.lean) |
+| 2.1 | 71 | 72 | 98.61% | 1 | 30 | [`CaseHead.exact_run`](../Panini/Whole/CaseHead.lean) |
 | 2.2 | 27 | 38 | 71.05% | 11 | 11 | [`ChargeJoin.run_iff`](../Panini/Whole/ChargeJoin.lean) |
 | 2.3 | 73 | 73 | 100.00% | 0 | 18 | [`CellEvidence.bound`](../Panini/Whole/CellEvidenceRead.lean) |
-| 2.4 | 44 | 85 | 51.76% | 41 | 5 | [`GroupCount.sound_complete`](../Panini/Whole/GroupCount.lean) |
-| 3.1 | 88 | 150 | 58.67% | 62 | 6 | [`AffixScope.sound_complete`](../Panini/Whole/AffixScope.lean) |
-| 3.2 | 128 | 188 | 68.09% | 60 | 25 | [`CustomaryAgent.run_iff`](../Panini/Whole/CustomaryAgent.lean) |
-| 3.3 | 119 | 176 | 67.61% | 57 | 32 | [`EventGrants.sound_complete`](../Panini/Whole/EventGrants.lean) |
-| 3.4 | 94 | 117 | 80.34% | 23 | 12 | [`LeaveStem.sound_complete`](../Panini/Whole/LeaveStem.lean) |
+| 2.4 | 66 | 85 | 77.65% | 19 | 20 | [`CollectiveNumber.endings_iff`](../Panini/Whole/CollectiveNumber.lean) |
+| 3.1 | 111 | 150 | 74.00% | 39 | 24 | [`GerundiveBranch.derive_iff`](../Panini/Whole/GerundiveBranch.lean) |
+| 3.2 | 158 | 188 | 84.04% | 30 | 25 | [`CustomaryAgent.run_iff`](../Panini/Whole/CustomaryAgent.lean) |
+| 3.3 | 153 | 176 | 86.93% | 23 | 32 | [`EventGrants.sound_complete`](../Panini/Whole/EventGrants.lean) |
+| 3.4 | 102 | 117 | 87.18% | 15 | 12 | [`LeaveStem.sound_complete`](../Panini/Whole/LeaveStem.lean) |
 | 4.1 | 178 | 178 | 100.00% | 0 | 29 | [`TradeDescent.succession_progress`](../Panini/Whole/TradeDescent.lean) |
 | 4.2 | 145 | 145 | 100.00% | 0 | 38 | [`SchoolFrontier.complete`](../Panini/Whole/SchoolFrontier.lean) |
 | 4.3 | 168 | 168 | 100.00% | 0 | 41 | [`BirthHome.complete`](../Panini/Whole/BirthHome.lean) |
@@ -70,8 +70,8 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 5.2 | 92 | 140 | 65.71% | 48 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
 | 5.3 | 104 | 119 | 87.39% | 15 | 21 | [`CaseChoice.complete`](../Panini/Whole/CaseChoice.lean) |
 | 5.4 | 92 | 160 | 57.50% | 68 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 122 | 223 | 54.71% | 101 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
-| 6.2 | 126 | 199 | 63.32% | 73 | 21 | [`FinalToneChoice.complete`](../Panini/Whole/FinalToneChoice.lean) |
+| 6.1 | 139 | 223 | 62.33% | 84 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
+| 6.2 | 187 | 199 | 93.97% | 12 | 23 | [`FirstToneChoice.exact_run`](../Panini/Whole/FirstToneChoice.lean) |
 | 6.3 | 70 | 139 | 50.36% | 69 | 9 | [`KinJoin.run_iff`](../Panini/Whole/KinJoin.lean) |
 | 6.4 | 105 | 175 | 60.00% | 70 | 10 | [`TeacherNasal.sound_complete`](../Panini/Whole/TeacherNasal.lean) |
 | 7.1 | 50 | 103 | 48.54% | 53 | 7 | [`Clitic.certified`](../Panini/Whole/CliticSentence.lean) |
@@ -1012,6 +1012,32 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Enumerate the special agent grants, their surviving suffixes, primary designations and śap opportunities | [`AgentGrant.run_iff`](../Panini/Whole/AgentGrant.lean) | 25 |
 | Derive independent śatṛ and qualified marked alternatives from one event, resolving both yuc prohibitions and the competing adornment proposal. | [`CustomaryAgent.run_iff`](../Panini/Whole/CustomaryAgent.lean) | 26 |
 | Select all special nominal grants with lexical ghu, parse their markers and derive the two routes to initial gh in han | [`RelationGrants.run_iff`](../Panini/Whole/RelationGrants.lean) | 27 |
+| Enumerate licensed upapada formations with their edited hosts, ordinary verbal classes and suffix residues after it and vi loss | [`AgentTail.sound_complete`](../Panini/Whole/AgentTail.lean) | 20 |
+| Recover all grants for an ordered analysis after testing lexical closure, cumulative labels and the possible vocative domain of the free branch | [`CompoundEntry.licenses_iff`](../Panini/Whole/CompoundEntry.lean) | 22 |
+| Characterize the entire cumulative label set of a collective dvigu with both member restrictions in force | [`CompoundEntry.counted_iff`](../Panini/Whole/CompoundEntry.lean) | 4 |
+| Resolve lexical and numeral accent alternatives from nominal designations and recover the unique independent seat after dependent svarita. | [`BaseToneSelection.run_iff`](../Panini/Whole/BaseToneSelection.lean) | 24 |
+| Resolve the analyzed compound against its ordinary accent and license an oblique ending peak only from the surviving acute monosyllabic head | [`MiddleToneChoice.run_iff`](../Panini/Whole/MiddleToneChoice.lean) | 24 |
+| Enumerate the marked habitual formations with their member changes, surviving suffixes and marker-conditioned accent contours | [`DispositionName.sound_complete`](../Panini/Whole/DispositionName.lean) | 16 |
+| Filter the verbal slot, resolve two conflicts, then recover each suffix body and both designations from the winning marked chain | [`GerundiveBranch.derive_iff`](../Panini/Whole/GerundiveBranch.lean) | 27 |
+| Search both orders, preserve separation and distinguish ordinary head agreement from collective dvigu gender and loss | [`CaseHead.exact_run`](../Panini/Whole/CaseHead.lean) | 32 |
+| Derive all primary contours of analysed binary and coordinate compounds including the optional returns to final high. | [`FirstToneChoice.exact_run`](../Panini/Whole/FirstToneChoice.lean) | 24 |
+| After erasing traces two distinct contours occur exactly for a marked optional dvigu or a guild with a distinct initial pitch. | [`FirstToneChoice.two_contours_iff`](../Panini/Whole/FirstToneChoice.lean) | 24 |
+| Compute special feminine suffix alternatives through protection, dialogue, imprecation, marker classification and glide replacement | [`RelationSuffix.feminine_forms`](../Panini/Whole/RelationSuffix.lean) | 14 |
+| Recover the required compound instruction or the free lyuṭ proposal and distinguish the masculine net name after marker deletion | [`RelationSuffix.nominal_forms`](../Panini/Whole/RelationSuffix.lean) | 6 |
+| Resolve direct and paired ease or difficulty and recover the winning khal or expanded yuc analysis | [`RelationSuffix.manner_forms`](../Panini/Whole/RelationSuffix.lean) | 7 |
+| Recover ānāya exactly from the net use of ā and nī through ghañ, final vṛddhi and ec expansion | [`RelationSuffix.net_name`](../Panini/Whole/RelationSuffix.lean) | 5 |
+| Only a surviving ordinary lṛṭ can supply the pada-specific future participle beside the licensed finite alternatives. | [`Prospective.forecast_iff`](../Panini/Whole/Prospective.lean) | 7 |
+| Speed can reopen the future participle on a later day, while voiced hope suppresses it along with both transfers. | [`Prospective.expect_iff`](../Panini/Whole/Prospective.lean) | 7 |
+| Resolve the incorporated agent against the free agent, retaining same-host action nominals and the independent future report. | [`Prospective.complements_iff`](../Panini/Whole/Prospective.lean) | 6 |
+| Derive future interpretation of a present or Vedic past modifier only at a distinct, directly linked forecast head. | [`Prospective.readings_iff`](../Panini/Whole/Prospective.lean) | 8 |
+| Censure supplies no liṅ ground. A blocked past retains liṅ with wonder and loses it with assurance. | [`Prospective.afterFailure_iff`](../Panini/Whole/Prospective.lean) | 6 |
+| Restrict optional leṭ to an actual liṅ prescription on the right occurrence and suppress the ordinary branch for the two obligatory readings. | [`Prospective.extend_iff`](../Panini/Whole/Prospective.lean) | 2 |
+| Fitness and obligation restore earlier kṛtyas for the actor. Only the fitness prescription supplies the ground for Vedic leṭ. | [`Prospective.qualifications_iff`](../Panini/Whole/Prospective.lean) | 5 |
+| Recover the copy count, agreement and required companion from an iterative or coordinated loṭ choice, including ordinary coordinated passage. | [`Prospective.orders_iff`](../Panini/Whole/Prospective.lean) | 4 |
+| Determine all surviving late compound accent sites including the short-final kap veto, then realize a single high vowel on the original tier. | [`LateAccentVeto.complete`](../Panini/Whole/LateAccentVeto.lean) | 21 |
+| Resolve member, lexical, recitation and quantity restrictions together and recover the exact gender and neuter ending action on each survivor | [`CollectiveNumber.endings_iff`](../Panini/Whole/CollectiveNumber.lean) | 24 |
+| Count whole dvigu occurrences and carry every gender and special loss choice to the original and edited ending | [`CollectiveNumber.collect_iff`](../Panini/Whole/CollectiveNumber.lean) | 7 |
+| Resolve the scope and exceptions to head gender before shortening the last vowel, retaining consonants and ordinary gender alternatives | [`CollectiveNumber.stems_iff`](../Panini/Whole/CollectiveNumber.lean) | 11 |
 
 ## What the numbers mean
 

@@ -38,3 +38,29 @@ The [dependency table](../reports/whole-support.md) measures which local
 proofs these derivations reuse. The [overall goal](whole-grammar.md) also
 requires shared inputs, a complete treatment of rule conflicts and evidence
 that each formal interpretation matches the intended Sanskrit.
+
+## Which alternatives are still visible?
+
+[AgentTail](../Panini/Whole/AgentTail.lean) identifies when a suffix
+goes silent. A related problem occurs when distinct suffixes survive with
+the *same* audible ending. For the [gerundive comparison](../Panini/Whole/GerundiveBranch.lean)
+at 3.1.139 the two classes can both give *a*. The proof concerns
+exposed suffixes, before all later host changes. [RelationSuffix](../Panini/Whole/RelationSuffix.lean)
+takes a net name further, from *ā* and *nī* to *ānāya*.
+[Prospective](../Panini/Whole/Prospective.lean) compares conditions on a
+future or hypothetical action, preserving the grounds for a proposed ending.
+
+[CompoundEntry](../Panini/Whole/CompoundEntry.lean) and
+[CaseHead](../Panini/Whole/CaseHead.lean) handle grouping, case relations,
+member order and changes to a head. [CollectiveNumber](../Panini/Whole/CollectiveNumber.lean)
+follows collective readings to ordinary neuter endings. These procedures
+start with analyzed members.
+
+The [first](../Panini/Whole/FirstToneChoice.lean) and
+[later](../Panini/Whole/MiddleToneChoice.lean) compound accent comparisons
+require stable vowel positions. [LateAccentVeto](../Panini/Whole/LateAccentVeto.lean)
+checks the specific priority between 6.2.173 and 174.
+[BaseToneSelection](../Panini/Whole/BaseToneSelection.lean) checks the effects
+of earlier accent proposals on dependent pitch. [DispositionName](../Panini/Whole/DispositionName.lean)
+shows when two Vedic histories can be distinguished by accent.
+The comparisons leave open conflicts across these groups.

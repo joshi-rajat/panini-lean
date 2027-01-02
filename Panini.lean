@@ -1,3 +1,15 @@
+import Panini.Whole.RelationSuffix
+import Panini.Whole.Prospective
+import Panini.Whole.LateAccentVeto
+import Panini.Whole.CollectiveNumber
+import Panini.Whole.GerundiveBranch
+import Panini.Whole.CaseHead
+import Panini.Whole.FirstToneChoice
+import Panini.Whole.AgentTail
+import Panini.Whole.CompoundEntry
+import Panini.Whole.BaseToneSelection
+import Panini.Whole.MiddleToneChoice
+import Panini.Whole.DispositionName
 import Panini.Whole.EventGrants
 import Panini.Whole.EventChoice
 import Panini.Whole.FinalToneChoice
