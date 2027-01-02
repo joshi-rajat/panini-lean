@@ -109,6 +109,21 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`FordProtection.clause_join`](../Panini/Whole/FordProtection.lean) | 1 | 66 | 26 | 7 | 4 | 7 | 9 | 4 | 5 | 4 |
 | [`FordSight.exact`](../Panini/Whole/FordSight.lean) | 2 | 65 | 15 | 7 | 15 | 7 | 9 | 3 | 5 | 4 |
 
+### Where is the work still separate?
+
+Count each entry once across all results that draw on every chapter. For each chapter the last two columns show a selected theorem reaching the most entries outside that union, counting only entries in that chapter. A shared input and a compatible interpretation would still have to be established before combining any of these results.
+
+| Chapter | In the union | Outside the union | Separate result | Outside entries it reaches |
+| ---: | ---: | ---: | --- | ---: |
+| 1 | 98 | 253 | [VerbVoiceSelection.simple_iff](../Panini/Whole/VerbVoiceSelection.lean) | 30 |
+| 2 | 9 | 259 | [CaseHead.exact_run](../Panini/Whole/CaseHead.lean) | 32 |
+| 3 | 27 | 604 | [EventGrants.sound_complete](../Panini/Whole/EventGrants.lean) | 32 |
+| 4 | 7 | 628 | [GenderBase.sound_complete](../Panini/Whole/GenderBase.lean) | 67 |
+| 5 | 36 | 519 | [Samasanta.derivation](../Panini/Whole/EndingJoint.lean) | 34 |
+| 6 | 33 | 703 | [StemJoining.contact_iff](../Panini/Whole/StemJoining.lean) | 37 |
+| 7 | 19 | 419 | [ItArbitration.participles_iff](../Panini/Whole/ItArbitration.lean) | 41 |
+| 8 | 93 | 276 | [ClusterWindow.surface_iff](../Panini/Whole/ClusterWindow.lean) | 22 |
+
 ## Selected theorems
 
 | What was checked | Result | Local proofs reached |

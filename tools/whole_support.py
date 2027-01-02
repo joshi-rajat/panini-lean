@@ -3075,6 +3075,25 @@ def write(owners, edges, names, refs, out, path=Path(".lake/exact.tsv")):
         counts = " | ".join(str(n) for _, n, _ in chapter_counts(refs, support))
         lines.append(f"| [`{first[len('Panini.Whole.'):]}`]({link}) | {len(members)} | "
                      f"{len(support)} | {counts} |")
+    lines.extend([
+        "", "### Where is the work still separate?", "",
+        "Count each entry once across all results that draw on every chapter. "
+        "For each chapter the last two columns show a selected theorem reaching "
+        "the most entries outside that union, counting only entries in that chapter. "
+        "A shared input and a compatible interpretation would still have to be "
+        "established before combining any of these results.", "",
+        "| Chapter | In the union | Outside the union | Separate result | Outside entries it reaches |",
+        "| ---: | ---: | ---: | --- | ---: |",
+    ])
+    for chapter, used, size in chapter_counts(refs, shared):
+        outside = {r for r in refs if r.startswith(f"{chapter}.")} - shared
+        best, name = min(((-len(paths.keys() & outside), root)
+                          for root, (_, paths) in results.items()), default=(0, ""))
+        example = "—"
+        if best:
+            link = "../" + owners[name].replace(".", "/") + ".lean"
+            example = f"[{name[len('Panini.Whole.'):]}]({link})"
+        lines.append(f"| {chapter} | {used} | {size - used} | {example} | {-best} |")
     lines.extend(["", "## Selected theorems", "",
                   "| What was checked | Result | Local proofs reached |", "| --- | --- | ---: |"])
     with (out / "whole-support.csv").open("w", encoding="utf8", newline="") as file:
