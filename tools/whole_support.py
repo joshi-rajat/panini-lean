@@ -2733,6 +2733,10 @@ ROOTS = (
      "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
     ("DeclJoint.catalog_eq", "Solving the simultaneous object and location equations and retaining one common solution for all mentions returns the catalog reader in its original order.",
      "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54"),
+    ("DeclJointPath.exact", "Recover linked histories of any finite length under a shared ranking, with one simultaneous solution for every event after the sighting, including hidden participants and cyclic support.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
+    ("DeclJointOrders.transfer", "Five acceptance bits suffice to choose a priority representative whose indexed reports are sound and complete for every linked history of the original order.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

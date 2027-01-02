@@ -1,6 +1,6 @@
 # Connections between models
 
-5349 theorems link 1134 modules, including 200 numbered modules. The list has 6387 checked pairs of dependencies, counting each theorem separately.
+5351 theorems link 1137 modules, including 200 numbered modules. The list has 6389 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21486,6 +21486,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclEquilibria](../Panini/Whole/DeclEquilibria.lean)  `Panini.Whole.DeclJoint.catalog_eq` → `Panini.Whole.DeclJoint.accepts` → `Panini.Whole.DeclEquilibria.solve`
 - [Panini.Whole.DeclResolve](../Panini/Whole/DeclResolve.lean)  `Panini.Whole.DeclJoint.catalog_eq` → `Panini.Whole.DeclResolve.Selected`
+
+## [DeclJointOrders](../Panini/Whole/DeclJointOrders.lean)
+
+**`transfer`**  A priority representative recovered from five linked inputs predicts the full indexed analysis at any later length.
+
+- [Panini.Whole.DeclJointPath](../Panini/Whole/DeclJointPath.lean)  `Panini.Whole.DeclJointOrders.transfer` → `Panini.Whole.DeclJointPath.History`
+- [Panini.Whole.DeclQuestions](../Panini/Whole/DeclQuestions.lean)  `Panini.Whole.DeclJointOrders.transfer` → `Panini.Whole.DeclJointOrders.fit` → `Panini.Whole.DeclQuestions.answers`
+
+## [DeclJointPath](../Panini/Whole/DeclJointPath.lean)
+
+**`exact`**  The sighting constrains the head of a chain whose events each obey one common simultaneous role assignment.
+
+- [Panini.Whole.DeclJoint](../Panini/Whole/DeclJoint.lean)  `Panini.Whole.DeclJointPath.exact` → `Panini.Whole.DeclJointPath.Valid` → `Panini.Whole.DeclJoint.Joint`
+- [Panini.Whole.TripFord](../Panini/Whole/TripFord.lean)  `Panini.Whole.DeclJointPath.exact` → `Panini.Whole.TripFord.Joint`
 
 ## [DeclLastActor](../Panini/Whole/DeclLastActor.lean)
 

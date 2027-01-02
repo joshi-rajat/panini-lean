@@ -126,6 +126,8 @@ lake env lean -DwarningAsError=true --run tools/RoleOrders.lean -- --check-all >
 python3 tools/test_role_orders.py .lake/role-orders.tsv
 lake env lean -DwarningAsError=true --run tools/Story.lean -- --check-all
 lake env lean -DwarningAsError=true --run tools/Linked.lean -- --check-all
+lake env lean -DwarningAsError=true --run tools/Simultaneous.lean -- --check-all > .lake/simultaneous.tsv
+python3 tools/test_simultaneous.py .lake/simultaneous.tsv
 lake env lean -DwarningAsError=true --run tools/ShortGrant.lean
 lake env lean -DwarningAsError=true --run tools/DivEdge.lean
 lake env lean -DwarningAsError=true --run tools/SutContact.lean

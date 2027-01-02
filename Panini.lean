@@ -1,3 +1,5 @@
+import Panini.Whole.DeclJointOrders
+import Panini.Whole.DeclJointPath
 import Panini.Whole.DeclCoupled
 import Panini.Whole.DeclEquilibria
 import Panini.Whole.DeclJoint

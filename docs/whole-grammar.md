@@ -4673,6 +4673,51 @@ outcome to expect, even given the total length and the broader count.
 This is a limit on reading a prefix. A reader can still scan each
 clause once to check for that headword.
 
+## Does following a longer story reveal more about priority?
+
+[DeclJointPath](../Panini/Whole/DeclJointPath.lean) uses a single
+ranking in all events after the sighting. Within each event, a single
+consistent solution must cover all mentions. The role of a person
+can change between events. The journey, the sighting and the choice
+of lexical policy are treated as before.
+
+The observer can ask whether **any** report survives. Even with
+cycles, unmentioned participants and arbitrarily many linked clauses,
+the 24 candidate orders give [exactly 18 different behaviors](../Panini/Whole/DeclJointOrders.lean).
+Two distinct orders agree on all these observations exactly when one
+swaps the adjacent desired and incidental object provisions of the
+other. If they agree, every count and indexed answer also agrees.
+
+Five yes-or-no questions suffice, and even an adaptive strategy
+cannot always use fewer. Keep the initial journey and sighting fixed.
+In the third clause, give the named participant two competing roles
+and ask if the form associated with the first one is accepted. Use
+the five comparisons IL, ID, IU, LD and LU from the earlier experiment.
+The answers select a representative that works on every future linked
+input in the model. This is an identification result for the specified
+set of alternative orders. It does not select a historical interpretation.
+
+Run `lake env lean --run tools/Simultaneous.lean` for the two-way
+and three-way support examples. The full check compares the solver
+against an independent enumeration of all eight object sets for
+three people. The test varies the nine possible directed support
+edges, including self-links, and all 24 orders. Participants 1 and 3
+have a desired object proposal. Participant 2 has an incidental one.
+Participant 3 also has an instrument proposal.
+
+| Consistent object sets | Cases out of 12,288 |
+| ---: | ---: |
+| 0 | 3,022 |
+| 1 | 8,996 |
+| 2 | 267 |
+| 3 | 3 |
+
+The three cases with three solutions share one graph. Every pair
+supports each other, and nobody supports themselves. The orders
+are LUDI, LDUI and LDIU, highest priority first. Each of the three
+people can be the sole object. These are exhaustive test counts for
+this particular assignment of proposals and three people.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

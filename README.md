@@ -101,6 +101,11 @@ two are adjacent in the ranking, swapping them leaves every output
 unchanged. [Five yes or no questions](docs/whole-grammar.md#can-the-text-reveal-which-rule-has-priority)
 distinguish all 18 behaviors. Lean proves that four cannot suffice.
 
+The same 18 behaviors survive [when one event affects the next](docs/whole-grammar.md#does-following-a-longer-story-reveal-more-about-priority).
+The reader can reject a sentence even when each individual word passes.
+[One example](docs/whole-grammar.md#is-it-enough-to-check-each-mention-separately)
+shows exactly where the word-by-word test goes wrong.
+
 ### What if two people have the same name?
 
 In a [three-clause example](docs/whole-grammar.md#can-the-third-clause-tell-us-who-was-seen),
