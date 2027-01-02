@@ -2693,6 +2693,8 @@ ROOTS = (
      "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54"),
     ("DeclResolve.exact", "For fixed event evidence, reading after single-name resolution finds precisely the assignments that win all their role comparisons and derive the surface text.",
      "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclPrune.generate", "Resolving roles before lexical expansion produces exactly the ranked reader's analyses on every valid schedule.",
+     "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

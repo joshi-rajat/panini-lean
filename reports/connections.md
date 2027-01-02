@@ -1,6 +1,6 @@
 # Connections between models
 
-5326 theorems link 1116 modules, including 200 numbered modules. The list has 6364 checked pairs of dependencies, counting each theorem separately.
+5328 theorems link 1118 modules, including 200 numbered modules. The list has 6366 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21431,6 +21431,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclAmbiguity](../Panini/Whole/DeclAmbiguity.lean)  `Panini.Whole.DeclMultiplicity.size` → `Panini.Whole.DeclMultiplicity.shifted` → `Panini.Whole.DeclAmbiguity.Group`
 - [Panini.Whole.DeclParse](../Panini/Whole/DeclParse.lean)  `Panini.Whole.DeclMultiplicity.size` → `Panini.Whole.DeclParse.Reading`
 
+## [DeclOne](../Panini/Whole/DeclOne.lean)
+
+**`every_order`**  Every full contact order gives the same single string in the five-mention test.
+
+- [Panini.Whole.DeclPrune](../Panini/Whole/DeclPrune.lean)  `Panini.Whole.DeclOne.every_order` → `Panini.Whole.DeclPrune.schedule`
+- [Panini.Whole.DeclResolve](../Panini/Whole/DeclResolve.lean)  `Panini.Whole.DeclOne.every_order` → `Panini.Whole.DeclResolve.prints`
+
 ## [DeclOpen](../Panini/Whole/DeclOpen.lean)
 
 **`contacts`**  The complete cell calculation commutes with attaching any remainder of the following word.
@@ -21554,6 +21561,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclQuery](../Panini/Whole/DeclQuery.lean)  `Panini.Whole.DeclProgram.position` → `Panini.Whole.DeclQuery.at_index`
 - [Panini.Whole.DeclReplay](../Panini/Whole/DeclReplay.lean)  `Panini.Whole.DeclProgram.position` → `Panini.Whole.DeclReplay.Compatible`
+
+## [DeclPrune](../Panini/Whole/DeclPrune.lean)
+
+**`generate`**  The early test permits all licensed name choices while preserving the ranked reader's analyses.
+
+- [Panini.Whole.DeclName](../Panini/Whole/DeclName.lean)  `Panini.Whole.DeclPrune.generate` → `Panini.Whole.DeclPrune.same` → `Panini.Whole.DeclName.Permits`
+- [Panini.Whole.DeclResolve](../Panini/Whole/DeclResolve.lean)  `Panini.Whole.DeclPrune.generate` → `Panini.Whole.DeclResolve.generate`
 
 ## [DeclQuery](../Panini/Whole/DeclQuery.lean)
 

@@ -1,3 +1,5 @@
+import Panini.Whole.DeclPrune
+import Panini.Whole.DeclOne
 import Panini.Whole.DeclQuestions
 import Panini.Whole.DeclResolve
 import Panini.Whole.DeclPriority

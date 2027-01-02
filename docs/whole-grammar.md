@@ -4370,6 +4370,29 @@ previous replies, four answers can distinguish at most 16 possibilities.
 Counting binary questions says nothing about how many full sentences
 are needed when the entire response is visible.
 
+### One longer answer
+
+If we can see a complete generated string, one question is enough.
+[DeclOne](../Panini/Whole/DeclOne.lean) puts the five conflicts in
+the same event. The first participant is named *rāma*, and four
+different participants share the name *avatāra*. The same unspoken
+actor controls the verb throughout. With the catalog order the result
+is *rāmevatāramavatāramavatāramavatāramatrapaśyati*. Giving I priority
+over L while leaving both object rules above them changes the beginning
+to *rāmeṇāvatāram…*.
+
+For each order this request has one string under every valid schedule.
+Across the 24 orders the strings distinguish all 18 behaviors. The
+five noun positions are necessary even across a fixed collection of
+shorter requests. Omit any one of the five conflicts and there are
+two orders that agree on every remaining position but differ on the
+missing conflict.
+
+[DeclPrune](../Panini/Whole/DeclPrune.lean) checks that we can resolve
+roles before enumerating complete sequences of names. In the example
+this reduces 32 candidate sequences to one. For arbitrary requests,
+both methods retain exactly the same analyses and spellings.
+
 Run `lake env lean --run tools/RoleOrders.lean` to see the orders
 grouped by their replies. The [Python check](../tools/test_role_orders.py)
 reconstructs all 24 orders and compares predictions with generated
