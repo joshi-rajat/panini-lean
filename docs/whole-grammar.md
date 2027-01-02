@@ -4097,6 +4097,21 @@ Now take any shorter code and append a 1. Its last noun must consume
 exactly that final *e*. Removing it shows that every shorter code
 still works for the prefix. Repeat down to two characters.
 
+Try the reader from the project root. The second argument is an
+index starting at zero. The program checks that the selected
+analysis can generate the input again.
+
+```sh
+lake env lean --run tools/Listen.lean -- rāmośvamatrapaśyati 0
+lake env lean --run tools/Listen.lean -- teeetrapaśyati 17
+```
+
+The [independent count check](../tools/test_listen.py) builds
+inflections and counts paths from left to right. It also checks
+the endpoints of a synthetic example with 41 copies of *e*.
+Its 24,315,330,918,113,857,602 readings exceed the range of an
+unsigned 64-bit counter.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
