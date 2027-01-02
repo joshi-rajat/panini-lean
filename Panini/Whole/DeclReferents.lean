@@ -26,10 +26,10 @@ variable {i i' : Gomati.Item} {u n a u' n' a' : Nat} {xs ys : List Item}
 
 /-- Replay inside the full inventory, using the evidence for the nouns
 of this line alone. -/
-theorem replay (h : History (fill q p) b r w i u n a xs) :
+theorem within {us : List ToolRivals.Input}
+    (c : DeclSupply.Covers b us (nouns true xs)) (v : DeclStory.Replays r a xs w) :
     ∃ y : DeclProgram.Input, y.items = xs ∧
       w ∈ DeclProgram.run (DeclOrigins.book false) r.plan y (List.range xs.length) := by
-  obtain ⟨_,_,_,c,v,_⟩ := h
   have k := v _ (List.Perm.refl _)
   rw [DeclIntent.expand] at k
   cases xs with
@@ -41,6 +41,12 @@ theorem replay (h : History (fill q p) b r w i u n a xs) :
     obtain ⟨d,⟨_,s⟩,t⟩ := (DeclProgram.output ..).mp m
     exact ⟨y,rfl,(DeclProgram.output ..).mpr ⟨d,⟨List.Subset.trans
       ((DeclSupply.covered ..).mpr c) (DeclSupply.within ..),s⟩,t⟩⟩
+
+theorem replay (h : History (fill q p) b r w i u n a xs) :
+    ∃ y : DeclProgram.Input, y.items = xs ∧
+      w ∈ DeclProgram.run (DeclOrigins.book false) r.plan y (List.range xs.length) := by
+  obtain ⟨_,_,_,c,v,_⟩ := h
+  exact within c v
 
 theorem lexical (h : History (fill q p) b r w i u n a xs)
     (k : History (fill q' p') b' r w i' u' n' a' ys) :

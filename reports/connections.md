@@ -1,6 +1,6 @@
 # Connections between models
 
-5345 theorems link 1130 modules, including 200 numbered modules. The list has 6383 checked pairs of dependencies, counting each theorem separately.
+5346 theorems link 1132 modules, including 200 numbered modules. The list has 6384 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21291,6 +21291,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclChain](../Panini/Whole/DeclChain.lean)  `Panini.Whole.DeclChainIndex.exact` → `Panini.Whole.DeclChain.Follows`
 - [Panini.Whole.DeclChartCount](../Panini/Whole/DeclChartCount.lean)  `Panini.Whole.DeclChainIndex.exact` → `Panini.Whole.DeclChainIndex.build` → `Panini.Whole.DeclChainIndex.merge` → `Panini.Whole.DeclChartCount.seek`
+
+## [DeclChainRiver](../Panini/Whole/DeclChainRiver.lean)
+
+**`observed`**  The lexical contrast is decided by the recovered nouns of a single indexed path through any finite number of linked clauses.
+
+- [Panini.Whole.DeclChainIndex](../Panini/Whole/DeclChainIndex.lean)  `Panini.Whole.DeclChainRiver.observed` → `Panini.Whole.DeclChainIndex.build`
+- [Panini.Whole.DeclRiver](../Panini/Whole/DeclRiver.lean)  `Panini.Whole.DeclChainRiver.observed` → `Panini.Whole.DeclChainRiver.entries` → `Panini.Whole.DeclRiver.entries`
 
 ## [DeclChanges](../Panini/Whole/DeclChanges.lean)
 

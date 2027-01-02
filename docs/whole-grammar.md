@@ -4610,6 +4610,23 @@ With `-- --check-all`, the test compares every report through nine
 clauses with enumeration. For 131 clauses it checks six positions
 against the binary choices of referents and tests both upper boundaries.
 
+## Can one late noun change every reading?
+
+[DeclChainRiver](../Panini/Whole/DeclChainRiver.lean) extends the
+test for 3.3.120 to any finite sequence of these linked clauses.
+Take **one** successful report from the broader reading. If the pool
+licenses the river exception without supplying a conventional name
+and the report contains the headword *avatāra* anywhere from the
+third clause onward, the stricter reading has zero reports.
+Otherwise the counts and every indexed answer agree. The object of
+the second clause is covered because it also opens the third.
+
+The reason is local to each text. Even if its participants and roles
+are ambiguous, the recovered sequence of headwords is fixed. Every
+report therefore faces the same lexical test on each line. This
+conclusion relies on this vocabulary and these rules for reading a
+clause. It need not hold with additional ambiguous headwords.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

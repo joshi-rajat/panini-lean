@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,353 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,354 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -63,13 +63,13 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **140** each reach at least one local proof in every chapter. Together their paths reach **280** different entries. The largest single set among them contains **226** entries.
+Among the selected theorems, **141** each reach at least one local proof in every chapter. Together their paths reach **280** different entries. The largest single set among them contains **226** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
 | Example result | Theorems with this set | Local proofs | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [`DeclStory.exact`](../Panini/Whole/DeclStory.lean) | 12 | 226 | 85 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
+| [`DeclStory.exact`](../Panini/Whole/DeclStory.lean) | 13 | 226 | 85 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
 | [`DeclFollow.exact`](../Panini/Whole/DeclFollow.lean) | 1 | 219 | 78 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
 | [`TripFord.complete`](../Panini/Whole/TripFord.lean) | 1 | 152 | 64 | 9 | 19 | 7 | 9 | 13 | 12 | 19 |
 | [`TripContinuous.run_iff`](../Panini/Whole/TripContinuous.lean) | 3 | 130 | 64 | 9 | 8 | 7 | 9 | 9 | 9 | 15 |
@@ -1452,6 +1452,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Independently varying the river reading in the sighting and the final clause returns precisely the reports derivable under both chosen policies. | [`DeclRiverScope.exact`](../Panini/Whole/DeclRiverScope.lean) | 226 |
 | Any finite continuation of the three observations preserves the actual object and headword at each link, with complete role and spelling replay in every line. | [`DeclChain.exact`](../Panini/Whole/DeclChain.lean) | 226 |
 | Selecting a path by index in a suffix table reaches every compatible finite continuation of the journey and sighting, without expanding the set of full histories. | [`DeclChainIndex.exact`](../Panini/Whole/DeclChainIndex.lean) | 226 |
+| One indexed report determines whether the strict river reading eliminates every report across an arbitrary finite sequence of linked clauses. | [`DeclChainRiver.observed`](../Panini/Whole/DeclChainRiver.lean) | 226 |
 
 ## What the numbers mean
 
