@@ -1,3 +1,10 @@
+import Panini.Whole.DeclSupply
+import Panini.Whole.DeclCore
+import Panini.Whole.DeclGrid
+import Panini.Whole.DeclRoles
+import Panini.Whole.DeclBorder
+import Panini.Whole.DeclSpans
+import Panini.Whole.DeclRecover
 import Panini.Whole.DeclQuery
 import Panini.Whole.DeclReplay
 import Panini.Whole.DeclProgram

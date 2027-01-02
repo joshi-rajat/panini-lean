@@ -1,6 +1,6 @@
 # Connections between models
 
-5296 theorems link 1093 modules, including 200 numbered modules. The list has 6334 checked pairs of dependencies, counting each theorem separately.
+5304 theorems link 1100 modules, including 200 numbered modules. The list has 6342 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21252,6 +21252,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.ClusterChanges](../Panini/Certified/ClusterChanges.lean)  `Panini.Whole.DeclBefore.licensed` → `Panini.Whole.DeclBefore.Spells` → `Panini.Whole.DeclBefore.Permitted` → `Panini.Whole.DeclBefore.turn` → `Panini.Certified.ClusterChanges.Letter`
 - [Panini.Whole.PrePause](../Panini/Whole/PrePause.lean)  `Panini.Whole.DeclBefore.licensed` → `Panini.Whole.DeclBefore.run` → `Panini.Whole.PrefixHistory`
 
+## [DeclBorder](../Panini/Whole/DeclBorder.lean)
+
+**`split`**  A bound on the next initial eliminates false cuts in the lexical inventory, so the masculine ending determines the number.
+
+- [Panini.Whole.DeclOrigins](../Panini/Whole/DeclOrigins.lean)  `Panini.Whole.DeclBorder.split` → `Panini.Whole.DeclOrigins.book`
+- [Panini.Whole.DeclRoles](../Panini/Whole/DeclRoles.lean)  `Panini.Whole.DeclBorder.split` → `Panini.Whole.DeclRoles.same_number`
+
 ## [DeclBound](../Panini/Whole/DeclBound.lean)
 
 **`ceiling`**  An arbitrary collection of distinct readings with real participant witnesses fits within the ternary bound.
@@ -21332,6 +21339,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclChartCount](../Panini/Whole/DeclChartCount.lean)  `Panini.Whole.DeclFast.gets` → `Panini.Whole.DeclFast.at_index` → `Panini.Whole.DeclChartCount.unrank`
 - [Panini.Whole.DeclInverse](../Panini/Whole/DeclInverse.lean)  `Panini.Whole.DeclFast.gets` → `Panini.Whole.DeclInverse.Realizes`
+
+## [DeclGrid](../Panini/Whole/DeclGrid.lean)
+
+**`reduction`**  Every string retaining a consistent interpretation with the two overt roles keeps exactly half or all of its readings.
+
+- [Panini.Whole.DeclCore](../Panini/Whole/DeclCore.lean)  `Panini.Whole.DeclGrid.reduction` → `Panini.Whole.DeclGrid.half_or_all` → `Panini.Whole.DeclCore.agents`
+- [Panini.Whole.DeclProgram](../Panini/Whole/DeclProgram.lean)  `Panini.Whole.DeclGrid.reduction` → `Panini.Whole.DeclGrid.Possible` → `Panini.Whole.DeclProgram.Input`
 
 ## [DeclIdentity](../Panini/Whole/DeclIdentity.lean)
 
@@ -21500,6 +21514,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclContact](../Panini/Whole/DeclContact.lean)  `Panini.Whole.DeclReading.fixed` → `Panini.Whole.DeclReading.Realizes` → `Panini.Whole.DeclContact.run`
 - [Panini.Whole.DeclFixed](../Panini/Whole/DeclFixed.lean)  `Panini.Whole.DeclReading.fixed` → `Panini.Whole.DeclFixed.equivalence`
 
+## [DeclRecover](../Panini/Whole/DeclRecover.lean)
+
+**`determine`**  Two complete events with the same joined text have the same sequence of headwords and numbers even if their roles differ.
+
+- [Panini.Whole.DeclBorder](../Panini/Whole/DeclBorder.lean)  `Panini.Whole.DeclRecover.determine` → `Panini.Whole.DeclRecover.observation` → `Panini.Whole.DeclRecover.unique` → `Panini.Whole.DeclRecover.step` → `Panini.Whole.DeclBorder.Label`
+- [Panini.Whole.DeclReplay](../Panini/Whole/DeclReplay.lean)  `Panini.Whole.DeclRecover.determine` → `Panini.Whole.DeclRecover.recover` → `Panini.Whole.DeclReplay.Compatible`
+
 ## [DeclRefine](../Panini/Whole/DeclRefine.lean)
 
 **`generated`**  Lift a full written clause to the neuter e analysis exactly when its cell is shared and its base can be spelled with the available phones.
@@ -21541,6 +21562,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclChunk](../Panini/Whole/DeclChunk.lean)  `Panini.Whole.DeclRepresent.clause` → `Panini.Whole.DeclChunk.Tag`
 - [Panini.Whole.DeclIdentity](../Panini/Whole/DeclIdentity.lean)  `Panini.Whole.DeclRepresent.clause` → `Panini.Whole.DeclIdentity.Coherent`
 
+## [DeclRoles](../Panini/Whole/DeclRoles.lean)
+
+**`continuation`**  The role list at a fixed masculine cut gives exactly the tags preserved by the full contact with any encodable remainder.
+
+- [Panini.Whole.DeclChunk](../Panini/Whole/DeclChunk.lean)  `Panini.Whole.DeclRoles.continuation` → `Panini.Whole.DeclChunk.Tag`
+- [Panini.Whole.DeclLine](../Panini/Whole/DeclLine.lean)  `Panini.Whole.DeclRoles.continuation` → `Panini.Whole.DeclLine.add`
+
 ## [DeclSibilant](../Panini/Whole/DeclSibilant.lean)
 
 **`exact`**  A tagged final s reaches u only after short a before the actual adverb onset.
@@ -21557,6 +21585,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.DeclSibilant.exact` → `Panini.Whole.DeclSibilant.contact` → `Panini.Whole.DeclSibilant.afterU` → `Panini.Whole.Ru.vowels` → `Panini.Whole.Ru.defaultO` → `Panini.Certified.Sandhi.endEng`
 - [Panini.Whole.VowelAdverb](../Panini/Whole/VowelAdverb.lean)  `Panini.Whole.DeclSibilant.exact` → `Panini.Whole.DeclSibilant.contact` → `Panini.Whole.DeclSibilant.afterU` → `Panini.Whole.VowelAdverb.next`
+
+## [DeclSpans](../Panini/Whole/DeclSpans.lean)
+
+**`cuts`**  The ordered cuts of a lexical reading carry actual ending evidence through the full clause.
+
+- [Panini.Whole.DeclBound](../Panini/Whole/DeclBound.lean)  `Panini.Whole.DeclSpans.cuts` → `Panini.Whole.DeclSpans.read_iff` → `Panini.Whole.DeclSpans.restore` → `Panini.Whole.DeclBound.chunk`
+- [Panini.Whole.DeclProgram](../Panini/Whole/DeclProgram.lean)  `Panini.Whole.DeclSpans.cuts` → `Panini.Whole.DeclProgram.Input`
 
 ## [DeclSpectrum](../Panini/Whole/DeclSpectrum.lean)
 
@@ -21588,6 +21623,23 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.DeclStops.fromM_a` → `Panini.Certified.ConsonantChoice.Contact`
 - [Panini.Certified.Sibilants](../Panini/Certified/Sibilants.lean)  `Panini.Whole.DeclStops.fromM_a` → `Panini.Certified.Sibilants.Hal`
+
+## [DeclSupply](../Panini/Whole/DeclSupply.lean)
+
+**`witness`**  One recovered list of headwords decides whether the supplied pool retains the entire ordered list of readings.
+
+- [Panini.Whole.DeclRecover](../Panini/Whole/DeclRecover.lean)  `Panini.Whole.DeclSupply.witness` → `Panini.Whole.DeclSupply.retain` → `Panini.Whole.DeclRecover.observation`
+- [Panini.Whole.FordScene](../Panini/Whole/FordScene.lean)  `Panini.Whole.DeclSupply.witness` → `Panini.Whole.DeclSupply.supply` → `Panini.Whole.FordScene.stems`
+
+**`changed`**  The extra river license changes the entire clause exactly when a surviving reading requires the crossing noun and no supplied name masks it.
+
+- [Panini.Whole.DeclRecover](../Panini/Whole/DeclRecover.lean)  `Panini.Whole.DeclSupply.changed` → `Panini.Whole.DeclSupply.gap` → `Panini.Whole.DeclSupply.retain` → `Panini.Whole.DeclRecover.observation`
+- [Panini.Whole.FordScene](../Panini/Whole/FordScene.lean)  `Panini.Whole.DeclSupply.changed` → `Panini.Whole.FordScene.Visible`
+
+**`observable`**  An unmasked lexical difference at a recovered mention is witnessed in the same event under every schedule.
+
+- [Panini.Whole.DeclProgram](../Panini/Whole/DeclProgram.lean)  `Panini.Whole.DeclSupply.observable` → `Panini.Whole.DeclProgram.Input`
+- [Panini.Whole.FordScene](../Panini/Whole/FordScene.lean)  `Panini.Whole.DeclSupply.observable` → `Panini.Whole.FordScene.Visible`
 
 ## [DeclVowel](../Panini/Whole/DeclVowel.lean)
 

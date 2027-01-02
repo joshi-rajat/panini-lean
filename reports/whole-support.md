@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,316 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,321 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -63,7 +63,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **112** each reach at least one local proof in every chapter. Together their paths reach **273** different entries. The largest single set among them contains **152** entries.
+Among the selected theorems, **116** each reach at least one local proof in every chapter. Together their paths reach **273** different entries. The largest single set among them contains **152** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
@@ -73,8 +73,9 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`TripContinuous.run_iff`](../Panini/Whole/TripContinuous.lean) | 3 | 130 | 64 | 9 | 8 | 7 | 9 | 9 | 9 | 15 |
 | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) | 2 | 121 | 15 | 7 | 15 | 7 | 31 | 21 | 9 | 16 |
+| [`DeclRecover.determine`](../Panini/Whole/DeclRecover.lean) | 3 | 121 | 27 | 7 | 15 | 1 | 22 | 22 | 9 | 18 |
 | [`DeclPair.preserves`](../Panini/Whole/DeclPair.lean) | 1 | 109 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 20 |
-| [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 18 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
+| [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 19 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 6 | 106 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 16 |
 | [`DeclRefine.possible_iff`](../Panini/Whole/DeclRefine.lean) | 2 | 106 | 27 | 7 | 4 | 1 | 22 | 23 | 6 | 16 |
 | [`DeclClause.inverse`](../Panini/Whole/DeclClause.lean) | 5 | 105 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 16 |
@@ -1410,6 +1411,11 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Licit noun entries, roles, shared identities and agreement give exactly the produced clauses for any permutation of the contacts. | [`DeclProgram.complete`](../Panini/Whole/DeclProgram.lean) | 107 |
 | Each retrieved reading has a vocabulary-supported event giving the same text in every full contact order, and every such reading is retrieved. | [`DeclProgram.inverse`](../Panini/Whole/DeclProgram.lean) | 107 |
 | A concrete interpretation of a licensed line checks at precisely one address in the constrained reader. | [`DeclProgram.position`](../Panini/Whole/DeclProgram.lean) | 107 |
+| Classify all remaining masculine roles at a fixed ending under verbal agreement and contact with the rest of the utterance. | [`DeclRoles.continuation`](../Panini/Whole/DeclRoles.lean) | 88 |
+| Recover all noun spans under the derived vocabulary from the clause that every nominal visitation order can generate. | [`DeclSpans.cuts`](../Panini/Whole/DeclSpans.lean) | 107 |
+| In the instrument and locus vocabulary the joined spelling determines the ordered headwords and every grammatical number under either lexical policy. | [`DeclRecover.determine`](../Panini/Whole/DeclRecover.lean) | 121 |
+| Within the 28 headwords, asking for exactly one agent and one object eliminates all readings or keeps half or all of them. | [`DeclGrid.reduction`](../Panini/Whole/DeclGrid.lean) | 121 |
+| A supplied river analysis changes the readings of a complete utterance exactly when no supplied name masks it and a realizable event using the crossing noun has lexical evidence for every mention | [`DeclSupply.observable`](../Panini/Whole/DeclSupply.lean) | 121 |
 
 ## What the numbers mean
 

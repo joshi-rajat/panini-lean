@@ -4170,6 +4170,51 @@ they contribute **2ᵏ** or **3ᵏ** choices to the number of histories.
 Other headwords contribute the same factor under both policies.
 This count lets each mention have independent evidence.
 
+## What does the 28-word vocabulary settle?
+
+Within this inventory, two successful readings of the same unspaced
+text have the **same ordered headwords and grammatical numbers**.
+They even agree on the cuts and the endings after contact. The proof
+allows different numbers of nouns at the outset. It uses the
+[possible beginnings of the next noun](../Panini/Whole/DeclBorder.lean)
+to rule out false cuts, then [repeats the argument](../Panini/Whole/DeclRecover.lean)
+until the whole text is accounted for. The separate
+[Python test](../tools/test_borders.py) checks 448 possible initial
+spans and 48 later spans, including 127 strict prefix comparisons.
+
+The roles can still differ. Three observed endings account for all
+the alternatives in this inventory.
+
+| Ending after contact | Possible roles |
+| --- | --- |
+| *ābhyāma* | Instrument, recipient or source |
+| *ebhyo* | Recipient or source |
+| *āva* | Agent or object with a dual verb, otherwise object |
+
+Every other successful cut has one role. [DeclRoles](../Panini/Whole/DeclRoles.lean)
+checks the local cases. [DeclGrid](../Panini/Whole/DeclGrid.lean)
+shows that all combinations survive the unrestricted role test.
+Consequently, requiring exactly one overt agent and one overt object
+keeps **all, half or none** of the readings. If a reading survives,
+at most two positions can offer a choice of agent or object. With
+one such choice only one assignment works. With two, two of the
+four assignments work. The other roles are unaffected.
+
+| Constructed input | Before | After |
+| --- | ---: | ---: |
+| *rāmovatārotrapaśyati* | 1 | 0 |
+| *rāmovatāramatrapaśyati* | 1 | 1 |
+| *rāmāvavatārāvatrapaśyataḥ* | 4 | 2 |
+| *rāmāvavatārāvadhyāyābhyāmatrapaśyataḥ* | 12 | 6 |
+
+When the reader has only a supplied collection of lexical analyses,
+[DeclSupply](../Panini/Whole/DeclSupply.lean) checks the evidence for
+each recovered entry. This keeps the entire list or rejects it.
+The river reading can change the list only when the recovered nouns
+include *avatāra*, the pool supplies the river interpretation without
+a conventional name for that stem, and all other mentions also have
+the required support.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

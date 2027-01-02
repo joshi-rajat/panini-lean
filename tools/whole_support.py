@@ -2651,6 +2651,16 @@ ROOTS = (
      "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
     ("DeclProgram.position", "A concrete interpretation of a licensed line checks at precisely one address in the constrained reader.",
      "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclRoles.continuation", "Classify all remaining masculine roles at a fixed ending under verbal agreement and contact with the rest of the utterance.",
+     "1.4.22 2.3.2 2.3.36 2.3.46 4.1.2 6.1.109 8.2.39 8.2.66 8.3.23 8.4.2 8.4.37"),
+    ("DeclSpans.cuts", "Recover all noun spans under the derived vocabulary from the clause that every nominal visitation order can generate.",
+     "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclRecover.determine", "In the instrument and locus vocabulary the joined spelling determines the ordered headwords and every grammatical number under either lexical policy.",
+     "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclGrid.reduction", "Within the 28 headwords, asking for exactly one agent and one object eliminates all readings or keeps half or all of them.",
+     "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclSupply.observable", "A supplied river analysis changes the readings of a complete utterance exactly when no supplied name masks it and a realizable event using the crossing noun has lexical evidence for every mention",
+     "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 3.3.120 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
