@@ -1,0 +1,2198 @@
+first,middle,last,left_first,right_first,relation
+a,a,a,ā,ā,equal
+a,a,ā,ā,ā,equal
+a,a,i,e,ai,disjoint
+a,a,ī,e,ai,disjoint
+a,a,u,o,au,disjoint
+a,a,ū,o,au,disjoint
+a,a,ṛ,a r|a ṛ,ā r|ā ṛ,disjoint
+a,a,ṝ,a r,ā r,disjoint
+a,a,ḷ,a l|a ḷ,ā l|ā ḷ,disjoint
+a,a,e,ai,ai,equal
+a,a,o,au,au,equal
+a,a,ai,ai,ai,equal
+a,a,au,au,au,equal
+a,ā,a,ā,ā,equal
+a,ā,ā,ā,ā,equal
+a,ā,i,e,ai,disjoint
+a,ā,ī,e,ai,disjoint
+a,ā,u,o,au,disjoint
+a,ā,ū,o,au,disjoint
+a,ā,ṛ,a r|a ṛ,ā r|ā ṛ,disjoint
+a,ā,ṝ,a r,ā r,disjoint
+a,ā,ḷ,a l|a ḷ,ā l|ā ḷ,disjoint
+a,ā,e,ai,ai,equal
+a,ā,o,au,au,equal
+a,ā,ai,ai,ai,equal
+a,ā,au,au,au,equal
+a,i,a,e,a y a|e a,disjoint
+a,i,ā,a y ā,a y ā|e ā,left subset
+a,i,i,a y i,e,disjoint
+a,i,ī,a y ī,e,disjoint
+a,i,u,a y u,a y u|e u,left subset
+a,i,ū,a y ū,a y ū|e ū,left subset
+a,i,ṛ,a y ṛ,a y ṛ|e ṛ,left subset
+a,i,ṝ,a y ṝ,a y ṝ|e ṝ,left subset
+a,i,ḷ,a y ḷ,a y ḷ|e ḷ,left subset
+a,i,e,a y e,a y e|e e,left subset
+a,i,o,a y o,a y o|e o,left subset
+a,i,ai,a y ai,a y ai|e ai,left subset
+a,i,au,a y au,a y au|e au,left subset
+a,ī,a,e,a y a|e a,disjoint
+a,ī,ā,a y ā,a y ā|e ā,left subset
+a,ī,i,a y i,e,disjoint
+a,ī,ī,a y ī,e,disjoint
+a,ī,u,a y u,a y u|e u,left subset
+a,ī,ū,a y ū,a y ū|e ū,left subset
+a,ī,ṛ,a y ṛ,a y ṛ|e ṛ,left subset
+a,ī,ṝ,a y ṝ,a y ṝ|e ṝ,left subset
+a,ī,ḷ,a y ḷ,a y ḷ|e ḷ,left subset
+a,ī,e,a y e,a y e|e e,left subset
+a,ī,o,a y o,a y o|e o,left subset
+a,ī,ai,a y ai,a y ai|e ai,left subset
+a,ī,au,a y au,a y au|e au,left subset
+a,u,a,o,a v a|o a,disjoint
+a,u,ā,a v ā,a v ā|o ā,left subset
+a,u,i,a v i,a v i|o i,left subset
+a,u,ī,a v ī,a v ī|o ī,left subset
+a,u,u,a v u,o,disjoint
+a,u,ū,a v ū,o,disjoint
+a,u,ṛ,a v ṛ,a v ṛ|o ṛ,left subset
+a,u,ṝ,a v ṝ,a v ṝ|o ṝ,left subset
+a,u,ḷ,a v ḷ,a v ḷ|o ḷ,left subset
+a,u,e,a v e,a v e|o e,left subset
+a,u,o,a v o,a v o|o o,left subset
+a,u,ai,a v ai,a v ai|o ai,left subset
+a,u,au,a v au,a v au|o au,left subset
+a,ū,a,o,a v a|o a,disjoint
+a,ū,ā,a v ā,a v ā|o ā,left subset
+a,ū,i,a v i,a v i|o i,left subset
+a,ū,ī,a v ī,a v ī|o ī,left subset
+a,ū,u,a v u,o,disjoint
+a,ū,ū,a v ū,o,disjoint
+a,ū,ṛ,a v ṛ,a v ṛ|o ṛ,left subset
+a,ū,ṝ,a v ṝ,a v ṝ|o ṝ,left subset
+a,ū,ḷ,a v ḷ,a v ḷ|o ḷ,left subset
+a,ū,e,a v e,a v e|o e,left subset
+a,ū,o,a v o,a v o|o o,left subset
+a,ū,ai,a v ai,a v ai|o ai,left subset
+a,ū,au,a v au,a v au|o au,left subset
+a,ṛ,a,a r a|a ṛ a,a r a|a ṛ a,equal
+a,ṛ,ā,a r ā|a ṛ ā,a r ā|a ṛ ā,equal
+a,ṛ,i,a r i|a ṛ i,a r i|a ṛ i,equal
+a,ṛ,ī,a r ī|a ṛ ī,a r ī|a ṛ ī,equal
+a,ṛ,u,a r u|a ṛ u,a r u|a ṛ u,equal
+a,ṛ,ū,a r ū|a ṛ ū,a r ū|a ṛ ū,equal
+a,ṛ,ṛ,a r ṛ|a ṝ|a ṛ ṛ,a r|a r ṛ|a ṛ ṛ,partial overlap
+a,ṛ,ṝ,a r ṝ|a ṝ,a r,disjoint
+a,ṛ,ḷ,a r ḷ|a ṝ|a ṛ ḷ,a r|a r ḷ|a ṛ ḷ,partial overlap
+a,ṛ,e,a r e|a ṛ e,a r e|a ṛ e,equal
+a,ṛ,o,a r o|a ṛ o,a r o|a ṛ o,equal
+a,ṛ,ai,a r ai|a ṛ ai,a r ai|a ṛ ai,equal
+a,ṛ,au,a r au|a ṛ au,a r au|a ṛ au,equal
+a,ṝ,a,a r a,a r a|a ṛ a,left subset
+a,ṝ,ā,a r ā,a r ā|a ṛ ā,left subset
+a,ṝ,i,a r i,a r i|a ṛ i,left subset
+a,ṝ,ī,a r ī,a r ī|a ṛ ī,left subset
+a,ṝ,u,a r u,a r u|a ṛ u,left subset
+a,ṝ,ū,a r ū,a r ū|a ṛ ū,left subset
+a,ṝ,ṛ,a r ṛ,a r|a r ṛ|a ṛ ṛ,left subset
+a,ṝ,ṝ,a r ṝ,a r,disjoint
+a,ṝ,ḷ,a r ḷ,a r|a r ḷ|a ṛ ḷ,left subset
+a,ṝ,e,a r e,a r e|a ṛ e,left subset
+a,ṝ,o,a r o,a r o|a ṛ o,left subset
+a,ṝ,ai,a r ai,a r ai|a ṛ ai,left subset
+a,ṝ,au,a r au,a r au|a ṛ au,left subset
+a,ḷ,a,a l a|a ḷ a,a l a|a ḷ a,equal
+a,ḷ,ā,a l ā|a ḷ ā,a l ā|a ḷ ā,equal
+a,ḷ,i,a l i|a ḷ i,a l i|a ḷ i,equal
+a,ḷ,ī,a l ī|a ḷ ī,a l ī|a ḷ ī,equal
+a,ḷ,u,a l u|a ḷ u,a l u|a ḷ u,equal
+a,ḷ,ū,a l ū|a ḷ ū,a l ū|a ḷ ū,equal
+a,ḷ,ṛ,a l ṛ|a ṝ|a ḷ ṛ,a r|a l ṛ|a ḷ ṛ,partial overlap
+a,ḷ,ṝ,a l ṝ|a ṝ,a r,disjoint
+a,ḷ,ḷ,a l ḷ|a ṝ|a ḷ ḷ,a r|a l ḷ|a ḷ ḷ,partial overlap
+a,ḷ,e,a l e|a ḷ e,a l e|a ḷ e,equal
+a,ḷ,o,a l o|a ḷ o,a l o|a ḷ o,equal
+a,ḷ,ai,a l ai|a ḷ ai,a l ai|a ḷ ai,equal
+a,ḷ,au,a l au|a ḷ au,a l au|a ḷ au,equal
+a,e,a,ā y a,ai,disjoint
+a,e,ā,ā y ā,ā y ā,equal
+a,e,i,ā y i,ā y i,equal
+a,e,ī,ā y ī,ā y ī,equal
+a,e,u,ā y u,ā y u,equal
+a,e,ū,ā y ū,ā y ū,equal
+a,e,ṛ,ā y ṛ,ā y ṛ,equal
+a,e,ṝ,ā y ṝ,ā y ṝ,equal
+a,e,ḷ,ā y ḷ,ā y ḷ,equal
+a,e,e,ā y e,ā y e,equal
+a,e,o,ā y o,ā y o,equal
+a,e,ai,ā y ai,ā y ai,equal
+a,e,au,ā y au,ā y au,equal
+a,o,a,ā v a,au,disjoint
+a,o,ā,ā v ā,ā v ā,equal
+a,o,i,ā v i,ā v i,equal
+a,o,ī,ā v ī,ā v ī,equal
+a,o,u,ā v u,ā v u,equal
+a,o,ū,ā v ū,ā v ū,equal
+a,o,ṛ,ā v ṛ,ā v ṛ,equal
+a,o,ṝ,ā v ṝ,ā v ṝ,equal
+a,o,ḷ,ā v ḷ,ā v ḷ,equal
+a,o,e,ā v e,ā v e,equal
+a,o,o,ā v o,ā v o,equal
+a,o,ai,ā v ai,ā v ai,equal
+a,o,au,ā v au,ā v au,equal
+a,ai,a,ā y a,ā y a,equal
+a,ai,ā,ā y ā,ā y ā,equal
+a,ai,i,ā y i,ā y i,equal
+a,ai,ī,ā y ī,ā y ī,equal
+a,ai,u,ā y u,ā y u,equal
+a,ai,ū,ā y ū,ā y ū,equal
+a,ai,ṛ,ā y ṛ,ā y ṛ,equal
+a,ai,ṝ,ā y ṝ,ā y ṝ,equal
+a,ai,ḷ,ā y ḷ,ā y ḷ,equal
+a,ai,e,ā y e,ā y e,equal
+a,ai,o,ā y o,ā y o,equal
+a,ai,ai,ā y ai,ā y ai,equal
+a,ai,au,ā y au,ā y au,equal
+a,au,a,ā v a,ā v a,equal
+a,au,ā,ā v ā,ā v ā,equal
+a,au,i,ā v i,ā v i,equal
+a,au,ī,ā v ī,ā v ī,equal
+a,au,u,ā v u,ā v u,equal
+a,au,ū,ā v ū,ā v ū,equal
+a,au,ṛ,ā v ṛ,ā v ṛ,equal
+a,au,ṝ,ā v ṝ,ā v ṝ,equal
+a,au,ḷ,ā v ḷ,ā v ḷ,equal
+a,au,e,ā v e,ā v e,equal
+a,au,o,ā v o,ā v o,equal
+a,au,ai,ā v ai,ā v ai,equal
+a,au,au,ā v au,ā v au,equal
+ā,a,a,ā,ā,equal
+ā,a,ā,ā,ā,equal
+ā,a,i,e,ai,disjoint
+ā,a,ī,e,ai,disjoint
+ā,a,u,o,au,disjoint
+ā,a,ū,o,au,disjoint
+ā,a,ṛ,a r|a ṛ,ā r|ā ṛ,disjoint
+ā,a,ṝ,a r,ā r,disjoint
+ā,a,ḷ,a l|a ḷ,ā l|ā ḷ,disjoint
+ā,a,e,ai,ai,equal
+ā,a,o,au,au,equal
+ā,a,ai,ai,ai,equal
+ā,a,au,au,au,equal
+ā,ā,a,ā,ā,equal
+ā,ā,ā,ā,ā,equal
+ā,ā,i,e,ai,disjoint
+ā,ā,ī,e,ai,disjoint
+ā,ā,u,o,au,disjoint
+ā,ā,ū,o,au,disjoint
+ā,ā,ṛ,a r|a ṛ,ā r|ā ṛ,disjoint
+ā,ā,ṝ,a r,ā r,disjoint
+ā,ā,ḷ,a l|a ḷ,ā l|ā ḷ,disjoint
+ā,ā,e,ai,ai,equal
+ā,ā,o,au,au,equal
+ā,ā,ai,ai,ai,equal
+ā,ā,au,au,au,equal
+ā,i,a,e,ā y a|e a,disjoint
+ā,i,ā,a y ā,ā y ā|e ā,disjoint
+ā,i,i,a y i,e,disjoint
+ā,i,ī,a y ī,e,disjoint
+ā,i,u,a y u,ā y u|e u,disjoint
+ā,i,ū,a y ū,ā y ū|e ū,disjoint
+ā,i,ṛ,a y ṛ,ā y ṛ|e ṛ,disjoint
+ā,i,ṝ,a y ṝ,ā y ṝ|e ṝ,disjoint
+ā,i,ḷ,a y ḷ,ā y ḷ|e ḷ,disjoint
+ā,i,e,a y e,ā y e|e e,disjoint
+ā,i,o,a y o,ā y o|e o,disjoint
+ā,i,ai,a y ai,ā y ai|e ai,disjoint
+ā,i,au,a y au,ā y au|e au,disjoint
+ā,ī,a,e,ā y a|e a,disjoint
+ā,ī,ā,a y ā,ā y ā|e ā,disjoint
+ā,ī,i,a y i,e,disjoint
+ā,ī,ī,a y ī,e,disjoint
+ā,ī,u,a y u,ā y u|e u,disjoint
+ā,ī,ū,a y ū,ā y ū|e ū,disjoint
+ā,ī,ṛ,a y ṛ,ā y ṛ|e ṛ,disjoint
+ā,ī,ṝ,a y ṝ,ā y ṝ|e ṝ,disjoint
+ā,ī,ḷ,a y ḷ,ā y ḷ|e ḷ,disjoint
+ā,ī,e,a y e,ā y e|e e,disjoint
+ā,ī,o,a y o,ā y o|e o,disjoint
+ā,ī,ai,a y ai,ā y ai|e ai,disjoint
+ā,ī,au,a y au,ā y au|e au,disjoint
+ā,u,a,o,ā v a|o a,disjoint
+ā,u,ā,a v ā,ā v ā|o ā,disjoint
+ā,u,i,a v i,ā v i|o i,disjoint
+ā,u,ī,a v ī,ā v ī|o ī,disjoint
+ā,u,u,a v u,o,disjoint
+ā,u,ū,a v ū,o,disjoint
+ā,u,ṛ,a v ṛ,ā v ṛ|o ṛ,disjoint
+ā,u,ṝ,a v ṝ,ā v ṝ|o ṝ,disjoint
+ā,u,ḷ,a v ḷ,ā v ḷ|o ḷ,disjoint
+ā,u,e,a v e,ā v e|o e,disjoint
+ā,u,o,a v o,ā v o|o o,disjoint
+ā,u,ai,a v ai,ā v ai|o ai,disjoint
+ā,u,au,a v au,ā v au|o au,disjoint
+ā,ū,a,o,ā v a|o a,disjoint
+ā,ū,ā,a v ā,ā v ā|o ā,disjoint
+ā,ū,i,a v i,ā v i|o i,disjoint
+ā,ū,ī,a v ī,ā v ī|o ī,disjoint
+ā,ū,u,a v u,o,disjoint
+ā,ū,ū,a v ū,o,disjoint
+ā,ū,ṛ,a v ṛ,ā v ṛ|o ṛ,disjoint
+ā,ū,ṝ,a v ṝ,ā v ṝ|o ṝ,disjoint
+ā,ū,ḷ,a v ḷ,ā v ḷ|o ḷ,disjoint
+ā,ū,e,a v e,ā v e|o e,disjoint
+ā,ū,o,a v o,ā v o|o o,disjoint
+ā,ū,ai,a v ai,ā v ai|o ai,disjoint
+ā,ū,au,a v au,ā v au|o au,disjoint
+ā,ṛ,a,a r a|a ṛ a,ā r a|a r a|a ṛ a,left subset
+ā,ṛ,ā,a r ā|a ṛ ā,ā r ā|a r ā|a ṛ ā,left subset
+ā,ṛ,i,a r i|a ṛ i,ā r i|a r i|a ṛ i,left subset
+ā,ṛ,ī,a r ī|a ṛ ī,ā r ī|a r ī|a ṛ ī,left subset
+ā,ṛ,u,a r u|a ṛ u,ā r u|a r u|a ṛ u,left subset
+ā,ṛ,ū,a r ū|a ṛ ū,ā r ū|a r ū|a ṛ ū,left subset
+ā,ṛ,ṛ,a r ṛ|a ṝ|a ṛ ṛ,a r|a r ṛ|a ṛ ṛ,partial overlap
+ā,ṛ,ṝ,a r ṝ|a ṝ,a r,disjoint
+ā,ṛ,ḷ,a r ḷ|a ṝ|a ṛ ḷ,a r|a r ḷ|a ṛ ḷ,partial overlap
+ā,ṛ,e,a r e|a ṛ e,ā r e|a r e|a ṛ e,left subset
+ā,ṛ,o,a r o|a ṛ o,ā r o|a r o|a ṛ o,left subset
+ā,ṛ,ai,a r ai|a ṛ ai,ā r ai|a r ai|a ṛ ai,left subset
+ā,ṛ,au,a r au|a ṛ au,ā r au|a r au|a ṛ au,left subset
+ā,ṝ,a,a r a,ā r a|a r a|a ṛ a,left subset
+ā,ṝ,ā,a r ā,ā r ā|a r ā|a ṛ ā,left subset
+ā,ṝ,i,a r i,ā r i|a r i|a ṛ i,left subset
+ā,ṝ,ī,a r ī,ā r ī|a r ī|a ṛ ī,left subset
+ā,ṝ,u,a r u,ā r u|a r u|a ṛ u,left subset
+ā,ṝ,ū,a r ū,ā r ū|a r ū|a ṛ ū,left subset
+ā,ṝ,ṛ,a r ṛ,a r|a r ṛ|a ṛ ṛ,left subset
+ā,ṝ,ṝ,a r ṝ,a r,disjoint
+ā,ṝ,ḷ,a r ḷ,a r|a r ḷ|a ṛ ḷ,left subset
+ā,ṝ,e,a r e,ā r e|a r e|a ṛ e,left subset
+ā,ṝ,o,a r o,ā r o|a r o|a ṛ o,left subset
+ā,ṝ,ai,a r ai,ā r ai|a r ai|a ṛ ai,left subset
+ā,ṝ,au,a r au,ā r au|a r au|a ṛ au,left subset
+ā,ḷ,a,a l a|a ḷ a,ā l a|a l a|a ḷ a,left subset
+ā,ḷ,ā,a l ā|a ḷ ā,ā l ā|a l ā|a ḷ ā,left subset
+ā,ḷ,i,a l i|a ḷ i,ā l i|a l i|a ḷ i,left subset
+ā,ḷ,ī,a l ī|a ḷ ī,ā l ī|a l ī|a ḷ ī,left subset
+ā,ḷ,u,a l u|a ḷ u,ā l u|a l u|a ḷ u,left subset
+ā,ḷ,ū,a l ū|a ḷ ū,ā l ū|a l ū|a ḷ ū,left subset
+ā,ḷ,ṛ,a l ṛ|a ṝ|a ḷ ṛ,a r|a l ṛ|a ḷ ṛ,partial overlap
+ā,ḷ,ṝ,a l ṝ|a ṝ,a r,disjoint
+ā,ḷ,ḷ,a l ḷ|a ṝ|a ḷ ḷ,a r|a l ḷ|a ḷ ḷ,partial overlap
+ā,ḷ,e,a l e|a ḷ e,ā l e|a l e|a ḷ e,left subset
+ā,ḷ,o,a l o|a ḷ o,ā l o|a l o|a ḷ o,left subset
+ā,ḷ,ai,a l ai|a ḷ ai,ā l ai|a l ai|a ḷ ai,left subset
+ā,ḷ,au,a l au|a ḷ au,ā l au|a l au|a ḷ au,left subset
+ā,e,a,ā y a,ai,disjoint
+ā,e,ā,ā y ā,ā y ā,equal
+ā,e,i,ā y i,ā y i,equal
+ā,e,ī,ā y ī,ā y ī,equal
+ā,e,u,ā y u,ā y u,equal
+ā,e,ū,ā y ū,ā y ū,equal
+ā,e,ṛ,ā y ṛ,ā y ṛ,equal
+ā,e,ṝ,ā y ṝ,ā y ṝ,equal
+ā,e,ḷ,ā y ḷ,ā y ḷ,equal
+ā,e,e,ā y e,ā y e,equal
+ā,e,o,ā y o,ā y o,equal
+ā,e,ai,ā y ai,ā y ai,equal
+ā,e,au,ā y au,ā y au,equal
+ā,o,a,ā v a,au,disjoint
+ā,o,ā,ā v ā,ā v ā,equal
+ā,o,i,ā v i,ā v i,equal
+ā,o,ī,ā v ī,ā v ī,equal
+ā,o,u,ā v u,ā v u,equal
+ā,o,ū,ā v ū,ā v ū,equal
+ā,o,ṛ,ā v ṛ,ā v ṛ,equal
+ā,o,ṝ,ā v ṝ,ā v ṝ,equal
+ā,o,ḷ,ā v ḷ,ā v ḷ,equal
+ā,o,e,ā v e,ā v e,equal
+ā,o,o,ā v o,ā v o,equal
+ā,o,ai,ā v ai,ā v ai,equal
+ā,o,au,ā v au,ā v au,equal
+ā,ai,a,ā y a,ā y a,equal
+ā,ai,ā,ā y ā,ā y ā,equal
+ā,ai,i,ā y i,ā y i,equal
+ā,ai,ī,ā y ī,ā y ī,equal
+ā,ai,u,ā y u,ā y u,equal
+ā,ai,ū,ā y ū,ā y ū,equal
+ā,ai,ṛ,ā y ṛ,ā y ṛ,equal
+ā,ai,ṝ,ā y ṝ,ā y ṝ,equal
+ā,ai,ḷ,ā y ḷ,ā y ḷ,equal
+ā,ai,e,ā y e,ā y e,equal
+ā,ai,o,ā y o,ā y o,equal
+ā,ai,ai,ā y ai,ā y ai,equal
+ā,ai,au,ā y au,ā y au,equal
+ā,au,a,ā v a,ā v a,equal
+ā,au,ā,ā v ā,ā v ā,equal
+ā,au,i,ā v i,ā v i,equal
+ā,au,ī,ā v ī,ā v ī,equal
+ā,au,u,ā v u,ā v u,equal
+ā,au,ū,ā v ū,ā v ū,equal
+ā,au,ṛ,ā v ṛ,ā v ṛ,equal
+ā,au,ṝ,ā v ṝ,ā v ṝ,equal
+ā,au,ḷ,ā v ḷ,ā v ḷ,equal
+ā,au,e,ā v e,ā v e,equal
+ā,au,o,ā v o,ā v o,equal
+ā,au,ai,ā v ai,ā v ai,equal
+ā,au,au,ā v au,ā v au,equal
+i,a,a,y ā|i ā,y ā|i ā,equal
+i,a,ā,y ā|i ā,y ā|i ā,equal
+i,a,i,y e|i e,y e|i e,equal
+i,a,ī,y e|i e,y e|i e,equal
+i,a,u,y o|i o,y o|i o,equal
+i,a,ū,y o|i o,y o|i o,equal
+i,a,ṛ,y a r|y a ṛ|i a r|i a ṛ,y a r|i a r|y a ṛ|i a ṛ,equal
+i,a,ṝ,y a r|i a r,y a r|i a r,equal
+i,a,ḷ,y a l|y a ḷ|i a l|i a ḷ,y a l|i a l|y a ḷ|i a ḷ,equal
+i,a,e,y ai|i ai,y ai|i ai,equal
+i,a,o,y au|i au,y au|i au,equal
+i,a,ai,y ai|i ai,y ai|i ai,equal
+i,a,au,y au|i au,y au|i au,equal
+i,ā,a,y ā|i ā,y ā|i ā,equal
+i,ā,ā,y ā|i ā,y ā|i ā,equal
+i,ā,i,y e|i e,y e|i e,equal
+i,ā,ī,y e|i e,y e|i e,equal
+i,ā,u,y o|i o,y o|i o,equal
+i,ā,ū,y o|i o,y o|i o,equal
+i,ā,ṛ,y a r|y a ṛ|i a r|i a ṛ,y a r|i a r|y a ṛ|i a ṛ,equal
+i,ā,ṝ,y a r|i a r,y a r|i a r,equal
+i,ā,ḷ,y a l|y a ḷ|i a l|i a ḷ,y a l|i a l|y a ḷ|i a ḷ,equal
+i,ā,e,y ai|i ai,y ai|i ai,equal
+i,ā,o,y au|i au,y au|i au,equal
+i,ā,ai,y ai|i ai,y ai|i ai,equal
+i,ā,au,y au|i au,y au|i au,equal
+i,i,a,y a|i a,i y a|ī a,disjoint
+i,i,ā,y ā|i ā,i y ā|ī ā,disjoint
+i,i,i,ī,ī,equal
+i,i,ī,ī,ī,equal
+i,i,u,y u|i u,i y u|ī u,disjoint
+i,i,ū,y ū|i ū,i y ū|ī ū,disjoint
+i,i,ṛ,y ṛ|i ṛ,i y ṛ|ī ṛ,disjoint
+i,i,ṝ,y ṝ|i ṝ,i y ṝ|ī ṝ,disjoint
+i,i,ḷ,y ḷ|i ḷ,i y ḷ|ī ḷ,disjoint
+i,i,e,y e|i e,i y e|ī e,disjoint
+i,i,o,y o|i o,i y o|ī o,disjoint
+i,i,ai,y ai|i ai,i y ai|ī ai,disjoint
+i,i,au,y au|i au,i y au|ī au,disjoint
+i,ī,a,y a|i a,i y a|ī a,disjoint
+i,ī,ā,y ā|i ā,i y ā|ī ā,disjoint
+i,ī,i,ī,ī,equal
+i,ī,ī,ī,ī,equal
+i,ī,u,y u|i u,i y u|ī u,disjoint
+i,ī,ū,y ū|i ū,i y ū|ī ū,disjoint
+i,ī,ṛ,y ṛ|i ṛ,i y ṛ|ī ṛ,disjoint
+i,ī,ṝ,y ṝ|i ṝ,i y ṝ|ī ṝ,disjoint
+i,ī,ḷ,y ḷ|i ḷ,i y ḷ|ī ḷ,disjoint
+i,ī,e,y e|i e,i y e|ī e,disjoint
+i,ī,o,y o|i o,i y o|ī o,disjoint
+i,ī,ai,y ai|i ai,i y ai|ī ai,disjoint
+i,ī,au,y au|i au,i y au|ī au,disjoint
+i,u,a,y v a|y u a|i v a|i u a,i v a|y u a|i u a,right subset
+i,u,ā,y v ā|y u ā|i v ā|i u ā,i v ā|y u ā|i u ā,right subset
+i,u,i,y v i|y u i|i v i|i u i,i v i|y u i|i u i,right subset
+i,u,ī,y v ī|y u ī|i v ī|i u ī,i v ī|y u ī|i u ī,right subset
+i,u,u,y ū|i ū,y ū|i ū,equal
+i,u,ū,y ū|i ū,y ū|i ū,equal
+i,u,ṛ,y v ṛ|y u ṛ|i v ṛ|i u ṛ,i v ṛ|y u ṛ|i u ṛ,right subset
+i,u,ṝ,y v ṝ|y u ṝ|i v ṝ|i u ṝ,i v ṝ|y u ṝ|i u ṝ,right subset
+i,u,ḷ,y v ḷ|y u ḷ|i v ḷ|i u ḷ,i v ḷ|y u ḷ|i u ḷ,right subset
+i,u,e,y v e|y u e|i v e|i u e,i v e|y u e|i u e,right subset
+i,u,o,y v o|y u o|i v o|i u o,i v o|y u o|i u o,right subset
+i,u,ai,y v ai|y u ai|i v ai|i u ai,i v ai|y u ai|i u ai,right subset
+i,u,au,y v au|y u au|i v au|i u au,i v au|y u au|i u au,right subset
+i,ū,a,y v a|y u a|i v a|i u a,i v a|y u a|i u a,right subset
+i,ū,ā,y v ā|y u ā|i v ā|i u ā,i v ā|y u ā|i u ā,right subset
+i,ū,i,y v i|y u i|i v i|i u i,i v i|y u i|i u i,right subset
+i,ū,ī,y v ī|y u ī|i v ī|i u ī,i v ī|y u ī|i u ī,right subset
+i,ū,u,y ū|i ū,y ū|i ū,equal
+i,ū,ū,y ū|i ū,y ū|i ū,equal
+i,ū,ṛ,y v ṛ|y u ṛ|i v ṛ|i u ṛ,i v ṛ|y u ṛ|i u ṛ,right subset
+i,ū,ṝ,y v ṝ|y u ṝ|i v ṝ|i u ṝ,i v ṝ|y u ṝ|i u ṝ,right subset
+i,ū,ḷ,y v ḷ|y u ḷ|i v ḷ|i u ḷ,i v ḷ|y u ḷ|i u ḷ,right subset
+i,ū,e,y v e|y u e|i v e|i u e,i v e|y u e|i u e,right subset
+i,ū,o,y v o|y u o|i v o|i u o,i v o|y u o|i u o,right subset
+i,ū,ai,y v ai|y u ai|i v ai|i u ai,i v ai|y u ai|i u ai,right subset
+i,ū,au,y v au|y u au|i v au|i u au,i v au|y u au|i u au,right subset
+i,ṛ,a,y r a|y ṛ a|i r a|i ṛ a,i r a|y ṛ a|i ṛ a,right subset
+i,ṛ,ā,y r ā|y ṛ ā|i r ā|i ṛ ā,i r ā|y ṛ ā|i ṛ ā,right subset
+i,ṛ,i,y r i|y ṛ i|i r i|i ṛ i,i r i|y ṛ i|i ṛ i,right subset
+i,ṛ,ī,y r ī|y ṛ ī|i r ī|i ṛ ī,i r ī|y ṛ ī|i ṛ ī,right subset
+i,ṛ,u,y r u|y ṛ u|i r u|i ṛ u,i r u|y ṛ u|i ṛ u,right subset
+i,ṛ,ū,y r ū|y ṛ ū|i r ū|i ṛ ū,i r ū|y ṛ ū|i ṛ ū,right subset
+i,ṛ,ṛ,y ṝ|y ṛ ṛ|i ṝ|i ṛ ṛ,y ṝ|i ṝ|y ṛ ṛ|i ṛ ṛ,equal
+i,ṛ,ṝ,y ṝ|i ṝ,y ṝ|i ṝ,equal
+i,ṛ,ḷ,y ṝ|y ṛ ḷ|i ṝ|i ṛ ḷ,y ṝ|i ṝ|y ṛ ḷ|i ṛ ḷ,equal
+i,ṛ,e,y r e|y ṛ e|i r e|i ṛ e,i r e|y ṛ e|i ṛ e,right subset
+i,ṛ,o,y r o|y ṛ o|i r o|i ṛ o,i r o|y ṛ o|i ṛ o,right subset
+i,ṛ,ai,y r ai|y ṛ ai|i r ai|i ṛ ai,i r ai|y ṛ ai|i ṛ ai,right subset
+i,ṛ,au,y r au|y ṛ au|i r au|i ṛ au,i r au|y ṛ au|i ṛ au,right subset
+i,ṝ,a,y r a|y ṛ a|i r a|i ṛ a,i r a|y ṛ a|i ṛ a,right subset
+i,ṝ,ā,y r ā|y ṛ ā|i r ā|i ṛ ā,i r ā|y ṛ ā|i ṛ ā,right subset
+i,ṝ,i,y r i|y ṛ i|i r i|i ṛ i,i r i|y ṛ i|i ṛ i,right subset
+i,ṝ,ī,y r ī|y ṛ ī|i r ī|i ṛ ī,i r ī|y ṛ ī|i ṛ ī,right subset
+i,ṝ,u,y r u|y ṛ u|i r u|i ṛ u,i r u|y ṛ u|i ṛ u,right subset
+i,ṝ,ū,y r ū|y ṛ ū|i r ū|i ṛ ū,i r ū|y ṛ ū|i ṛ ū,right subset
+i,ṝ,ṛ,y ṝ|y ṛ ṛ|i ṝ|i ṛ ṛ,y ṝ|i ṝ|y ṛ ṛ|i ṛ ṛ,equal
+i,ṝ,ṝ,y ṝ|i ṝ,y ṝ|i ṝ,equal
+i,ṝ,ḷ,y ṝ|y ṛ ḷ|i ṝ|i ṛ ḷ,y ṝ|i ṝ|y ṛ ḷ|i ṛ ḷ,equal
+i,ṝ,e,y r e|y ṛ e|i r e|i ṛ e,i r e|y ṛ e|i ṛ e,right subset
+i,ṝ,o,y r o|y ṛ o|i r o|i ṛ o,i r o|y ṛ o|i ṛ o,right subset
+i,ṝ,ai,y r ai|y ṛ ai|i r ai|i ṛ ai,i r ai|y ṛ ai|i ṛ ai,right subset
+i,ṝ,au,y r au|y ṛ au|i r au|i ṛ au,i r au|y ṛ au|i ṛ au,right subset
+i,ḷ,a,y l a|y ḷ a|i l a|i ḷ a,i l a|y ḷ a|i ḷ a,right subset
+i,ḷ,ā,y l ā|y ḷ ā|i l ā|i ḷ ā,i l ā|y ḷ ā|i ḷ ā,right subset
+i,ḷ,i,y l i|y ḷ i|i l i|i ḷ i,i l i|y ḷ i|i ḷ i,right subset
+i,ḷ,ī,y l ī|y ḷ ī|i l ī|i ḷ ī,i l ī|y ḷ ī|i ḷ ī,right subset
+i,ḷ,u,y l u|y ḷ u|i l u|i ḷ u,i l u|y ḷ u|i ḷ u,right subset
+i,ḷ,ū,y l ū|y ḷ ū|i l ū|i ḷ ū,i l ū|y ḷ ū|i ḷ ū,right subset
+i,ḷ,ṛ,y ṝ|y ḷ ṛ|i ṝ|i ḷ ṛ,y ṝ|i ṝ|y ḷ ṛ|i ḷ ṛ,equal
+i,ḷ,ṝ,y ṝ|i ṝ,y ṝ|i ṝ,equal
+i,ḷ,ḷ,y ṝ|y ḷ ḷ|i ṝ|i ḷ ḷ,y ṝ|i ṝ|y ḷ ḷ|i ḷ ḷ,equal
+i,ḷ,e,y l e|y ḷ e|i l e|i ḷ e,i l e|y ḷ e|i ḷ e,right subset
+i,ḷ,o,y l o|y ḷ o|i l o|i ḷ o,i l o|y ḷ o|i ḷ o,right subset
+i,ḷ,ai,y l ai|y ḷ ai|i l ai|i ḷ ai,i l ai|y ḷ ai|i ḷ ai,right subset
+i,ḷ,au,y l au|y ḷ au|i l au|i ḷ au,i l au|y ḷ au|i ḷ au,right subset
+i,e,a,y e|i e,y e|i e,equal
+i,e,ā,y a y ā|i a y ā,y a y ā|i a y ā,equal
+i,e,i,y a y i|i a y i,y a y i|i a y i,equal
+i,e,ī,y a y ī|i a y ī,y a y ī|i a y ī,equal
+i,e,u,y a y u|i a y u,y a y u|i a y u,equal
+i,e,ū,y a y ū|i a y ū,y a y ū|i a y ū,equal
+i,e,ṛ,y a y ṛ|i a y ṛ,y a y ṛ|i a y ṛ,equal
+i,e,ṝ,y a y ṝ|i a y ṝ,y a y ṝ|i a y ṝ,equal
+i,e,ḷ,y a y ḷ|i a y ḷ,y a y ḷ|i a y ḷ,equal
+i,e,e,y a y e|i a y e,y a y e|i a y e,equal
+i,e,o,y a y o|i a y o,y a y o|i a y o,equal
+i,e,ai,y a y ai|i a y ai,y a y ai|i a y ai,equal
+i,e,au,y a y au|i a y au,y a y au|i a y au,equal
+i,o,a,y o|i o,y o|i o,equal
+i,o,ā,y a v ā|i a v ā,y a v ā|i a v ā,equal
+i,o,i,y a v i|i a v i,y a v i|i a v i,equal
+i,o,ī,y a v ī|i a v ī,y a v ī|i a v ī,equal
+i,o,u,y a v u|i a v u,y a v u|i a v u,equal
+i,o,ū,y a v ū|i a v ū,y a v ū|i a v ū,equal
+i,o,ṛ,y a v ṛ|i a v ṛ,y a v ṛ|i a v ṛ,equal
+i,o,ṝ,y a v ṝ|i a v ṝ,y a v ṝ|i a v ṝ,equal
+i,o,ḷ,y a v ḷ|i a v ḷ,y a v ḷ|i a v ḷ,equal
+i,o,e,y a v e|i a v e,y a v e|i a v e,equal
+i,o,o,y a v o|i a v o,y a v o|i a v o,equal
+i,o,ai,y a v ai|i a v ai,y a v ai|i a v ai,equal
+i,o,au,y a v au|i a v au,y a v au|i a v au,equal
+i,ai,a,y ā y a|i ā y a,y ā y a|i ā y a,equal
+i,ai,ā,y ā y ā|i ā y ā,y ā y ā|i ā y ā,equal
+i,ai,i,y ā y i|i ā y i,y ā y i|i ā y i,equal
+i,ai,ī,y ā y ī|i ā y ī,y ā y ī|i ā y ī,equal
+i,ai,u,y ā y u|i ā y u,y ā y u|i ā y u,equal
+i,ai,ū,y ā y ū|i ā y ū,y ā y ū|i ā y ū,equal
+i,ai,ṛ,y ā y ṛ|i ā y ṛ,y ā y ṛ|i ā y ṛ,equal
+i,ai,ṝ,y ā y ṝ|i ā y ṝ,y ā y ṝ|i ā y ṝ,equal
+i,ai,ḷ,y ā y ḷ|i ā y ḷ,y ā y ḷ|i ā y ḷ,equal
+i,ai,e,y ā y e|i ā y e,y ā y e|i ā y e,equal
+i,ai,o,y ā y o|i ā y o,y ā y o|i ā y o,equal
+i,ai,ai,y ā y ai|i ā y ai,y ā y ai|i ā y ai,equal
+i,ai,au,y ā y au|i ā y au,y ā y au|i ā y au,equal
+i,au,a,y ā v a|i ā v a,y ā v a|i ā v a,equal
+i,au,ā,y ā v ā|i ā v ā,y ā v ā|i ā v ā,equal
+i,au,i,y ā v i|i ā v i,y ā v i|i ā v i,equal
+i,au,ī,y ā v ī|i ā v ī,y ā v ī|i ā v ī,equal
+i,au,u,y ā v u|i ā v u,y ā v u|i ā v u,equal
+i,au,ū,y ā v ū|i ā v ū,y ā v ū|i ā v ū,equal
+i,au,ṛ,y ā v ṛ|i ā v ṛ,y ā v ṛ|i ā v ṛ,equal
+i,au,ṝ,y ā v ṝ|i ā v ṝ,y ā v ṝ|i ā v ṝ,equal
+i,au,ḷ,y ā v ḷ|i ā v ḷ,y ā v ḷ|i ā v ḷ,equal
+i,au,e,y ā v e|i ā v e,y ā v e|i ā v e,equal
+i,au,o,y ā v o|i ā v o,y ā v o|i ā v o,equal
+i,au,ai,y ā v ai|i ā v ai,y ā v ai|i ā v ai,equal
+i,au,au,y ā v au|i ā v au,y ā v au|i ā v au,equal
+ī,a,a,y ā|i ā,y ā|i ā,equal
+ī,a,ā,y ā|i ā,y ā|i ā,equal
+ī,a,i,y e|i e,y e|i e,equal
+ī,a,ī,y e|i e,y e|i e,equal
+ī,a,u,y o|i o,y o|i o,equal
+ī,a,ū,y o|i o,y o|i o,equal
+ī,a,ṛ,y a r|y a ṛ|i a r|i a ṛ,y a r|i a r|y a ṛ|i a ṛ,equal
+ī,a,ṝ,y a r|i a r,y a r|i a r,equal
+ī,a,ḷ,y a l|y a ḷ|i a l|i a ḷ,y a l|i a l|y a ḷ|i a ḷ,equal
+ī,a,e,y ai|i ai,y ai|i ai,equal
+ī,a,o,y au|i au,y au|i au,equal
+ī,a,ai,y ai|i ai,y ai|i ai,equal
+ī,a,au,y au|i au,y au|i au,equal
+ī,ā,a,y ā|i ā,y ā|i ā,equal
+ī,ā,ā,y ā|i ā,y ā|i ā,equal
+ī,ā,i,y e|i e,y e|i e,equal
+ī,ā,ī,y e|i e,y e|i e,equal
+ī,ā,u,y o|i o,y o|i o,equal
+ī,ā,ū,y o|i o,y o|i o,equal
+ī,ā,ṛ,y a r|y a ṛ|i a r|i a ṛ,y a r|i a r|y a ṛ|i a ṛ,equal
+ī,ā,ṝ,y a r|i a r,y a r|i a r,equal
+ī,ā,ḷ,y a l|y a ḷ|i a l|i a ḷ,y a l|i a l|y a ḷ|i a ḷ,equal
+ī,ā,e,y ai|i ai,y ai|i ai,equal
+ī,ā,o,y au|i au,y au|i au,equal
+ī,ā,ai,y ai|i ai,y ai|i ai,equal
+ī,ā,au,y au|i au,y au|i au,equal
+ī,i,a,y a|i a,ī y a|ī a,disjoint
+ī,i,ā,y ā|i ā,ī y ā|ī ā,disjoint
+ī,i,i,ī,ī,equal
+ī,i,ī,ī,ī,equal
+ī,i,u,y u|i u,ī y u|ī u,disjoint
+ī,i,ū,y ū|i ū,ī y ū|ī ū,disjoint
+ī,i,ṛ,y ṛ|i ṛ,ī y ṛ|ī ṛ,disjoint
+ī,i,ṝ,y ṝ|i ṝ,ī y ṝ|ī ṝ,disjoint
+ī,i,ḷ,y ḷ|i ḷ,ī y ḷ|ī ḷ,disjoint
+ī,i,e,y e|i e,ī y e|ī e,disjoint
+ī,i,o,y o|i o,ī y o|ī o,disjoint
+ī,i,ai,y ai|i ai,ī y ai|ī ai,disjoint
+ī,i,au,y au|i au,ī y au|ī au,disjoint
+ī,ī,a,y a|i a,ī y a|ī a,disjoint
+ī,ī,ā,y ā|i ā,ī y ā|ī ā,disjoint
+ī,ī,i,ī,ī,equal
+ī,ī,ī,ī,ī,equal
+ī,ī,u,y u|i u,ī y u|ī u,disjoint
+ī,ī,ū,y ū|i ū,ī y ū|ī ū,disjoint
+ī,ī,ṛ,y ṛ|i ṛ,ī y ṛ|ī ṛ,disjoint
+ī,ī,ṝ,y ṝ|i ṝ,ī y ṝ|ī ṝ,disjoint
+ī,ī,ḷ,y ḷ|i ḷ,ī y ḷ|ī ḷ,disjoint
+ī,ī,e,y e|i e,ī y e|ī e,disjoint
+ī,ī,o,y o|i o,ī y o|ī o,disjoint
+ī,ī,ai,y ai|i ai,ī y ai|ī ai,disjoint
+ī,ī,au,y au|i au,ī y au|ī au,disjoint
+ī,u,a,y v a|y u a|i v a|i u a,ī v a|y u a|i u a,partial overlap
+ī,u,ā,y v ā|y u ā|i v ā|i u ā,ī v ā|y u ā|i u ā,partial overlap
+ī,u,i,y v i|y u i|i v i|i u i,ī v i|y u i|i u i,partial overlap
+ī,u,ī,y v ī|y u ī|i v ī|i u ī,ī v ī|y u ī|i u ī,partial overlap
+ī,u,u,y ū|i ū,y ū|i ū,equal
+ī,u,ū,y ū|i ū,y ū|i ū,equal
+ī,u,ṛ,y v ṛ|y u ṛ|i v ṛ|i u ṛ,ī v ṛ|y u ṛ|i u ṛ,partial overlap
+ī,u,ṝ,y v ṝ|y u ṝ|i v ṝ|i u ṝ,ī v ṝ|y u ṝ|i u ṝ,partial overlap
+ī,u,ḷ,y v ḷ|y u ḷ|i v ḷ|i u ḷ,ī v ḷ|y u ḷ|i u ḷ,partial overlap
+ī,u,e,y v e|y u e|i v e|i u e,ī v e|y u e|i u e,partial overlap
+ī,u,o,y v o|y u o|i v o|i u o,ī v o|y u o|i u o,partial overlap
+ī,u,ai,y v ai|y u ai|i v ai|i u ai,ī v ai|y u ai|i u ai,partial overlap
+ī,u,au,y v au|y u au|i v au|i u au,ī v au|y u au|i u au,partial overlap
+ī,ū,a,y v a|y u a|i v a|i u a,ī v a|y u a|i u a,partial overlap
+ī,ū,ā,y v ā|y u ā|i v ā|i u ā,ī v ā|y u ā|i u ā,partial overlap
+ī,ū,i,y v i|y u i|i v i|i u i,ī v i|y u i|i u i,partial overlap
+ī,ū,ī,y v ī|y u ī|i v ī|i u ī,ī v ī|y u ī|i u ī,partial overlap
+ī,ū,u,y ū|i ū,y ū|i ū,equal
+ī,ū,ū,y ū|i ū,y ū|i ū,equal
+ī,ū,ṛ,y v ṛ|y u ṛ|i v ṛ|i u ṛ,ī v ṛ|y u ṛ|i u ṛ,partial overlap
+ī,ū,ṝ,y v ṝ|y u ṝ|i v ṝ|i u ṝ,ī v ṝ|y u ṝ|i u ṝ,partial overlap
+ī,ū,ḷ,y v ḷ|y u ḷ|i v ḷ|i u ḷ,ī v ḷ|y u ḷ|i u ḷ,partial overlap
+ī,ū,e,y v e|y u e|i v e|i u e,ī v e|y u e|i u e,partial overlap
+ī,ū,o,y v o|y u o|i v o|i u o,ī v o|y u o|i u o,partial overlap
+ī,ū,ai,y v ai|y u ai|i v ai|i u ai,ī v ai|y u ai|i u ai,partial overlap
+ī,ū,au,y v au|y u au|i v au|i u au,ī v au|y u au|i u au,partial overlap
+ī,ṛ,a,y r a|y ṛ a|i r a|i ṛ a,ī r a|y ṛ a|i ṛ a,partial overlap
+ī,ṛ,ā,y r ā|y ṛ ā|i r ā|i ṛ ā,ī r ā|y ṛ ā|i ṛ ā,partial overlap
+ī,ṛ,i,y r i|y ṛ i|i r i|i ṛ i,ī r i|y ṛ i|i ṛ i,partial overlap
+ī,ṛ,ī,y r ī|y ṛ ī|i r ī|i ṛ ī,ī r ī|y ṛ ī|i ṛ ī,partial overlap
+ī,ṛ,u,y r u|y ṛ u|i r u|i ṛ u,ī r u|y ṛ u|i ṛ u,partial overlap
+ī,ṛ,ū,y r ū|y ṛ ū|i r ū|i ṛ ū,ī r ū|y ṛ ū|i ṛ ū,partial overlap
+ī,ṛ,ṛ,y ṝ|y ṛ ṛ|i ṝ|i ṛ ṛ,y ṝ|i ṝ|y ṛ ṛ|i ṛ ṛ,equal
+ī,ṛ,ṝ,y ṝ|i ṝ,y ṝ|i ṝ,equal
+ī,ṛ,ḷ,y ṝ|y ṛ ḷ|i ṝ|i ṛ ḷ,y ṝ|i ṝ|y ṛ ḷ|i ṛ ḷ,equal
+ī,ṛ,e,y r e|y ṛ e|i r e|i ṛ e,ī r e|y ṛ e|i ṛ e,partial overlap
+ī,ṛ,o,y r o|y ṛ o|i r o|i ṛ o,ī r o|y ṛ o|i ṛ o,partial overlap
+ī,ṛ,ai,y r ai|y ṛ ai|i r ai|i ṛ ai,ī r ai|y ṛ ai|i ṛ ai,partial overlap
+ī,ṛ,au,y r au|y ṛ au|i r au|i ṛ au,ī r au|y ṛ au|i ṛ au,partial overlap
+ī,ṝ,a,y r a|y ṛ a|i r a|i ṛ a,ī r a|y ṛ a|i ṛ a,partial overlap
+ī,ṝ,ā,y r ā|y ṛ ā|i r ā|i ṛ ā,ī r ā|y ṛ ā|i ṛ ā,partial overlap
+ī,ṝ,i,y r i|y ṛ i|i r i|i ṛ i,ī r i|y ṛ i|i ṛ i,partial overlap
+ī,ṝ,ī,y r ī|y ṛ ī|i r ī|i ṛ ī,ī r ī|y ṛ ī|i ṛ ī,partial overlap
+ī,ṝ,u,y r u|y ṛ u|i r u|i ṛ u,ī r u|y ṛ u|i ṛ u,partial overlap
+ī,ṝ,ū,y r ū|y ṛ ū|i r ū|i ṛ ū,ī r ū|y ṛ ū|i ṛ ū,partial overlap
+ī,ṝ,ṛ,y ṝ|y ṛ ṛ|i ṝ|i ṛ ṛ,y ṝ|i ṝ|y ṛ ṛ|i ṛ ṛ,equal
+ī,ṝ,ṝ,y ṝ|i ṝ,y ṝ|i ṝ,equal
+ī,ṝ,ḷ,y ṝ|y ṛ ḷ|i ṝ|i ṛ ḷ,y ṝ|i ṝ|y ṛ ḷ|i ṛ ḷ,equal
+ī,ṝ,e,y r e|y ṛ e|i r e|i ṛ e,ī r e|y ṛ e|i ṛ e,partial overlap
+ī,ṝ,o,y r o|y ṛ o|i r o|i ṛ o,ī r o|y ṛ o|i ṛ o,partial overlap
+ī,ṝ,ai,y r ai|y ṛ ai|i r ai|i ṛ ai,ī r ai|y ṛ ai|i ṛ ai,partial overlap
+ī,ṝ,au,y r au|y ṛ au|i r au|i ṛ au,ī r au|y ṛ au|i ṛ au,partial overlap
+ī,ḷ,a,y l a|y ḷ a|i l a|i ḷ a,ī l a|y ḷ a|i ḷ a,partial overlap
+ī,ḷ,ā,y l ā|y ḷ ā|i l ā|i ḷ ā,ī l ā|y ḷ ā|i ḷ ā,partial overlap
+ī,ḷ,i,y l i|y ḷ i|i l i|i ḷ i,ī l i|y ḷ i|i ḷ i,partial overlap
+ī,ḷ,ī,y l ī|y ḷ ī|i l ī|i ḷ ī,ī l ī|y ḷ ī|i ḷ ī,partial overlap
+ī,ḷ,u,y l u|y ḷ u|i l u|i ḷ u,ī l u|y ḷ u|i ḷ u,partial overlap
+ī,ḷ,ū,y l ū|y ḷ ū|i l ū|i ḷ ū,ī l ū|y ḷ ū|i ḷ ū,partial overlap
+ī,ḷ,ṛ,y ṝ|y ḷ ṛ|i ṝ|i ḷ ṛ,y ṝ|i ṝ|y ḷ ṛ|i ḷ ṛ,equal
+ī,ḷ,ṝ,y ṝ|i ṝ,y ṝ|i ṝ,equal
+ī,ḷ,ḷ,y ṝ|y ḷ ḷ|i ṝ|i ḷ ḷ,y ṝ|i ṝ|y ḷ ḷ|i ḷ ḷ,equal
+ī,ḷ,e,y l e|y ḷ e|i l e|i ḷ e,ī l e|y ḷ e|i ḷ e,partial overlap
+ī,ḷ,o,y l o|y ḷ o|i l o|i ḷ o,ī l o|y ḷ o|i ḷ o,partial overlap
+ī,ḷ,ai,y l ai|y ḷ ai|i l ai|i ḷ ai,ī l ai|y ḷ ai|i ḷ ai,partial overlap
+ī,ḷ,au,y l au|y ḷ au|i l au|i ḷ au,ī l au|y ḷ au|i ḷ au,partial overlap
+ī,e,a,y e|i e,y e|i e,equal
+ī,e,ā,y a y ā|i a y ā,y a y ā|i a y ā,equal
+ī,e,i,y a y i|i a y i,y a y i|i a y i,equal
+ī,e,ī,y a y ī|i a y ī,y a y ī|i a y ī,equal
+ī,e,u,y a y u|i a y u,y a y u|i a y u,equal
+ī,e,ū,y a y ū|i a y ū,y a y ū|i a y ū,equal
+ī,e,ṛ,y a y ṛ|i a y ṛ,y a y ṛ|i a y ṛ,equal
+ī,e,ṝ,y a y ṝ|i a y ṝ,y a y ṝ|i a y ṝ,equal
+ī,e,ḷ,y a y ḷ|i a y ḷ,y a y ḷ|i a y ḷ,equal
+ī,e,e,y a y e|i a y e,y a y e|i a y e,equal
+ī,e,o,y a y o|i a y o,y a y o|i a y o,equal
+ī,e,ai,y a y ai|i a y ai,y a y ai|i a y ai,equal
+ī,e,au,y a y au|i a y au,y a y au|i a y au,equal
+ī,o,a,y o|i o,y o|i o,equal
+ī,o,ā,y a v ā|i a v ā,y a v ā|i a v ā,equal
+ī,o,i,y a v i|i a v i,y a v i|i a v i,equal
+ī,o,ī,y a v ī|i a v ī,y a v ī|i a v ī,equal
+ī,o,u,y a v u|i a v u,y a v u|i a v u,equal
+ī,o,ū,y a v ū|i a v ū,y a v ū|i a v ū,equal
+ī,o,ṛ,y a v ṛ|i a v ṛ,y a v ṛ|i a v ṛ,equal
+ī,o,ṝ,y a v ṝ|i a v ṝ,y a v ṝ|i a v ṝ,equal
+ī,o,ḷ,y a v ḷ|i a v ḷ,y a v ḷ|i a v ḷ,equal
+ī,o,e,y a v e|i a v e,y a v e|i a v e,equal
+ī,o,o,y a v o|i a v o,y a v o|i a v o,equal
+ī,o,ai,y a v ai|i a v ai,y a v ai|i a v ai,equal
+ī,o,au,y a v au|i a v au,y a v au|i a v au,equal
+ī,ai,a,y ā y a|i ā y a,y ā y a|i ā y a,equal
+ī,ai,ā,y ā y ā|i ā y ā,y ā y ā|i ā y ā,equal
+ī,ai,i,y ā y i|i ā y i,y ā y i|i ā y i,equal
+ī,ai,ī,y ā y ī|i ā y ī,y ā y ī|i ā y ī,equal
+ī,ai,u,y ā y u|i ā y u,y ā y u|i ā y u,equal
+ī,ai,ū,y ā y ū|i ā y ū,y ā y ū|i ā y ū,equal
+ī,ai,ṛ,y ā y ṛ|i ā y ṛ,y ā y ṛ|i ā y ṛ,equal
+ī,ai,ṝ,y ā y ṝ|i ā y ṝ,y ā y ṝ|i ā y ṝ,equal
+ī,ai,ḷ,y ā y ḷ|i ā y ḷ,y ā y ḷ|i ā y ḷ,equal
+ī,ai,e,y ā y e|i ā y e,y ā y e|i ā y e,equal
+ī,ai,o,y ā y o|i ā y o,y ā y o|i ā y o,equal
+ī,ai,ai,y ā y ai|i ā y ai,y ā y ai|i ā y ai,equal
+ī,ai,au,y ā y au|i ā y au,y ā y au|i ā y au,equal
+ī,au,a,y ā v a|i ā v a,y ā v a|i ā v a,equal
+ī,au,ā,y ā v ā|i ā v ā,y ā v ā|i ā v ā,equal
+ī,au,i,y ā v i|i ā v i,y ā v i|i ā v i,equal
+ī,au,ī,y ā v ī|i ā v ī,y ā v ī|i ā v ī,equal
+ī,au,u,y ā v u|i ā v u,y ā v u|i ā v u,equal
+ī,au,ū,y ā v ū|i ā v ū,y ā v ū|i ā v ū,equal
+ī,au,ṛ,y ā v ṛ|i ā v ṛ,y ā v ṛ|i ā v ṛ,equal
+ī,au,ṝ,y ā v ṝ|i ā v ṝ,y ā v ṝ|i ā v ṝ,equal
+ī,au,ḷ,y ā v ḷ|i ā v ḷ,y ā v ḷ|i ā v ḷ,equal
+ī,au,e,y ā v e|i ā v e,y ā v e|i ā v e,equal
+ī,au,o,y ā v o|i ā v o,y ā v o|i ā v o,equal
+ī,au,ai,y ā v ai|i ā v ai,y ā v ai|i ā v ai,equal
+ī,au,au,y ā v au|i ā v au,y ā v au|i ā v au,equal
+u,a,a,v ā|u ā,v ā|u ā,equal
+u,a,ā,v ā|u ā,v ā|u ā,equal
+u,a,i,v e|u e,v e|u e,equal
+u,a,ī,v e|u e,v e|u e,equal
+u,a,u,v o|u o,v o|u o,equal
+u,a,ū,v o|u o,v o|u o,equal
+u,a,ṛ,v a r|v a ṛ|u a r|u a ṛ,v a r|u a r|v a ṛ|u a ṛ,equal
+u,a,ṝ,v a r|u a r,v a r|u a r,equal
+u,a,ḷ,v a l|v a ḷ|u a l|u a ḷ,v a l|u a l|v a ḷ|u a ḷ,equal
+u,a,e,v ai|u ai,v ai|u ai,equal
+u,a,o,v au|u au,v au|u au,equal
+u,a,ai,v ai|u ai,v ai|u ai,equal
+u,a,au,v au|u au,v au|u au,equal
+u,ā,a,v ā|u ā,v ā|u ā,equal
+u,ā,ā,v ā|u ā,v ā|u ā,equal
+u,ā,i,v e|u e,v e|u e,equal
+u,ā,ī,v e|u e,v e|u e,equal
+u,ā,u,v o|u o,v o|u o,equal
+u,ā,ū,v o|u o,v o|u o,equal
+u,ā,ṛ,v a r|v a ṛ|u a r|u a ṛ,v a r|u a r|v a ṛ|u a ṛ,equal
+u,ā,ṝ,v a r|u a r,v a r|u a r,equal
+u,ā,ḷ,v a l|v a ḷ|u a l|u a ḷ,v a l|u a l|v a ḷ|u a ḷ,equal
+u,ā,e,v ai|u ai,v ai|u ai,equal
+u,ā,o,v au|u au,v au|u au,equal
+u,ā,ai,v ai|u ai,v ai|u ai,equal
+u,ā,au,v au|u au,v au|u au,equal
+u,i,a,v y a|v i a|u y a|u i a,u y a|v i a|u i a,right subset
+u,i,ā,v y ā|v i ā|u y ā|u i ā,u y ā|v i ā|u i ā,right subset
+u,i,i,v ī|u ī,v ī|u ī,equal
+u,i,ī,v ī|u ī,v ī|u ī,equal
+u,i,u,v y u|v i u|u y u|u i u,u y u|v i u|u i u,right subset
+u,i,ū,v y ū|v i ū|u y ū|u i ū,u y ū|v i ū|u i ū,right subset
+u,i,ṛ,v y ṛ|v i ṛ|u y ṛ|u i ṛ,u y ṛ|v i ṛ|u i ṛ,right subset
+u,i,ṝ,v y ṝ|v i ṝ|u y ṝ|u i ṝ,u y ṝ|v i ṝ|u i ṝ,right subset
+u,i,ḷ,v y ḷ|v i ḷ|u y ḷ|u i ḷ,u y ḷ|v i ḷ|u i ḷ,right subset
+u,i,e,v y e|v i e|u y e|u i e,u y e|v i e|u i e,right subset
+u,i,o,v y o|v i o|u y o|u i o,u y o|v i o|u i o,right subset
+u,i,ai,v y ai|v i ai|u y ai|u i ai,u y ai|v i ai|u i ai,right subset
+u,i,au,v y au|v i au|u y au|u i au,u y au|v i au|u i au,right subset
+u,ī,a,v y a|v i a|u y a|u i a,u y a|v i a|u i a,right subset
+u,ī,ā,v y ā|v i ā|u y ā|u i ā,u y ā|v i ā|u i ā,right subset
+u,ī,i,v ī|u ī,v ī|u ī,equal
+u,ī,ī,v ī|u ī,v ī|u ī,equal
+u,ī,u,v y u|v i u|u y u|u i u,u y u|v i u|u i u,right subset
+u,ī,ū,v y ū|v i ū|u y ū|u i ū,u y ū|v i ū|u i ū,right subset
+u,ī,ṛ,v y ṛ|v i ṛ|u y ṛ|u i ṛ,u y ṛ|v i ṛ|u i ṛ,right subset
+u,ī,ṝ,v y ṝ|v i ṝ|u y ṝ|u i ṝ,u y ṝ|v i ṝ|u i ṝ,right subset
+u,ī,ḷ,v y ḷ|v i ḷ|u y ḷ|u i ḷ,u y ḷ|v i ḷ|u i ḷ,right subset
+u,ī,e,v y e|v i e|u y e|u i e,u y e|v i e|u i e,right subset
+u,ī,o,v y o|v i o|u y o|u i o,u y o|v i o|u i o,right subset
+u,ī,ai,v y ai|v i ai|u y ai|u i ai,u y ai|v i ai|u i ai,right subset
+u,ī,au,v y au|v i au|u y au|u i au,u y au|v i au|u i au,right subset
+u,u,a,v a|u a,u v a|ū a,disjoint
+u,u,ā,v ā|u ā,u v ā|ū ā,disjoint
+u,u,i,v i|u i,u v i|ū i,disjoint
+u,u,ī,v ī|u ī,u v ī|ū ī,disjoint
+u,u,u,ū,ū,equal
+u,u,ū,ū,ū,equal
+u,u,ṛ,v ṛ|u ṛ,u v ṛ|ū ṛ,disjoint
+u,u,ṝ,v ṝ|u ṝ,u v ṝ|ū ṝ,disjoint
+u,u,ḷ,v ḷ|u ḷ,u v ḷ|ū ḷ,disjoint
+u,u,e,v e|u e,u v e|ū e,disjoint
+u,u,o,v o|u o,u v o|ū o,disjoint
+u,u,ai,v ai|u ai,u v ai|ū ai,disjoint
+u,u,au,v au|u au,u v au|ū au,disjoint
+u,ū,a,v a|u a,u v a|ū a,disjoint
+u,ū,ā,v ā|u ā,u v ā|ū ā,disjoint
+u,ū,i,v i|u i,u v i|ū i,disjoint
+u,ū,ī,v ī|u ī,u v ī|ū ī,disjoint
+u,ū,u,ū,ū,equal
+u,ū,ū,ū,ū,equal
+u,ū,ṛ,v ṛ|u ṛ,u v ṛ|ū ṛ,disjoint
+u,ū,ṝ,v ṝ|u ṝ,u v ṝ|ū ṝ,disjoint
+u,ū,ḷ,v ḷ|u ḷ,u v ḷ|ū ḷ,disjoint
+u,ū,e,v e|u e,u v e|ū e,disjoint
+u,ū,o,v o|u o,u v o|ū o,disjoint
+u,ū,ai,v ai|u ai,u v ai|ū ai,disjoint
+u,ū,au,v au|u au,u v au|ū au,disjoint
+u,ṛ,a,v r a|v ṛ a|u r a|u ṛ a,u r a|v ṛ a|u ṛ a,right subset
+u,ṛ,ā,v r ā|v ṛ ā|u r ā|u ṛ ā,u r ā|v ṛ ā|u ṛ ā,right subset
+u,ṛ,i,v r i|v ṛ i|u r i|u ṛ i,u r i|v ṛ i|u ṛ i,right subset
+u,ṛ,ī,v r ī|v ṛ ī|u r ī|u ṛ ī,u r ī|v ṛ ī|u ṛ ī,right subset
+u,ṛ,u,v r u|v ṛ u|u r u|u ṛ u,u r u|v ṛ u|u ṛ u,right subset
+u,ṛ,ū,v r ū|v ṛ ū|u r ū|u ṛ ū,u r ū|v ṛ ū|u ṛ ū,right subset
+u,ṛ,ṛ,v ṝ|v ṛ ṛ|u ṝ|u ṛ ṛ,v ṝ|u ṝ|v ṛ ṛ|u ṛ ṛ,equal
+u,ṛ,ṝ,v ṝ|u ṝ,v ṝ|u ṝ,equal
+u,ṛ,ḷ,v ṝ|v ṛ ḷ|u ṝ|u ṛ ḷ,v ṝ|u ṝ|v ṛ ḷ|u ṛ ḷ,equal
+u,ṛ,e,v r e|v ṛ e|u r e|u ṛ e,u r e|v ṛ e|u ṛ e,right subset
+u,ṛ,o,v r o|v ṛ o|u r o|u ṛ o,u r o|v ṛ o|u ṛ o,right subset
+u,ṛ,ai,v r ai|v ṛ ai|u r ai|u ṛ ai,u r ai|v ṛ ai|u ṛ ai,right subset
+u,ṛ,au,v r au|v ṛ au|u r au|u ṛ au,u r au|v ṛ au|u ṛ au,right subset
+u,ṝ,a,v r a|v ṛ a|u r a|u ṛ a,u r a|v ṛ a|u ṛ a,right subset
+u,ṝ,ā,v r ā|v ṛ ā|u r ā|u ṛ ā,u r ā|v ṛ ā|u ṛ ā,right subset
+u,ṝ,i,v r i|v ṛ i|u r i|u ṛ i,u r i|v ṛ i|u ṛ i,right subset
+u,ṝ,ī,v r ī|v ṛ ī|u r ī|u ṛ ī,u r ī|v ṛ ī|u ṛ ī,right subset
+u,ṝ,u,v r u|v ṛ u|u r u|u ṛ u,u r u|v ṛ u|u ṛ u,right subset
+u,ṝ,ū,v r ū|v ṛ ū|u r ū|u ṛ ū,u r ū|v ṛ ū|u ṛ ū,right subset
+u,ṝ,ṛ,v ṝ|v ṛ ṛ|u ṝ|u ṛ ṛ,v ṝ|u ṝ|v ṛ ṛ|u ṛ ṛ,equal
+u,ṝ,ṝ,v ṝ|u ṝ,v ṝ|u ṝ,equal
+u,ṝ,ḷ,v ṝ|v ṛ ḷ|u ṝ|u ṛ ḷ,v ṝ|u ṝ|v ṛ ḷ|u ṛ ḷ,equal
+u,ṝ,e,v r e|v ṛ e|u r e|u ṛ e,u r e|v ṛ e|u ṛ e,right subset
+u,ṝ,o,v r o|v ṛ o|u r o|u ṛ o,u r o|v ṛ o|u ṛ o,right subset
+u,ṝ,ai,v r ai|v ṛ ai|u r ai|u ṛ ai,u r ai|v ṛ ai|u ṛ ai,right subset
+u,ṝ,au,v r au|v ṛ au|u r au|u ṛ au,u r au|v ṛ au|u ṛ au,right subset
+u,ḷ,a,v l a|v ḷ a|u l a|u ḷ a,u l a|v ḷ a|u ḷ a,right subset
+u,ḷ,ā,v l ā|v ḷ ā|u l ā|u ḷ ā,u l ā|v ḷ ā|u ḷ ā,right subset
+u,ḷ,i,v l i|v ḷ i|u l i|u ḷ i,u l i|v ḷ i|u ḷ i,right subset
+u,ḷ,ī,v l ī|v ḷ ī|u l ī|u ḷ ī,u l ī|v ḷ ī|u ḷ ī,right subset
+u,ḷ,u,v l u|v ḷ u|u l u|u ḷ u,u l u|v ḷ u|u ḷ u,right subset
+u,ḷ,ū,v l ū|v ḷ ū|u l ū|u ḷ ū,u l ū|v ḷ ū|u ḷ ū,right subset
+u,ḷ,ṛ,v ṝ|v ḷ ṛ|u ṝ|u ḷ ṛ,v ṝ|u ṝ|v ḷ ṛ|u ḷ ṛ,equal
+u,ḷ,ṝ,v ṝ|u ṝ,v ṝ|u ṝ,equal
+u,ḷ,ḷ,v ṝ|v ḷ ḷ|u ṝ|u ḷ ḷ,v ṝ|u ṝ|v ḷ ḷ|u ḷ ḷ,equal
+u,ḷ,e,v l e|v ḷ e|u l e|u ḷ e,u l e|v ḷ e|u ḷ e,right subset
+u,ḷ,o,v l o|v ḷ o|u l o|u ḷ o,u l o|v ḷ o|u ḷ o,right subset
+u,ḷ,ai,v l ai|v ḷ ai|u l ai|u ḷ ai,u l ai|v ḷ ai|u ḷ ai,right subset
+u,ḷ,au,v l au|v ḷ au|u l au|u ḷ au,u l au|v ḷ au|u ḷ au,right subset
+u,e,a,v e|u e,v e|u e,equal
+u,e,ā,v a y ā|u a y ā,v a y ā|u a y ā,equal
+u,e,i,v a y i|u a y i,v a y i|u a y i,equal
+u,e,ī,v a y ī|u a y ī,v a y ī|u a y ī,equal
+u,e,u,v a y u|u a y u,v a y u|u a y u,equal
+u,e,ū,v a y ū|u a y ū,v a y ū|u a y ū,equal
+u,e,ṛ,v a y ṛ|u a y ṛ,v a y ṛ|u a y ṛ,equal
+u,e,ṝ,v a y ṝ|u a y ṝ,v a y ṝ|u a y ṝ,equal
+u,e,ḷ,v a y ḷ|u a y ḷ,v a y ḷ|u a y ḷ,equal
+u,e,e,v a y e|u a y e,v a y e|u a y e,equal
+u,e,o,v a y o|u a y o,v a y o|u a y o,equal
+u,e,ai,v a y ai|u a y ai,v a y ai|u a y ai,equal
+u,e,au,v a y au|u a y au,v a y au|u a y au,equal
+u,o,a,v o|u o,v o|u o,equal
+u,o,ā,v a v ā|u a v ā,v a v ā|u a v ā,equal
+u,o,i,v a v i|u a v i,v a v i|u a v i,equal
+u,o,ī,v a v ī|u a v ī,v a v ī|u a v ī,equal
+u,o,u,v a v u|u a v u,v a v u|u a v u,equal
+u,o,ū,v a v ū|u a v ū,v a v ū|u a v ū,equal
+u,o,ṛ,v a v ṛ|u a v ṛ,v a v ṛ|u a v ṛ,equal
+u,o,ṝ,v a v ṝ|u a v ṝ,v a v ṝ|u a v ṝ,equal
+u,o,ḷ,v a v ḷ|u a v ḷ,v a v ḷ|u a v ḷ,equal
+u,o,e,v a v e|u a v e,v a v e|u a v e,equal
+u,o,o,v a v o|u a v o,v a v o|u a v o,equal
+u,o,ai,v a v ai|u a v ai,v a v ai|u a v ai,equal
+u,o,au,v a v au|u a v au,v a v au|u a v au,equal
+u,ai,a,v ā y a|u ā y a,v ā y a|u ā y a,equal
+u,ai,ā,v ā y ā|u ā y ā,v ā y ā|u ā y ā,equal
+u,ai,i,v ā y i|u ā y i,v ā y i|u ā y i,equal
+u,ai,ī,v ā y ī|u ā y ī,v ā y ī|u ā y ī,equal
+u,ai,u,v ā y u|u ā y u,v ā y u|u ā y u,equal
+u,ai,ū,v ā y ū|u ā y ū,v ā y ū|u ā y ū,equal
+u,ai,ṛ,v ā y ṛ|u ā y ṛ,v ā y ṛ|u ā y ṛ,equal
+u,ai,ṝ,v ā y ṝ|u ā y ṝ,v ā y ṝ|u ā y ṝ,equal
+u,ai,ḷ,v ā y ḷ|u ā y ḷ,v ā y ḷ|u ā y ḷ,equal
+u,ai,e,v ā y e|u ā y e,v ā y e|u ā y e,equal
+u,ai,o,v ā y o|u ā y o,v ā y o|u ā y o,equal
+u,ai,ai,v ā y ai|u ā y ai,v ā y ai|u ā y ai,equal
+u,ai,au,v ā y au|u ā y au,v ā y au|u ā y au,equal
+u,au,a,v ā v a|u ā v a,v ā v a|u ā v a,equal
+u,au,ā,v ā v ā|u ā v ā,v ā v ā|u ā v ā,equal
+u,au,i,v ā v i|u ā v i,v ā v i|u ā v i,equal
+u,au,ī,v ā v ī|u ā v ī,v ā v ī|u ā v ī,equal
+u,au,u,v ā v u|u ā v u,v ā v u|u ā v u,equal
+u,au,ū,v ā v ū|u ā v ū,v ā v ū|u ā v ū,equal
+u,au,ṛ,v ā v ṛ|u ā v ṛ,v ā v ṛ|u ā v ṛ,equal
+u,au,ṝ,v ā v ṝ|u ā v ṝ,v ā v ṝ|u ā v ṝ,equal
+u,au,ḷ,v ā v ḷ|u ā v ḷ,v ā v ḷ|u ā v ḷ,equal
+u,au,e,v ā v e|u ā v e,v ā v e|u ā v e,equal
+u,au,o,v ā v o|u ā v o,v ā v o|u ā v o,equal
+u,au,ai,v ā v ai|u ā v ai,v ā v ai|u ā v ai,equal
+u,au,au,v ā v au|u ā v au,v ā v au|u ā v au,equal
+ū,a,a,v ā|u ā,v ā|u ā,equal
+ū,a,ā,v ā|u ā,v ā|u ā,equal
+ū,a,i,v e|u e,v e|u e,equal
+ū,a,ī,v e|u e,v e|u e,equal
+ū,a,u,v o|u o,v o|u o,equal
+ū,a,ū,v o|u o,v o|u o,equal
+ū,a,ṛ,v a r|v a ṛ|u a r|u a ṛ,v a r|u a r|v a ṛ|u a ṛ,equal
+ū,a,ṝ,v a r|u a r,v a r|u a r,equal
+ū,a,ḷ,v a l|v a ḷ|u a l|u a ḷ,v a l|u a l|v a ḷ|u a ḷ,equal
+ū,a,e,v ai|u ai,v ai|u ai,equal
+ū,a,o,v au|u au,v au|u au,equal
+ū,a,ai,v ai|u ai,v ai|u ai,equal
+ū,a,au,v au|u au,v au|u au,equal
+ū,ā,a,v ā|u ā,v ā|u ā,equal
+ū,ā,ā,v ā|u ā,v ā|u ā,equal
+ū,ā,i,v e|u e,v e|u e,equal
+ū,ā,ī,v e|u e,v e|u e,equal
+ū,ā,u,v o|u o,v o|u o,equal
+ū,ā,ū,v o|u o,v o|u o,equal
+ū,ā,ṛ,v a r|v a ṛ|u a r|u a ṛ,v a r|u a r|v a ṛ|u a ṛ,equal
+ū,ā,ṝ,v a r|u a r,v a r|u a r,equal
+ū,ā,ḷ,v a l|v a ḷ|u a l|u a ḷ,v a l|u a l|v a ḷ|u a ḷ,equal
+ū,ā,e,v ai|u ai,v ai|u ai,equal
+ū,ā,o,v au|u au,v au|u au,equal
+ū,ā,ai,v ai|u ai,v ai|u ai,equal
+ū,ā,au,v au|u au,v au|u au,equal
+ū,i,a,v y a|v i a|u y a|u i a,ū y a|v i a|u i a,partial overlap
+ū,i,ā,v y ā|v i ā|u y ā|u i ā,ū y ā|v i ā|u i ā,partial overlap
+ū,i,i,v ī|u ī,v ī|u ī,equal
+ū,i,ī,v ī|u ī,v ī|u ī,equal
+ū,i,u,v y u|v i u|u y u|u i u,ū y u|v i u|u i u,partial overlap
+ū,i,ū,v y ū|v i ū|u y ū|u i ū,ū y ū|v i ū|u i ū,partial overlap
+ū,i,ṛ,v y ṛ|v i ṛ|u y ṛ|u i ṛ,ū y ṛ|v i ṛ|u i ṛ,partial overlap
+ū,i,ṝ,v y ṝ|v i ṝ|u y ṝ|u i ṝ,ū y ṝ|v i ṝ|u i ṝ,partial overlap
+ū,i,ḷ,v y ḷ|v i ḷ|u y ḷ|u i ḷ,ū y ḷ|v i ḷ|u i ḷ,partial overlap
+ū,i,e,v y e|v i e|u y e|u i e,ū y e|v i e|u i e,partial overlap
+ū,i,o,v y o|v i o|u y o|u i o,ū y o|v i o|u i o,partial overlap
+ū,i,ai,v y ai|v i ai|u y ai|u i ai,ū y ai|v i ai|u i ai,partial overlap
+ū,i,au,v y au|v i au|u y au|u i au,ū y au|v i au|u i au,partial overlap
+ū,ī,a,v y a|v i a|u y a|u i a,ū y a|v i a|u i a,partial overlap
+ū,ī,ā,v y ā|v i ā|u y ā|u i ā,ū y ā|v i ā|u i ā,partial overlap
+ū,ī,i,v ī|u ī,v ī|u ī,equal
+ū,ī,ī,v ī|u ī,v ī|u ī,equal
+ū,ī,u,v y u|v i u|u y u|u i u,ū y u|v i u|u i u,partial overlap
+ū,ī,ū,v y ū|v i ū|u y ū|u i ū,ū y ū|v i ū|u i ū,partial overlap
+ū,ī,ṛ,v y ṛ|v i ṛ|u y ṛ|u i ṛ,ū y ṛ|v i ṛ|u i ṛ,partial overlap
+ū,ī,ṝ,v y ṝ|v i ṝ|u y ṝ|u i ṝ,ū y ṝ|v i ṝ|u i ṝ,partial overlap
+ū,ī,ḷ,v y ḷ|v i ḷ|u y ḷ|u i ḷ,ū y ḷ|v i ḷ|u i ḷ,partial overlap
+ū,ī,e,v y e|v i e|u y e|u i e,ū y e|v i e|u i e,partial overlap
+ū,ī,o,v y o|v i o|u y o|u i o,ū y o|v i o|u i o,partial overlap
+ū,ī,ai,v y ai|v i ai|u y ai|u i ai,ū y ai|v i ai|u i ai,partial overlap
+ū,ī,au,v y au|v i au|u y au|u i au,ū y au|v i au|u i au,partial overlap
+ū,u,a,v a|u a,ū v a|ū a,disjoint
+ū,u,ā,v ā|u ā,ū v ā|ū ā,disjoint
+ū,u,i,v i|u i,ū v i|ū i,disjoint
+ū,u,ī,v ī|u ī,ū v ī|ū ī,disjoint
+ū,u,u,ū,ū,equal
+ū,u,ū,ū,ū,equal
+ū,u,ṛ,v ṛ|u ṛ,ū v ṛ|ū ṛ,disjoint
+ū,u,ṝ,v ṝ|u ṝ,ū v ṝ|ū ṝ,disjoint
+ū,u,ḷ,v ḷ|u ḷ,ū v ḷ|ū ḷ,disjoint
+ū,u,e,v e|u e,ū v e|ū e,disjoint
+ū,u,o,v o|u o,ū v o|ū o,disjoint
+ū,u,ai,v ai|u ai,ū v ai|ū ai,disjoint
+ū,u,au,v au|u au,ū v au|ū au,disjoint
+ū,ū,a,v a|u a,ū v a|ū a,disjoint
+ū,ū,ā,v ā|u ā,ū v ā|ū ā,disjoint
+ū,ū,i,v i|u i,ū v i|ū i,disjoint
+ū,ū,ī,v ī|u ī,ū v ī|ū ī,disjoint
+ū,ū,u,ū,ū,equal
+ū,ū,ū,ū,ū,equal
+ū,ū,ṛ,v ṛ|u ṛ,ū v ṛ|ū ṛ,disjoint
+ū,ū,ṝ,v ṝ|u ṝ,ū v ṝ|ū ṝ,disjoint
+ū,ū,ḷ,v ḷ|u ḷ,ū v ḷ|ū ḷ,disjoint
+ū,ū,e,v e|u e,ū v e|ū e,disjoint
+ū,ū,o,v o|u o,ū v o|ū o,disjoint
+ū,ū,ai,v ai|u ai,ū v ai|ū ai,disjoint
+ū,ū,au,v au|u au,ū v au|ū au,disjoint
+ū,ṛ,a,v r a|v ṛ a|u r a|u ṛ a,ū r a|v ṛ a|u ṛ a,partial overlap
+ū,ṛ,ā,v r ā|v ṛ ā|u r ā|u ṛ ā,ū r ā|v ṛ ā|u ṛ ā,partial overlap
+ū,ṛ,i,v r i|v ṛ i|u r i|u ṛ i,ū r i|v ṛ i|u ṛ i,partial overlap
+ū,ṛ,ī,v r ī|v ṛ ī|u r ī|u ṛ ī,ū r ī|v ṛ ī|u ṛ ī,partial overlap
+ū,ṛ,u,v r u|v ṛ u|u r u|u ṛ u,ū r u|v ṛ u|u ṛ u,partial overlap
+ū,ṛ,ū,v r ū|v ṛ ū|u r ū|u ṛ ū,ū r ū|v ṛ ū|u ṛ ū,partial overlap
+ū,ṛ,ṛ,v ṝ|v ṛ ṛ|u ṝ|u ṛ ṛ,v ṝ|u ṝ|v ṛ ṛ|u ṛ ṛ,equal
+ū,ṛ,ṝ,v ṝ|u ṝ,v ṝ|u ṝ,equal
+ū,ṛ,ḷ,v ṝ|v ṛ ḷ|u ṝ|u ṛ ḷ,v ṝ|u ṝ|v ṛ ḷ|u ṛ ḷ,equal
+ū,ṛ,e,v r e|v ṛ e|u r e|u ṛ e,ū r e|v ṛ e|u ṛ e,partial overlap
+ū,ṛ,o,v r o|v ṛ o|u r o|u ṛ o,ū r o|v ṛ o|u ṛ o,partial overlap
+ū,ṛ,ai,v r ai|v ṛ ai|u r ai|u ṛ ai,ū r ai|v ṛ ai|u ṛ ai,partial overlap
+ū,ṛ,au,v r au|v ṛ au|u r au|u ṛ au,ū r au|v ṛ au|u ṛ au,partial overlap
+ū,ṝ,a,v r a|v ṛ a|u r a|u ṛ a,ū r a|v ṛ a|u ṛ a,partial overlap
+ū,ṝ,ā,v r ā|v ṛ ā|u r ā|u ṛ ā,ū r ā|v ṛ ā|u ṛ ā,partial overlap
+ū,ṝ,i,v r i|v ṛ i|u r i|u ṛ i,ū r i|v ṛ i|u ṛ i,partial overlap
+ū,ṝ,ī,v r ī|v ṛ ī|u r ī|u ṛ ī,ū r ī|v ṛ ī|u ṛ ī,partial overlap
+ū,ṝ,u,v r u|v ṛ u|u r u|u ṛ u,ū r u|v ṛ u|u ṛ u,partial overlap
+ū,ṝ,ū,v r ū|v ṛ ū|u r ū|u ṛ ū,ū r ū|v ṛ ū|u ṛ ū,partial overlap
+ū,ṝ,ṛ,v ṝ|v ṛ ṛ|u ṝ|u ṛ ṛ,v ṝ|u ṝ|v ṛ ṛ|u ṛ ṛ,equal
+ū,ṝ,ṝ,v ṝ|u ṝ,v ṝ|u ṝ,equal
+ū,ṝ,ḷ,v ṝ|v ṛ ḷ|u ṝ|u ṛ ḷ,v ṝ|u ṝ|v ṛ ḷ|u ṛ ḷ,equal
+ū,ṝ,e,v r e|v ṛ e|u r e|u ṛ e,ū r e|v ṛ e|u ṛ e,partial overlap
+ū,ṝ,o,v r o|v ṛ o|u r o|u ṛ o,ū r o|v ṛ o|u ṛ o,partial overlap
+ū,ṝ,ai,v r ai|v ṛ ai|u r ai|u ṛ ai,ū r ai|v ṛ ai|u ṛ ai,partial overlap
+ū,ṝ,au,v r au|v ṛ au|u r au|u ṛ au,ū r au|v ṛ au|u ṛ au,partial overlap
+ū,ḷ,a,v l a|v ḷ a|u l a|u ḷ a,ū l a|v ḷ a|u ḷ a,partial overlap
+ū,ḷ,ā,v l ā|v ḷ ā|u l ā|u ḷ ā,ū l ā|v ḷ ā|u ḷ ā,partial overlap
+ū,ḷ,i,v l i|v ḷ i|u l i|u ḷ i,ū l i|v ḷ i|u ḷ i,partial overlap
+ū,ḷ,ī,v l ī|v ḷ ī|u l ī|u ḷ ī,ū l ī|v ḷ ī|u ḷ ī,partial overlap
+ū,ḷ,u,v l u|v ḷ u|u l u|u ḷ u,ū l u|v ḷ u|u ḷ u,partial overlap
+ū,ḷ,ū,v l ū|v ḷ ū|u l ū|u ḷ ū,ū l ū|v ḷ ū|u ḷ ū,partial overlap
+ū,ḷ,ṛ,v ṝ|v ḷ ṛ|u ṝ|u ḷ ṛ,v ṝ|u ṝ|v ḷ ṛ|u ḷ ṛ,equal
+ū,ḷ,ṝ,v ṝ|u ṝ,v ṝ|u ṝ,equal
+ū,ḷ,ḷ,v ṝ|v ḷ ḷ|u ṝ|u ḷ ḷ,v ṝ|u ṝ|v ḷ ḷ|u ḷ ḷ,equal
+ū,ḷ,e,v l e|v ḷ e|u l e|u ḷ e,ū l e|v ḷ e|u ḷ e,partial overlap
+ū,ḷ,o,v l o|v ḷ o|u l o|u ḷ o,ū l o|v ḷ o|u ḷ o,partial overlap
+ū,ḷ,ai,v l ai|v ḷ ai|u l ai|u ḷ ai,ū l ai|v ḷ ai|u ḷ ai,partial overlap
+ū,ḷ,au,v l au|v ḷ au|u l au|u ḷ au,ū l au|v ḷ au|u ḷ au,partial overlap
+ū,e,a,v e|u e,v e|u e,equal
+ū,e,ā,v a y ā|u a y ā,v a y ā|u a y ā,equal
+ū,e,i,v a y i|u a y i,v a y i|u a y i,equal
+ū,e,ī,v a y ī|u a y ī,v a y ī|u a y ī,equal
+ū,e,u,v a y u|u a y u,v a y u|u a y u,equal
+ū,e,ū,v a y ū|u a y ū,v a y ū|u a y ū,equal
+ū,e,ṛ,v a y ṛ|u a y ṛ,v a y ṛ|u a y ṛ,equal
+ū,e,ṝ,v a y ṝ|u a y ṝ,v a y ṝ|u a y ṝ,equal
+ū,e,ḷ,v a y ḷ|u a y ḷ,v a y ḷ|u a y ḷ,equal
+ū,e,e,v a y e|u a y e,v a y e|u a y e,equal
+ū,e,o,v a y o|u a y o,v a y o|u a y o,equal
+ū,e,ai,v a y ai|u a y ai,v a y ai|u a y ai,equal
+ū,e,au,v a y au|u a y au,v a y au|u a y au,equal
+ū,o,a,v o|u o,v o|u o,equal
+ū,o,ā,v a v ā|u a v ā,v a v ā|u a v ā,equal
+ū,o,i,v a v i|u a v i,v a v i|u a v i,equal
+ū,o,ī,v a v ī|u a v ī,v a v ī|u a v ī,equal
+ū,o,u,v a v u|u a v u,v a v u|u a v u,equal
+ū,o,ū,v a v ū|u a v ū,v a v ū|u a v ū,equal
+ū,o,ṛ,v a v ṛ|u a v ṛ,v a v ṛ|u a v ṛ,equal
+ū,o,ṝ,v a v ṝ|u a v ṝ,v a v ṝ|u a v ṝ,equal
+ū,o,ḷ,v a v ḷ|u a v ḷ,v a v ḷ|u a v ḷ,equal
+ū,o,e,v a v e|u a v e,v a v e|u a v e,equal
+ū,o,o,v a v o|u a v o,v a v o|u a v o,equal
+ū,o,ai,v a v ai|u a v ai,v a v ai|u a v ai,equal
+ū,o,au,v a v au|u a v au,v a v au|u a v au,equal
+ū,ai,a,v ā y a|u ā y a,v ā y a|u ā y a,equal
+ū,ai,ā,v ā y ā|u ā y ā,v ā y ā|u ā y ā,equal
+ū,ai,i,v ā y i|u ā y i,v ā y i|u ā y i,equal
+ū,ai,ī,v ā y ī|u ā y ī,v ā y ī|u ā y ī,equal
+ū,ai,u,v ā y u|u ā y u,v ā y u|u ā y u,equal
+ū,ai,ū,v ā y ū|u ā y ū,v ā y ū|u ā y ū,equal
+ū,ai,ṛ,v ā y ṛ|u ā y ṛ,v ā y ṛ|u ā y ṛ,equal
+ū,ai,ṝ,v ā y ṝ|u ā y ṝ,v ā y ṝ|u ā y ṝ,equal
+ū,ai,ḷ,v ā y ḷ|u ā y ḷ,v ā y ḷ|u ā y ḷ,equal
+ū,ai,e,v ā y e|u ā y e,v ā y e|u ā y e,equal
+ū,ai,o,v ā y o|u ā y o,v ā y o|u ā y o,equal
+ū,ai,ai,v ā y ai|u ā y ai,v ā y ai|u ā y ai,equal
+ū,ai,au,v ā y au|u ā y au,v ā y au|u ā y au,equal
+ū,au,a,v ā v a|u ā v a,v ā v a|u ā v a,equal
+ū,au,ā,v ā v ā|u ā v ā,v ā v ā|u ā v ā,equal
+ū,au,i,v ā v i|u ā v i,v ā v i|u ā v i,equal
+ū,au,ī,v ā v ī|u ā v ī,v ā v ī|u ā v ī,equal
+ū,au,u,v ā v u|u ā v u,v ā v u|u ā v u,equal
+ū,au,ū,v ā v ū|u ā v ū,v ā v ū|u ā v ū,equal
+ū,au,ṛ,v ā v ṛ|u ā v ṛ,v ā v ṛ|u ā v ṛ,equal
+ū,au,ṝ,v ā v ṝ|u ā v ṝ,v ā v ṝ|u ā v ṝ,equal
+ū,au,ḷ,v ā v ḷ|u ā v ḷ,v ā v ḷ|u ā v ḷ,equal
+ū,au,e,v ā v e|u ā v e,v ā v e|u ā v e,equal
+ū,au,o,v ā v o|u ā v o,v ā v o|u ā v o,equal
+ū,au,ai,v ā v ai|u ā v ai,v ā v ai|u ā v ai,equal
+ū,au,au,v ā v au|u ā v au,v ā v au|u ā v au,equal
+ṛ,a,a,r ā|ṛ ā,r ā|ṛ ā,equal
+ṛ,a,ā,r ā|ṛ ā,r ā|ṛ ā,equal
+ṛ,a,i,r e|ṛ e,r e|ṛ e,equal
+ṛ,a,ī,r e|ṛ e,r e|ṛ e,equal
+ṛ,a,u,r o|ṛ o,r o|ṛ o,equal
+ṛ,a,ū,r o|ṛ o,r o|ṛ o,equal
+ṛ,a,ṛ,r a r|r a ṛ|ṛ a r|ṛ a ṛ,r a r|ṛ a r|r a ṛ|ṛ a ṛ,equal
+ṛ,a,ṝ,r a r|ṛ a r,r a r|ṛ a r,equal
+ṛ,a,ḷ,r a l|r a ḷ|ṛ a l|ṛ a ḷ,r a l|ṛ a l|r a ḷ|ṛ a ḷ,equal
+ṛ,a,e,r ai|ṛ ai,r ai|ṛ ai,equal
+ṛ,a,o,r au|ṛ au,r au|ṛ au,equal
+ṛ,a,ai,r ai|ṛ ai,r ai|ṛ ai,equal
+ṛ,a,au,r au|ṛ au,r au|ṛ au,equal
+ṛ,ā,a,r ā|ṛ ā,r ā|ṛ ā,equal
+ṛ,ā,ā,r ā|ṛ ā,r ā|ṛ ā,equal
+ṛ,ā,i,r e|ṛ e,r e|ṛ e,equal
+ṛ,ā,ī,r e|ṛ e,r e|ṛ e,equal
+ṛ,ā,u,r o|ṛ o,r o|ṛ o,equal
+ṛ,ā,ū,r o|ṛ o,r o|ṛ o,equal
+ṛ,ā,ṛ,r a r|r a ṛ|ṛ a r|ṛ a ṛ,r a r|ṛ a r|r a ṛ|ṛ a ṛ,equal
+ṛ,ā,ṝ,r a r|ṛ a r,r a r|ṛ a r,equal
+ṛ,ā,ḷ,r a l|r a ḷ|ṛ a l|ṛ a ḷ,r a l|ṛ a l|r a ḷ|ṛ a ḷ,equal
+ṛ,ā,e,r ai|ṛ ai,r ai|ṛ ai,equal
+ṛ,ā,o,r au|ṛ au,r au|ṛ au,equal
+ṛ,ā,ai,r ai|ṛ ai,r ai|ṛ ai,equal
+ṛ,ā,au,r au|ṛ au,r au|ṛ au,equal
+ṛ,i,a,r y a|r i a|ṛ y a|ṛ i a,ṛ y a|r i a|ṛ i a,right subset
+ṛ,i,ā,r y ā|r i ā|ṛ y ā|ṛ i ā,ṛ y ā|r i ā|ṛ i ā,right subset
+ṛ,i,i,r ī|ṛ ī,r ī|ṛ ī,equal
+ṛ,i,ī,r ī|ṛ ī,r ī|ṛ ī,equal
+ṛ,i,u,r y u|r i u|ṛ y u|ṛ i u,ṛ y u|r i u|ṛ i u,right subset
+ṛ,i,ū,r y ū|r i ū|ṛ y ū|ṛ i ū,ṛ y ū|r i ū|ṛ i ū,right subset
+ṛ,i,ṛ,r y ṛ|r i ṛ|ṛ y ṛ|ṛ i ṛ,ṛ y ṛ|r i ṛ|ṛ i ṛ,right subset
+ṛ,i,ṝ,r y ṝ|r i ṝ|ṛ y ṝ|ṛ i ṝ,ṛ y ṝ|r i ṝ|ṛ i ṝ,right subset
+ṛ,i,ḷ,r y ḷ|r i ḷ|ṛ y ḷ|ṛ i ḷ,ṛ y ḷ|r i ḷ|ṛ i ḷ,right subset
+ṛ,i,e,r y e|r i e|ṛ y e|ṛ i e,ṛ y e|r i e|ṛ i e,right subset
+ṛ,i,o,r y o|r i o|ṛ y o|ṛ i o,ṛ y o|r i o|ṛ i o,right subset
+ṛ,i,ai,r y ai|r i ai|ṛ y ai|ṛ i ai,ṛ y ai|r i ai|ṛ i ai,right subset
+ṛ,i,au,r y au|r i au|ṛ y au|ṛ i au,ṛ y au|r i au|ṛ i au,right subset
+ṛ,ī,a,r y a|r i a|ṛ y a|ṛ i a,ṛ y a|r i a|ṛ i a,right subset
+ṛ,ī,ā,r y ā|r i ā|ṛ y ā|ṛ i ā,ṛ y ā|r i ā|ṛ i ā,right subset
+ṛ,ī,i,r ī|ṛ ī,r ī|ṛ ī,equal
+ṛ,ī,ī,r ī|ṛ ī,r ī|ṛ ī,equal
+ṛ,ī,u,r y u|r i u|ṛ y u|ṛ i u,ṛ y u|r i u|ṛ i u,right subset
+ṛ,ī,ū,r y ū|r i ū|ṛ y ū|ṛ i ū,ṛ y ū|r i ū|ṛ i ū,right subset
+ṛ,ī,ṛ,r y ṛ|r i ṛ|ṛ y ṛ|ṛ i ṛ,ṛ y ṛ|r i ṛ|ṛ i ṛ,right subset
+ṛ,ī,ṝ,r y ṝ|r i ṝ|ṛ y ṝ|ṛ i ṝ,ṛ y ṝ|r i ṝ|ṛ i ṝ,right subset
+ṛ,ī,ḷ,r y ḷ|r i ḷ|ṛ y ḷ|ṛ i ḷ,ṛ y ḷ|r i ḷ|ṛ i ḷ,right subset
+ṛ,ī,e,r y e|r i e|ṛ y e|ṛ i e,ṛ y e|r i e|ṛ i e,right subset
+ṛ,ī,o,r y o|r i o|ṛ y o|ṛ i o,ṛ y o|r i o|ṛ i o,right subset
+ṛ,ī,ai,r y ai|r i ai|ṛ y ai|ṛ i ai,ṛ y ai|r i ai|ṛ i ai,right subset
+ṛ,ī,au,r y au|r i au|ṛ y au|ṛ i au,ṛ y au|r i au|ṛ i au,right subset
+ṛ,u,a,r v a|r u a|ṛ v a|ṛ u a,ṛ v a|r u a|ṛ u a,right subset
+ṛ,u,ā,r v ā|r u ā|ṛ v ā|ṛ u ā,ṛ v ā|r u ā|ṛ u ā,right subset
+ṛ,u,i,r v i|r u i|ṛ v i|ṛ u i,ṛ v i|r u i|ṛ u i,right subset
+ṛ,u,ī,r v ī|r u ī|ṛ v ī|ṛ u ī,ṛ v ī|r u ī|ṛ u ī,right subset
+ṛ,u,u,r ū|ṛ ū,r ū|ṛ ū,equal
+ṛ,u,ū,r ū|ṛ ū,r ū|ṛ ū,equal
+ṛ,u,ṛ,r v ṛ|r u ṛ|ṛ v ṛ|ṛ u ṛ,ṛ v ṛ|r u ṛ|ṛ u ṛ,right subset
+ṛ,u,ṝ,r v ṝ|r u ṝ|ṛ v ṝ|ṛ u ṝ,ṛ v ṝ|r u ṝ|ṛ u ṝ,right subset
+ṛ,u,ḷ,r v ḷ|r u ḷ|ṛ v ḷ|ṛ u ḷ,ṛ v ḷ|r u ḷ|ṛ u ḷ,right subset
+ṛ,u,e,r v e|r u e|ṛ v e|ṛ u e,ṛ v e|r u e|ṛ u e,right subset
+ṛ,u,o,r v o|r u o|ṛ v o|ṛ u o,ṛ v o|r u o|ṛ u o,right subset
+ṛ,u,ai,r v ai|r u ai|ṛ v ai|ṛ u ai,ṛ v ai|r u ai|ṛ u ai,right subset
+ṛ,u,au,r v au|r u au|ṛ v au|ṛ u au,ṛ v au|r u au|ṛ u au,right subset
+ṛ,ū,a,r v a|r u a|ṛ v a|ṛ u a,ṛ v a|r u a|ṛ u a,right subset
+ṛ,ū,ā,r v ā|r u ā|ṛ v ā|ṛ u ā,ṛ v ā|r u ā|ṛ u ā,right subset
+ṛ,ū,i,r v i|r u i|ṛ v i|ṛ u i,ṛ v i|r u i|ṛ u i,right subset
+ṛ,ū,ī,r v ī|r u ī|ṛ v ī|ṛ u ī,ṛ v ī|r u ī|ṛ u ī,right subset
+ṛ,ū,u,r ū|ṛ ū,r ū|ṛ ū,equal
+ṛ,ū,ū,r ū|ṛ ū,r ū|ṛ ū,equal
+ṛ,ū,ṛ,r v ṛ|r u ṛ|ṛ v ṛ|ṛ u ṛ,ṛ v ṛ|r u ṛ|ṛ u ṛ,right subset
+ṛ,ū,ṝ,r v ṝ|r u ṝ|ṛ v ṝ|ṛ u ṝ,ṛ v ṝ|r u ṝ|ṛ u ṝ,right subset
+ṛ,ū,ḷ,r v ḷ|r u ḷ|ṛ v ḷ|ṛ u ḷ,ṛ v ḷ|r u ḷ|ṛ u ḷ,right subset
+ṛ,ū,e,r v e|r u e|ṛ v e|ṛ u e,ṛ v e|r u e|ṛ u e,right subset
+ṛ,ū,o,r v o|r u o|ṛ v o|ṛ u o,ṛ v o|r u o|ṛ u o,right subset
+ṛ,ū,ai,r v ai|r u ai|ṛ v ai|ṛ u ai,ṛ v ai|r u ai|ṛ u ai,right subset
+ṛ,ū,au,r v au|r u au|ṛ v au|ṛ u au,ṛ v au|r u au|ṛ u au,right subset
+ṛ,ṛ,a,r a|ṛ a|ṛ r a|ṛ ṛ a,ṛ r a|ṝ a|ṛ ṛ a,partial overlap
+ṛ,ṛ,ā,r ā|ṛ ā|ṛ r ā|ṛ ṛ ā,ṛ r ā|ṝ ā|ṛ ṛ ā,partial overlap
+ṛ,ṛ,i,r i|ṛ i|ṛ r i|ṛ ṛ i,ṛ r i|ṝ i|ṛ ṛ i,partial overlap
+ṛ,ṛ,ī,r ī|ṛ ī|ṛ r ī|ṛ ṛ ī,ṛ r ī|ṝ ī|ṛ ṛ ī,partial overlap
+ṛ,ṛ,u,r u|ṛ u|ṛ r u|ṛ ṛ u,ṛ r u|ṝ u|ṛ ṛ u,partial overlap
+ṛ,ṛ,ū,r ū|ṛ ū|ṛ r ū|ṛ ṛ ū,ṛ r ū|ṝ ū|ṛ ṛ ū,partial overlap
+ṛ,ṛ,ṛ,ṝ|ṛ ṛ|ṛ ṝ|ṛ ṛ ṛ,ṝ|ṝ ṛ|ṛ ṛ ṛ,partial overlap
+ṛ,ṛ,ṝ,ṝ|ṛ ṝ,ṝ,right subset
+ṛ,ṛ,ḷ,ṝ|ṛ ḷ|ṛ ṝ|ṛ ṛ ḷ,ṝ|ṝ ḷ|ṛ ṛ ḷ,partial overlap
+ṛ,ṛ,e,r e|ṛ e|ṛ r e|ṛ ṛ e,ṛ r e|ṝ e|ṛ ṛ e,partial overlap
+ṛ,ṛ,o,r o|ṛ o|ṛ r o|ṛ ṛ o,ṛ r o|ṝ o|ṛ ṛ o,partial overlap
+ṛ,ṛ,ai,r ai|ṛ ai|ṛ r ai|ṛ ṛ ai,ṛ r ai|ṝ ai|ṛ ṛ ai,partial overlap
+ṛ,ṛ,au,r au|ṛ au|ṛ r au|ṛ ṛ au,ṛ r au|ṝ au|ṛ ṛ au,partial overlap
+ṛ,ṝ,a,r a|ṛ a,ṛ r a|ṝ a|ṛ ṛ a,disjoint
+ṛ,ṝ,ā,r ā|ṛ ā,ṛ r ā|ṝ ā|ṛ ṛ ā,disjoint
+ṛ,ṝ,i,r i|ṛ i,ṛ r i|ṝ i|ṛ ṛ i,disjoint
+ṛ,ṝ,ī,r ī|ṛ ī,ṛ r ī|ṝ ī|ṛ ṛ ī,disjoint
+ṛ,ṝ,u,r u|ṛ u,ṛ r u|ṝ u|ṛ ṛ u,disjoint
+ṛ,ṝ,ū,r ū|ṛ ū,ṛ r ū|ṝ ū|ṛ ṛ ū,disjoint
+ṛ,ṝ,ṛ,ṝ|ṛ ṛ,ṝ|ṝ ṛ|ṛ ṛ ṛ,partial overlap
+ṛ,ṝ,ṝ,ṝ,ṝ,equal
+ṛ,ṝ,ḷ,ṝ|ṛ ḷ,ṝ|ṝ ḷ|ṛ ṛ ḷ,partial overlap
+ṛ,ṝ,e,r e|ṛ e,ṛ r e|ṝ e|ṛ ṛ e,disjoint
+ṛ,ṝ,o,r o|ṛ o,ṛ r o|ṝ o|ṛ ṛ o,disjoint
+ṛ,ṝ,ai,r ai|ṛ ai,ṛ r ai|ṝ ai|ṛ ṛ ai,disjoint
+ṛ,ṝ,au,r au|ṛ au,ṛ r au|ṝ au|ṛ ṛ au,disjoint
+ṛ,ḷ,a,r a|ṛ a|ṛ l a|ṛ ḷ a,ṛ l a|ṝ a|ṛ ḷ a,partial overlap
+ṛ,ḷ,ā,r ā|ṛ ā|ṛ l ā|ṛ ḷ ā,ṛ l ā|ṝ ā|ṛ ḷ ā,partial overlap
+ṛ,ḷ,i,r i|ṛ i|ṛ l i|ṛ ḷ i,ṛ l i|ṝ i|ṛ ḷ i,partial overlap
+ṛ,ḷ,ī,r ī|ṛ ī|ṛ l ī|ṛ ḷ ī,ṛ l ī|ṝ ī|ṛ ḷ ī,partial overlap
+ṛ,ḷ,u,r u|ṛ u|ṛ l u|ṛ ḷ u,ṛ l u|ṝ u|ṛ ḷ u,partial overlap
+ṛ,ḷ,ū,r ū|ṛ ū|ṛ l ū|ṛ ḷ ū,ṛ l ū|ṝ ū|ṛ ḷ ū,partial overlap
+ṛ,ḷ,ṛ,ṝ|ṛ ṛ|ṛ ṝ|ṛ ḷ ṛ,ṝ|ṝ ṛ|ṛ ḷ ṛ,partial overlap
+ṛ,ḷ,ṝ,ṝ|ṛ ṝ,ṝ,right subset
+ṛ,ḷ,ḷ,ṝ|ṛ ḷ|ṛ ṝ|ṛ ḷ ḷ,ṝ|ṝ ḷ|ṛ ḷ ḷ,partial overlap
+ṛ,ḷ,e,r e|ṛ e|ṛ l e|ṛ ḷ e,ṛ l e|ṝ e|ṛ ḷ e,partial overlap
+ṛ,ḷ,o,r o|ṛ o|ṛ l o|ṛ ḷ o,ṛ l o|ṝ o|ṛ ḷ o,partial overlap
+ṛ,ḷ,ai,r ai|ṛ ai|ṛ l ai|ṛ ḷ ai,ṛ l ai|ṝ ai|ṛ ḷ ai,partial overlap
+ṛ,ḷ,au,r au|ṛ au|ṛ l au|ṛ ḷ au,ṛ l au|ṝ au|ṛ ḷ au,partial overlap
+ṛ,e,a,r e|ṛ e,r e|ṛ e,equal
+ṛ,e,ā,r a y ā|ṛ a y ā,r a y ā|ṛ a y ā,equal
+ṛ,e,i,r a y i|ṛ a y i,r a y i|ṛ a y i,equal
+ṛ,e,ī,r a y ī|ṛ a y ī,r a y ī|ṛ a y ī,equal
+ṛ,e,u,r a y u|ṛ a y u,r a y u|ṛ a y u,equal
+ṛ,e,ū,r a y ū|ṛ a y ū,r a y ū|ṛ a y ū,equal
+ṛ,e,ṛ,r a y ṛ|ṛ a y ṛ,r a y ṛ|ṛ a y ṛ,equal
+ṛ,e,ṝ,r a y ṝ|ṛ a y ṝ,r a y ṝ|ṛ a y ṝ,equal
+ṛ,e,ḷ,r a y ḷ|ṛ a y ḷ,r a y ḷ|ṛ a y ḷ,equal
+ṛ,e,e,r a y e|ṛ a y e,r a y e|ṛ a y e,equal
+ṛ,e,o,r a y o|ṛ a y o,r a y o|ṛ a y o,equal
+ṛ,e,ai,r a y ai|ṛ a y ai,r a y ai|ṛ a y ai,equal
+ṛ,e,au,r a y au|ṛ a y au,r a y au|ṛ a y au,equal
+ṛ,o,a,r o|ṛ o,r o|ṛ o,equal
+ṛ,o,ā,r a v ā|ṛ a v ā,r a v ā|ṛ a v ā,equal
+ṛ,o,i,r a v i|ṛ a v i,r a v i|ṛ a v i,equal
+ṛ,o,ī,r a v ī|ṛ a v ī,r a v ī|ṛ a v ī,equal
+ṛ,o,u,r a v u|ṛ a v u,r a v u|ṛ a v u,equal
+ṛ,o,ū,r a v ū|ṛ a v ū,r a v ū|ṛ a v ū,equal
+ṛ,o,ṛ,r a v ṛ|ṛ a v ṛ,r a v ṛ|ṛ a v ṛ,equal
+ṛ,o,ṝ,r a v ṝ|ṛ a v ṝ,r a v ṝ|ṛ a v ṝ,equal
+ṛ,o,ḷ,r a v ḷ|ṛ a v ḷ,r a v ḷ|ṛ a v ḷ,equal
+ṛ,o,e,r a v e|ṛ a v e,r a v e|ṛ a v e,equal
+ṛ,o,o,r a v o|ṛ a v o,r a v o|ṛ a v o,equal
+ṛ,o,ai,r a v ai|ṛ a v ai,r a v ai|ṛ a v ai,equal
+ṛ,o,au,r a v au|ṛ a v au,r a v au|ṛ a v au,equal
+ṛ,ai,a,r ā y a|ṛ ā y a,r ā y a|ṛ ā y a,equal
+ṛ,ai,ā,r ā y ā|ṛ ā y ā,r ā y ā|ṛ ā y ā,equal
+ṛ,ai,i,r ā y i|ṛ ā y i,r ā y i|ṛ ā y i,equal
+ṛ,ai,ī,r ā y ī|ṛ ā y ī,r ā y ī|ṛ ā y ī,equal
+ṛ,ai,u,r ā y u|ṛ ā y u,r ā y u|ṛ ā y u,equal
+ṛ,ai,ū,r ā y ū|ṛ ā y ū,r ā y ū|ṛ ā y ū,equal
+ṛ,ai,ṛ,r ā y ṛ|ṛ ā y ṛ,r ā y ṛ|ṛ ā y ṛ,equal
+ṛ,ai,ṝ,r ā y ṝ|ṛ ā y ṝ,r ā y ṝ|ṛ ā y ṝ,equal
+ṛ,ai,ḷ,r ā y ḷ|ṛ ā y ḷ,r ā y ḷ|ṛ ā y ḷ,equal
+ṛ,ai,e,r ā y e|ṛ ā y e,r ā y e|ṛ ā y e,equal
+ṛ,ai,o,r ā y o|ṛ ā y o,r ā y o|ṛ ā y o,equal
+ṛ,ai,ai,r ā y ai|ṛ ā y ai,r ā y ai|ṛ ā y ai,equal
+ṛ,ai,au,r ā y au|ṛ ā y au,r ā y au|ṛ ā y au,equal
+ṛ,au,a,r ā v a|ṛ ā v a,r ā v a|ṛ ā v a,equal
+ṛ,au,ā,r ā v ā|ṛ ā v ā,r ā v ā|ṛ ā v ā,equal
+ṛ,au,i,r ā v i|ṛ ā v i,r ā v i|ṛ ā v i,equal
+ṛ,au,ī,r ā v ī|ṛ ā v ī,r ā v ī|ṛ ā v ī,equal
+ṛ,au,u,r ā v u|ṛ ā v u,r ā v u|ṛ ā v u,equal
+ṛ,au,ū,r ā v ū|ṛ ā v ū,r ā v ū|ṛ ā v ū,equal
+ṛ,au,ṛ,r ā v ṛ|ṛ ā v ṛ,r ā v ṛ|ṛ ā v ṛ,equal
+ṛ,au,ṝ,r ā v ṝ|ṛ ā v ṝ,r ā v ṝ|ṛ ā v ṝ,equal
+ṛ,au,ḷ,r ā v ḷ|ṛ ā v ḷ,r ā v ḷ|ṛ ā v ḷ,equal
+ṛ,au,e,r ā v e|ṛ ā v e,r ā v e|ṛ ā v e,equal
+ṛ,au,o,r ā v o|ṛ ā v o,r ā v o|ṛ ā v o,equal
+ṛ,au,ai,r ā v ai|ṛ ā v ai,r ā v ai|ṛ ā v ai,equal
+ṛ,au,au,r ā v au|ṛ ā v au,r ā v au|ṛ ā v au,equal
+ṝ,a,a,r ā|ṛ ā,r ā|ṛ ā,equal
+ṝ,a,ā,r ā|ṛ ā,r ā|ṛ ā,equal
+ṝ,a,i,r e|ṛ e,r e|ṛ e,equal
+ṝ,a,ī,r e|ṛ e,r e|ṛ e,equal
+ṝ,a,u,r o|ṛ o,r o|ṛ o,equal
+ṝ,a,ū,r o|ṛ o,r o|ṛ o,equal
+ṝ,a,ṛ,r a r|r a ṛ|ṛ a r|ṛ a ṛ,r a r|ṛ a r|r a ṛ|ṛ a ṛ,equal
+ṝ,a,ṝ,r a r|ṛ a r,r a r|ṛ a r,equal
+ṝ,a,ḷ,r a l|r a ḷ|ṛ a l|ṛ a ḷ,r a l|ṛ a l|r a ḷ|ṛ a ḷ,equal
+ṝ,a,e,r ai|ṛ ai,r ai|ṛ ai,equal
+ṝ,a,o,r au|ṛ au,r au|ṛ au,equal
+ṝ,a,ai,r ai|ṛ ai,r ai|ṛ ai,equal
+ṝ,a,au,r au|ṛ au,r au|ṛ au,equal
+ṝ,ā,a,r ā|ṛ ā,r ā|ṛ ā,equal
+ṝ,ā,ā,r ā|ṛ ā,r ā|ṛ ā,equal
+ṝ,ā,i,r e|ṛ e,r e|ṛ e,equal
+ṝ,ā,ī,r e|ṛ e,r e|ṛ e,equal
+ṝ,ā,u,r o|ṛ o,r o|ṛ o,equal
+ṝ,ā,ū,r o|ṛ o,r o|ṛ o,equal
+ṝ,ā,ṛ,r a r|r a ṛ|ṛ a r|ṛ a ṛ,r a r|ṛ a r|r a ṛ|ṛ a ṛ,equal
+ṝ,ā,ṝ,r a r|ṛ a r,r a r|ṛ a r,equal
+ṝ,ā,ḷ,r a l|r a ḷ|ṛ a l|ṛ a ḷ,r a l|ṛ a l|r a ḷ|ṛ a ḷ,equal
+ṝ,ā,e,r ai|ṛ ai,r ai|ṛ ai,equal
+ṝ,ā,o,r au|ṛ au,r au|ṛ au,equal
+ṝ,ā,ai,r ai|ṛ ai,r ai|ṛ ai,equal
+ṝ,ā,au,r au|ṛ au,r au|ṛ au,equal
+ṝ,i,a,r y a|r i a|ṛ y a|ṛ i a,ṝ y a|r i a|ṛ i a,partial overlap
+ṝ,i,ā,r y ā|r i ā|ṛ y ā|ṛ i ā,ṝ y ā|r i ā|ṛ i ā,partial overlap
+ṝ,i,i,r ī|ṛ ī,r ī|ṛ ī,equal
+ṝ,i,ī,r ī|ṛ ī,r ī|ṛ ī,equal
+ṝ,i,u,r y u|r i u|ṛ y u|ṛ i u,ṝ y u|r i u|ṛ i u,partial overlap
+ṝ,i,ū,r y ū|r i ū|ṛ y ū|ṛ i ū,ṝ y ū|r i ū|ṛ i ū,partial overlap
+ṝ,i,ṛ,r y ṛ|r i ṛ|ṛ y ṛ|ṛ i ṛ,ṝ y ṛ|r i ṛ|ṛ i ṛ,partial overlap
+ṝ,i,ṝ,r y ṝ|r i ṝ|ṛ y ṝ|ṛ i ṝ,ṝ y ṝ|r i ṝ|ṛ i ṝ,partial overlap
+ṝ,i,ḷ,r y ḷ|r i ḷ|ṛ y ḷ|ṛ i ḷ,ṝ y ḷ|r i ḷ|ṛ i ḷ,partial overlap
+ṝ,i,e,r y e|r i e|ṛ y e|ṛ i e,ṝ y e|r i e|ṛ i e,partial overlap
+ṝ,i,o,r y o|r i o|ṛ y o|ṛ i o,ṝ y o|r i o|ṛ i o,partial overlap
+ṝ,i,ai,r y ai|r i ai|ṛ y ai|ṛ i ai,ṝ y ai|r i ai|ṛ i ai,partial overlap
+ṝ,i,au,r y au|r i au|ṛ y au|ṛ i au,ṝ y au|r i au|ṛ i au,partial overlap
+ṝ,ī,a,r y a|r i a|ṛ y a|ṛ i a,ṝ y a|r i a|ṛ i a,partial overlap
+ṝ,ī,ā,r y ā|r i ā|ṛ y ā|ṛ i ā,ṝ y ā|r i ā|ṛ i ā,partial overlap
+ṝ,ī,i,r ī|ṛ ī,r ī|ṛ ī,equal
+ṝ,ī,ī,r ī|ṛ ī,r ī|ṛ ī,equal
+ṝ,ī,u,r y u|r i u|ṛ y u|ṛ i u,ṝ y u|r i u|ṛ i u,partial overlap
+ṝ,ī,ū,r y ū|r i ū|ṛ y ū|ṛ i ū,ṝ y ū|r i ū|ṛ i ū,partial overlap
+ṝ,ī,ṛ,r y ṛ|r i ṛ|ṛ y ṛ|ṛ i ṛ,ṝ y ṛ|r i ṛ|ṛ i ṛ,partial overlap
+ṝ,ī,ṝ,r y ṝ|r i ṝ|ṛ y ṝ|ṛ i ṝ,ṝ y ṝ|r i ṝ|ṛ i ṝ,partial overlap
+ṝ,ī,ḷ,r y ḷ|r i ḷ|ṛ y ḷ|ṛ i ḷ,ṝ y ḷ|r i ḷ|ṛ i ḷ,partial overlap
+ṝ,ī,e,r y e|r i e|ṛ y e|ṛ i e,ṝ y e|r i e|ṛ i e,partial overlap
+ṝ,ī,o,r y o|r i o|ṛ y o|ṛ i o,ṝ y o|r i o|ṛ i o,partial overlap
+ṝ,ī,ai,r y ai|r i ai|ṛ y ai|ṛ i ai,ṝ y ai|r i ai|ṛ i ai,partial overlap
+ṝ,ī,au,r y au|r i au|ṛ y au|ṛ i au,ṝ y au|r i au|ṛ i au,partial overlap
+ṝ,u,a,r v a|r u a|ṛ v a|ṛ u a,ṝ v a|r u a|ṛ u a,partial overlap
+ṝ,u,ā,r v ā|r u ā|ṛ v ā|ṛ u ā,ṝ v ā|r u ā|ṛ u ā,partial overlap
+ṝ,u,i,r v i|r u i|ṛ v i|ṛ u i,ṝ v i|r u i|ṛ u i,partial overlap
+ṝ,u,ī,r v ī|r u ī|ṛ v ī|ṛ u ī,ṝ v ī|r u ī|ṛ u ī,partial overlap
+ṝ,u,u,r ū|ṛ ū,r ū|ṛ ū,equal
+ṝ,u,ū,r ū|ṛ ū,r ū|ṛ ū,equal
+ṝ,u,ṛ,r v ṛ|r u ṛ|ṛ v ṛ|ṛ u ṛ,ṝ v ṛ|r u ṛ|ṛ u ṛ,partial overlap
+ṝ,u,ṝ,r v ṝ|r u ṝ|ṛ v ṝ|ṛ u ṝ,ṝ v ṝ|r u ṝ|ṛ u ṝ,partial overlap
+ṝ,u,ḷ,r v ḷ|r u ḷ|ṛ v ḷ|ṛ u ḷ,ṝ v ḷ|r u ḷ|ṛ u ḷ,partial overlap
+ṝ,u,e,r v e|r u e|ṛ v e|ṛ u e,ṝ v e|r u e|ṛ u e,partial overlap
+ṝ,u,o,r v o|r u o|ṛ v o|ṛ u o,ṝ v o|r u o|ṛ u o,partial overlap
+ṝ,u,ai,r v ai|r u ai|ṛ v ai|ṛ u ai,ṝ v ai|r u ai|ṛ u ai,partial overlap
+ṝ,u,au,r v au|r u au|ṛ v au|ṛ u au,ṝ v au|r u au|ṛ u au,partial overlap
+ṝ,ū,a,r v a|r u a|ṛ v a|ṛ u a,ṝ v a|r u a|ṛ u a,partial overlap
+ṝ,ū,ā,r v ā|r u ā|ṛ v ā|ṛ u ā,ṝ v ā|r u ā|ṛ u ā,partial overlap
+ṝ,ū,i,r v i|r u i|ṛ v i|ṛ u i,ṝ v i|r u i|ṛ u i,partial overlap
+ṝ,ū,ī,r v ī|r u ī|ṛ v ī|ṛ u ī,ṝ v ī|r u ī|ṛ u ī,partial overlap
+ṝ,ū,u,r ū|ṛ ū,r ū|ṛ ū,equal
+ṝ,ū,ū,r ū|ṛ ū,r ū|ṛ ū,equal
+ṝ,ū,ṛ,r v ṛ|r u ṛ|ṛ v ṛ|ṛ u ṛ,ṝ v ṛ|r u ṛ|ṛ u ṛ,partial overlap
+ṝ,ū,ṝ,r v ṝ|r u ṝ|ṛ v ṝ|ṛ u ṝ,ṝ v ṝ|r u ṝ|ṛ u ṝ,partial overlap
+ṝ,ū,ḷ,r v ḷ|r u ḷ|ṛ v ḷ|ṛ u ḷ,ṝ v ḷ|r u ḷ|ṛ u ḷ,partial overlap
+ṝ,ū,e,r v e|r u e|ṛ v e|ṛ u e,ṝ v e|r u e|ṛ u e,partial overlap
+ṝ,ū,o,r v o|r u o|ṛ v o|ṛ u o,ṝ v o|r u o|ṛ u o,partial overlap
+ṝ,ū,ai,r v ai|r u ai|ṛ v ai|ṛ u ai,ṝ v ai|r u ai|ṛ u ai,partial overlap
+ṝ,ū,au,r v au|r u au|ṛ v au|ṛ u au,ṝ v au|r u au|ṛ u au,partial overlap
+ṝ,ṛ,a,r a|ṛ a|ṛ r a|ṛ ṛ a,ṝ r a|ṝ a|ṛ ṛ a,partial overlap
+ṝ,ṛ,ā,r ā|ṛ ā|ṛ r ā|ṛ ṛ ā,ṝ r ā|ṝ ā|ṛ ṛ ā,partial overlap
+ṝ,ṛ,i,r i|ṛ i|ṛ r i|ṛ ṛ i,ṝ r i|ṝ i|ṛ ṛ i,partial overlap
+ṝ,ṛ,ī,r ī|ṛ ī|ṛ r ī|ṛ ṛ ī,ṝ r ī|ṝ ī|ṛ ṛ ī,partial overlap
+ṝ,ṛ,u,r u|ṛ u|ṛ r u|ṛ ṛ u,ṝ r u|ṝ u|ṛ ṛ u,partial overlap
+ṝ,ṛ,ū,r ū|ṛ ū|ṛ r ū|ṛ ṛ ū,ṝ r ū|ṝ ū|ṛ ṛ ū,partial overlap
+ṝ,ṛ,ṛ,ṝ|ṛ ṛ|ṛ ṝ|ṛ ṛ ṛ,ṝ|ṝ ṛ|ṛ ṛ ṛ,partial overlap
+ṝ,ṛ,ṝ,ṝ|ṛ ṝ,ṝ,right subset
+ṝ,ṛ,ḷ,ṝ|ṛ ḷ|ṛ ṝ|ṛ ṛ ḷ,ṝ|ṝ ḷ|ṛ ṛ ḷ,partial overlap
+ṝ,ṛ,e,r e|ṛ e|ṛ r e|ṛ ṛ e,ṝ r e|ṝ e|ṛ ṛ e,partial overlap
+ṝ,ṛ,o,r o|ṛ o|ṛ r o|ṛ ṛ o,ṝ r o|ṝ o|ṛ ṛ o,partial overlap
+ṝ,ṛ,ai,r ai|ṛ ai|ṛ r ai|ṛ ṛ ai,ṝ r ai|ṝ ai|ṛ ṛ ai,partial overlap
+ṝ,ṛ,au,r au|ṛ au|ṛ r au|ṛ ṛ au,ṝ r au|ṝ au|ṛ ṛ au,partial overlap
+ṝ,ṝ,a,r a|ṛ a,ṝ r a|ṝ a|ṛ ṛ a,disjoint
+ṝ,ṝ,ā,r ā|ṛ ā,ṝ r ā|ṝ ā|ṛ ṛ ā,disjoint
+ṝ,ṝ,i,r i|ṛ i,ṝ r i|ṝ i|ṛ ṛ i,disjoint
+ṝ,ṝ,ī,r ī|ṛ ī,ṝ r ī|ṝ ī|ṛ ṛ ī,disjoint
+ṝ,ṝ,u,r u|ṛ u,ṝ r u|ṝ u|ṛ ṛ u,disjoint
+ṝ,ṝ,ū,r ū|ṛ ū,ṝ r ū|ṝ ū|ṛ ṛ ū,disjoint
+ṝ,ṝ,ṛ,ṝ|ṛ ṛ,ṝ|ṝ ṛ|ṛ ṛ ṛ,partial overlap
+ṝ,ṝ,ṝ,ṝ,ṝ,equal
+ṝ,ṝ,ḷ,ṝ|ṛ ḷ,ṝ|ṝ ḷ|ṛ ṛ ḷ,partial overlap
+ṝ,ṝ,e,r e|ṛ e,ṝ r e|ṝ e|ṛ ṛ e,disjoint
+ṝ,ṝ,o,r o|ṛ o,ṝ r o|ṝ o|ṛ ṛ o,disjoint
+ṝ,ṝ,ai,r ai|ṛ ai,ṝ r ai|ṝ ai|ṛ ṛ ai,disjoint
+ṝ,ṝ,au,r au|ṛ au,ṝ r au|ṝ au|ṛ ṛ au,disjoint
+ṝ,ḷ,a,r a|ṛ a|ṛ l a|ṛ ḷ a,ṝ l a|ṝ a|ṛ ḷ a,partial overlap
+ṝ,ḷ,ā,r ā|ṛ ā|ṛ l ā|ṛ ḷ ā,ṝ l ā|ṝ ā|ṛ ḷ ā,partial overlap
+ṝ,ḷ,i,r i|ṛ i|ṛ l i|ṛ ḷ i,ṝ l i|ṝ i|ṛ ḷ i,partial overlap
+ṝ,ḷ,ī,r ī|ṛ ī|ṛ l ī|ṛ ḷ ī,ṝ l ī|ṝ ī|ṛ ḷ ī,partial overlap
+ṝ,ḷ,u,r u|ṛ u|ṛ l u|ṛ ḷ u,ṝ l u|ṝ u|ṛ ḷ u,partial overlap
+ṝ,ḷ,ū,r ū|ṛ ū|ṛ l ū|ṛ ḷ ū,ṝ l ū|ṝ ū|ṛ ḷ ū,partial overlap
+ṝ,ḷ,ṛ,ṝ|ṛ ṛ|ṛ ṝ|ṛ ḷ ṛ,ṝ|ṝ ṛ|ṛ ḷ ṛ,partial overlap
+ṝ,ḷ,ṝ,ṝ|ṛ ṝ,ṝ,right subset
+ṝ,ḷ,ḷ,ṝ|ṛ ḷ|ṛ ṝ|ṛ ḷ ḷ,ṝ|ṝ ḷ|ṛ ḷ ḷ,partial overlap
+ṝ,ḷ,e,r e|ṛ e|ṛ l e|ṛ ḷ e,ṝ l e|ṝ e|ṛ ḷ e,partial overlap
+ṝ,ḷ,o,r o|ṛ o|ṛ l o|ṛ ḷ o,ṝ l o|ṝ o|ṛ ḷ o,partial overlap
+ṝ,ḷ,ai,r ai|ṛ ai|ṛ l ai|ṛ ḷ ai,ṝ l ai|ṝ ai|ṛ ḷ ai,partial overlap
+ṝ,ḷ,au,r au|ṛ au|ṛ l au|ṛ ḷ au,ṝ l au|ṝ au|ṛ ḷ au,partial overlap
+ṝ,e,a,r e|ṛ e,r e|ṛ e,equal
+ṝ,e,ā,r a y ā|ṛ a y ā,r a y ā|ṛ a y ā,equal
+ṝ,e,i,r a y i|ṛ a y i,r a y i|ṛ a y i,equal
+ṝ,e,ī,r a y ī|ṛ a y ī,r a y ī|ṛ a y ī,equal
+ṝ,e,u,r a y u|ṛ a y u,r a y u|ṛ a y u,equal
+ṝ,e,ū,r a y ū|ṛ a y ū,r a y ū|ṛ a y ū,equal
+ṝ,e,ṛ,r a y ṛ|ṛ a y ṛ,r a y ṛ|ṛ a y ṛ,equal
+ṝ,e,ṝ,r a y ṝ|ṛ a y ṝ,r a y ṝ|ṛ a y ṝ,equal
+ṝ,e,ḷ,r a y ḷ|ṛ a y ḷ,r a y ḷ|ṛ a y ḷ,equal
+ṝ,e,e,r a y e|ṛ a y e,r a y e|ṛ a y e,equal
+ṝ,e,o,r a y o|ṛ a y o,r a y o|ṛ a y o,equal
+ṝ,e,ai,r a y ai|ṛ a y ai,r a y ai|ṛ a y ai,equal
+ṝ,e,au,r a y au|ṛ a y au,r a y au|ṛ a y au,equal
+ṝ,o,a,r o|ṛ o,r o|ṛ o,equal
+ṝ,o,ā,r a v ā|ṛ a v ā,r a v ā|ṛ a v ā,equal
+ṝ,o,i,r a v i|ṛ a v i,r a v i|ṛ a v i,equal
+ṝ,o,ī,r a v ī|ṛ a v ī,r a v ī|ṛ a v ī,equal
+ṝ,o,u,r a v u|ṛ a v u,r a v u|ṛ a v u,equal
+ṝ,o,ū,r a v ū|ṛ a v ū,r a v ū|ṛ a v ū,equal
+ṝ,o,ṛ,r a v ṛ|ṛ a v ṛ,r a v ṛ|ṛ a v ṛ,equal
+ṝ,o,ṝ,r a v ṝ|ṛ a v ṝ,r a v ṝ|ṛ a v ṝ,equal
+ṝ,o,ḷ,r a v ḷ|ṛ a v ḷ,r a v ḷ|ṛ a v ḷ,equal
+ṝ,o,e,r a v e|ṛ a v e,r a v e|ṛ a v e,equal
+ṝ,o,o,r a v o|ṛ a v o,r a v o|ṛ a v o,equal
+ṝ,o,ai,r a v ai|ṛ a v ai,r a v ai|ṛ a v ai,equal
+ṝ,o,au,r a v au|ṛ a v au,r a v au|ṛ a v au,equal
+ṝ,ai,a,r ā y a|ṛ ā y a,r ā y a|ṛ ā y a,equal
+ṝ,ai,ā,r ā y ā|ṛ ā y ā,r ā y ā|ṛ ā y ā,equal
+ṝ,ai,i,r ā y i|ṛ ā y i,r ā y i|ṛ ā y i,equal
+ṝ,ai,ī,r ā y ī|ṛ ā y ī,r ā y ī|ṛ ā y ī,equal
+ṝ,ai,u,r ā y u|ṛ ā y u,r ā y u|ṛ ā y u,equal
+ṝ,ai,ū,r ā y ū|ṛ ā y ū,r ā y ū|ṛ ā y ū,equal
+ṝ,ai,ṛ,r ā y ṛ|ṛ ā y ṛ,r ā y ṛ|ṛ ā y ṛ,equal
+ṝ,ai,ṝ,r ā y ṝ|ṛ ā y ṝ,r ā y ṝ|ṛ ā y ṝ,equal
+ṝ,ai,ḷ,r ā y ḷ|ṛ ā y ḷ,r ā y ḷ|ṛ ā y ḷ,equal
+ṝ,ai,e,r ā y e|ṛ ā y e,r ā y e|ṛ ā y e,equal
+ṝ,ai,o,r ā y o|ṛ ā y o,r ā y o|ṛ ā y o,equal
+ṝ,ai,ai,r ā y ai|ṛ ā y ai,r ā y ai|ṛ ā y ai,equal
+ṝ,ai,au,r ā y au|ṛ ā y au,r ā y au|ṛ ā y au,equal
+ṝ,au,a,r ā v a|ṛ ā v a,r ā v a|ṛ ā v a,equal
+ṝ,au,ā,r ā v ā|ṛ ā v ā,r ā v ā|ṛ ā v ā,equal
+ṝ,au,i,r ā v i|ṛ ā v i,r ā v i|ṛ ā v i,equal
+ṝ,au,ī,r ā v ī|ṛ ā v ī,r ā v ī|ṛ ā v ī,equal
+ṝ,au,u,r ā v u|ṛ ā v u,r ā v u|ṛ ā v u,equal
+ṝ,au,ū,r ā v ū|ṛ ā v ū,r ā v ū|ṛ ā v ū,equal
+ṝ,au,ṛ,r ā v ṛ|ṛ ā v ṛ,r ā v ṛ|ṛ ā v ṛ,equal
+ṝ,au,ṝ,r ā v ṝ|ṛ ā v ṝ,r ā v ṝ|ṛ ā v ṝ,equal
+ṝ,au,ḷ,r ā v ḷ|ṛ ā v ḷ,r ā v ḷ|ṛ ā v ḷ,equal
+ṝ,au,e,r ā v e|ṛ ā v e,r ā v e|ṛ ā v e,equal
+ṝ,au,o,r ā v o|ṛ ā v o,r ā v o|ṛ ā v o,equal
+ṝ,au,ai,r ā v ai|ṛ ā v ai,r ā v ai|ṛ ā v ai,equal
+ṝ,au,au,r ā v au|ṛ ā v au,r ā v au|ṛ ā v au,equal
+ḷ,a,a,l ā|ḷ ā,l ā|ḷ ā,equal
+ḷ,a,ā,l ā|ḷ ā,l ā|ḷ ā,equal
+ḷ,a,i,l e|ḷ e,l e|ḷ e,equal
+ḷ,a,ī,l e|ḷ e,l e|ḷ e,equal
+ḷ,a,u,l o|ḷ o,l o|ḷ o,equal
+ḷ,a,ū,l o|ḷ o,l o|ḷ o,equal
+ḷ,a,ṛ,l a r|l a ṛ|ḷ a r|ḷ a ṛ,l a r|ḷ a r|l a ṛ|ḷ a ṛ,equal
+ḷ,a,ṝ,l a r|ḷ a r,l a r|ḷ a r,equal
+ḷ,a,ḷ,l a l|l a ḷ|ḷ a l|ḷ a ḷ,l a l|ḷ a l|l a ḷ|ḷ a ḷ,equal
+ḷ,a,e,l ai|ḷ ai,l ai|ḷ ai,equal
+ḷ,a,o,l au|ḷ au,l au|ḷ au,equal
+ḷ,a,ai,l ai|ḷ ai,l ai|ḷ ai,equal
+ḷ,a,au,l au|ḷ au,l au|ḷ au,equal
+ḷ,ā,a,l ā|ḷ ā,l ā|ḷ ā,equal
+ḷ,ā,ā,l ā|ḷ ā,l ā|ḷ ā,equal
+ḷ,ā,i,l e|ḷ e,l e|ḷ e,equal
+ḷ,ā,ī,l e|ḷ e,l e|ḷ e,equal
+ḷ,ā,u,l o|ḷ o,l o|ḷ o,equal
+ḷ,ā,ū,l o|ḷ o,l o|ḷ o,equal
+ḷ,ā,ṛ,l a r|l a ṛ|ḷ a r|ḷ a ṛ,l a r|ḷ a r|l a ṛ|ḷ a ṛ,equal
+ḷ,ā,ṝ,l a r|ḷ a r,l a r|ḷ a r,equal
+ḷ,ā,ḷ,l a l|l a ḷ|ḷ a l|ḷ a ḷ,l a l|ḷ a l|l a ḷ|ḷ a ḷ,equal
+ḷ,ā,e,l ai|ḷ ai,l ai|ḷ ai,equal
+ḷ,ā,o,l au|ḷ au,l au|ḷ au,equal
+ḷ,ā,ai,l ai|ḷ ai,l ai|ḷ ai,equal
+ḷ,ā,au,l au|ḷ au,l au|ḷ au,equal
+ḷ,i,a,l y a|l i a|ḷ y a|ḷ i a,ḷ y a|l i a|ḷ i a,right subset
+ḷ,i,ā,l y ā|l i ā|ḷ y ā|ḷ i ā,ḷ y ā|l i ā|ḷ i ā,right subset
+ḷ,i,i,l ī|ḷ ī,l ī|ḷ ī,equal
+ḷ,i,ī,l ī|ḷ ī,l ī|ḷ ī,equal
+ḷ,i,u,l y u|l i u|ḷ y u|ḷ i u,ḷ y u|l i u|ḷ i u,right subset
+ḷ,i,ū,l y ū|l i ū|ḷ y ū|ḷ i ū,ḷ y ū|l i ū|ḷ i ū,right subset
+ḷ,i,ṛ,l y ṛ|l i ṛ|ḷ y ṛ|ḷ i ṛ,ḷ y ṛ|l i ṛ|ḷ i ṛ,right subset
+ḷ,i,ṝ,l y ṝ|l i ṝ|ḷ y ṝ|ḷ i ṝ,ḷ y ṝ|l i ṝ|ḷ i ṝ,right subset
+ḷ,i,ḷ,l y ḷ|l i ḷ|ḷ y ḷ|ḷ i ḷ,ḷ y ḷ|l i ḷ|ḷ i ḷ,right subset
+ḷ,i,e,l y e|l i e|ḷ y e|ḷ i e,ḷ y e|l i e|ḷ i e,right subset
+ḷ,i,o,l y o|l i o|ḷ y o|ḷ i o,ḷ y o|l i o|ḷ i o,right subset
+ḷ,i,ai,l y ai|l i ai|ḷ y ai|ḷ i ai,ḷ y ai|l i ai|ḷ i ai,right subset
+ḷ,i,au,l y au|l i au|ḷ y au|ḷ i au,ḷ y au|l i au|ḷ i au,right subset
+ḷ,ī,a,l y a|l i a|ḷ y a|ḷ i a,ḷ y a|l i a|ḷ i a,right subset
+ḷ,ī,ā,l y ā|l i ā|ḷ y ā|ḷ i ā,ḷ y ā|l i ā|ḷ i ā,right subset
+ḷ,ī,i,l ī|ḷ ī,l ī|ḷ ī,equal
+ḷ,ī,ī,l ī|ḷ ī,l ī|ḷ ī,equal
+ḷ,ī,u,l y u|l i u|ḷ y u|ḷ i u,ḷ y u|l i u|ḷ i u,right subset
+ḷ,ī,ū,l y ū|l i ū|ḷ y ū|ḷ i ū,ḷ y ū|l i ū|ḷ i ū,right subset
+ḷ,ī,ṛ,l y ṛ|l i ṛ|ḷ y ṛ|ḷ i ṛ,ḷ y ṛ|l i ṛ|ḷ i ṛ,right subset
+ḷ,ī,ṝ,l y ṝ|l i ṝ|ḷ y ṝ|ḷ i ṝ,ḷ y ṝ|l i ṝ|ḷ i ṝ,right subset
+ḷ,ī,ḷ,l y ḷ|l i ḷ|ḷ y ḷ|ḷ i ḷ,ḷ y ḷ|l i ḷ|ḷ i ḷ,right subset
+ḷ,ī,e,l y e|l i e|ḷ y e|ḷ i e,ḷ y e|l i e|ḷ i e,right subset
+ḷ,ī,o,l y o|l i o|ḷ y o|ḷ i o,ḷ y o|l i o|ḷ i o,right subset
+ḷ,ī,ai,l y ai|l i ai|ḷ y ai|ḷ i ai,ḷ y ai|l i ai|ḷ i ai,right subset
+ḷ,ī,au,l y au|l i au|ḷ y au|ḷ i au,ḷ y au|l i au|ḷ i au,right subset
+ḷ,u,a,l v a|l u a|ḷ v a|ḷ u a,ḷ v a|l u a|ḷ u a,right subset
+ḷ,u,ā,l v ā|l u ā|ḷ v ā|ḷ u ā,ḷ v ā|l u ā|ḷ u ā,right subset
+ḷ,u,i,l v i|l u i|ḷ v i|ḷ u i,ḷ v i|l u i|ḷ u i,right subset
+ḷ,u,ī,l v ī|l u ī|ḷ v ī|ḷ u ī,ḷ v ī|l u ī|ḷ u ī,right subset
+ḷ,u,u,l ū|ḷ ū,l ū|ḷ ū,equal
+ḷ,u,ū,l ū|ḷ ū,l ū|ḷ ū,equal
+ḷ,u,ṛ,l v ṛ|l u ṛ|ḷ v ṛ|ḷ u ṛ,ḷ v ṛ|l u ṛ|ḷ u ṛ,right subset
+ḷ,u,ṝ,l v ṝ|l u ṝ|ḷ v ṝ|ḷ u ṝ,ḷ v ṝ|l u ṝ|ḷ u ṝ,right subset
+ḷ,u,ḷ,l v ḷ|l u ḷ|ḷ v ḷ|ḷ u ḷ,ḷ v ḷ|l u ḷ|ḷ u ḷ,right subset
+ḷ,u,e,l v e|l u e|ḷ v e|ḷ u e,ḷ v e|l u e|ḷ u e,right subset
+ḷ,u,o,l v o|l u o|ḷ v o|ḷ u o,ḷ v o|l u o|ḷ u o,right subset
+ḷ,u,ai,l v ai|l u ai|ḷ v ai|ḷ u ai,ḷ v ai|l u ai|ḷ u ai,right subset
+ḷ,u,au,l v au|l u au|ḷ v au|ḷ u au,ḷ v au|l u au|ḷ u au,right subset
+ḷ,ū,a,l v a|l u a|ḷ v a|ḷ u a,ḷ v a|l u a|ḷ u a,right subset
+ḷ,ū,ā,l v ā|l u ā|ḷ v ā|ḷ u ā,ḷ v ā|l u ā|ḷ u ā,right subset
+ḷ,ū,i,l v i|l u i|ḷ v i|ḷ u i,ḷ v i|l u i|ḷ u i,right subset
+ḷ,ū,ī,l v ī|l u ī|ḷ v ī|ḷ u ī,ḷ v ī|l u ī|ḷ u ī,right subset
+ḷ,ū,u,l ū|ḷ ū,l ū|ḷ ū,equal
+ḷ,ū,ū,l ū|ḷ ū,l ū|ḷ ū,equal
+ḷ,ū,ṛ,l v ṛ|l u ṛ|ḷ v ṛ|ḷ u ṛ,ḷ v ṛ|l u ṛ|ḷ u ṛ,right subset
+ḷ,ū,ṝ,l v ṝ|l u ṝ|ḷ v ṝ|ḷ u ṝ,ḷ v ṝ|l u ṝ|ḷ u ṝ,right subset
+ḷ,ū,ḷ,l v ḷ|l u ḷ|ḷ v ḷ|ḷ u ḷ,ḷ v ḷ|l u ḷ|ḷ u ḷ,right subset
+ḷ,ū,e,l v e|l u e|ḷ v e|ḷ u e,ḷ v e|l u e|ḷ u e,right subset
+ḷ,ū,o,l v o|l u o|ḷ v o|ḷ u o,ḷ v o|l u o|ḷ u o,right subset
+ḷ,ū,ai,l v ai|l u ai|ḷ v ai|ḷ u ai,ḷ v ai|l u ai|ḷ u ai,right subset
+ḷ,ū,au,l v au|l u au|ḷ v au|ḷ u au,ḷ v au|l u au|ḷ u au,right subset
+ḷ,ṛ,a,r a|ṛ a|ḷ r a|ḷ ṛ a,ḷ r a|ṝ a|ḷ ṛ a,partial overlap
+ḷ,ṛ,ā,r ā|ṛ ā|ḷ r ā|ḷ ṛ ā,ḷ r ā|ṝ ā|ḷ ṛ ā,partial overlap
+ḷ,ṛ,i,r i|ṛ i|ḷ r i|ḷ ṛ i,ḷ r i|ṝ i|ḷ ṛ i,partial overlap
+ḷ,ṛ,ī,r ī|ṛ ī|ḷ r ī|ḷ ṛ ī,ḷ r ī|ṝ ī|ḷ ṛ ī,partial overlap
+ḷ,ṛ,u,r u|ṛ u|ḷ r u|ḷ ṛ u,ḷ r u|ṝ u|ḷ ṛ u,partial overlap
+ḷ,ṛ,ū,r ū|ṛ ū|ḷ r ū|ḷ ṛ ū,ḷ r ū|ṝ ū|ḷ ṛ ū,partial overlap
+ḷ,ṛ,ṛ,ṝ|ṛ ṛ|ḷ ṝ|ḷ ṛ ṛ,ṝ|ṝ ṛ|ḷ ṛ ṛ,partial overlap
+ḷ,ṛ,ṝ,ṝ|ḷ ṝ,ṝ,right subset
+ḷ,ṛ,ḷ,ṝ|ṛ ḷ|ḷ ṝ|ḷ ṛ ḷ,ṝ|ṝ ḷ|ḷ ṛ ḷ,partial overlap
+ḷ,ṛ,e,r e|ṛ e|ḷ r e|ḷ ṛ e,ḷ r e|ṝ e|ḷ ṛ e,partial overlap
+ḷ,ṛ,o,r o|ṛ o|ḷ r o|ḷ ṛ o,ḷ r o|ṝ o|ḷ ṛ o,partial overlap
+ḷ,ṛ,ai,r ai|ṛ ai|ḷ r ai|ḷ ṛ ai,ḷ r ai|ṝ ai|ḷ ṛ ai,partial overlap
+ḷ,ṛ,au,r au|ṛ au|ḷ r au|ḷ ṛ au,ḷ r au|ṝ au|ḷ ṛ au,partial overlap
+ḷ,ṝ,a,r a|ṛ a,ḷ r a|ṝ a|ḷ ṛ a,disjoint
+ḷ,ṝ,ā,r ā|ṛ ā,ḷ r ā|ṝ ā|ḷ ṛ ā,disjoint
+ḷ,ṝ,i,r i|ṛ i,ḷ r i|ṝ i|ḷ ṛ i,disjoint
+ḷ,ṝ,ī,r ī|ṛ ī,ḷ r ī|ṝ ī|ḷ ṛ ī,disjoint
+ḷ,ṝ,u,r u|ṛ u,ḷ r u|ṝ u|ḷ ṛ u,disjoint
+ḷ,ṝ,ū,r ū|ṛ ū,ḷ r ū|ṝ ū|ḷ ṛ ū,disjoint
+ḷ,ṝ,ṛ,ṝ|ṛ ṛ,ṝ|ṝ ṛ|ḷ ṛ ṛ,partial overlap
+ḷ,ṝ,ṝ,ṝ,ṝ,equal
+ḷ,ṝ,ḷ,ṝ|ṛ ḷ,ṝ|ṝ ḷ|ḷ ṛ ḷ,partial overlap
+ḷ,ṝ,e,r e|ṛ e,ḷ r e|ṝ e|ḷ ṛ e,disjoint
+ḷ,ṝ,o,r o|ṛ o,ḷ r o|ṝ o|ḷ ṛ o,disjoint
+ḷ,ṝ,ai,r ai|ṛ ai,ḷ r ai|ṝ ai|ḷ ṛ ai,disjoint
+ḷ,ṝ,au,r au|ṛ au,ḷ r au|ṝ au|ḷ ṛ au,disjoint
+ḷ,ḷ,a,r a|ṛ a|ḷ l a|ḷ ḷ a,ḷ l a|ṝ a|ḷ ḷ a,partial overlap
+ḷ,ḷ,ā,r ā|ṛ ā|ḷ l ā|ḷ ḷ ā,ḷ l ā|ṝ ā|ḷ ḷ ā,partial overlap
+ḷ,ḷ,i,r i|ṛ i|ḷ l i|ḷ ḷ i,ḷ l i|ṝ i|ḷ ḷ i,partial overlap
+ḷ,ḷ,ī,r ī|ṛ ī|ḷ l ī|ḷ ḷ ī,ḷ l ī|ṝ ī|ḷ ḷ ī,partial overlap
+ḷ,ḷ,u,r u|ṛ u|ḷ l u|ḷ ḷ u,ḷ l u|ṝ u|ḷ ḷ u,partial overlap
+ḷ,ḷ,ū,r ū|ṛ ū|ḷ l ū|ḷ ḷ ū,ḷ l ū|ṝ ū|ḷ ḷ ū,partial overlap
+ḷ,ḷ,ṛ,ṝ|ṛ ṛ|ḷ ṝ|ḷ ḷ ṛ,ṝ|ṝ ṛ|ḷ ḷ ṛ,partial overlap
+ḷ,ḷ,ṝ,ṝ|ḷ ṝ,ṝ,right subset
+ḷ,ḷ,ḷ,ṝ|ṛ ḷ|ḷ ṝ|ḷ ḷ ḷ,ṝ|ṝ ḷ|ḷ ḷ ḷ,partial overlap
+ḷ,ḷ,e,r e|ṛ e|ḷ l e|ḷ ḷ e,ḷ l e|ṝ e|ḷ ḷ e,partial overlap
+ḷ,ḷ,o,r o|ṛ o|ḷ l o|ḷ ḷ o,ḷ l o|ṝ o|ḷ ḷ o,partial overlap
+ḷ,ḷ,ai,r ai|ṛ ai|ḷ l ai|ḷ ḷ ai,ḷ l ai|ṝ ai|ḷ ḷ ai,partial overlap
+ḷ,ḷ,au,r au|ṛ au|ḷ l au|ḷ ḷ au,ḷ l au|ṝ au|ḷ ḷ au,partial overlap
+ḷ,e,a,l e|ḷ e,l e|ḷ e,equal
+ḷ,e,ā,l a y ā|ḷ a y ā,l a y ā|ḷ a y ā,equal
+ḷ,e,i,l a y i|ḷ a y i,l a y i|ḷ a y i,equal
+ḷ,e,ī,l a y ī|ḷ a y ī,l a y ī|ḷ a y ī,equal
+ḷ,e,u,l a y u|ḷ a y u,l a y u|ḷ a y u,equal
+ḷ,e,ū,l a y ū|ḷ a y ū,l a y ū|ḷ a y ū,equal
+ḷ,e,ṛ,l a y ṛ|ḷ a y ṛ,l a y ṛ|ḷ a y ṛ,equal
+ḷ,e,ṝ,l a y ṝ|ḷ a y ṝ,l a y ṝ|ḷ a y ṝ,equal
+ḷ,e,ḷ,l a y ḷ|ḷ a y ḷ,l a y ḷ|ḷ a y ḷ,equal
+ḷ,e,e,l a y e|ḷ a y e,l a y e|ḷ a y e,equal
+ḷ,e,o,l a y o|ḷ a y o,l a y o|ḷ a y o,equal
+ḷ,e,ai,l a y ai|ḷ a y ai,l a y ai|ḷ a y ai,equal
+ḷ,e,au,l a y au|ḷ a y au,l a y au|ḷ a y au,equal
+ḷ,o,a,l o|ḷ o,l o|ḷ o,equal
+ḷ,o,ā,l a v ā|ḷ a v ā,l a v ā|ḷ a v ā,equal
+ḷ,o,i,l a v i|ḷ a v i,l a v i|ḷ a v i,equal
+ḷ,o,ī,l a v ī|ḷ a v ī,l a v ī|ḷ a v ī,equal
+ḷ,o,u,l a v u|ḷ a v u,l a v u|ḷ a v u,equal
+ḷ,o,ū,l a v ū|ḷ a v ū,l a v ū|ḷ a v ū,equal
+ḷ,o,ṛ,l a v ṛ|ḷ a v ṛ,l a v ṛ|ḷ a v ṛ,equal
+ḷ,o,ṝ,l a v ṝ|ḷ a v ṝ,l a v ṝ|ḷ a v ṝ,equal
+ḷ,o,ḷ,l a v ḷ|ḷ a v ḷ,l a v ḷ|ḷ a v ḷ,equal
+ḷ,o,e,l a v e|ḷ a v e,l a v e|ḷ a v e,equal
+ḷ,o,o,l a v o|ḷ a v o,l a v o|ḷ a v o,equal
+ḷ,o,ai,l a v ai|ḷ a v ai,l a v ai|ḷ a v ai,equal
+ḷ,o,au,l a v au|ḷ a v au,l a v au|ḷ a v au,equal
+ḷ,ai,a,l ā y a|ḷ ā y a,l ā y a|ḷ ā y a,equal
+ḷ,ai,ā,l ā y ā|ḷ ā y ā,l ā y ā|ḷ ā y ā,equal
+ḷ,ai,i,l ā y i|ḷ ā y i,l ā y i|ḷ ā y i,equal
+ḷ,ai,ī,l ā y ī|ḷ ā y ī,l ā y ī|ḷ ā y ī,equal
+ḷ,ai,u,l ā y u|ḷ ā y u,l ā y u|ḷ ā y u,equal
+ḷ,ai,ū,l ā y ū|ḷ ā y ū,l ā y ū|ḷ ā y ū,equal
+ḷ,ai,ṛ,l ā y ṛ|ḷ ā y ṛ,l ā y ṛ|ḷ ā y ṛ,equal
+ḷ,ai,ṝ,l ā y ṝ|ḷ ā y ṝ,l ā y ṝ|ḷ ā y ṝ,equal
+ḷ,ai,ḷ,l ā y ḷ|ḷ ā y ḷ,l ā y ḷ|ḷ ā y ḷ,equal
+ḷ,ai,e,l ā y e|ḷ ā y e,l ā y e|ḷ ā y e,equal
+ḷ,ai,o,l ā y o|ḷ ā y o,l ā y o|ḷ ā y o,equal
+ḷ,ai,ai,l ā y ai|ḷ ā y ai,l ā y ai|ḷ ā y ai,equal
+ḷ,ai,au,l ā y au|ḷ ā y au,l ā y au|ḷ ā y au,equal
+ḷ,au,a,l ā v a|ḷ ā v a,l ā v a|ḷ ā v a,equal
+ḷ,au,ā,l ā v ā|ḷ ā v ā,l ā v ā|ḷ ā v ā,equal
+ḷ,au,i,l ā v i|ḷ ā v i,l ā v i|ḷ ā v i,equal
+ḷ,au,ī,l ā v ī|ḷ ā v ī,l ā v ī|ḷ ā v ī,equal
+ḷ,au,u,l ā v u|ḷ ā v u,l ā v u|ḷ ā v u,equal
+ḷ,au,ū,l ā v ū|ḷ ā v ū,l ā v ū|ḷ ā v ū,equal
+ḷ,au,ṛ,l ā v ṛ|ḷ ā v ṛ,l ā v ṛ|ḷ ā v ṛ,equal
+ḷ,au,ṝ,l ā v ṝ|ḷ ā v ṝ,l ā v ṝ|ḷ ā v ṝ,equal
+ḷ,au,ḷ,l ā v ḷ|ḷ ā v ḷ,l ā v ḷ|ḷ ā v ḷ,equal
+ḷ,au,e,l ā v e|ḷ ā v e,l ā v e|ḷ ā v e,equal
+ḷ,au,o,l ā v o|ḷ ā v o,l ā v o|ḷ ā v o,equal
+ḷ,au,ai,l ā v ai|ḷ ā v ai,l ā v ai|ḷ ā v ai,equal
+ḷ,au,au,l ā v au|ḷ ā v au,l ā v au|ḷ ā v au,equal
+e,a,a,e,a y ā,disjoint
+e,a,ā,a y ā,a y ā,equal
+e,a,i,a y i,a y e,disjoint
+e,a,ī,a y ī,a y e,disjoint
+e,a,u,a y u,a y o,disjoint
+e,a,ū,a y ū,a y o,disjoint
+e,a,ṛ,a y ṛ,e r|e ṛ,disjoint
+e,a,ṝ,a y ṝ,e r,disjoint
+e,a,ḷ,a y ḷ,e l|e ḷ,disjoint
+e,a,e,a y e,a y ai,disjoint
+e,a,o,a y o,a y au,disjoint
+e,a,ai,a y ai,a y ai,equal
+e,a,au,a y au,a y au,equal
+e,ā,a,a y ā,a y ā,equal
+e,ā,ā,a y ā,a y ā,equal
+e,ā,i,a y e,a y e,equal
+e,ā,ī,a y e,a y e,equal
+e,ā,u,a y o,a y o,equal
+e,ā,ū,a y o,a y o,equal
+e,ā,ṛ,a y a r|a y a ṛ,e r|e ṛ,disjoint
+e,ā,ṝ,a y a r,e r,disjoint
+e,ā,ḷ,a y a l|a y a ḷ,e l|e ḷ,disjoint
+e,ā,e,a y ai,a y ai,equal
+e,ā,o,a y au,a y au,equal
+e,ā,ai,a y ai,a y ai,equal
+e,ā,au,a y au,a y au,equal
+e,i,a,a y y a|a y i a,e y a|a y i a,partial overlap
+e,i,ā,a y y ā|a y i ā,e y ā|a y i ā,partial overlap
+e,i,i,a y ī,a y ī,equal
+e,i,ī,a y ī,a y ī,equal
+e,i,u,a y y u|a y i u,e y u|a y i u,partial overlap
+e,i,ū,a y y ū|a y i ū,e y ū|a y i ū,partial overlap
+e,i,ṛ,a y y ṛ|a y i ṛ,e y ṛ|a y i ṛ,partial overlap
+e,i,ṝ,a y y ṝ|a y i ṝ,e y ṝ|a y i ṝ,partial overlap
+e,i,ḷ,a y y ḷ|a y i ḷ,e y ḷ|a y i ḷ,partial overlap
+e,i,e,a y y e|a y i e,e y e|a y i e,partial overlap
+e,i,o,a y y o|a y i o,e y o|a y i o,partial overlap
+e,i,ai,a y y ai|a y i ai,e y ai|a y i ai,partial overlap
+e,i,au,a y y au|a y i au,e y au|a y i au,partial overlap
+e,ī,a,a y y a|a y i a,e y a|a y i a,partial overlap
+e,ī,ā,a y y ā|a y i ā,e y ā|a y i ā,partial overlap
+e,ī,i,a y ī,a y ī,equal
+e,ī,ī,a y ī,a y ī,equal
+e,ī,u,a y y u|a y i u,e y u|a y i u,partial overlap
+e,ī,ū,a y y ū|a y i ū,e y ū|a y i ū,partial overlap
+e,ī,ṛ,a y y ṛ|a y i ṛ,e y ṛ|a y i ṛ,partial overlap
+e,ī,ṝ,a y y ṝ|a y i ṝ,e y ṝ|a y i ṝ,partial overlap
+e,ī,ḷ,a y y ḷ|a y i ḷ,e y ḷ|a y i ḷ,partial overlap
+e,ī,e,a y y e|a y i e,e y e|a y i e,partial overlap
+e,ī,o,a y y o|a y i o,e y o|a y i o,partial overlap
+e,ī,ai,a y y ai|a y i ai,e y ai|a y i ai,partial overlap
+e,ī,au,a y y au|a y i au,e y au|a y i au,partial overlap
+e,u,a,a y v a|a y u a,e v a|a y u a,partial overlap
+e,u,ā,a y v ā|a y u ā,e v ā|a y u ā,partial overlap
+e,u,i,a y v i|a y u i,e v i|a y u i,partial overlap
+e,u,ī,a y v ī|a y u ī,e v ī|a y u ī,partial overlap
+e,u,u,a y ū,a y ū,equal
+e,u,ū,a y ū,a y ū,equal
+e,u,ṛ,a y v ṛ|a y u ṛ,e v ṛ|a y u ṛ,partial overlap
+e,u,ṝ,a y v ṝ|a y u ṝ,e v ṝ|a y u ṝ,partial overlap
+e,u,ḷ,a y v ḷ|a y u ḷ,e v ḷ|a y u ḷ,partial overlap
+e,u,e,a y v e|a y u e,e v e|a y u e,partial overlap
+e,u,o,a y v o|a y u o,e v o|a y u o,partial overlap
+e,u,ai,a y v ai|a y u ai,e v ai|a y u ai,partial overlap
+e,u,au,a y v au|a y u au,e v au|a y u au,partial overlap
+e,ū,a,a y v a|a y u a,e v a|a y u a,partial overlap
+e,ū,ā,a y v ā|a y u ā,e v ā|a y u ā,partial overlap
+e,ū,i,a y v i|a y u i,e v i|a y u i,partial overlap
+e,ū,ī,a y v ī|a y u ī,e v ī|a y u ī,partial overlap
+e,ū,u,a y ū,a y ū,equal
+e,ū,ū,a y ū,a y ū,equal
+e,ū,ṛ,a y v ṛ|a y u ṛ,e v ṛ|a y u ṛ,partial overlap
+e,ū,ṝ,a y v ṝ|a y u ṝ,e v ṝ|a y u ṝ,partial overlap
+e,ū,ḷ,a y v ḷ|a y u ḷ,e v ḷ|a y u ḷ,partial overlap
+e,ū,e,a y v e|a y u e,e v e|a y u e,partial overlap
+e,ū,o,a y v o|a y u o,e v o|a y u o,partial overlap
+e,ū,ai,a y v ai|a y u ai,e v ai|a y u ai,partial overlap
+e,ū,au,a y v au|a y u au,e v au|a y u au,partial overlap
+e,ṛ,a,a y r a|a y ṛ a,e r a|a y ṛ a,partial overlap
+e,ṛ,ā,a y r ā|a y ṛ ā,e r ā|a y ṛ ā,partial overlap
+e,ṛ,i,a y r i|a y ṛ i,e r i|a y ṛ i,partial overlap
+e,ṛ,ī,a y r ī|a y ṛ ī,e r ī|a y ṛ ī,partial overlap
+e,ṛ,u,a y r u|a y ṛ u,e r u|a y ṛ u,partial overlap
+e,ṛ,ū,a y r ū|a y ṛ ū,e r ū|a y ṛ ū,partial overlap
+e,ṛ,ṛ,a y ṝ|a y ṛ ṛ,a y ṝ|a y ṛ ṛ,equal
+e,ṛ,ṝ,a y ṝ,a y ṝ,equal
+e,ṛ,ḷ,a y ṝ|a y ṛ ḷ,a y ṝ|a y ṛ ḷ,equal
+e,ṛ,e,a y r e|a y ṛ e,e r e|a y ṛ e,partial overlap
+e,ṛ,o,a y r o|a y ṛ o,e r o|a y ṛ o,partial overlap
+e,ṛ,ai,a y r ai|a y ṛ ai,e r ai|a y ṛ ai,partial overlap
+e,ṛ,au,a y r au|a y ṛ au,e r au|a y ṛ au,partial overlap
+e,ṝ,a,a y r a|a y ṛ a,e r a|a y ṛ a,partial overlap
+e,ṝ,ā,a y r ā|a y ṛ ā,e r ā|a y ṛ ā,partial overlap
+e,ṝ,i,a y r i|a y ṛ i,e r i|a y ṛ i,partial overlap
+e,ṝ,ī,a y r ī|a y ṛ ī,e r ī|a y ṛ ī,partial overlap
+e,ṝ,u,a y r u|a y ṛ u,e r u|a y ṛ u,partial overlap
+e,ṝ,ū,a y r ū|a y ṛ ū,e r ū|a y ṛ ū,partial overlap
+e,ṝ,ṛ,a y ṝ|a y ṛ ṛ,a y ṝ|a y ṛ ṛ,equal
+e,ṝ,ṝ,a y ṝ,a y ṝ,equal
+e,ṝ,ḷ,a y ṝ|a y ṛ ḷ,a y ṝ|a y ṛ ḷ,equal
+e,ṝ,e,a y r e|a y ṛ e,e r e|a y ṛ e,partial overlap
+e,ṝ,o,a y r o|a y ṛ o,e r o|a y ṛ o,partial overlap
+e,ṝ,ai,a y r ai|a y ṛ ai,e r ai|a y ṛ ai,partial overlap
+e,ṝ,au,a y r au|a y ṛ au,e r au|a y ṛ au,partial overlap
+e,ḷ,a,a y l a|a y ḷ a,e l a|a y ḷ a,partial overlap
+e,ḷ,ā,a y l ā|a y ḷ ā,e l ā|a y ḷ ā,partial overlap
+e,ḷ,i,a y l i|a y ḷ i,e l i|a y ḷ i,partial overlap
+e,ḷ,ī,a y l ī|a y ḷ ī,e l ī|a y ḷ ī,partial overlap
+e,ḷ,u,a y l u|a y ḷ u,e l u|a y ḷ u,partial overlap
+e,ḷ,ū,a y l ū|a y ḷ ū,e l ū|a y ḷ ū,partial overlap
+e,ḷ,ṛ,a y ṝ|a y ḷ ṛ,a y ṝ|a y ḷ ṛ,equal
+e,ḷ,ṝ,a y ṝ,a y ṝ,equal
+e,ḷ,ḷ,a y ṝ|a y ḷ ḷ,a y ṝ|a y ḷ ḷ,equal
+e,ḷ,e,a y l e|a y ḷ e,e l e|a y ḷ e,partial overlap
+e,ḷ,o,a y l o|a y ḷ o,e l o|a y ḷ o,partial overlap
+e,ḷ,ai,a y l ai|a y ḷ ai,e l ai|a y ḷ ai,partial overlap
+e,ḷ,au,a y l au|a y ḷ au,e l au|a y ḷ au,partial overlap
+e,e,a,a y e,a y e,equal
+e,e,ā,a y a y ā,e y ā,disjoint
+e,e,i,a y a y i,e y i,disjoint
+e,e,ī,a y a y ī,e y ī,disjoint
+e,e,u,a y a y u,e y u,disjoint
+e,e,ū,a y a y ū,e y ū,disjoint
+e,e,ṛ,a y a y ṛ,e y ṛ,disjoint
+e,e,ṝ,a y a y ṝ,e y ṝ,disjoint
+e,e,ḷ,a y a y ḷ,e y ḷ,disjoint
+e,e,e,a y a y e,e y e,disjoint
+e,e,o,a y a y o,e y o,disjoint
+e,e,ai,a y a y ai,e y ai,disjoint
+e,e,au,a y a y au,e y au,disjoint
+e,o,a,a y o,a y o,equal
+e,o,ā,a y a v ā,e v ā,disjoint
+e,o,i,a y a v i,e v i,disjoint
+e,o,ī,a y a v ī,e v ī,disjoint
+e,o,u,a y a v u,e v u,disjoint
+e,o,ū,a y a v ū,e v ū,disjoint
+e,o,ṛ,a y a v ṛ,e v ṛ,disjoint
+e,o,ṝ,a y a v ṝ,e v ṝ,disjoint
+e,o,ḷ,a y a v ḷ,e v ḷ,disjoint
+e,o,e,a y a v e,e v e,disjoint
+e,o,o,a y a v o,e v o,disjoint
+e,o,ai,a y a v ai,e v ai,disjoint
+e,o,au,a y a v au,e v au,disjoint
+e,ai,a,a y ā y a,a y ā y a,equal
+e,ai,ā,a y ā y ā,a y ā y ā,equal
+e,ai,i,a y ā y i,a y ā y i,equal
+e,ai,ī,a y ā y ī,a y ā y ī,equal
+e,ai,u,a y ā y u,a y ā y u,equal
+e,ai,ū,a y ā y ū,a y ā y ū,equal
+e,ai,ṛ,a y ā y ṛ,a y ā y ṛ,equal
+e,ai,ṝ,a y ā y ṝ,a y ā y ṝ,equal
+e,ai,ḷ,a y ā y ḷ,a y ā y ḷ,equal
+e,ai,e,a y ā y e,a y ā y e,equal
+e,ai,o,a y ā y o,a y ā y o,equal
+e,ai,ai,a y ā y ai,a y ā y ai,equal
+e,ai,au,a y ā y au,a y ā y au,equal
+e,au,a,a y ā v a,a y ā v a,equal
+e,au,ā,a y ā v ā,a y ā v ā,equal
+e,au,i,a y ā v i,a y ā v i,equal
+e,au,ī,a y ā v ī,a y ā v ī,equal
+e,au,u,a y ā v u,a y ā v u,equal
+e,au,ū,a y ā v ū,a y ā v ū,equal
+e,au,ṛ,a y ā v ṛ,a y ā v ṛ,equal
+e,au,ṝ,a y ā v ṝ,a y ā v ṝ,equal
+e,au,ḷ,a y ā v ḷ,a y ā v ḷ,equal
+e,au,e,a y ā v e,a y ā v e,equal
+e,au,o,a y ā v o,a y ā v o,equal
+e,au,ai,a y ā v ai,a y ā v ai,equal
+e,au,au,a y ā v au,a y ā v au,equal
+o,a,a,o,a v ā,disjoint
+o,a,ā,a v ā,a v ā,equal
+o,a,i,a v i,a v e,disjoint
+o,a,ī,a v ī,a v e,disjoint
+o,a,u,a v u,a v o,disjoint
+o,a,ū,a v ū,a v o,disjoint
+o,a,ṛ,a v ṛ,o r|o ṛ,disjoint
+o,a,ṝ,a v ṝ,o r,disjoint
+o,a,ḷ,a v ḷ,o l|o ḷ,disjoint
+o,a,e,a v e,a v ai,disjoint
+o,a,o,a v o,a v au,disjoint
+o,a,ai,a v ai,a v ai,equal
+o,a,au,a v au,a v au,equal
+o,ā,a,a v ā,a v ā,equal
+o,ā,ā,a v ā,a v ā,equal
+o,ā,i,a v e,a v e,equal
+o,ā,ī,a v e,a v e,equal
+o,ā,u,a v o,a v o,equal
+o,ā,ū,a v o,a v o,equal
+o,ā,ṛ,a v a r|a v a ṛ,o r|o ṛ,disjoint
+o,ā,ṝ,a v a r,o r,disjoint
+o,ā,ḷ,a v a l|a v a ḷ,o l|o ḷ,disjoint
+o,ā,e,a v ai,a v ai,equal
+o,ā,o,a v au,a v au,equal
+o,ā,ai,a v ai,a v ai,equal
+o,ā,au,a v au,a v au,equal
+o,i,a,a v y a|a v i a,o y a|a v i a,partial overlap
+o,i,ā,a v y ā|a v i ā,o y ā|a v i ā,partial overlap
+o,i,i,a v ī,a v ī,equal
+o,i,ī,a v ī,a v ī,equal
+o,i,u,a v y u|a v i u,o y u|a v i u,partial overlap
+o,i,ū,a v y ū|a v i ū,o y ū|a v i ū,partial overlap
+o,i,ṛ,a v y ṛ|a v i ṛ,o y ṛ|a v i ṛ,partial overlap
+o,i,ṝ,a v y ṝ|a v i ṝ,o y ṝ|a v i ṝ,partial overlap
+o,i,ḷ,a v y ḷ|a v i ḷ,o y ḷ|a v i ḷ,partial overlap
+o,i,e,a v y e|a v i e,o y e|a v i e,partial overlap
+o,i,o,a v y o|a v i o,o y o|a v i o,partial overlap
+o,i,ai,a v y ai|a v i ai,o y ai|a v i ai,partial overlap
+o,i,au,a v y au|a v i au,o y au|a v i au,partial overlap
+o,ī,a,a v y a|a v i a,o y a|a v i a,partial overlap
+o,ī,ā,a v y ā|a v i ā,o y ā|a v i ā,partial overlap
+o,ī,i,a v ī,a v ī,equal
+o,ī,ī,a v ī,a v ī,equal
+o,ī,u,a v y u|a v i u,o y u|a v i u,partial overlap
+o,ī,ū,a v y ū|a v i ū,o y ū|a v i ū,partial overlap
+o,ī,ṛ,a v y ṛ|a v i ṛ,o y ṛ|a v i ṛ,partial overlap
+o,ī,ṝ,a v y ṝ|a v i ṝ,o y ṝ|a v i ṝ,partial overlap
+o,ī,ḷ,a v y ḷ|a v i ḷ,o y ḷ|a v i ḷ,partial overlap
+o,ī,e,a v y e|a v i e,o y e|a v i e,partial overlap
+o,ī,o,a v y o|a v i o,o y o|a v i o,partial overlap
+o,ī,ai,a v y ai|a v i ai,o y ai|a v i ai,partial overlap
+o,ī,au,a v y au|a v i au,o y au|a v i au,partial overlap
+o,u,a,a v v a|a v u a,o v a|a v u a,partial overlap
+o,u,ā,a v v ā|a v u ā,o v ā|a v u ā,partial overlap
+o,u,i,a v v i|a v u i,o v i|a v u i,partial overlap
+o,u,ī,a v v ī|a v u ī,o v ī|a v u ī,partial overlap
+o,u,u,a v ū,a v ū,equal
+o,u,ū,a v ū,a v ū,equal
+o,u,ṛ,a v v ṛ|a v u ṛ,o v ṛ|a v u ṛ,partial overlap
+o,u,ṝ,a v v ṝ|a v u ṝ,o v ṝ|a v u ṝ,partial overlap
+o,u,ḷ,a v v ḷ|a v u ḷ,o v ḷ|a v u ḷ,partial overlap
+o,u,e,a v v e|a v u e,o v e|a v u e,partial overlap
+o,u,o,a v v o|a v u o,o v o|a v u o,partial overlap
+o,u,ai,a v v ai|a v u ai,o v ai|a v u ai,partial overlap
+o,u,au,a v v au|a v u au,o v au|a v u au,partial overlap
+o,ū,a,a v v a|a v u a,o v a|a v u a,partial overlap
+o,ū,ā,a v v ā|a v u ā,o v ā|a v u ā,partial overlap
+o,ū,i,a v v i|a v u i,o v i|a v u i,partial overlap
+o,ū,ī,a v v ī|a v u ī,o v ī|a v u ī,partial overlap
+o,ū,u,a v ū,a v ū,equal
+o,ū,ū,a v ū,a v ū,equal
+o,ū,ṛ,a v v ṛ|a v u ṛ,o v ṛ|a v u ṛ,partial overlap
+o,ū,ṝ,a v v ṝ|a v u ṝ,o v ṝ|a v u ṝ,partial overlap
+o,ū,ḷ,a v v ḷ|a v u ḷ,o v ḷ|a v u ḷ,partial overlap
+o,ū,e,a v v e|a v u e,o v e|a v u e,partial overlap
+o,ū,o,a v v o|a v u o,o v o|a v u o,partial overlap
+o,ū,ai,a v v ai|a v u ai,o v ai|a v u ai,partial overlap
+o,ū,au,a v v au|a v u au,o v au|a v u au,partial overlap
+o,ṛ,a,a v r a|a v ṛ a,o r a|a v ṛ a,partial overlap
+o,ṛ,ā,a v r ā|a v ṛ ā,o r ā|a v ṛ ā,partial overlap
+o,ṛ,i,a v r i|a v ṛ i,o r i|a v ṛ i,partial overlap
+o,ṛ,ī,a v r ī|a v ṛ ī,o r ī|a v ṛ ī,partial overlap
+o,ṛ,u,a v r u|a v ṛ u,o r u|a v ṛ u,partial overlap
+o,ṛ,ū,a v r ū|a v ṛ ū,o r ū|a v ṛ ū,partial overlap
+o,ṛ,ṛ,a v ṝ|a v ṛ ṛ,a v ṝ|a v ṛ ṛ,equal
+o,ṛ,ṝ,a v ṝ,a v ṝ,equal
+o,ṛ,ḷ,a v ṝ|a v ṛ ḷ,a v ṝ|a v ṛ ḷ,equal
+o,ṛ,e,a v r e|a v ṛ e,o r e|a v ṛ e,partial overlap
+o,ṛ,o,a v r o|a v ṛ o,o r o|a v ṛ o,partial overlap
+o,ṛ,ai,a v r ai|a v ṛ ai,o r ai|a v ṛ ai,partial overlap
+o,ṛ,au,a v r au|a v ṛ au,o r au|a v ṛ au,partial overlap
+o,ṝ,a,a v r a|a v ṛ a,o r a|a v ṛ a,partial overlap
+o,ṝ,ā,a v r ā|a v ṛ ā,o r ā|a v ṛ ā,partial overlap
+o,ṝ,i,a v r i|a v ṛ i,o r i|a v ṛ i,partial overlap
+o,ṝ,ī,a v r ī|a v ṛ ī,o r ī|a v ṛ ī,partial overlap
+o,ṝ,u,a v r u|a v ṛ u,o r u|a v ṛ u,partial overlap
+o,ṝ,ū,a v r ū|a v ṛ ū,o r ū|a v ṛ ū,partial overlap
+o,ṝ,ṛ,a v ṝ|a v ṛ ṛ,a v ṝ|a v ṛ ṛ,equal
+o,ṝ,ṝ,a v ṝ,a v ṝ,equal
+o,ṝ,ḷ,a v ṝ|a v ṛ ḷ,a v ṝ|a v ṛ ḷ,equal
+o,ṝ,e,a v r e|a v ṛ e,o r e|a v ṛ e,partial overlap
+o,ṝ,o,a v r o|a v ṛ o,o r o|a v ṛ o,partial overlap
+o,ṝ,ai,a v r ai|a v ṛ ai,o r ai|a v ṛ ai,partial overlap
+o,ṝ,au,a v r au|a v ṛ au,o r au|a v ṛ au,partial overlap
+o,ḷ,a,a v l a|a v ḷ a,o l a|a v ḷ a,partial overlap
+o,ḷ,ā,a v l ā|a v ḷ ā,o l ā|a v ḷ ā,partial overlap
+o,ḷ,i,a v l i|a v ḷ i,o l i|a v ḷ i,partial overlap
+o,ḷ,ī,a v l ī|a v ḷ ī,o l ī|a v ḷ ī,partial overlap
+o,ḷ,u,a v l u|a v ḷ u,o l u|a v ḷ u,partial overlap
+o,ḷ,ū,a v l ū|a v ḷ ū,o l ū|a v ḷ ū,partial overlap
+o,ḷ,ṛ,a v ṝ|a v ḷ ṛ,a v ṝ|a v ḷ ṛ,equal
+o,ḷ,ṝ,a v ṝ,a v ṝ,equal
+o,ḷ,ḷ,a v ṝ|a v ḷ ḷ,a v ṝ|a v ḷ ḷ,equal
+o,ḷ,e,a v l e|a v ḷ e,o l e|a v ḷ e,partial overlap
+o,ḷ,o,a v l o|a v ḷ o,o l o|a v ḷ o,partial overlap
+o,ḷ,ai,a v l ai|a v ḷ ai,o l ai|a v ḷ ai,partial overlap
+o,ḷ,au,a v l au|a v ḷ au,o l au|a v ḷ au,partial overlap
+o,e,a,a v e,a v e,equal
+o,e,ā,a v a y ā,o y ā,disjoint
+o,e,i,a v a y i,o y i,disjoint
+o,e,ī,a v a y ī,o y ī,disjoint
+o,e,u,a v a y u,o y u,disjoint
+o,e,ū,a v a y ū,o y ū,disjoint
+o,e,ṛ,a v a y ṛ,o y ṛ,disjoint
+o,e,ṝ,a v a y ṝ,o y ṝ,disjoint
+o,e,ḷ,a v a y ḷ,o y ḷ,disjoint
+o,e,e,a v a y e,o y e,disjoint
+o,e,o,a v a y o,o y o,disjoint
+o,e,ai,a v a y ai,o y ai,disjoint
+o,e,au,a v a y au,o y au,disjoint
+o,o,a,a v o,a v o,equal
+o,o,ā,a v a v ā,o v ā,disjoint
+o,o,i,a v a v i,o v i,disjoint
+o,o,ī,a v a v ī,o v ī,disjoint
+o,o,u,a v a v u,o v u,disjoint
+o,o,ū,a v a v ū,o v ū,disjoint
+o,o,ṛ,a v a v ṛ,o v ṛ,disjoint
+o,o,ṝ,a v a v ṝ,o v ṝ,disjoint
+o,o,ḷ,a v a v ḷ,o v ḷ,disjoint
+o,o,e,a v a v e,o v e,disjoint
+o,o,o,a v a v o,o v o,disjoint
+o,o,ai,a v a v ai,o v ai,disjoint
+o,o,au,a v a v au,o v au,disjoint
+o,ai,a,a v ā y a,a v ā y a,equal
+o,ai,ā,a v ā y ā,a v ā y ā,equal
+o,ai,i,a v ā y i,a v ā y i,equal
+o,ai,ī,a v ā y ī,a v ā y ī,equal
+o,ai,u,a v ā y u,a v ā y u,equal
+o,ai,ū,a v ā y ū,a v ā y ū,equal
+o,ai,ṛ,a v ā y ṛ,a v ā y ṛ,equal
+o,ai,ṝ,a v ā y ṝ,a v ā y ṝ,equal
+o,ai,ḷ,a v ā y ḷ,a v ā y ḷ,equal
+o,ai,e,a v ā y e,a v ā y e,equal
+o,ai,o,a v ā y o,a v ā y o,equal
+o,ai,ai,a v ā y ai,a v ā y ai,equal
+o,ai,au,a v ā y au,a v ā y au,equal
+o,au,a,a v ā v a,a v ā v a,equal
+o,au,ā,a v ā v ā,a v ā v ā,equal
+o,au,i,a v ā v i,a v ā v i,equal
+o,au,ī,a v ā v ī,a v ā v ī,equal
+o,au,u,a v ā v u,a v ā v u,equal
+o,au,ū,a v ā v ū,a v ā v ū,equal
+o,au,ṛ,a v ā v ṛ,a v ā v ṛ,equal
+o,au,ṝ,a v ā v ṝ,a v ā v ṝ,equal
+o,au,ḷ,a v ā v ḷ,a v ā v ḷ,equal
+o,au,e,a v ā v e,a v ā v e,equal
+o,au,o,a v ā v o,a v ā v o,equal
+o,au,ai,a v ā v ai,a v ā v ai,equal
+o,au,au,a v ā v au,a v ā v au,equal
+ai,a,a,ā y ā,ā y ā,equal
+ai,a,ā,ā y ā,ā y ā,equal
+ai,a,i,ā y e,ā y e,equal
+ai,a,ī,ā y e,ā y e,equal
+ai,a,u,ā y o,ā y o,equal
+ai,a,ū,ā y o,ā y o,equal
+ai,a,ṛ,ā y a r|ā y a ṛ,ā y a r|ā y a ṛ,equal
+ai,a,ṝ,ā y a r,ā y a r,equal
+ai,a,ḷ,ā y a l|ā y a ḷ,ā y a l|ā y a ḷ,equal
+ai,a,e,ā y ai,ā y ai,equal
+ai,a,o,ā y au,ā y au,equal
+ai,a,ai,ā y ai,ā y ai,equal
+ai,a,au,ā y au,ā y au,equal
+ai,ā,a,ā y ā,ā y ā,equal
+ai,ā,ā,ā y ā,ā y ā,equal
+ai,ā,i,ā y e,ā y e,equal
+ai,ā,ī,ā y e,ā y e,equal
+ai,ā,u,ā y o,ā y o,equal
+ai,ā,ū,ā y o,ā y o,equal
+ai,ā,ṛ,ā y a r|ā y a ṛ,ā y a r|ā y a ṛ,equal
+ai,ā,ṝ,ā y a r,ā y a r,equal
+ai,ā,ḷ,ā y a l|ā y a ḷ,ā y a l|ā y a ḷ,equal
+ai,ā,e,ā y ai,ā y ai,equal
+ai,ā,o,ā y au,ā y au,equal
+ai,ā,ai,ā y ai,ā y ai,equal
+ai,ā,au,ā y au,ā y au,equal
+ai,i,a,ā y y a|ā y i a,ai y a|ā y i a,partial overlap
+ai,i,ā,ā y y ā|ā y i ā,ai y ā|ā y i ā,partial overlap
+ai,i,i,ā y ī,ā y ī,equal
+ai,i,ī,ā y ī,ā y ī,equal
+ai,i,u,ā y y u|ā y i u,ai y u|ā y i u,partial overlap
+ai,i,ū,ā y y ū|ā y i ū,ai y ū|ā y i ū,partial overlap
+ai,i,ṛ,ā y y ṛ|ā y i ṛ,ai y ṛ|ā y i ṛ,partial overlap
+ai,i,ṝ,ā y y ṝ|ā y i ṝ,ai y ṝ|ā y i ṝ,partial overlap
+ai,i,ḷ,ā y y ḷ|ā y i ḷ,ai y ḷ|ā y i ḷ,partial overlap
+ai,i,e,ā y y e|ā y i e,ai y e|ā y i e,partial overlap
+ai,i,o,ā y y o|ā y i o,ai y o|ā y i o,partial overlap
+ai,i,ai,ā y y ai|ā y i ai,ai y ai|ā y i ai,partial overlap
+ai,i,au,ā y y au|ā y i au,ai y au|ā y i au,partial overlap
+ai,ī,a,ā y y a|ā y i a,ai y a|ā y i a,partial overlap
+ai,ī,ā,ā y y ā|ā y i ā,ai y ā|ā y i ā,partial overlap
+ai,ī,i,ā y ī,ā y ī,equal
+ai,ī,ī,ā y ī,ā y ī,equal
+ai,ī,u,ā y y u|ā y i u,ai y u|ā y i u,partial overlap
+ai,ī,ū,ā y y ū|ā y i ū,ai y ū|ā y i ū,partial overlap
+ai,ī,ṛ,ā y y ṛ|ā y i ṛ,ai y ṛ|ā y i ṛ,partial overlap
+ai,ī,ṝ,ā y y ṝ|ā y i ṝ,ai y ṝ|ā y i ṝ,partial overlap
+ai,ī,ḷ,ā y y ḷ|ā y i ḷ,ai y ḷ|ā y i ḷ,partial overlap
+ai,ī,e,ā y y e|ā y i e,ai y e|ā y i e,partial overlap
+ai,ī,o,ā y y o|ā y i o,ai y o|ā y i o,partial overlap
+ai,ī,ai,ā y y ai|ā y i ai,ai y ai|ā y i ai,partial overlap
+ai,ī,au,ā y y au|ā y i au,ai y au|ā y i au,partial overlap
+ai,u,a,ā y v a|ā y u a,ai v a|ā y u a,partial overlap
+ai,u,ā,ā y v ā|ā y u ā,ai v ā|ā y u ā,partial overlap
+ai,u,i,ā y v i|ā y u i,ai v i|ā y u i,partial overlap
+ai,u,ī,ā y v ī|ā y u ī,ai v ī|ā y u ī,partial overlap
+ai,u,u,ā y ū,ā y ū,equal
+ai,u,ū,ā y ū,ā y ū,equal
+ai,u,ṛ,ā y v ṛ|ā y u ṛ,ai v ṛ|ā y u ṛ,partial overlap
+ai,u,ṝ,ā y v ṝ|ā y u ṝ,ai v ṝ|ā y u ṝ,partial overlap
+ai,u,ḷ,ā y v ḷ|ā y u ḷ,ai v ḷ|ā y u ḷ,partial overlap
+ai,u,e,ā y v e|ā y u e,ai v e|ā y u e,partial overlap
+ai,u,o,ā y v o|ā y u o,ai v o|ā y u o,partial overlap
+ai,u,ai,ā y v ai|ā y u ai,ai v ai|ā y u ai,partial overlap
+ai,u,au,ā y v au|ā y u au,ai v au|ā y u au,partial overlap
+ai,ū,a,ā y v a|ā y u a,ai v a|ā y u a,partial overlap
+ai,ū,ā,ā y v ā|ā y u ā,ai v ā|ā y u ā,partial overlap
+ai,ū,i,ā y v i|ā y u i,ai v i|ā y u i,partial overlap
+ai,ū,ī,ā y v ī|ā y u ī,ai v ī|ā y u ī,partial overlap
+ai,ū,u,ā y ū,ā y ū,equal
+ai,ū,ū,ā y ū,ā y ū,equal
+ai,ū,ṛ,ā y v ṛ|ā y u ṛ,ai v ṛ|ā y u ṛ,partial overlap
+ai,ū,ṝ,ā y v ṝ|ā y u ṝ,ai v ṝ|ā y u ṝ,partial overlap
+ai,ū,ḷ,ā y v ḷ|ā y u ḷ,ai v ḷ|ā y u ḷ,partial overlap
+ai,ū,e,ā y v e|ā y u e,ai v e|ā y u e,partial overlap
+ai,ū,o,ā y v o|ā y u o,ai v o|ā y u o,partial overlap
+ai,ū,ai,ā y v ai|ā y u ai,ai v ai|ā y u ai,partial overlap
+ai,ū,au,ā y v au|ā y u au,ai v au|ā y u au,partial overlap
+ai,ṛ,a,ā y r a|ā y ṛ a,ai r a|ā y ṛ a,partial overlap
+ai,ṛ,ā,ā y r ā|ā y ṛ ā,ai r ā|ā y ṛ ā,partial overlap
+ai,ṛ,i,ā y r i|ā y ṛ i,ai r i|ā y ṛ i,partial overlap
+ai,ṛ,ī,ā y r ī|ā y ṛ ī,ai r ī|ā y ṛ ī,partial overlap
+ai,ṛ,u,ā y r u|ā y ṛ u,ai r u|ā y ṛ u,partial overlap
+ai,ṛ,ū,ā y r ū|ā y ṛ ū,ai r ū|ā y ṛ ū,partial overlap
+ai,ṛ,ṛ,ā y ṝ|ā y ṛ ṛ,ā y ṝ|ā y ṛ ṛ,equal
+ai,ṛ,ṝ,ā y ṝ,ā y ṝ,equal
+ai,ṛ,ḷ,ā y ṝ|ā y ṛ ḷ,ā y ṝ|ā y ṛ ḷ,equal
+ai,ṛ,e,ā y r e|ā y ṛ e,ai r e|ā y ṛ e,partial overlap
+ai,ṛ,o,ā y r o|ā y ṛ o,ai r o|ā y ṛ o,partial overlap
+ai,ṛ,ai,ā y r ai|ā y ṛ ai,ai r ai|ā y ṛ ai,partial overlap
+ai,ṛ,au,ā y r au|ā y ṛ au,ai r au|ā y ṛ au,partial overlap
+ai,ṝ,a,ā y r a|ā y ṛ a,ai r a|ā y ṛ a,partial overlap
+ai,ṝ,ā,ā y r ā|ā y ṛ ā,ai r ā|ā y ṛ ā,partial overlap
+ai,ṝ,i,ā y r i|ā y ṛ i,ai r i|ā y ṛ i,partial overlap
+ai,ṝ,ī,ā y r ī|ā y ṛ ī,ai r ī|ā y ṛ ī,partial overlap
+ai,ṝ,u,ā y r u|ā y ṛ u,ai r u|ā y ṛ u,partial overlap
+ai,ṝ,ū,ā y r ū|ā y ṛ ū,ai r ū|ā y ṛ ū,partial overlap
+ai,ṝ,ṛ,ā y ṝ|ā y ṛ ṛ,ā y ṝ|ā y ṛ ṛ,equal
+ai,ṝ,ṝ,ā y ṝ,ā y ṝ,equal
+ai,ṝ,ḷ,ā y ṝ|ā y ṛ ḷ,ā y ṝ|ā y ṛ ḷ,equal
+ai,ṝ,e,ā y r e|ā y ṛ e,ai r e|ā y ṛ e,partial overlap
+ai,ṝ,o,ā y r o|ā y ṛ o,ai r o|ā y ṛ o,partial overlap
+ai,ṝ,ai,ā y r ai|ā y ṛ ai,ai r ai|ā y ṛ ai,partial overlap
+ai,ṝ,au,ā y r au|ā y ṛ au,ai r au|ā y ṛ au,partial overlap
+ai,ḷ,a,ā y l a|ā y ḷ a,ai l a|ā y ḷ a,partial overlap
+ai,ḷ,ā,ā y l ā|ā y ḷ ā,ai l ā|ā y ḷ ā,partial overlap
+ai,ḷ,i,ā y l i|ā y ḷ i,ai l i|ā y ḷ i,partial overlap
+ai,ḷ,ī,ā y l ī|ā y ḷ ī,ai l ī|ā y ḷ ī,partial overlap
+ai,ḷ,u,ā y l u|ā y ḷ u,ai l u|ā y ḷ u,partial overlap
+ai,ḷ,ū,ā y l ū|ā y ḷ ū,ai l ū|ā y ḷ ū,partial overlap
+ai,ḷ,ṛ,ā y ṝ|ā y ḷ ṛ,ā y ṝ|ā y ḷ ṛ,equal
+ai,ḷ,ṝ,ā y ṝ,ā y ṝ,equal
+ai,ḷ,ḷ,ā y ṝ|ā y ḷ ḷ,ā y ṝ|ā y ḷ ḷ,equal
+ai,ḷ,e,ā y l e|ā y ḷ e,ai l e|ā y ḷ e,partial overlap
+ai,ḷ,o,ā y l o|ā y ḷ o,ai l o|ā y ḷ o,partial overlap
+ai,ḷ,ai,ā y l ai|ā y ḷ ai,ai l ai|ā y ḷ ai,partial overlap
+ai,ḷ,au,ā y l au|ā y ḷ au,ai l au|ā y ḷ au,partial overlap
+ai,e,a,ā y e,ā y e,equal
+ai,e,ā,ā y a y ā,ā y a y ā,equal
+ai,e,i,ā y a y i,ā y a y i,equal
+ai,e,ī,ā y a y ī,ā y a y ī,equal
+ai,e,u,ā y a y u,ā y a y u,equal
+ai,e,ū,ā y a y ū,ā y a y ū,equal
+ai,e,ṛ,ā y a y ṛ,ā y a y ṛ,equal
+ai,e,ṝ,ā y a y ṝ,ā y a y ṝ,equal
+ai,e,ḷ,ā y a y ḷ,ā y a y ḷ,equal
+ai,e,e,ā y a y e,ā y a y e,equal
+ai,e,o,ā y a y o,ā y a y o,equal
+ai,e,ai,ā y a y ai,ā y a y ai,equal
+ai,e,au,ā y a y au,ā y a y au,equal
+ai,o,a,ā y o,ā y o,equal
+ai,o,ā,ā y a v ā,ā y a v ā,equal
+ai,o,i,ā y a v i,ā y a v i,equal
+ai,o,ī,ā y a v ī,ā y a v ī,equal
+ai,o,u,ā y a v u,ā y a v u,equal
+ai,o,ū,ā y a v ū,ā y a v ū,equal
+ai,o,ṛ,ā y a v ṛ,ā y a v ṛ,equal
+ai,o,ṝ,ā y a v ṝ,ā y a v ṝ,equal
+ai,o,ḷ,ā y a v ḷ,ā y a v ḷ,equal
+ai,o,e,ā y a v e,ā y a v e,equal
+ai,o,o,ā y a v o,ā y a v o,equal
+ai,o,ai,ā y a v ai,ā y a v ai,equal
+ai,o,au,ā y a v au,ā y a v au,equal
+ai,ai,a,ā y ā y a,ā y ā y a,equal
+ai,ai,ā,ā y ā y ā,ā y ā y ā,equal
+ai,ai,i,ā y ā y i,ā y ā y i,equal
+ai,ai,ī,ā y ā y ī,ā y ā y ī,equal
+ai,ai,u,ā y ā y u,ā y ā y u,equal
+ai,ai,ū,ā y ā y ū,ā y ā y ū,equal
+ai,ai,ṛ,ā y ā y ṛ,ā y ā y ṛ,equal
+ai,ai,ṝ,ā y ā y ṝ,ā y ā y ṝ,equal
+ai,ai,ḷ,ā y ā y ḷ,ā y ā y ḷ,equal
+ai,ai,e,ā y ā y e,ā y ā y e,equal
+ai,ai,o,ā y ā y o,ā y ā y o,equal
+ai,ai,ai,ā y ā y ai,ā y ā y ai,equal
+ai,ai,au,ā y ā y au,ā y ā y au,equal
+ai,au,a,ā y ā v a,ā y ā v a,equal
+ai,au,ā,ā y ā v ā,ā y ā v ā,equal
+ai,au,i,ā y ā v i,ā y ā v i,equal
+ai,au,ī,ā y ā v ī,ā y ā v ī,equal
+ai,au,u,ā y ā v u,ā y ā v u,equal
+ai,au,ū,ā y ā v ū,ā y ā v ū,equal
+ai,au,ṛ,ā y ā v ṛ,ā y ā v ṛ,equal
+ai,au,ṝ,ā y ā v ṝ,ā y ā v ṝ,equal
+ai,au,ḷ,ā y ā v ḷ,ā y ā v ḷ,equal
+ai,au,e,ā y ā v e,ā y ā v e,equal
+ai,au,o,ā y ā v o,ā y ā v o,equal
+ai,au,ai,ā y ā v ai,ā y ā v ai,equal
+ai,au,au,ā y ā v au,ā y ā v au,equal
+au,a,a,ā v ā,ā v ā,equal
+au,a,ā,ā v ā,ā v ā,equal
+au,a,i,ā v e,ā v e,equal
+au,a,ī,ā v e,ā v e,equal
+au,a,u,ā v o,ā v o,equal
+au,a,ū,ā v o,ā v o,equal
+au,a,ṛ,ā v a r|ā v a ṛ,ā v a r|ā v a ṛ,equal
+au,a,ṝ,ā v a r,ā v a r,equal
+au,a,ḷ,ā v a l|ā v a ḷ,ā v a l|ā v a ḷ,equal
+au,a,e,ā v ai,ā v ai,equal
+au,a,o,ā v au,ā v au,equal
+au,a,ai,ā v ai,ā v ai,equal
+au,a,au,ā v au,ā v au,equal
+au,ā,a,ā v ā,ā v ā,equal
+au,ā,ā,ā v ā,ā v ā,equal
+au,ā,i,ā v e,ā v e,equal
+au,ā,ī,ā v e,ā v e,equal
+au,ā,u,ā v o,ā v o,equal
+au,ā,ū,ā v o,ā v o,equal
+au,ā,ṛ,ā v a r|ā v a ṛ,ā v a r|ā v a ṛ,equal
+au,ā,ṝ,ā v a r,ā v a r,equal
+au,ā,ḷ,ā v a l|ā v a ḷ,ā v a l|ā v a ḷ,equal
+au,ā,e,ā v ai,ā v ai,equal
+au,ā,o,ā v au,ā v au,equal
+au,ā,ai,ā v ai,ā v ai,equal
+au,ā,au,ā v au,ā v au,equal
+au,i,a,ā v y a|ā v i a,au y a|ā v i a,partial overlap
+au,i,ā,ā v y ā|ā v i ā,au y ā|ā v i ā,partial overlap
+au,i,i,ā v ī,ā v ī,equal
+au,i,ī,ā v ī,ā v ī,equal
+au,i,u,ā v y u|ā v i u,au y u|ā v i u,partial overlap
+au,i,ū,ā v y ū|ā v i ū,au y ū|ā v i ū,partial overlap
+au,i,ṛ,ā v y ṛ|ā v i ṛ,au y ṛ|ā v i ṛ,partial overlap
+au,i,ṝ,ā v y ṝ|ā v i ṝ,au y ṝ|ā v i ṝ,partial overlap
+au,i,ḷ,ā v y ḷ|ā v i ḷ,au y ḷ|ā v i ḷ,partial overlap
+au,i,e,ā v y e|ā v i e,au y e|ā v i e,partial overlap
+au,i,o,ā v y o|ā v i o,au y o|ā v i o,partial overlap
+au,i,ai,ā v y ai|ā v i ai,au y ai|ā v i ai,partial overlap
+au,i,au,ā v y au|ā v i au,au y au|ā v i au,partial overlap
+au,ī,a,ā v y a|ā v i a,au y a|ā v i a,partial overlap
+au,ī,ā,ā v y ā|ā v i ā,au y ā|ā v i ā,partial overlap
+au,ī,i,ā v ī,ā v ī,equal
+au,ī,ī,ā v ī,ā v ī,equal
+au,ī,u,ā v y u|ā v i u,au y u|ā v i u,partial overlap
+au,ī,ū,ā v y ū|ā v i ū,au y ū|ā v i ū,partial overlap
+au,ī,ṛ,ā v y ṛ|ā v i ṛ,au y ṛ|ā v i ṛ,partial overlap
+au,ī,ṝ,ā v y ṝ|ā v i ṝ,au y ṝ|ā v i ṝ,partial overlap
+au,ī,ḷ,ā v y ḷ|ā v i ḷ,au y ḷ|ā v i ḷ,partial overlap
+au,ī,e,ā v y e|ā v i e,au y e|ā v i e,partial overlap
+au,ī,o,ā v y o|ā v i o,au y o|ā v i o,partial overlap
+au,ī,ai,ā v y ai|ā v i ai,au y ai|ā v i ai,partial overlap
+au,ī,au,ā v y au|ā v i au,au y au|ā v i au,partial overlap
+au,u,a,ā v v a|ā v u a,au v a|ā v u a,partial overlap
+au,u,ā,ā v v ā|ā v u ā,au v ā|ā v u ā,partial overlap
+au,u,i,ā v v i|ā v u i,au v i|ā v u i,partial overlap
+au,u,ī,ā v v ī|ā v u ī,au v ī|ā v u ī,partial overlap
+au,u,u,ā v ū,ā v ū,equal
+au,u,ū,ā v ū,ā v ū,equal
+au,u,ṛ,ā v v ṛ|ā v u ṛ,au v ṛ|ā v u ṛ,partial overlap
+au,u,ṝ,ā v v ṝ|ā v u ṝ,au v ṝ|ā v u ṝ,partial overlap
+au,u,ḷ,ā v v ḷ|ā v u ḷ,au v ḷ|ā v u ḷ,partial overlap
+au,u,e,ā v v e|ā v u e,au v e|ā v u e,partial overlap
+au,u,o,ā v v o|ā v u o,au v o|ā v u o,partial overlap
+au,u,ai,ā v v ai|ā v u ai,au v ai|ā v u ai,partial overlap
+au,u,au,ā v v au|ā v u au,au v au|ā v u au,partial overlap
+au,ū,a,ā v v a|ā v u a,au v a|ā v u a,partial overlap
+au,ū,ā,ā v v ā|ā v u ā,au v ā|ā v u ā,partial overlap
+au,ū,i,ā v v i|ā v u i,au v i|ā v u i,partial overlap
+au,ū,ī,ā v v ī|ā v u ī,au v ī|ā v u ī,partial overlap
+au,ū,u,ā v ū,ā v ū,equal
+au,ū,ū,ā v ū,ā v ū,equal
+au,ū,ṛ,ā v v ṛ|ā v u ṛ,au v ṛ|ā v u ṛ,partial overlap
+au,ū,ṝ,ā v v ṝ|ā v u ṝ,au v ṝ|ā v u ṝ,partial overlap
+au,ū,ḷ,ā v v ḷ|ā v u ḷ,au v ḷ|ā v u ḷ,partial overlap
+au,ū,e,ā v v e|ā v u e,au v e|ā v u e,partial overlap
+au,ū,o,ā v v o|ā v u o,au v o|ā v u o,partial overlap
+au,ū,ai,ā v v ai|ā v u ai,au v ai|ā v u ai,partial overlap
+au,ū,au,ā v v au|ā v u au,au v au|ā v u au,partial overlap
+au,ṛ,a,ā v r a|ā v ṛ a,au r a|ā v ṛ a,partial overlap
+au,ṛ,ā,ā v r ā|ā v ṛ ā,au r ā|ā v ṛ ā,partial overlap
+au,ṛ,i,ā v r i|ā v ṛ i,au r i|ā v ṛ i,partial overlap
+au,ṛ,ī,ā v r ī|ā v ṛ ī,au r ī|ā v ṛ ī,partial overlap
+au,ṛ,u,ā v r u|ā v ṛ u,au r u|ā v ṛ u,partial overlap
+au,ṛ,ū,ā v r ū|ā v ṛ ū,au r ū|ā v ṛ ū,partial overlap
+au,ṛ,ṛ,ā v ṝ|ā v ṛ ṛ,ā v ṝ|ā v ṛ ṛ,equal
+au,ṛ,ṝ,ā v ṝ,ā v ṝ,equal
+au,ṛ,ḷ,ā v ṝ|ā v ṛ ḷ,ā v ṝ|ā v ṛ ḷ,equal
+au,ṛ,e,ā v r e|ā v ṛ e,au r e|ā v ṛ e,partial overlap
+au,ṛ,o,ā v r o|ā v ṛ o,au r o|ā v ṛ o,partial overlap
+au,ṛ,ai,ā v r ai|ā v ṛ ai,au r ai|ā v ṛ ai,partial overlap
+au,ṛ,au,ā v r au|ā v ṛ au,au r au|ā v ṛ au,partial overlap
+au,ṝ,a,ā v r a|ā v ṛ a,au r a|ā v ṛ a,partial overlap
+au,ṝ,ā,ā v r ā|ā v ṛ ā,au r ā|ā v ṛ ā,partial overlap
+au,ṝ,i,ā v r i|ā v ṛ i,au r i|ā v ṛ i,partial overlap
+au,ṝ,ī,ā v r ī|ā v ṛ ī,au r ī|ā v ṛ ī,partial overlap
+au,ṝ,u,ā v r u|ā v ṛ u,au r u|ā v ṛ u,partial overlap
+au,ṝ,ū,ā v r ū|ā v ṛ ū,au r ū|ā v ṛ ū,partial overlap
+au,ṝ,ṛ,ā v ṝ|ā v ṛ ṛ,ā v ṝ|ā v ṛ ṛ,equal
+au,ṝ,ṝ,ā v ṝ,ā v ṝ,equal
+au,ṝ,ḷ,ā v ṝ|ā v ṛ ḷ,ā v ṝ|ā v ṛ ḷ,equal
+au,ṝ,e,ā v r e|ā v ṛ e,au r e|ā v ṛ e,partial overlap
+au,ṝ,o,ā v r o|ā v ṛ o,au r o|ā v ṛ o,partial overlap
+au,ṝ,ai,ā v r ai|ā v ṛ ai,au r ai|ā v ṛ ai,partial overlap
+au,ṝ,au,ā v r au|ā v ṛ au,au r au|ā v ṛ au,partial overlap
+au,ḷ,a,ā v l a|ā v ḷ a,au l a|ā v ḷ a,partial overlap
+au,ḷ,ā,ā v l ā|ā v ḷ ā,au l ā|ā v ḷ ā,partial overlap
+au,ḷ,i,ā v l i|ā v ḷ i,au l i|ā v ḷ i,partial overlap
+au,ḷ,ī,ā v l ī|ā v ḷ ī,au l ī|ā v ḷ ī,partial overlap
+au,ḷ,u,ā v l u|ā v ḷ u,au l u|ā v ḷ u,partial overlap
+au,ḷ,ū,ā v l ū|ā v ḷ ū,au l ū|ā v ḷ ū,partial overlap
+au,ḷ,ṛ,ā v ṝ|ā v ḷ ṛ,ā v ṝ|ā v ḷ ṛ,equal
+au,ḷ,ṝ,ā v ṝ,ā v ṝ,equal
+au,ḷ,ḷ,ā v ṝ|ā v ḷ ḷ,ā v ṝ|ā v ḷ ḷ,equal
+au,ḷ,e,ā v l e|ā v ḷ e,au l e|ā v ḷ e,partial overlap
+au,ḷ,o,ā v l o|ā v ḷ o,au l o|ā v ḷ o,partial overlap
+au,ḷ,ai,ā v l ai|ā v ḷ ai,au l ai|ā v ḷ ai,partial overlap
+au,ḷ,au,ā v l au|ā v ḷ au,au l au|ā v ḷ au,partial overlap
+au,e,a,ā v e,ā v e,equal
+au,e,ā,ā v a y ā,ā v a y ā,equal
+au,e,i,ā v a y i,ā v a y i,equal
+au,e,ī,ā v a y ī,ā v a y ī,equal
+au,e,u,ā v a y u,ā v a y u,equal
+au,e,ū,ā v a y ū,ā v a y ū,equal
+au,e,ṛ,ā v a y ṛ,ā v a y ṛ,equal
+au,e,ṝ,ā v a y ṝ,ā v a y ṝ,equal
+au,e,ḷ,ā v a y ḷ,ā v a y ḷ,equal
+au,e,e,ā v a y e,ā v a y e,equal
+au,e,o,ā v a y o,ā v a y o,equal
+au,e,ai,ā v a y ai,ā v a y ai,equal
+au,e,au,ā v a y au,ā v a y au,equal
+au,o,a,ā v o,ā v o,equal
+au,o,ā,ā v a v ā,ā v a v ā,equal
+au,o,i,ā v a v i,ā v a v i,equal
+au,o,ī,ā v a v ī,ā v a v ī,equal
+au,o,u,ā v a v u,ā v a v u,equal
+au,o,ū,ā v a v ū,ā v a v ū,equal
+au,o,ṛ,ā v a v ṛ,ā v a v ṛ,equal
+au,o,ṝ,ā v a v ṝ,ā v a v ṝ,equal
+au,o,ḷ,ā v a v ḷ,ā v a v ḷ,equal
+au,o,e,ā v a v e,ā v a v e,equal
+au,o,o,ā v a v o,ā v a v o,equal
+au,o,ai,ā v a v ai,ā v a v ai,equal
+au,o,au,ā v a v au,ā v a v au,equal
+au,ai,a,ā v ā y a,ā v ā y a,equal
+au,ai,ā,ā v ā y ā,ā v ā y ā,equal
+au,ai,i,ā v ā y i,ā v ā y i,equal
+au,ai,ī,ā v ā y ī,ā v ā y ī,equal
+au,ai,u,ā v ā y u,ā v ā y u,equal
+au,ai,ū,ā v ā y ū,ā v ā y ū,equal
+au,ai,ṛ,ā v ā y ṛ,ā v ā y ṛ,equal
+au,ai,ṝ,ā v ā y ṝ,ā v ā y ṝ,equal
+au,ai,ḷ,ā v ā y ḷ,ā v ā y ḷ,equal
+au,ai,e,ā v ā y e,ā v ā y e,equal
+au,ai,o,ā v ā y o,ā v ā y o,equal
+au,ai,ai,ā v ā y ai,ā v ā y ai,equal
+au,ai,au,ā v ā y au,ā v ā y au,equal
+au,au,a,ā v ā v a,ā v ā v a,equal
+au,au,ā,ā v ā v ā,ā v ā v ā,equal
+au,au,i,ā v ā v i,ā v ā v i,equal
+au,au,ī,ā v ā v ī,ā v ā v ī,equal
+au,au,u,ā v ā v u,ā v ā v u,equal
+au,au,ū,ā v ā v ū,ā v ā v ū,equal
+au,au,ṛ,ā v ā v ṛ,ā v ā v ṛ,equal
+au,au,ṝ,ā v ā v ṝ,ā v ā v ṝ,equal
+au,au,ḷ,ā v ā v ḷ,ā v ā v ḷ,equal
+au,au,e,ā v ā v e,ā v ā v e,equal
+au,au,o,ā v ā v o,ā v ā v o,equal
+au,au,ai,ā v ā v ai,ā v ā v ai,equal
+au,au,au,ā v ā v au,ā v ā v au,equal

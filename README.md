@@ -116,6 +116,14 @@ A [second checker](Panini/Whole/Replay.lean) takes a proposed noun history
 and verifies its intermediate decisions directly.
 [See a worked example, the exact scope and the remaining gaps](docs/whole-grammar.md).
 
+### Does it matter which two vowels meet first?
+
+Try *i + i + a*. Starting on the left gives *y a* or *i a*.
+Starting on the right gives *i y a* or *ī a*. In this model of ordinary
+vowel contacts, **294 of 2,197 triples** have no answer in common
+between the two orders. For 1,091 triples the two sets agree exactly.
+[See the experiment and its limits](docs/whole-grammar.md#does-the-order-of-two-contacts-matter).
+
 ### Who gets the benefit?
 
 Take a god who has a boy cook fruit. In [one reading of the causative

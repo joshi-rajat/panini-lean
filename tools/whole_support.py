@@ -2489,6 +2489,18 @@ ROOTS = (
      "6.1.77 6.1.78 6.1.87 6.1.88 6.1.101 6.1.109 6.1.127 6.1.128"),
     ("VowelChain.exact", "Enumerate the legal complete histories of arbitrarily many overlapping ordinary vowel boundaries, including shortening and expansion.",
      "6.1.77 6.1.78 6.1.87 6.1.88 6.1.101 6.1.109 6.1.127 6.1.128"),
+    ("VowelOrders.language", "A terminating stack search recovers exactly the complete chain outputs without enumerating the orders of independent contractions",
+     "6.1.77 6.1.78 6.1.87 6.1.88 6.1.101 6.1.109 6.1.127 6.1.128"),
+    ("VowelEvidence.overlap", "Classify ambiguity of the direct dual and locative singular before an arbitrary finite set of possible continuations.",
+     "1.1.11 1.4.22 4.1.2 6.1.78 6.1.109"),
+    ("VowelEvidence.ambiguous", "Characterize when a variable following pronunciation can hide a dual ending after the entire right sequence is resolved.",
+     "1.1.11 1.4.22 4.1.2 6.1.78 6.1.109 6.1.127"),
+    ("VowelSafety.finished", "Recover each edit of a complete schedule and prove the exact phone and vowel balances, consonant order and preservation of vowel-free blocks.",
+     "6.1.77 6.1.78 6.1.87 6.1.88 6.1.101 6.1.109 6.1.127 6.1.128"),
+    ("VowelBound.maximal_iff", "Characterize attainment of the sharp history count by the existence of two distinct licensed spans at every reachable boundary.",
+     "6.1.77 6.1.78 6.1.87 6.1.88 6.1.101 6.1.109 6.1.127 6.1.128"),
+    ("VowelCollisions.classification", "Classify all triples by the two sets of completed sound strings after choosing the left or right site first",
+     "6.1.77 6.1.78 6.1.87 6.1.88 6.1.101 6.1.109 6.1.127 6.1.128"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

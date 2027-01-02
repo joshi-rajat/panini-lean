@@ -3790,6 +3790,58 @@ when a rule adds sounds. Every permitted partial history can finish.
 These are the untagged contacts of the inverse experiment. The choice
 to permit either order at different boundaries is a modeling assumption.
 
+### Does the order of two contacts matter?
+
+Take *i + i + a*. If we start on the left we hear *y a* or *i a*.
+If we start on the right we hear *i y a* or *ī a*. The two lists have
+no answer in common. In contrast, *a + i + u* gives *a y u* either
+way, and starting on the right also allows *e u*. Spaces separate
+individual sounds. These examples include the options from 6.1.127
+and 6.1.128, which the earlier two-rule experiment leaves out.
+
+[Lean compares the sets of final sounds](../Panini/Whole/VowelCollisions.lean)
+for all 13 × 13 × 13 triples of single vowels. It treats the choice of
+the first boundary separately from the choice of an edit there.
+
+| Relation between the two sets | Triples |
+| --- | ---: |
+| Identical | 1,091 |
+| Starting on the left gives a proper subset | 84 |
+| Starting on the right gives a proper subset | 198 |
+| Each has an answer the other lacks and they share an answer | 530 |
+| No shared answer | 294 |
+
+With *ai* or *au* in the middle the two sets always agree. Run
+`lake env lean --run tools/ContactOrders.lean` to check the examples.
+The [full table](../reports/contact-orders.csv) separates alternatives
+with a vertical bar. A [Python implementation](../tools/test_contact_orders.py)
+recomputes both columns. The result describes the ordinary contact
+pass above. It makes no choice about which order the grammar requires.
+
+### How many paths can lead to an answer?
+
+For *n* blocks with *n* positive there are at most **2ⁿ⁻¹ × (n − 1)!**
+complete histories. Each move chooses a boundary and one of at most two
+edits. The [bound is sharp](../Panini/Whole/VowelBound.lean). Repeat
+the sound block *iṣu* any number of times. Each untouched *u + i*
+still has two choices after any edits elsewhere. Three such blocks
+allow eight histories. Three single *ṛ* blocks allow only seven,
+even though both initial contacts have two choices.
+
+Different histories can end alike. A [stack algorithm](../Panini/Whole/VowelOrders.lean)
+recovers exactly the distinct terminal block lists for any input.
+[Counting sounds](../Panini/Whole/VowelSafety.lean) alone cannot
+show progress. Settling *i + a* in hiatus preserves both the number
+of sounds and the number of vowels.
+
+The order matters for interpreting a noun too. Suppose we finish the
+following blocks before connecting them to *phale*. The sequence
+*i + a* can become *y a*. Then we hear *phale ya* for either number.
+[VowelEvidence](../Panini/Whole/VowelEvidence.lean) proves an exact
+test for this ambiguity for any valid stem body. A possible continuation
+must lack an initial vowel, or the possibilities must include both some
+sequence and that same sequence with short *a* prefixed.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

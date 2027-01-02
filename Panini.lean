@@ -1,3 +1,8 @@
+import Panini.Whole.VowelOrders
+import Panini.Whole.VowelEvidence
+import Panini.Whole.VowelSafety
+import Panini.Whole.VowelBound
+import Panini.Whole.VowelCollisions
 import Panini.Whole.VowelAlternatives
 import Panini.Whole.VowelDual
 import Panini.Whole.VowelReader

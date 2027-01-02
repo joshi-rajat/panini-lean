@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,235 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,241 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -1324,6 +1324,12 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Classify joined short-a neuter words in e from every case and count at every vowel onset. | [`VowelDual.runE_iff`](../Panini/Whole/VowelDual.lean) | 30 |
 | Recover all ordinary vowel pairs that license the given span through either a primary or an optional route. | [`VowelReader.inverse`](../Panini/Whole/VowelReader.lean) | 25 |
 | Enumerate the legal complete histories of arbitrarily many overlapping ordinary vowel boundaries, including shortening and expansion. | [`VowelChain.exact`](../Panini/Whole/VowelChain.lean) | 25 |
+| A terminating stack search recovers exactly the complete chain outputs without enumerating the orders of independent contractions | [`VowelOrders.language`](../Panini/Whole/VowelOrders.lean) | 25 |
+| Classify ambiguity of the direct dual and locative singular before an arbitrary finite set of possible continuations. | [`VowelEvidence.overlap`](../Panini/Whole/VowelEvidence.lean) | 30 |
+| Characterize when a variable following pronunciation can hide a dual ending after the entire right sequence is resolved. | [`VowelEvidence.ambiguous`](../Panini/Whole/VowelEvidence.lean) | 30 |
+| Recover each edit of a complete schedule and prove the exact phone and vowel balances, consonant order and preservation of vowel-free blocks. | [`VowelSafety.finished`](../Panini/Whole/VowelSafety.lean) | 25 |
+| Characterize attainment of the sharp history count by the existence of two distinct licensed spans at every reachable boundary. | [`VowelBound.maximal_iff`](../Panini/Whole/VowelBound.lean) | 25 |
+| Classify all triples by the two sets of completed sound strings after choosing the left or right site first | [`VowelCollisions.classification`](../Panini/Whole/VowelCollisions.lean) | 25 |
 
 ## What the numbers mean
 

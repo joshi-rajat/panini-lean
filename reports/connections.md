@@ -1,6 +1,6 @@
 # Connections between models
 
-5213 theorems link 1041 modules, including 200 numbered modules. The list has 6247 checked pairs of dependencies, counting each theorem separately.
+5222 theorems link 1046 modules, including 200 numbered modules. The list has 6256 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -32788,12 +32788,36 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.VowelAlternatives.twice_iff` → `Panini.Whole.VowelEdge.Domain`
 - [Panini.Whole.VowelShort](../Panini/Whole/VowelShort.lean)  `Panini.Whole.VowelAlternatives.twice_iff` → `_private.Panini.Whole.VowelAlternatives.0.Panini.Whole.VowelAlternatives.shared_two` → `Panini.Whole.VowelShort.Ground`
 
+## [VowelBound](../Panini/Whole/VowelBound.lean)
+
+**`distinct`**  Distinct boundary labels and distinct inserted spans exclude repeated complete runs.
+
+- [Panini.Whole.DistinctForests](../Panini/Whole/DistinctForests.lean)  `Panini.Whole.VowelBound.distinct` → `Panini.Whole.distinct_runs`
+- [Panini.Whole.VowelChain](../Panini/Whole/VowelChain.lean)  `Panini.Whole.VowelBound.distinct` → `Panini.Whole.VowelChain.State`
+
+**`upper`**  The two alternatives per contact and loss of one division per step bound all complete histories.
+
+- [Panini.Whole.IkChainCount](../Panini/Whole/IkChainCount.lean)  `Panini.Whole.VowelBound.upper` → `Panini.Whole.IkChain.total_le`
+- [Panini.Whole.VowelChain](../Panini/Whole/VowelChain.lean)  `Panini.Whole.VowelBound.upper` → `Panini.Whole.VowelChain.State`
+
+**`maximal_iff`**  Equality holds exactly when every remaining boundary admits two distinct licensed replacements after every legal prefix.
+
+- [Panini.Whole.LineFactorial](../Panini/Whole/LineFactorial.lean)  `Panini.Whole.VowelBound.maximal_iff` → `Panini.Whole.Line.total_length`
+- [Panini.Whole.VowelChain](../Panini/Whole/VowelChain.lean)  `Panini.Whole.VowelBound.maximal_iff` → `Panini.Whole.VowelChain.State`
+
 ## [VowelChain](../Panini/Whole/VowelChain.lean)
 
 **`exact`**  Terminal histories use the current exposed vowels and resolve any open eligible contact without a fuel cutoff.
 
 - [Panini.Whole.Ranked](../Panini/Whole/Ranked.lean)  `Panini.Whole.VowelChain.exact` → `Panini.Whole.Implements.exact_runs`
 - [Panini.Whole.VowelReader](../Panini/Whole/VowelReader.lean)  `Panini.Whole.VowelChain.exact` → `Panini.Whole.VowelChain.checked` → `Panini.Whole.VowelChain.moves_iff` → `Panini.Whole.VowelChain.License` → `Panini.Whole.VowelReader.request`
+
+## [VowelCollisions](../Panini/Whole/VowelCollisions.lean)
+
+**`classification`**  Characterize both inclusions and the existence of a common spelling for the two first-site choices.
+
+- [Panini.Whole.VowelChain](../Panini/Whole/VowelChain.lean)  `Panini.Whole.VowelCollisions.classification` → `Panini.Whole.VowelCollisions.Profile` → `Panini.Whole.VowelCollisions.Heard` → `Panini.Whole.VowelChain.History`
+- [Panini.Whole.VowelReader](../Panini/Whole/VowelReader.lean)  `Panini.Whole.VowelCollisions.classification` → `Panini.Whole.VowelCollisions.agreement` → `Panini.Whole.VowelReader.vowels`
 
 ## [VowelDual](../Panini/Whole/VowelDual.lean)
 
@@ -32819,12 +32843,43 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.VowelShort](../Panini/Whole/VowelShort.lean)  `Panini.Whole.VowelEdge.exact` → `Panini.Whole.VowelShort.Ground`
 - [Panini.Whole.WordContact](../Panini/Whole/WordContact.lean)  `Panini.Whole.VowelEdge.exact` → `Panini.Whole.WordContact.Action`
 
+## [VowelEvidence](../Panini/Whole/VowelEvidence.lean)
+
+**`overlap`**  Identify the precise loss of number information when the following sounds are uncertain.
+
+- [Panini.Whole.VowelDual](../Panini/Whole/VowelDual.lean)  `Panini.Whole.VowelEvidence.overlap` → `Panini.Whole.VowelDual.Body`
+- [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.VowelEvidence.overlap` → `Panini.Whole.VowelEvidence.attach` → `Panini.Whole.VowelDual.runE` → `Panini.Whole.VowelEdge.History`
+
+**`ambiguous`**  Test the two number readings after arbitrary legal histories of the following blocks.
+
+- [Panini.Whole.VowelDual](../Panini/Whole/VowelDual.lean)  `Panini.Whole.VowelEvidence.ambiguous` → `Panini.Whole.VowelDual.Body`
+- [Panini.Whole.VowelOrders](../Panini/Whole/VowelOrders.lean)  `Panini.Whole.VowelEvidence.ambiguous` → `Panini.Whole.VowelEvidence.following` → `Panini.Whole.VowelOrders.outputs`
+
+## [VowelOrders](../Panini/Whole/VowelOrders.lean)
+
+**`language`**  Shift and reduce only at the exposed phones of the top two blocks and recover every terminal list of the full chain.
+
+- [Panini.Whole.VowelChain](../Panini/Whole/VowelChain.lean)  `Panini.Whole.VowelOrders.language` → `Panini.Whole.VowelChain.Finished`
+- [Panini.Whole.VowelReader](../Panini/Whole/VowelReader.lean)  `Panini.Whole.VowelOrders.language` → `Panini.Whole.VowelChain.rules` → `Panini.Whole.VowelChain.Step` → `Panini.Whole.VowelChain.License` → `Panini.Whole.VowelReader.request`
+
 ## [VowelReader](../Panini/Whole/VowelReader.lean)
 
 **`inverse`**  Recover the possible original vowels while accounting for all licensed shortening options.
 
 - [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.VowelReader.inverse` → `Panini.Whole.VowelEdge.Allows`
 - [Panini.Whole.VowelShort](../Panini/Whole/VowelShort.lean)  `Panini.Whole.VowelReader.inverse` → `Panini.Whole.VowelEdge.Allows` → `Panini.Whole.VowelShort.Ground`
+
+## [VowelSafety](../Panini/Whole/VowelSafety.lean)
+
+**`local_counts`**  Every licensed realization at a contact agrees with the frame size and the vowel change predicted from its source vowels and spelling.
+
+- [Panini.Whole.VowelChain](../Panini/Whole/VowelChain.lean)  `Panini.Whole.VowelSafety.local_counts` → `Panini.Whole.VowelChain.spell`
+- [Panini.Whole.VowelReader](../Panini/Whole/VowelReader.lean)  `Panini.Whole.VowelSafety.local_counts` → `Panini.Whole.VowelReader.regular`
+
+**`finished`**  The frame invariant for every finite prefix applies to every terminal history enumerated by the ranked engine.
+
+- [Panini.Whole.Ranked](../Panini/Whole/Ranked.lean)  `Panini.Whole.VowelSafety.finished` → `Panini.Whole.Rules.Complete`
+- [Panini.Whole.VowelChain](../Panini/Whole/VowelChain.lean)  `Panini.Whole.VowelSafety.finished` → `Panini.Whole.VowelChain.History`
 
 ## [VowelScope](../Panini/Whole/VowelScope.lean)
 
