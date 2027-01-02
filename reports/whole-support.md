@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,220 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,235 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -1309,6 +1309,21 @@ The table groups theorems with exactly the same set of local dependencies and li
 | A scan of homogeneous blocks reaches exactly the endpoints of all contraction schedules, including partial ones. | [`IkMergeScan.scan_iff`](../Panini/Whole/IkMergeScan.lean) | 6 |
 | The number of glide sites survives every sequence of homogeneous contractions including the liquid family | [`IkBudget.invariant`](../Panini/Whole/IkBudget.lean) | 6 |
 | A contraction phase followed by a glide phase recovers all and only the outputs of arbitrary interleavings on every finite phone string. | [`IkOutputs.complete`](../Panini/Whole/IkOutputs.lean) | 8 |
+| Characterize all finished histories of consecutive i i a blocks by independent ya and iya results | [`IkBlocks.histories`](../Panini/Whole/IkBlocks.lean) | 8 |
+| Each i i a block doubles the number of distinct finished outputs with no added separator | [`IkBlocks.count`](../Panini/Whole/IkBlocks.lean) | 8 |
+| Derive all seven ordinary joint spans from a or ā and thirteen following vowels, preserving the liquid in ar and al | [`PlainA.run_iff`](../Panini/Whole/PlainA.lean) | 3 |
+| Checking arbitrary proposals without priority accepts precisely the generated substitution, including both phones at a liquid onset | [`PlainA.accept_iff`](../Panini/Whole/PlainA.lean) | 3 |
+| At an unprotected word-final ec, retain the first vowel only for e and o before short a and expand all other contacts with quantity intact. | [`PlainEc.run_iff`](../Panini/Whole/PlainEc.lean) | 2 |
+| At any exposed vowel the two shortening grants require a plain designation and exclude protected Vedic āṅ. | [`VowelShort.reasons_iff`](../Panini/Whole/VowelShort.lean) | 21 |
+| Complete the ordinary contact for every vowel on both sides after designation and independent protection. | [`VowelEdge.exact`](../Panini/Whole/VowelEdge.lean) | 25 |
+| Count distinct complete sequences at all thirteen finals, including both iti exceptions and the liquid contrast | [`VowelAlternatives.output_count`](../Panini/Whole/VowelAlternatives.lean) | 25 |
+| Characterize all six possible spelling and history counts directly from the designation context and shortening grounds | [`VowelAlternatives.tally_iff`](../Panini/Whole/VowelAlternatives.lean) | 25 |
+| Recognize the unique pronunciation with two explanations and distinguish its two sources | [`VowelAlternatives.twice_iff`](../Panini/Whole/VowelAlternatives.lean) | 25 |
+| Check high-vowel dual histories through protected ī and ū or obligatory external expansion of unprotected au. | [`VowelDual.run_iff`](../Panini/Whole/VowelDual.lean) | 33 |
+| Recover the inflected word and determine when the earlier case junction licenses the ordinary dual designation. | [`VowelDual.boundary`](../Panini/Whole/VowelDual.lean) | 35 |
+| Classify joined short-a neuter words in e from every case and count at every vowel onset. | [`VowelDual.runE_iff`](../Panini/Whole/VowelDual.lean) | 30 |
+| Recover all ordinary vowel pairs that license the given span through either a primary or an optional route. | [`VowelReader.inverse`](../Panini/Whole/VowelReader.lean) | 25 |
+| Enumerate the legal complete histories of arbitrarily many overlapping ordinary vowel boundaries, including shortening and expansion. | [`VowelChain.exact`](../Panini/Whole/VowelChain.lean) | 25 |
 
 ## What the numbers mean
 

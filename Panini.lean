@@ -1,3 +1,12 @@
+import Panini.Whole.VowelAlternatives
+import Panini.Whole.VowelDual
+import Panini.Whole.VowelReader
+import Panini.Whole.VowelChain
+import Panini.Whole.IkBlocks
+import Panini.Whole.PlainA
+import Panini.Whole.PlainEc
+import Panini.Whole.VowelShort
+import Panini.Whole.VowelEdge
 import Panini.Whole.IkPhases
 import Panini.Whole.IkSwap
 import Panini.Whole.IkSlideScan

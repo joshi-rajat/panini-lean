@@ -3584,6 +3584,12 @@ the answers and edit counts on all 637 overlapping triples and all
 test runs the scans and uses the proved factorial formula for the
 history count.
 
+There can also be many genuinely different answers. For *k* consecutive
+copies of *i i a*, the [block proof](../Panini/Whole/IkBlocks.lean)
+gives exactly **2ᵏ** outputs. Each block contributes *ya* or *iya*
+independently. The final *a* blocks interaction with the next copy
+under these two rules. Adding other vowel rules changes this experiment.
+
 ## When must two vowels stay separate?
 
 The [word boundary proof](../Panini/Whole/WordContact.lean) adds a
@@ -3723,6 +3729,66 @@ insertion. It leaves other ways of deriving the word open.
 
 Run `lake env lean --run tools/SutContact.lean` for 432 inputs.
 Twenty-four admit insertion, with 44 grounds between them.
+
+## Which vowel pairs can sound alike?
+
+The [ordinary junction pass](../Panini/Whole/VowelEdge.lean) handles
+all thirteen ordinary vowels on each side. It first checks whether the
+word ending must remain in hiatus. It retains an existing *ik* edit
+and passes an unresolved contact to the [a and ā](../Panini/Whole/PlainA.lean)
+or [ec](../Panini/Whole/PlainEc.lean) procedure. It also checks
+[both shortening permissions](../Panini/Whole/VowelShort.lean). Every
+authorized decision reaches an output. A [separate proof](../Panini/Whole/VowelAlternatives.lean)
+classifies the possible numbers of spellings and retained histories.
+One spelling has at most two such histories. This counts decisions
+after grouping rules that confer the same designation.
+
+For the [inverse experiment](../Panini/Whole/VowelReader.lean), take
+only the resolved sounds, with the two ends of the span known. Supply
+no exceptional analysis or protection and allow ordinary shortening.
+The 169 pairs yield 253 associations with **150 distinct sequences**.
+For example, *e* has five explanations. Either *a* or *ā* can meet
+either *i* or *ī*. The fifth possibility is *e* followed by *a*.
+Only *ṝ* has nine explanations. Each original vowel could have been
+any one of *ṛ*, *ṝ* and *ḷ*, treated here as one family.
+
+| Possible input pairs for one result | Distinct results |
+| ---: | ---: |
+| 1 | 72 |
+| 2 | 69 |
+| 4 | 6 |
+| 5 | 2 |
+| 9 | 1 |
+
+The [data](../reports/vowel-pairs.csv) separate individual sounds with
+spaces. Thus *ai* is one diphthong and *a r* contains two sounds.
+Lean checks the inverse and the maximum for arbitrary candidate spans.
+A [second implementation](../tools/test_vowel_pairs.py) checks every
+exported association and the distribution under the same assumptions.
+Run `lake env lean --run tools/Vowels.lean` to see the largest groups.
+The calculation stops before any later loss of *y* or *v*. It excludes
+special roots, suffixes, lexical exceptions and verse overrides.
+
+### What does grammatical number add?
+
+*Phale* can be a nominative or accusative dual or a locative singular.
+Before *atra*, the dual keeps the initial *a* while the singular absorbs
+it. The [joined reading](../Panini/Whole/VowelDual.lean) distinguishes
+the numbers for every following vowel when the stem body and the
+following word are known. It cannot distinguish the two dual cases.
+The proof derives the dual designation from the affix history.
+
+### Can a new contact make the search run forever?
+
+[VowelChain](../Panini/Whole/VowelChain.lean) takes any finite list of
+sound blocks. At each step the program chooses adjacent blocks that
+currently meet at vowels, resolves the two exposed sounds and joins the
+blocks. It never reopens a settled boundary. A newly exposed consonant
+can block a neighboring edit. In this model a run on *n* nonempty blocks
+has at most *n − 1* steps for positive *n*. This argument works even
+when a rule adds sounds. Every permitted partial history can finish.
+These are the untagged contacts of the inverse experiment. The choice
+to permit either order at different boundaries is a modeling assumption.
 
 ## Open obligations
 

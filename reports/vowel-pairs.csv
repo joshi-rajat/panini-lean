@@ -1,0 +1,254 @@
+phones,left,right
+ā,a,a
+ā,a,ā
+ā,ā,a
+ā,ā,ā
+a ṛ,a,ṛ
+a ṛ,ā,ṛ
+a r,a,ṛ
+a r,a,ṝ
+a r,ā,ṛ
+a r,ā,ṝ
+a l,a,ḷ
+a l,ā,ḷ
+a ḷ,a,ḷ
+a ḷ,ā,ḷ
+ai,a,e
+ai,a,ai
+ai,ā,e
+ai,ā,ai
+au,a,o
+au,a,au
+au,ā,o
+au,ā,au
+y a,i,a
+y a,ī,a
+i a,i,a
+i a,ī,a
+y ā,i,ā
+y ā,ī,ā
+i ā,i,ā
+i ā,ī,ā
+ī,i,i
+ī,i,ī
+ī,ī,i
+ī,ī,ī
+y u,i,u
+y u,ī,u
+i u,i,u
+i u,ī,u
+y ū,i,ū
+y ū,ī,ū
+i ū,i,ū
+i ū,ī,ū
+y ṛ,i,ṛ
+y ṛ,ī,ṛ
+i ṛ,i,ṛ
+i ṛ,ī,ṛ
+y ṝ,i,ṝ
+y ṝ,ī,ṝ
+i ṝ,i,ṝ
+i ṝ,ī,ṝ
+y ḷ,i,ḷ
+y ḷ,ī,ḷ
+i ḷ,i,ḷ
+i ḷ,ī,ḷ
+y e,i,e
+y e,ī,e
+i e,i,e
+i e,ī,e
+y o,i,o
+y o,ī,o
+i o,i,o
+i o,ī,o
+y ai,i,ai
+y ai,ī,ai
+i ai,i,ai
+i ai,ī,ai
+y au,i,au
+y au,ī,au
+i au,i,au
+i au,ī,au
+v a,u,a
+v a,ū,a
+u a,u,a
+u a,ū,a
+v ā,u,ā
+v ā,ū,ā
+u ā,u,ā
+u ā,ū,ā
+v i,u,i
+v i,ū,i
+u i,u,i
+u i,ū,i
+v ī,u,ī
+v ī,ū,ī
+u ī,u,ī
+u ī,ū,ī
+ū,u,u
+ū,u,ū
+ū,ū,u
+ū,ū,ū
+v ṛ,u,ṛ
+v ṛ,ū,ṛ
+u ṛ,u,ṛ
+u ṛ,ū,ṛ
+v ṝ,u,ṝ
+v ṝ,ū,ṝ
+u ṝ,u,ṝ
+u ṝ,ū,ṝ
+v ḷ,u,ḷ
+v ḷ,ū,ḷ
+u ḷ,u,ḷ
+u ḷ,ū,ḷ
+v e,u,e
+v e,ū,e
+u e,u,e
+u e,ū,e
+v o,u,o
+v o,ū,o
+u o,u,o
+u o,ū,o
+v ai,u,ai
+v ai,ū,ai
+u ai,u,ai
+u ai,ū,ai
+v au,u,au
+v au,ū,au
+u au,u,au
+u au,ū,au
+r a,ṛ,a
+r a,ṝ,a
+ṛ a,ṛ,a
+ṛ a,ṝ,a
+r ā,ṛ,ā
+r ā,ṝ,ā
+ṛ ā,ṛ,ā
+ṛ ā,ṝ,ā
+r i,ṛ,i
+r i,ṝ,i
+ṛ i,ṛ,i
+ṛ i,ṝ,i
+r ī,ṛ,ī
+r ī,ṝ,ī
+ṛ ī,ṛ,ī
+ṛ ī,ṝ,ī
+r u,ṛ,u
+r u,ṝ,u
+ṛ u,ṛ,u
+ṛ u,ṝ,u
+r ū,ṛ,ū
+r ū,ṝ,ū
+ṛ ū,ṛ,ū
+ṛ ū,ṝ,ū
+ṛ ṛ,ṛ,ṛ
+ṛ ṛ,ṝ,ṛ
+ṛ ḷ,ṛ,ḷ
+ṛ ḷ,ṝ,ḷ
+r e,ṛ,e
+r e,ṝ,e
+ṛ e,ṛ,e
+ṛ e,ṝ,e
+r o,ṛ,o
+r o,ṝ,o
+ṛ o,ṛ,o
+ṛ o,ṝ,o
+r ai,ṛ,ai
+r ai,ṝ,ai
+ṛ ai,ṛ,ai
+ṛ ai,ṝ,ai
+r au,ṛ,au
+r au,ṝ,au
+ṛ au,ṛ,au
+ṛ au,ṝ,au
+l a,ḷ,a
+ḷ a,ḷ,a
+l ā,ḷ,ā
+ḷ ā,ḷ,ā
+l i,ḷ,i
+ḷ i,ḷ,i
+l ī,ḷ,ī
+ḷ ī,ḷ,ī
+l u,ḷ,u
+ḷ u,ḷ,u
+l ū,ḷ,ū
+ḷ ū,ḷ,ū
+ḷ ṛ,ḷ,ṛ
+ṝ,ṛ,ṛ
+ṝ,ṛ,ṝ
+ṝ,ṛ,ḷ
+ṝ,ṝ,ṛ
+ṝ,ṝ,ṝ
+ṝ,ṝ,ḷ
+ṝ,ḷ,ṛ
+ṝ,ḷ,ṝ
+ṝ,ḷ,ḷ
+ḷ ḷ,ḷ,ḷ
+l e,ḷ,e
+ḷ e,ḷ,e
+l o,ḷ,o
+ḷ o,ḷ,o
+l ai,ḷ,ai
+ḷ ai,ḷ,ai
+l au,ḷ,au
+ḷ au,ḷ,au
+e,a,i
+e,a,ī
+e,ā,i
+e,ā,ī
+e,e,a
+a y ā,e,ā
+a y i,e,i
+a y ī,e,ī
+a y u,e,u
+a y ū,e,ū
+a y ṛ,e,ṛ
+a y ṝ,e,ṝ
+a y ḷ,e,ḷ
+a y e,e,e
+a y o,e,o
+a y ai,e,ai
+a y au,e,au
+o,a,u
+o,a,ū
+o,ā,u
+o,ā,ū
+o,o,a
+a v ā,o,ā
+a v i,o,i
+a v ī,o,ī
+a v u,o,u
+a v ū,o,ū
+a v ṛ,o,ṛ
+a v ṝ,o,ṝ
+a v ḷ,o,ḷ
+a v e,o,e
+a v o,o,o
+a v ai,o,ai
+a v au,o,au
+ā y a,ai,a
+ā y ā,ai,ā
+ā y i,ai,i
+ā y ī,ai,ī
+ā y u,ai,u
+ā y ū,ai,ū
+ā y ṛ,ai,ṛ
+ā y ṝ,ai,ṝ
+ā y ḷ,ai,ḷ
+ā y e,ai,e
+ā y o,ai,o
+ā y ai,ai,ai
+ā y au,ai,au
+ā v a,au,a
+ā v ā,au,ā
+ā v i,au,i
+ā v ī,au,ī
+ā v u,au,u
+ā v ū,au,ū
+ā v ṛ,au,ṛ
+ā v ṝ,au,ṝ
+ā v ḷ,au,ḷ
+ā v e,au,e
+ā v o,au,o
+ā v ai,au,ai
+ā v au,au,au

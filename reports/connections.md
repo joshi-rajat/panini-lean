@@ -1,6 +1,6 @@
 # Connections between models
 
-5199 theorems link 1033 modules, including 200 numbered modules. The list has 6233 checked pairs of dependencies, counting each theorem separately.
+5213 theorems link 1041 modules, including 200 numbered modules. The list has 6247 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -24493,6 +24493,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.NasalPositions](../Panini/Certified/NasalPositions.lean)  `Panini.Whole.HymnPast.sound_complete` → `Panini.Whole.HymnPast.expand` → `Panini.Whole.HymnPast.nominative` → `Panini.Certified.NasalPositions.markerN`
 - [Panini.Certified.Tense](../Panini/Certified/Tense.lean)  `Panini.Whole.HymnPast.sound_complete` → `Panini.Whole.HymnPast.Admitted` → `Panini.Certified.Tense.Past`
 
+## [IkBlocks](../Panini/Whole/IkBlocks.lean)
+
+**`histories`**  Every sequence of block readings, and no other spelling, is realized by a complete schedule.
+
+- [Panini.Whole.IkChainSearch](../Panini/Whole/IkChainSearch.lean)  `Panini.Whole.IkBlocks.histories` → `Panini.Whole.IkChain.Derivation`
+- [Panini.Whole.IkOutputs](../Panini/Whole/IkOutputs.lean)  `Panini.Whole.IkBlocks.histories` → `Panini.Whole.IkOutputs.outputs`
+
 ## [IkBudget](../Panini/Whole/IkBudget.lean)
 
 **`invariant`**  Contraction removes an ineligible gap and preserves glide eligibility on both sides.
@@ -28061,6 +28068,25 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.CityTone](../Panini/Whole/CityTone.lean)  `Panini.Whole.PlaceRead.readback` → `Panini.Whole.CityTone.Derives`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.PlaceRead.readback` → `Panini.Whole.Nominal.History`
+
+## [PlainA](../Panini/Whole/PlainA.lean)
+
+**`run_iff`**  The three contraction tests select one ordinary span for either length of final a and all thirteen onsets.
+
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.PlainA.run_iff` → `Panini.Whole.PlainA.run` → `Panini.Certified.Sandhi.Letter`
+- [Panini.Whole.CowJoin](../Panini/Whole/CowJoin.lean)  `Panini.Whole.PlainA.run_iff` → `Panini.Whole.PlainA.run` → `Panini.Whole.CowJoin.Form`
+
+## [PlainEc](../Panini/Whole/PlainEc.lean)
+
+**`read_iff`**  The actual surviving phone recovers its full vowel quantity and the priority check excludes displaced expansions.
+
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.PlainEc.read_iff` → `Panini.Whole.PlainEc.outside` → `Panini.Whole.PlainEc.expand` → `Panini.Certified.Sandhi.beforeVowel`
+- [Panini.Whole.IkChainSites](../Panini/Whole/IkChainSites.lean)  `Panini.Whole.PlainEc.read_iff` → `_private.Panini.Whole.PlainEc.0.Panini.Whole.PlainEc.decoded` → `Panini.Whole.IkChain.vowel?`
+
+**`agreement`**  The ordinary contact agrees with the specialized o derivation exactly on the open branch, including the untouched material of both words.
+
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.PlainEc.agreement` → `Panini.Certified.Sandhi.Letter`
+- [Panini.Whole.ContinueO](../Panini/Whole/ContinueO.lean)  `Panini.Whole.PlainEc.agreement` → `Panini.Whole.ContinueO.checked`
 
 ## [PlayTone](../Panini/Whole/PlayTone.lean)
 
@@ -32745,6 +32771,61 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.AgreementEndings](../Panini/Certified/AgreementEndings.lean)  `Panini.Whole.VoiceTense.utter_iff` → `Panini.Certified.AgreementEndings.Augmented`
 - [Panini.Certified.Mood](../Panini/Certified/Mood.lean)  `Panini.Whole.VoiceTense.utter_iff` → `Panini.Certified.Mood.Affix`
 
+## [VowelAlternatives](../Panini/Whole/VowelAlternatives.lean)
+
+**`output_count`**  Finishing pending contacts adds a second realization of vocative o and distinguishes ar and al from hiatus after a or ā.
+
+- [Panini.Whole.ShortGrantCount](../Panini/Whole/ShortGrantCount.lean)  `Panini.Whole.VowelAlternatives.output_count` → `_private.Panini.Whole.VowelAlternatives.0.Panini.Whole.VowelAlternatives.ik_size` → `Panini.Whole.ShortGrant.count`
+- [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.VowelAlternatives.output_count` → `Panini.Whole.VowelEdge.Domain`
+
+**`tally_iff`**  Count pronunciation and explanation pairs independently, distinguishing multiple shortening grants from the protected uñ overlap.
+
+- [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.VowelAlternatives.tally_iff` → `Panini.Whole.VowelEdge.Domain`
+- [Panini.Whole.VowelShort](../Panini/Whole/VowelShort.lean)  `Panini.Whole.VowelAlternatives.tally_iff` → `Panini.Whole.VowelAlternatives.Short` → `Panini.Whole.VowelShort.Ground`
+
+**`twice_iff`**  The only repeated pronunciation is the short hiatus, from uñ plus the ordinary permission or from both shortening grounds.
+
+- [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.VowelAlternatives.twice_iff` → `Panini.Whole.VowelEdge.Domain`
+- [Panini.Whole.VowelShort](../Panini/Whole/VowelShort.lean)  `Panini.Whole.VowelAlternatives.twice_iff` → `_private.Panini.Whole.VowelAlternatives.0.Panini.Whole.VowelAlternatives.shared_two` → `Panini.Whole.VowelShort.Ground`
+
+## [VowelChain](../Panini/Whole/VowelChain.lean)
+
+**`exact`**  Terminal histories use the current exposed vowels and resolve any open eligible contact without a fuel cutoff.
+
+- [Panini.Whole.Ranked](../Panini/Whole/Ranked.lean)  `Panini.Whole.VowelChain.exact` → `Panini.Whole.Implements.exact_runs`
+- [Panini.Whole.VowelReader](../Panini/Whole/VowelReader.lean)  `Panini.Whole.VowelChain.exact` → `Panini.Whole.VowelChain.checked` → `Panini.Whole.VowelChain.moves_iff` → `Panini.Whole.VowelChain.License` → `Panini.Whole.VowelReader.request`
+
+## [VowelDual](../Panini/Whole/VowelDual.lean)
+
+**`run_iff`**  The realized final and the attached ending determine the second contact, with both Vedic histories retained.
+
+- [Panini.Whole.DualVowel](../Panini/Whole/DualVowel.lean)  `Panini.Whole.VowelDual.run_iff` → `Panini.Whole.DualVowel.Contact`
+- [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.VowelDual.run_iff` → `Panini.Whole.VowelEdge.History`
+
+**`boundary`**  The derivation supplies the word, its inflectional analysis and the earlier move which licenses protection.
+
+- [Panini.Certified.Opening](../Panini/Certified/Opening.lean)  `Panini.Whole.VowelDual.boundary` → `Panini.Certified.Opening.DualQuery`
+- [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.VowelDual.boundary` → `Panini.Whole.VowelEdge.Allows`
+
+**`runE_iff`**  Only direct dual e survives in hiatus. The same locative singular e undergoes pūrvarūpa or expansion.
+
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.VowelDual.runE_iff` → `Panini.Whole.VowelDual.analyses` → `Panini.Whole.Nominal.History`
+- [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.VowelDual.runE_iff` → `Panini.Whole.VowelEdge.History`
+
+## [VowelEdge](../Panini/Whole/VowelEdge.lean)
+
+**`exact`**  Complete pending edits while retaining separate predictions for every protected or shortened reading.
+
+- [Panini.Whole.VowelShort](../Panini/Whole/VowelShort.lean)  `Panini.Whole.VowelEdge.exact` → `Panini.Whole.VowelShort.Ground`
+- [Panini.Whole.WordContact](../Panini/Whole/WordContact.lean)  `Panini.Whole.VowelEdge.exact` → `Panini.Whole.WordContact.Action`
+
+## [VowelReader](../Panini/Whole/VowelReader.lean)
+
+**`inverse`**  Recover the possible original vowels while accounting for all licensed shortening options.
+
+- [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.VowelReader.inverse` → `Panini.Whole.VowelEdge.Allows`
+- [Panini.Whole.VowelShort](../Panini/Whole/VowelShort.lean)  `Panini.Whole.VowelReader.inverse` → `Panini.Whole.VowelEdge.Allows` → `Panini.Whole.VowelShort.Ground`
+
 ## [VowelScope](../Panini/Whole/VowelScope.lean)
 
 **`grant_iff`**  The same past reading supplies the two k-marked candidates whose roles separate their continuations.
@@ -32776,6 +32857,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.GradeLocus](../Panini/Certified/GradeLocus.lean)  `Panini.Whole.VowelScope.pitchInput` → `Panini.Whole.VowelScope.run` → `Panini.Whole.VowelScope.grammar` → `Panini.Whole.VowelScope.initial` → `Panini.Whole.VowelScope.edge` → `Panini.Whole.VowelScope.candidate` → `Panini.Certified.GradeLocus.afterMarker`
 - [Panini.Whole.PitchControl](../Panini/Whole/PitchControl.lean)  `Panini.Whole.VowelScope.pitchInput` → `Panini.Whole.PitchControl.Edge.trc`
+
+## [VowelShort](../Panini/Whole/VowelShort.lean)
+
+**`reasons_iff`**  The designation clauses and the joint liquid class determine which shortening grants reach a word boundary.
+
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.VowelShort.reasons_iff` → `Panini.Whole.ShortGrant.grants` → `Panini.Certified.Hiatus.angRun`
+- [Panini.Certified.Opening](../Panini/Certified/Opening.lean)  `Panini.Whole.VowelShort.reasons_iff` → `Panini.Whole.VowelShort.grants_iff` → `_private.Panini.Whole.VowelShort.0.Panini.Whole.VowelShort.different_iff` → `Panini.Certified.Opening.Pair`
 
 ## [VrddhiStem](../Panini/Whole/VrddhiStem.lean)
 
