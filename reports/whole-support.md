@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 970 selected theorems have paths to 3333 distinct local rule proofs among 3,983 catalog entries.
+The 1140 selected theorems have paths to 3925 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,17 +10,17 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 300 | 351 | 85.47% | 51 |
-| 2 | 249 | 268 | 92.91% | 19 |
-| 3 | 572 | 631 | 90.65% | 59 |
+| 1 | 342 | 351 | 97.44% | 9 |
+| 2 | 268 | 268 | 100.00% | 0 |
+| 3 | 631 | 631 | 100.00% | 0 |
 | 4 | 635 | 635 | 100.00% | 0 |
-| 5 | 457 | 555 | 82.34% | 98 |
-| 6 | 556 | 736 | 75.54% | 180 |
-| 7 | 326 | 438 | 74.43% | 112 |
-| 8 | 238 | 369 | 64.50% | 131 |
-| **All** | **3,333** | **3,983** | **83.68%** | **650** |
+| 5 | 555 | 555 | 100.00% | 0 |
+| 6 | 726 | 736 | 98.64% | 10 |
+| 7 | 419 | 438 | 95.66% | 19 |
+| 8 | 349 | 369 | 94.58% | 20 |
+| **All** | **3,925** | **3,983** | **98.54%** | **58** |
 
-The [remaining 650 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
+The [remaining 58 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -35,8 +35,8 @@ The [remaining 650 entries](whole-gaps.csv) already have local proofs. Each row 
 | 70% | 2,789 | 0 |
 | 75% | 2,988 | 0 |
 | 80% | 3,187 | 0 |
-| 90% | 3,585 | 252 |
-| 100% | 3,983 | 650 |
+| 90% | 3,585 | 0 |
+| 100% | 3,983 | 58 |
 
 ### Does the rest of the library already use a missing proof?
 
@@ -51,37 +51,37 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | 1.1 | 72 | 75 | 96.00% | 3 | 13 | [`DivEdge.alternatives`](../Panini/Whole/DivEdge.lean) |
-| 1.2 | 39 | 73 | 53.42% | 34 | 8 | [`AccentQuantity.new_low`](../Panini/Whole/AccentQuantity.lean) |
-| 1.3 | 86 | 93 | 92.47% | 7 | 33 | [`VerbVoiceSelection.simple_iff`](../Panini/Whole/VerbVoiceSelection.lean) |
-| 1.4 | 103 | 110 | 93.64% | 7 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
+| 1.2 | 73 | 73 | 100.00% | 0 | 18 | [`RetentionWindow.grade_iff`](../Panini/Whole/RetentionWindow.lean) |
+| 1.3 | 93 | 93 | 100.00% | 0 | 33 | [`VerbVoiceSelection.simple_iff`](../Panini/Whole/VerbVoiceSelection.lean) |
+| 1.4 | 104 | 110 | 94.55% | 6 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
 | 2.1 | 72 | 72 | 100.00% | 0 | 30 | [`CaseHead.exact_run`](../Panini/Whole/CaseHead.lean) |
 | 2.2 | 38 | 38 | 100.00% | 0 | 18 | [`CompoundJoinOrder.orders_iff`](../Panini/Whole/CompoundJoinOrder.lean) |
 | 2.3 | 73 | 73 | 100.00% | 0 | 18 | [`CellEvidence.bound`](../Panini/Whole/CellEvidenceRead.lean) |
-| 2.4 | 66 | 85 | 77.65% | 19 | 20 | [`CollectiveNumber.endings_iff`](../Panini/Whole/CollectiveNumber.lean) |
-| 3.1 | 122 | 150 | 81.33% | 28 | 24 | [`GerundiveBranch.derive_iff`](../Panini/Whole/GerundiveBranch.lean) |
-| 3.2 | 177 | 188 | 94.15% | 11 | 25 | [`CustomaryAgent.run_iff`](../Panini/Whole/CustomaryAgent.lean) |
-| 3.3 | 171 | 176 | 97.16% | 5 | 32 | [`EventGrants.sound_complete`](../Panini/Whole/EventGrants.lean) |
-| 3.4 | 102 | 117 | 87.18% | 15 | 12 | [`LeaveStem.sound_complete`](../Panini/Whole/LeaveStem.lean) |
+| 2.4 | 85 | 85 | 100.00% | 0 | 20 | [`CollectiveNumber.endings_iff`](../Panini/Whole/CollectiveNumber.lean) |
+| 3.1 | 150 | 150 | 100.00% | 0 | 25 | [`PastStemChoice.aorist_iff`](../Panini/Whole/PastStemChoice.lean) |
+| 3.2 | 188 | 188 | 100.00% | 0 | 25 | [`CustomaryAgent.run_iff`](../Panini/Whole/CustomaryAgent.lean) |
+| 3.3 | 176 | 176 | 100.00% | 0 | 32 | [`EventGrants.sound_complete`](../Panini/Whole/EventGrants.lean) |
+| 3.4 | 117 | 117 | 100.00% | 0 | 12 | [`LeaveStem.sound_complete`](../Panini/Whole/LeaveStem.lean) |
 | 4.1 | 178 | 178 | 100.00% | 0 | 29 | [`TradeDescent.succession_progress`](../Panini/Whole/TradeDescent.lean) |
 | 4.2 | 145 | 145 | 100.00% | 0 | 38 | [`SchoolFrontier.complete`](../Panini/Whole/SchoolFrontier.lean) |
 | 4.3 | 168 | 168 | 100.00% | 0 | 41 | [`BirthHome.complete`](../Panini/Whole/BirthHome.lean) |
 | 4.4 | 144 | 144 | 100.00% | 0 | 41 | [`SpecialWork.complete`](../Panini/Whole/SpecialWork.lean) |
-| 5.1 | 124 | 136 | 91.18% | 12 | 23 | [`DistanceFee.complete`](../Panini/Whole/DistanceFee.lean) |
-| 5.2 | 92 | 140 | 65.71% | 48 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
-| 5.3 | 104 | 119 | 87.39% | 15 | 21 | [`CaseChoice.complete`](../Panini/Whole/CaseChoice.lean) |
-| 5.4 | 137 | 160 | 85.62% | 23 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 164 | 223 | 73.54% | 59 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
-| 6.2 | 187 | 199 | 93.97% | 12 | 23 | [`FirstToneChoice.exact_run`](../Panini/Whole/FirstToneChoice.lean) |
-| 6.3 | 99 | 139 | 71.22% | 40 | 27 | [`LeftContact.complete`](../Panini/Whole/LeftContact.lean) |
-| 6.4 | 106 | 175 | 60.57% | 69 | 10 | [`TeacherNasal.sound_complete`](../Panini/Whole/TeacherNasal.lean) |
-| 7.1 | 67 | 103 | 65.05% | 36 | 8 | [`AugmentPlaces.Roots.nasal_iff`](../Panini/Whole/AugmentPlaces.lean) |
-| 7.2 | 110 | 118 | 93.22% | 8 | 44 | [`ItArbitration.participles_iff`](../Panini/Whole/ItArbitration.lean) |
-| 7.3 | 90 | 120 | 75.00% | 30 | 21 | [`DerivedGrade.complete`](../Panini/Whole/DerivedGrade.lean) |
-| 7.4 | 59 | 97 | 60.82% | 38 | 19 | [`EchoGrade.grades_iff`](../Panini/Whole/EchoGrade.lean) |
+| 5.1 | 136 | 136 | 100.00% | 0 | 23 | [`DistanceFee.complete`](../Panini/Whole/DistanceFee.lean) |
+| 5.2 | 140 | 140 | 100.00% | 0 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
+| 5.3 | 119 | 119 | 100.00% | 0 | 21 | [`CaseChoice.complete`](../Panini/Whole/CaseChoice.lean) |
+| 5.4 | 160 | 160 | 100.00% | 0 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
+| 6.1 | 213 | 223 | 95.52% | 10 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
+| 6.2 | 199 | 199 | 100.00% | 0 | 23 | [`FirstToneChoice.exact_run`](../Panini/Whole/FirstToneChoice.lean) |
+| 6.3 | 139 | 139 | 100.00% | 0 | 35 | [`StemJoining.contact_iff`](../Panini/Whole/StemJoining.lean) |
+| 6.4 | 175 | 175 | 100.00% | 0 | 12 | [`StemElisionChoice.medial_iff`](../Panini/Whole/StemElisionChoice.lean) |
+| 7.1 | 93 | 103 | 90.29% | 10 | 8 | [`AugmentPlaces.Roots.nasal_iff`](../Panini/Whole/AugmentPlaces.lean) |
+| 7.2 | 114 | 118 | 96.61% | 4 | 44 | [`ItArbitration.participles_iff`](../Panini/Whole/ItArbitration.lean) |
+| 7.3 | 120 | 120 | 100.00% | 0 | 21 | [`DerivedGrade.complete`](../Panini/Whole/DerivedGrade.lean) |
+| 7.4 | 92 | 97 | 94.85% | 5 | 26 | [`DoubledBase.desire_iff`](../Panini/Whole/DoubledBase.lean) |
 | 8.1 | 74 | 74 | 100.00% | 0 | 47 | [`AfterVerb.languages`](../Panini/Whole/GotraCensure.lean) |
-| 8.2 | 64 | 108 | 59.26% | 44 | 8 | [`Tied.covers`](../Panini/Whole/TiedChoices.lean) |
-| 8.3 | 59 | 119 | 49.58% | 60 | 11 | [`Approach.count`](../Panini/Whole/ApproachGrammar.lean) |
-| 8.4 | 41 | 68 | 60.29% | 27 | 4 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) |
+| 8.2 | 96 | 108 | 88.89% | 12 | 21 | [`FinalChoice.sound_complete`](../Panini/Whole/FinalChoice.lean) |
+| 8.3 | 111 | 119 | 93.28% | 8 | 12 | [`RetroflexDomain.run_iff`](../Panini/Whole/RetroflexDomain.lean) |
+| 8.4 | 68 | 68 | 100.00% | 0 | 24 | [`ClusterWindow.surface_iff`](../Panini/Whole/ClusterWindow.lean) |
 
 ## Which individual results draw on all eight chapters?
 
@@ -1072,6 +1072,176 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Derive joined spans after first-member substitutions, quantity changes and the optional day allomorph, testing the resulting vowel junction. | [`LeftContact.complete`](../Panini/Whole/LeftContact.lean) | 29 |
 | Resolve the sah and vah o grade and the Vedic whole forms only after deleting the first internal ḍh. | [`LeftContact.reduced_iff`](../Panini/Whole/LeftContact.lean) | 4 |
 | Track stem accents through weak and genitive endings or matup, jhal prohibitions, lexical cancellation and passage-specific retention. | [`LexicalPitchShift.run_iff`](../Panini/Whole/LexicalPitchShift.lean) | 16 |
+| Resolve direct niṣṭhā alternatives, prohibitions and fixed lexical stems after recognition, with c to k before the suffix edit and dt to tt afterward | [`FinalChoice.sound_complete`](../Panini/Whole/FinalChoice.lean) | 23 |
+| Feed the surviving affix onset through reduplicated dadh, five h treatments and the remaining dental or s junction | [`FinalChoice.Suffix.contact_iff`](../Panini/Whole/FinalChoice.lean) | 11 |
+| Resolve the two naś or overlapping m grants, voice the resulting final where required and inspect the updated root span for length | [`FinalChoice.Edge.path_iff`](../Panini/Whole/FinalChoice.lean) | 8 |
+| Recover the selected feminine derivation and its exposed body from lexical testimony, root markers and referent-linked illness observations | [`AttestedFeminine.forms_iff`](../Panini/Whole/AttestedFeminine.lean) | 6 |
+| Determine exactly when a prior feminine output persists after either citation collection grows | [`AttestedFeminine.survives`](../Panini/Whole/AttestedFeminine.lean) | 6 |
+| Recover the disease stem in ikā exactly when one normalized citation supports the name, role and illness of its head | [`AttestedFeminine.illness_stem`](../Panini/Whole/AttestedFeminine.lean) | 9 |
+| Characterize bhidā and chidā against bhitti and chitti by the gloss and head relation of an actual dictionary citation | [`AttestedFeminine.dental_stems`](../Panini/Whole/AttestedFeminine.lean) | 9 |
+| Derive denotation-sensitive choices for past jan compounds, pressing, sacrifice and aging alongside niṣṭhā. | [`VoiceTense.nominals_iff`](../Panini/Whole/VoiceTense.lean) | 11 |
+| Recover the narrative source and paired base and ending through optional vid and brū replacement and the ordinary past fallback. | [`VoiceTense.tell_iff`](../Panini/Whole/VoiceTense.lean) | 10 |
+| Select the iṭ-sensitive past participle or a separately licensed narrative tense for iṇ, negated aś and anu-vac. | [`VoiceTense.expressions_iff`](../Panini/Whole/VoiceTense.lean) | 7 |
+| Derive the six speaker slots in loṭ and ordinary liṅ through body replacement, augmentation and marker assignment. | [`VoiceTense.utter_iff`](../Panini/Whole/VoiceTense.lean) | 11 |
+| Compute lexical pitch, resolve gati and optional retention, and route compound placements to their inherited vowel positions. | [`CompoundTonePass.exact_run`](../Panini/Whole/CompoundTonePass.lean) | 21 |
+| Resolve liquid reduction, perfect length and nuṭ, ślu and san changes and lexical caṅ precedence on the selected copy | [`DoubledBase.sound_complete`](../Panini/Whole/DoubledBase.lean) | 29 |
+| Enumerate the k-marked nasal and liquid augment options and realize the copy under their length veto | [`DoubledBase.intensive_iff`](../Panini/Whole/DoubledBase.lean) | 6 |
+| Resolve root vowel alternatives before san and feed actual copy loss to final s replacement while retaining the declined guṇa route | [`DoubledBase.desire_iff`](../Panini/Whole/DoubledBase.lean) | 35 |
+| Vocalize dyut, svāpi and perfect vyath inside the actual earlier span before consonant loss | [`DoubledBase.glides_iff`](../Panini/Whole/DoubledBase.lean) | 11 |
+| Derive the cited Vedic perfect from the actual copied su and the preserved second occurrence | [`DoubledBase.cited_iff`](../Panini/Whole/DoubledBase.lean) | 7 |
+| Resolve cli in the original or transferred finite slot with optional withdrawals, local vetoes and attested ām pairs | [`PastStemChoice.aorist_iff`](../Panini/Whole/PastStemChoice.lean) | 25 |
+| Compute the ordinary sign including yas alternatives, final v replacement and imperative śnā substitution before excluding every usual choice from Vedic exchange | [`PastStemChoice.Variation.readings_iff`](../Panini/Whole/PastStemChoice.lean) | 9 |
+| Continue a no-sip leṭ reading to a class sign only with matching sārvadhātuka evidence on that same reading | [`PastStemChoice.LetStudy.results_iff`](../Panini/Whole/PastStemChoice.lean) | 10 |
+| From matched bearer evidence select the special possessive stems, require kuk on its disease branch and derive their masculine nominatives at pause | [`PropertyHolder.run_iff`](../Panini/Whole/PropertyHolder.lean) | 16 |
+| Compare the complete set of regular first-member choices with same-pair evidence and exclude each ordinary join from the received class | [`StemJoining.run_iff`](../Panini/Whole/StemJoining.lean) | 35 |
+| Use the surviving vowel length of a compound member or an adjacent verse unit to decide whether tuk before ch may be omitted | [`StemJoining.contact_iff`](../Panini/Whole/StemJoining.lean) | 38 |
+| Recover all present and retrospective uṇādi analyses after checking fixed stems and independent ordinary explanations for each residual name | [`ContextualGrants.run_iff`](../Panini/Whole/ContextualGrants.lean) | 9 |
+| Retain the independently established derivation and identify exactly which gami-series words permit a new future suffix reading | [`ContextualGrants.future_iff`](../Panini/Whole/ContextualGrants.lean) | 10 |
+| Recover both Vedic lexical sources and the regional and spatial ktvā alternatives with exactly their sup deletion effects. | [`BeforeAction.analysis_iff`](../Panini/Whole/BeforeAction.lean) | 9 |
+| After regional deferral enforce same-agent priority and the yad veto, then recover both school readings of the linked imperfect. | [`BeforeAction.resume_iff`](../Panini/Whole/BeforeAction.lean) | 10 |
+| Resolve one case ending against lexical exceptions and usage, then inspect the exposed vowel and the new stem penult | [`CompoundBoundaryCase.exact_run`](../Panini/Whole/CompoundBoundaryCase.lean) | 26 |
+| Resolve the two grounds for retaining nañ, the placement of āduk and nuṭ, and the same outer stem length test | [`CompoundBoundaryCase.negative_iff`](../Panini/Whole/CompoundBoundaryCase.lean) | 4 |
+| Separate initial loss from later prospective loss and retention of the young descendant suffix without erasing the inner formation | [`AlternatingHost.Family.youth_iff`](../Panini/Whole/AlternatingHost.lean) | 6 |
+| A present gotra layer survives the gopavana exception or later vowel veto, otherwise a special residue takes precedence over plain deletion | [`AlternatingHost.Family.resolve_iff`](../Panini/Whole/AlternatingHost.lean) | 7 |
+| Distinguish motion and study and immediate versus intervening suffixes before testing the origin and marker conditions for ṅit | [`AlternatingHost.Three.transfers`](../Panini/Whole/AlternatingHost.lean) | 8 |
+| Recover which of cli or sic was lost, or whether sic survives, including the middle singular option and occupied-slot rejection | [`AlternatingHost.Aorist.histories`](../Panini/Whole/AlternatingHost.lean) | 4 |
+| Classify the intended nonpersonal suffix and recover the precise ghañ and ap environments of the marked substitution for ad | [`AlternatingHost.Eating.noun_iff`](../Panini/Whole/AlternatingHost.lean) | 2 |
+| Recover normalized Vedic ad, ghs or ghas and distinguish protection of the penultimate from ordinary substitution | [`AlternatingHost.Eating.readings_iff`](../Panini/Whole/AlternatingHost.lean) | 2 |
+| Recover exactly the two śap reversals at a cited Vedic locus from the class defaults and the presence or absence of a copy | [`AlternatingHost.Theme.reversals`](../Panini/Whole/AlternatingHost.lean) | 4 |
+| Check nominal and adverbial suffix identity and discourse before selecting low a or ena and the suffix accent instruction | [`AlternatingHost.Mention.instructions`](../Panini/Whole/AlternatingHost.lean) | 6 |
+| Recover the successive long vowel, lowering and nasal steps or weak loss for three in-stems from case and number | [`PronounEnding.in_iff`](../Panini/Whole/PronounEnding.lean) | 6 |
+| Invert non-neuter stem substitutions and recover precisely the case rows compatible with the cardinal and the discourse acts | [`PronounEnding.recover_iff`](../Panini/Whole/PronounEnding.lean) | 9 |
+| Test the kroṣṭu transfer, its accent, the nuṭ exclusion and the subsequent masculine nominative edit | [`PronounEnding.jackal_iff`](../Panini/Whole/PronounEnding.lean) | 6 |
+| Derive short-a obliques and āp duals with the original affix history through lengthening or vowel merger | [`PronounEnding.AFinal.derive_iff`](../Panini/Whole/PronounEnding.lean) | 11 |
+| Distinguish original jas from current su and derive the three stem stages and joined Vedic panthās | [`PronounEnding.road_iff`](../Panini/Whole/PronounEnding.lean) | 8 |
+| Resolve the ordinary or attested instrumental plural and distinguish joint ai from stem e before retained bhis | [`PronounEnding.Instrument.forms_iff`](../Panini/Whole/PronounEnding.lean) | 5 |
+| Resolve ruṭ on a live at outcome by lexical class or Vedic evidence and reconstruct the entire pre-contraction word | [`PronounEnding.Vid.forms_iff`](../Panini/Whole/PronounEnding.lean) | 5 |
+| Preserve finite and middle choices while opening optional vasu only after laṭ supplies śatṛ of vid in the knowledge sense | [`PronounEnding.Vid.choices_iff`](../Panini/Whole/PronounEnding.lean) | 5 |
+| Select both active perfect ṇal cells and recover both speaker forms against obligatory lengthening for the third person | [`PronounEnding.PerfectA.outputs_eq`](../Panini/Whole/PronounEnding.lean) | 3 |
+| Identify the ir intermediate and its lengthened outcome when ṝ is penultimate under a consonant | [`PronounEnding.LiquidSite.internal_iff`](../Panini/Whole/PronounEnding.lean) | 2 |
+| Recover witnessed Vedic ur or suspension before short i and realize r on the suspended branch | [`PronounEnding.LiquidSite.beforeI_iff`](../Panini/Whole/PronounEnding.lean) | 2 |
+| Select the glide or expansion at one analyzed boundary, including Vedic doublets and the verbal cluster veto | [`StemElisionChoice.glide_iff`](../Panini/Whole/StemElisionChoice.lean) | 6 |
+| Generate the penultimate losses and replacements from visible affixes, including both branches after a successful mit shortening | [`StemElisionChoice.medial_iff`](../Panini/Whole/StemElisionChoice.lean) | 13 |
+| Derive the two nasal endings from shortened hlād and exclude intervening material | [`StemElisionChoice.nasal_iff`](../Panini/Whole/StemElisionChoice.lean) | 2 |
+| Choose all final vowel replacements after marker assignment, respecting lexical exceptions, hi and the y onset | [`StemElisionChoice.final_iff`](../Panini/Whole/StemElisionChoice.lean) | 8 |
+| Recompute the final u site after the weak grade and retain the graded stem only outside the three loss onsets | [`StemElisionChoice.karoti_iff`](../Panini/Whole/StemElisionChoice.lean) | 4 |
+| Compute bha from the marked suP and strong status before choosing vocalization, root loss or the instrumental mantra change | [`StemElisionChoice.oblique_iff`](../Panini/Whole/StemElisionChoice.lean) | 7 |
+| Check the actual final an and retain it before aṇ precisely outside the ṣ, han and dhṛtarājan exception | [`StemElisionChoice.before_iff`](../Panini/Whole/StemElisionChoice.lean) | 3 |
+| Compare emergence with possession, distinguish conventional names and lengthen only at a licensed valac junction | [`PossessionOrder.results_iff`](../Panini/Whole/PossessionOrder.lean) | 13 |
+| Recover normalized quotations from a marked or elided affix after both lexical exceptions to the lesson option | [`PossessionOrder.Text.recover_iff`](../Panini/Whole/PossessionOrder.lean) | 4 |
+| Recover common bearers of observed labels with the same event, reference day, directed relations and witness exclusion | [`PossessionOrder.People.identify_iff`](../Panini/Whole/PossessionOrder.lean) | 9 |
+| Resolve the source cases of a proposed designation and retain the uncommitted name of a sense organ | [`PossessionOrder.Explanation.names_iff`](../Panini/Whole/PossessionOrder.lean) | 4 |
+| Resolve the ordinary perfect veto against independent obligatory and optional grants with coupled copy loss. | [`FinalStemPass.perfect_iff`](../Panini/Whole/FinalStemPass.lean) | 7 |
+| Carry case and number through the two su occurrences and the negative exception to the marked arvan result. | [`FinalStemPass.horse_iff`](../Panini/Whole/FinalStemPass.lean) | 2 |
+| Compose affix y deletion and final vowel loss or grade on the same unedited boundary, resolving ḍha before ordinary guṇa. | [`FinalStemPass.junction_iff`](../Panini/Whole/FinalStemPass.lean) | 6 |
+| Derive the augmented base including internal edits and recover all surviving stems with luk of inner cha. | [`FinalStemPass.luk_iff`](../Panini/Whole/FinalStemPass.lean) | 2 |
+| Resolve whole ṭi loss against the three -in protections and the ukṣan exception to -an retention. | [`FinalStemPass.afterN_iff`](../Panini/Whole/FinalStemPass.lean) | 6 |
+| Select the vowel-initial degree suffix and realize both Vedic stems of ṛju before it. | [`FinalStemPass.rju_iff`](../Panini/Whole/FinalStemPass.lean) | 6 |
+| Recover all fixed formations from a stem with optional local accent evidence and optional inclusion of Vedic citations. | [`FinalStemPass.readBack_iff`](../Panini/Whole/FinalStemPass.lean) | 2 |
+| Recover the exact right member at prefix, compound and derivative s boundaries and check the agreement of five fixed stems with contact assimilation | [`RetroflexDomain.run_iff`](../Panini/Whole/RetroflexDomain.lean) | 15 |
+| Determine the s and dh of sīdhvam from the visible edge and the contact before any iṭ, including velars and interveners | [`RetroflexDomain.ending_iff`](../Panini/Whole/RetroflexDomain.lean) | 3 |
+| Derive bahuvrīhi endings with the special sakthi option, obligatory feminine pāda result and the residual kap test on actual proposals. | [`CompoundTailsChoice.select_iff`](../Panini/Whole/CompoundTailsChoice.lean) | 17 |
+| Derive the stipulated ac forms and distinguish short-a avyayībhāvas at the outer nominative ending. | [`CompoundTailsChoice.ac_iff`](../Panini/Whole/CompoundTailsChoice.lean) | 6 |
+| Recover the witnessed dvidaṇḍi alternatives and prove outer nominative luk for every one, including bāhu. | [`CompoundTailsChoice.ic_iff`](../Panini/Whole/CompoundTailsChoice.lean) | 4 |
+| Resolve exchange, lexical grants and agent benefit at the counted slot, then apply the marked liṭ tables and ordinary exceptions. | [`InheritedVoice.sound_complete`](../Panini/Whole/InheritedVoice.lean) | 25 |
+| Recover the body, class and preliminary marker from the fixed forms, strengthened ṇyat and two agent grants | [`FixedKrtya.derive_iff`](../Panini/Whole/FixedKrtya.lean) | 12 |
+| Derive the blessing, check one Vedic reading and replace the live agent marker by aṅ at the seven roots | [`FixedKrtya.ang_iff`](../Panini/Whole/FixedKrtya.lean) | 5 |
+| Compare the live present marker with the blocked ciṇ of tap after object treatment transfers to the agent | [`FixedKrtya.treatment_iff`](../Panini/Whole/FixedKrtya.lean) | 7 |
+| Invert every fixed Vedic stem through the four marked or unmarked sources of audible ya | [`FixedKrtya.vedic_iff`](../Panini/Whole/FixedKrtya.lean) | 6 |
+| Recover precisely the whole dental and retroflex readings after lexical priority, root history and word boundaries | [`ClusterWindow.surface_iff`](../Panini/Whole/ClusterWindow.lean) | 24 |
+| Recover the two simultaneous changes from the copy owner and a split of the actual root tail | [`ClusterWindow.joint_iff`](../Panini/Whole/ClusterWindow.lean) | 1 |
+| Distinct referents decide the plural override and the resulting adas ending controls hiatus at the next word | [`ReplyContact.adas_contact_iff`](../Panini/Whole/ReplyContact.lean) | 4 |
+| Match the speakers and identity of a greeting and retain both the pitch options and their different vowel contacts | [`ReplyContact.reply_contact_iff`](../Panini/Whole/ReplyContact.lean) | 2 |
+| Recover the selected khañ base and completed stem from site history, distance, reduction, membership, steps or milk source | [`NominalCounts.forms_iff`](../Panini/Whole/NominalCounts.lean) | 9 |
+| Select among root, ripening, fame and work and recover the exposed affix and surviving base | [`NominalCounts.boundaries_iff`](../Panini/Whole/NominalCounts.lean) | 6 |
+| Distinguish the Vedic suffix alternatives, three stem augments and both shortened catur forms by their exact boundaries | [`NominalCounts.verify_iff`](../Panini/Whole/NominalCounts.lean) | 8 |
+| Derive the vatup history and numeral designation before placing ithuk on the corresponding amount stem | [`NominalCounts.chain_iff`](../Panini/Whole/NominalCounts.lean) | 10 |
+| Resolve numeral nām and strong accusatives before preserving the nigama option after ṣ | [`StemQuantity.nominal_iff`](../Panini/Whole/StemQuantity.lean) | 6 |
+| Resolve tan optionality and specific fusion or deletion before general final substitution with the audible ending | [`StemQuantity.verbal_iff`](../Panini/Whole/StemQuantity.lean) | 4 |
+| A licensed direct place name refutes the necessity of its proposed motivation exactly when no predicting usage fits the attestations | [`UsageEvidence.challenged_iff`](../Panini/Whole/UsageEvidence.lean) | 27 |
+| Check actual evidence after both withdrawals while keeping unrelated grammatical requirements live | [`UsageEvidence.supported_iff`](../Panini/Whole/UsageEvidence.lean) | 2 |
+| A maximal main-use pronoun keeps exactly the technical ending counted over the full joint reference | [`UsageEvidence.pronouns_iff`](../Panini/Whole/UsageEvidence.lean) | 3 |
+| Enumerate kin options, feminine senior treatment and the herd exception with the whole group's technical ending | [`UsageEvidence.retain_iff`](../Panini/Whole/UsageEvidence.lean) | 7 |
+| The short i exception preserves the actual pre-final span and preempts general feminine deletion under taddhita-luk | [`UsageEvidence.edited_iff`](../Panini/Whole/UsageEvidence.lean) | 2 |
+| Resolve both optional k readings against the seṭ ktvā default and the compulsory pūṅ prohibition at one affix | [`UsageEvidence.statuses_iff`](../Panini/Whole/UsageEvidence.lean) | 4 |
+| Check a full timed performance and resolve ritual or distant delivery before local post-svarita leveling and pre-peak lowering | [`DurationWindow.performance_iff`](../Panini/Whole/DurationWindow.lean) | 8 |
+| Test a named vowel replacement against the measured duration and the timing of the complete performance at that focus | [`DurationWindow.retimed_iff`](../Panini/Whole/DurationWindow.lean) | 10 |
+| Identify the exposed final vowel of a timed utterance after the loss of apṛkta nominative su | [`DurationWindow.atRest_iff`](../Panini/Whole/DurationWindow.lean) | 11 |
+| Recover the entire precondition for a locally level feminine final after nominative loss at the actual rest | [`DurationWindow.final_level_iff`](../Panini/Whole/DurationWindow.lean) | 11 |
+| Resolve lexical grounds of censure, former property or possession, praise and approximation with same-sense masculine replacement, inhibition and reassertion. | [`ComparedForms.describe_iff`](../Panini/Whole/ComparedForms.lean) | 9 |
+| Distinguish action comparison from a genitive state or activity, retain the ordinary pair with lexical and structural grants, and derive the exposed suffix and bha status. | [`ComparedForms.results_iff`](../Panini/Whole/ComparedForms.lean) | 13 |
+| Transfer actual time proposals through gift and obligation readings and distinguish exposed ika from the replacement for a momentary lifespan. | [`ComparedForms.timeForms_iff`](../Panini/Whole/ComparedForms.lean) | 10 |
+| Realize both surviving astāti bases, separate asi, keep both sources of eka deletion and establish exactly which nominal readings keep the following sup. | [`ComparedForms.conclude_iff`](../Panini/Whole/ComparedForms.lean) | 15 |
+| Check the implicit grade against the actual revised root and all surviving marker assignments. | [`RetentionWindow.grade_iff`](../Panini/Whole/RetentionWindow.lean) | 20 |
+| Recover exactly the stems of gam and yam before sic, distinguishing optional kit from actual final nasal loss. | [`RetentionWindow.stems_iff`](../Panini/Whole/RetentionWindow.lean) | 4 |
+| Recover the possible head numbers from a technical suP and observed agreement, including the mandatory stellar dual. | [`RetentionWindow.readings_iff`](../Panini/Whole/RetentionWindow.lean) | 9 |
+| Distinguish vocative ru from all contact sources and realize exactly the obligatory and optional nasal treatments plus licensed retention | [`SibilantDomain.sound_complete`](../Panini/Whole/SibilantDomain.lean) | 12 |
+| Determine which side owns s and realize the following t or th from the available dental and retroflex readings | [`SibilantDomain.windows_iff`](../Panini/Whole/SibilantDomain.lean) | 10 |
+| From a visible final phone resolve the Vedic visarga option against the obligatory kṛ and ablative pari cases | [`SibilantDomain.recite_iff`](../Panini/Whole/SibilantDomain.lean) | 4 |
+| Compare ritual and discourse proposals and recover exactly which readings permit a split or glide at the word edge. | [`WordEdgeOrder.complete`](../Panini/Whole/WordEdgeOrder.lean) | 16 |
+| Select sic or caṅ and test svapādi and agentive yak, then resolve the resulting accents with or without a licensed preceding ṇamul action. | [`VerbalPitchShift.run_iff`](../Panini/Whole/VerbalPitchShift.lean) | 57 |
+| Resolve fixed noun formation, gerund and worship vetoes, optional n and regular or lexical loss at the same cut | [`StemShift.penultimate_iff`](../Panini/Whole/StemShift.lean) | 10 |
+| Resolve competing final nasal deletion, retention and ā replacement while preserving all san plus ktic outputs | [`StemShift.nasal_iff`](../Panini/Whole/StemShift.lean) | 7 |
+| Intersect the inherited ārdhadhātuka requirement with suffix designation and the marker veto on rearranging bhrasj | [`StemShift.roast_iff`](../Panini/Whole/StemShift.lean) | 3 |
+| Resolve whole ya versus final a loss, retaining both ky outcomes and excluding a mere substring from whole deletion | [`StemShift.ya_iff`](../Panini/Whole/StemShift.lean) | 3 |
+| Resolve ay against ṇi deletion with the opposite iṭ condition on niṣṭhā | [`StemShift.ni_iff`](../Panini/Whole/StemShift.lean) | 3 |
+| The lyap veto removes ghvādi ī while meṅ restores short i as an alternative to ā | [`StemShift.long_iff`](../Panini/Whole/StemShift.lean) | 3 |
+| Resolve aṭ, āṭ, prohibitive māṅ and both evidence-dependent Vedic exceptions with exact accent locations | [`StemShift.past_iff`](../Panini/Whole/StemShift.lean) | 5 |
+| Hide the change of ire from ā deletion but retain the cited ending in the completed perfect boundary | [`StemShift.perfect_iff`](../Panini/Whole/StemShift.lean) | 3 |
+| Compute the two sides of the boundary after yuṭ and yaṇ and rule out simultaneous insertion and glide substitution | [`StemShift.yut_iff`](../Panini/Whole/StemShift.lean) | 3 |
+| Infer exactly which iṭ length can follow each treatment of grah before the four formatives | [`StemShift.grah_iff`](../Panini/Whole/StemShift.lean) | 3 |
+| Decide between iy or uv on the copy and contraction of the exposed homogeneous pair | [`StemShift.copy_iff`](../Panini/Whole/StemShift.lean) | 2 |
+| Resolve the lexical iṇ override and accusative strī options against ordinary iy and uv | [`StemShift.outside_iff`](../Panini/Whole/StemShift.lean) | 4 |
+| Carry both strī branches through ordinary am coalescence to the two complete endings | [`StemShift.woman_am_iff`](../Panini/Whole/StemShift.lean) | 5 |
+| Keep the short a of jan and vadh where required, then replace the final of han on the actual surviving stem. | [`GradeBoundaries.root_iff`](../Panini/Whole/GradeBoundaries.lean) | 3 |
+| Only an unaugmented lī has the final vowel needed for vṛddhi, while lā keeps the puk alternative. | [`GradeBoundaries.melt_iff`](../Panini/Whole/GradeBoundaries.lean) | 3 |
+| Preserve an ak-loss or marked penult, with both retention and shortening for the seven listed roots. | [`GradeBoundaries.ordinary_iff`](../Panini/Whole/GradeBoundaries.lean) | 3 |
+| Retain the independently selected ir, ar or ār only outside the Vedic restriction on short ṛ. | [`GradeBoundaries.liquid_iff`](../Panini/Whole/GradeBoundaries.lean) | 2 |
+| Select yuk or puk before the caṅ operations on drinking pā, sthā and ghrā, keeping the paired change of pā atomic. | [`GradeBoundaries.specialCan_iff`](../Panini/Whole/GradeBoundaries.lean) | 6 |
+| Derive digye from protective deṅ, suppression of copying and the eś ending of the middle perfect. | [`GradeBoundaries.digye_iff`](../Panini/Whole/GradeBoundaries.lean) | 4 |
+| Compute the e or o expansion before jas and preserve the Vedic branch with a simple glide. | [`GradeBoundaries.plural_iff`](../Panini/Whole/GradeBoundaries.lean) | 3 |
+| Distinguish lexical ā from āp under the kap prohibition and the optional return of shortening. | [`GradeBoundaries.beforeKa_iff`](../Panini/Whole/GradeBoundaries.lean) | 3 |
+| Preserve a at the āp contact by the pronoun identity even after a nominative dental has become s. | [`GradeBoundaries.preK_iff`](../Panini/Whole/GradeBoundaries.lean) | 3 |
+| Compute nominative singular idam with or without akac, distinguishing neuter luk from the two genders that retain m under live su. | [`GradeBoundaries.idam_iff`](../Panini/Whole/GradeBoundaries.lean) | 4 |
+| Compute the actual augmented ending before deciding between internal insertion, au, guṇa and retention. | [`GradeBoundaries.Live.complete`](../Panini/Whole/GradeBoundaries.lean) | 10 |
+| Characterize every distinct pronunciation through dental contact, optional copying, visible cluster loss and the final vowel operations. | [`FinalWindow.surfaces_iff`](../Panini/Whole/FinalWindow.lean) | 20 |
+| Resolve the Vedic list against ordinary kta from a ktvā comparison, tṛc quantity and marker-free śap-tip | [`RestrictedIt.forms_iff`](../Panini/Whole/RestrictedIt.lean) | 38 |
+| Characterize the sole new śap-tip form obtainable from an additional matching Vedic record | [`RestrictedIt.new_report_iff`](../Panini/Whole/RestrictedIt.lean) | 38 |
+| Reconstruct the Vedic varūtrī illustration independently from the resolved agent stem, ṅīp and the joined vowel contact | [`RestrictedIt.illustrate_iff`](../Panini/Whole/RestrictedIt.lean) | 40 |
+| Extent selects the two particle derivatives and determines their spellings before bh. | [`ParticleTime.particles_iff`](../Panini/Whole/ParticleTime.lean) | 26 |
+| All fourteen calendar words before bh with the locative, period and stem restrictions. | [`ParticleTime.calendar_iff`](../Panini/Whole/ParticleTime.lean) | 26 |
+| The two incoming tasi sources, surviving phrase and vibhakti status of the effective affix. | [`ParticleTime.incoming_iff`](../Panini/Whole/ParticleTime.lean) | 4 |
+| Only an actual fifth-case tasi grant can yield ato via replacement on etad before bh. | [`ParticleTime.etadFromTasi_iff`](../Panini/Whole/ParticleTime.lean) | 30 |
+| Derive both eligible bhavat constructions from the case, the pronoun and the register-specific normalized evidence. | [`ParticleTime.phrases_iff`](../Panini/Whole/ParticleTime.lean) | 32 |
+| Resolve fixed stems, lexical and modal vetoes and prior substitution before realizing final c and j | [`RootGradeOrder.Final.stems_iff`](../Panini/Whole/RootGradeOrder.lean) | 14 |
+| License the copy vowel and the second onset separately from one history, preserving optional ci | [`RootGradeOrder.Repeated.words_iff`](../Panini/Whole/RootGradeOrder.lean) | 6 |
+| Reduce the original copy and recover only the supported Vedic ślu spellings at this locus | [`RootGradeOrder.Verse.spellings_iff`](../Panini/Whole/RootGradeOrder.lean) | 2 |
+| Compute ksa, ks or zero from the cli analysis, pada and effective onset | [`RootGradeOrder.Aorist.residue_iff`](../Panini/Whole/RootGradeOrder.lean) | 3 |
+| Distinguish optional loss for ghu at leṭ, obligatory loss of o at śyan and unchanged stems | [`RootGradeOrder.Losses.options_iff`](../Panini/Whole/RootGradeOrder.lean) | 3 |
+| Resolve class signs and their vowel effects, with the śyan and śap alternatives and the yak contrast | [`RootGradeOrder.Signs.run_iff`](../Panini/Whole/RootGradeOrder.lean) | 9 |
+| Resolve the lyap bars, lexical ā and protected lengthened pari alternative | [`LexicalAlternants.gerunds_iff`](../Panini/Whole/LexicalAlternants.lean) | 8 |
+| Derive the lyap domain of obligatory and optional prospective ā | [`LexicalAlternants.prospects_iff`](../Panini/Whole/LexicalAlternants.lean) | 3 |
+| Recover both weaving histories and the two kit codas from the direct ending | [`LexicalAlternants.weave_iff`](../Panini/Whole/LexicalAlternants.lean) | 5 |
+| Resolve the vyeñ perfect block on the root while the copy still vocalises | [`LexicalAlternants.cover_iff`](../Panini/Whole/LexicalAlternants.lean) | 4 |
+| Distinguish optional internal and final ā by the following p augment | [`LexicalAlternants.grades_iff`](../Panini/Whole/LexicalAlternants.lean) | 5 |
+| Track cited hveñ through initial ś, vocalisation and both Vedic continuations | [`LexicalAlternants.invocations_iff`](../Panini/Whole/LexicalAlternants.lean) | 2 |
+| Separate mandatory and optional am and carry the inserted vowel through yaṇ | [`LexicalAlternants.augmented_iff`](../Panini/Whole/LexicalAlternants.lean) | 3 |
+| Distinguish the Vedic lexical addition from substitutions of śiras and the hair option | [`LexicalAlternants.heads_iff`](../Panini/Whole/LexicalAlternants.lean) | 3 |
+| Keep both weak stems and test ending accent on just the first six replacements | [`LexicalAlternants.weakAccents_iff`](../Panini/Whole/LexicalAlternants.lean) | 2 |
+| Carry distributive, fine and gift options through vun replacement, bha and final pād shortening, preserving the phrase | [`MinorExtensions.allot_iff`](../Panini/Whole/MinorExtensions.lean) | 5 |
+| Derive collective alternatives for keśa and aśva and borrow only matching affixes in plural abundance alongside mayaṭ and the phrase | [`MinorExtensions.extend_iff`](../Panini/Whole/MinorExtensions.lean) | 3 |
+| Recover lexical and diminutive grants with their source, phrase option and accent on the surviving vowels after ṭh replacement | [`MinorExtensions.run_iff`](../Panini/Whole/MinorExtensions.lean) | 10 |
+| Determine the root before copying, retain the joint śvi choices, construct the effective host and reduce its first occurrence. | [`CopyInstructions.derive_iff`](../Panini/Whole/CopyInstructions.lean) | 22 |
+| Check Vedic length on the actual first occurrence after ordinary reduction and exclude already regular forms. | [`CopyInstructions.observed_iff`](../Panini/Whole/CopyInstructions.lean) | 13 |
+| Carry the focused y replacement through absorption of ā and lengthening of the newly exposed i. | [`CopyInstructions.compounds_iff`](../Panini/Whole/CopyInstructions.lean) | 4 |
+| Carry the past suffix choices to niṣṭhā changes, distinguish cooking roots and preserve overlapping śyai alternatives. | [`CopyInstructions.participles_iff`](../Panini/Whole/CopyInstructions.lean) | 9 |
+| Carry particle ru through both articulations of y and suppress light retention at consonants. | [`SoundContactSites.calls_iff`](../Panini/Whole/SoundContactSites.lean) | 4 |
+| Resolve the sam block and h alternatives against ordinary anusvāra without feeding late v back to final m. | [`SoundContactSites.nasal_iff`](../Panini/Whole/SoundContactSites.lean) | 5 |
+| Resolve the suffix override and recover the licensed stop contacts from compound structure, syntactic arcs and Vedic case history. | [`SoundContactSites.special_iff`](../Panini/Whole/SoundContactSites.lean) | 7 |
+| Infer the ch option from the actual new word-final stop supplied before ś. | [`SoundContactSites.expansion_iff`](../Panini/Whole/SoundContactSites.lean) | 2 |
+| Carry the stanbh, svan and three-prefix prescriptions through the inherited operation and right-hand place change. | [`SoundContactSites.Right.verbal_iff`](../Panini/Whole/SoundContactSites.lean) | 6 |
+| Realize the enumerated lexical pairs through the inherited ṣ and the adjacent retroflex contact. | [`SoundContactSites.Right.compounds_iff`](../Panini/Whole/SoundContactSites.lean) | 3 |
+| Recover the governing class and resolve the san restriction and lexical sah grant against the general Vedic option. | [`SoundContactSites.Hymn.variants_iff`](../Panini/Whole/SoundContactSites.lean) | 4 |
 
 ## What the numbers mean
 
