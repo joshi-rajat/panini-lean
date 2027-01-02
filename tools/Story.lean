@@ -1,3 +1,4 @@
+import Panini.Whole.DeclRiverScope
 import Panini.Whole.DeclLastActor
 import Panini.Whole.DeclOne
 
@@ -81,16 +82,27 @@ private def checkNumbers : IO Unit := do
   unless lastActors 4 == [(7,8,9),(7,9,8)] && lastActors 7 == [] do
     throw (IO.userError "Incorrect dual reversal or observer exclusion")
 
+private def checkScope : IO Unit := do
+  for sight in [false,true] do
+    for last in [false,true] do
+      let x : DeclRiverScope.Policy := ⟨sight,last⟩
+      let a := DeclRiverScope.replies x
+      let b := DeclRiverScope.read x DeclRiverScope.conventional
+        DeclRiverScope.swapped DeclRiverScope.other
+      unless a == (sight && last,last) && b.length == 2 do
+        throw (IO.userError "Unexpected lexical contrast")
+
 def main (args : List String) : IO Unit := do
   if args.contains "--check-all" then
     updates
     checkNumbers
+    checkScope
     let mut total := 0
     for ids in [[],[4],[7],[8],[7,8],[4,7,8,4]] do
       total := total + (← check ids true line)
     for w in [line,"avastārovatāramatrapaśyati",line ++ "x"] do
       let _ ← check [4,7,8] (w != line) w
-    IO.println s!"Checked {total} linked results across six traveler lists and three negative controls. Checked five population pairs and a dual reversal. Checked 32 convergent runs and 256 proposed states on 16 three-participant cycles with no solution."
+    IO.println s!"Checked {total} linked results across six traveler lists and three negative controls. Checked five population pairs, a dual reversal and four settings of the river exception. Checked 32 convergent runs and 256 proposed states on 16 three-participant cycles with no solution."
     return
   IO.println "Two participants, 7 and 8, are both named avatāra."
   IO.println "The observer in the second line traveled in the first."

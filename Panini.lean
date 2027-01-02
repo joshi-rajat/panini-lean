@@ -1,3 +1,5 @@
+import Panini.Whole.DeclRiverScope
+import Panini.Whole.DeclRiver
 import Panini.Whole.DeclLastActor
 import Panini.Whole.DeclAnchored
 import Panini.Whole.DeclReferents

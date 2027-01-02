@@ -4525,6 +4525,46 @@ What if only the traveler is known?
   Either group 8 sees group 9 or group 9 sees group 8. The roster,
   all three texts and the traveler are the same in both readings.
 
+## Where can the river exception be heard?
+
+The [two readings of 3.3.120](connected-readings.md#a-river-crossing)
+differ over whether an analysis of *avatāra* as a river crossing needs
+evidence that it is a conventional name. Give every clause the same
+pool of lexical analyses. For the three-clause reader, changing from
+the broader to the stricter reading [either preserves the complete list
+of reports in order or removes all of it](../Panini/Whole/DeclRiver.lean).
+If a report exists under the broader reading, the stricter one removes it
+exactly when both of these conditions hold.
+
+* The pool supplies the river exception and lacks a conventional name
+  for *avatāra*.
+* One of the recovered headwords of the final clause is *avatāra*.
+
+Every successful reading agrees on the headwords of that clause. Its
+first noun is also the object of the sighting. These facts make a test
+of any one report sufficient, even with ambiguous roles or names.
+
+[DeclRiverScope](../Panini/Whole/DeclRiverScope.lean) goes further.
+What if we allow the exception separately in the two clauses? In the
+first test the sighting and the final clause both name *avatāra*.
+In the second, the sighting names *avastāra*, and *avatāra* occurs
+only at the next position of the final clause.
+
+| Allow the exception in the sighting | Allow it in the final clause | First test accepted | Second test accepted |
+| --- | --- | --- | --- |
+| No | No | No | No |
+| Yes | No | No | No |
+| No | Yes | No | Yes |
+| Yes | Yes | Yes | Yes |
+
+The first two settings agree on **every input** to this reader.
+A strict check of the repeated headword in the final clause already
+requires the lexical evidence that would be required in the sighting.
+The two tests distinguish every other pair of settings. In a separate
+control, adding a conventional name makes both readings accept the
+same two reports. These switches are an experiment on the assumptions
+of the model.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

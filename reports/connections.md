@@ -1,6 +1,6 @@
 # Connections between models
 
-5341 theorems link 1128 modules, including 200 numbered modules. The list has 6379 checked pairs of dependencies, counting each theorem separately.
+5343 theorems link 1129 modules, including 200 numbered modules. The list has 6381 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21727,6 +21727,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclOrders](../Panini/Whole/DeclOrders.lean)  `Panini.Whole.DeclResolve.universal` → `Panini.Whole.DeclOrders.Rank`
 - [Panini.Whole.DeclProbe](../Panini/Whole/DeclProbe.lean)  `Panini.Whole.DeclResolve.universal` → `Panini.Whole.DeclProbe.classify`
+
+## [DeclRiver](../Panini/Whole/DeclRiver.lean)
+
+**`observed`**  The lexical exception can change the entire list of reports, but cannot change the relative order or delete a proper nonempty subset.
+
+- [Panini.Whole.DeclInfer](../Panini/Whole/DeclInfer.lean)  `Panini.Whole.DeclRiver.observed` → `Panini.Whole.DeclInfer.Input`
+- [Panini.Whole.DeclSupply](../Panini/Whole/DeclSupply.lean)  `Panini.Whole.DeclRiver.observed` → `Panini.Whole.DeclSupply.missing`
+
+## [DeclRiverScope](../Panini/Whole/DeclRiverScope.lean)
+
+**`exact`**  The two lexical choices are separate while the recovered evidence, patient and headword are shared.
+
+- [Panini.Whole.DeclStory](../Panini/Whole/DeclStory.lean)  `Panini.Whole.DeclRiverScope.exact` → `Panini.Whole.DeclStory.Reading`
+- [Panini.Whole.TripFord](../Panini/Whole/TripFord.lean)  `Panini.Whole.DeclRiverScope.exact` → `Panini.Whole.TripFord.Input`
 
 ## [DeclRoles](../Panini/Whole/DeclRoles.lean)
 

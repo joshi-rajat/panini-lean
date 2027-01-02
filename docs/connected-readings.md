@@ -173,6 +173,14 @@ two passes. The proof uses the inclusion of positive predictions of the
 other non-hiatus settings in the unrestricted non-hiatus setting. It
 does not cover negative judgments or unrestricted Sanskrit.
 
+### Can a second use of the same name hide the difference?
+
+The [three-clause test](whole-grammar.md#where-can-the-river-exception-be-heard)
+requires the person seen in one clause to be named first in another.
+If the later use requires a conventional name, relaxing that requirement
+in the sighting alone cannot change any answer. Using *avatāra* only
+later in the final clause lets us test the two assumptions separately.
+
 ## From an event to a noun
 
 * [EventGrants](../Panini/Whole/EventGrants.lean) follows the interpretation
