@@ -1,3 +1,9 @@
+import Panini.Whole.DeclAdaptive
+import Panini.Whole.DeclFixedTests
+import Panini.Whole.DeclInterview
+import Panini.Whole.DeclIntervention
+import Panini.Whole.DeclScopeChoice
+import Panini.Whole.DeclSurvey
 import Panini.Whole.DeclJointOrders
 import Panini.Whole.DeclJointPath
 import Panini.Whole.DeclCoupled

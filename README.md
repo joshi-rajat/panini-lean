@@ -106,6 +106,15 @@ The reader can reject a sentence even when each individual word passes.
 [One example](docs/whole-grammar.md#is-it-enough-to-check-each-mention-separately)
 shows exactly where the word-by-word test goes wrong.
 
+### Can we save a question by listening to the answers?
+
+Hide both the role ranking and where the reader allows an exception
+for a river name. Now 96 settings give 54 different behaviors. If we
+choose all the test sentences in advance, we need **seven** yes-or-no
+answers in the worst case. Choosing the next test after each answer
+takes **six**. [See why both numbers are optimal](docs/whole-grammar.md#can-an-earlier-answer-save-a-question)
+or run `lake env lean --run tools/Interview.lean -- LUDI 01`.
+
 ### What if two people have the same name?
 
 In a [three-clause example](docs/whole-grammar.md#can-the-third-clause-tell-us-who-was-seen),

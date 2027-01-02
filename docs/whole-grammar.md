@@ -4718,6 +4718,59 @@ are LUDI, LDUI and LDIU, highest priority first. Each of the three
 people can be the sole object. These are exhaustive test counts for
 this particular assignment of proposals and three people.
 
+## Can an earlier answer save a question?
+
+Suppose we can give the reader an event description and linked
+unspaced texts. It tells us only whether **any** complete report
+survives. We want to predict its answers on every future input.
+Three choices are hidden.
+
+* One of 24 rankings of the instrument, location and two object rules.
+* Whether to allow the river exception at the sighting.
+* Whether to allow it in all later events.
+
+The [combined reader](../Panini/Whole/DeclIntervention.lean) has
+96 settings. They give exactly **54 distinguishable behaviors**.
+The 24 rankings reduce to 18. The four lexical settings reduce to three
+because the sighted object must be mentioned again. If the repeated
+name needs conventional evidence at that later mention, permitting
+the exception only at the sighting cannot help.
+
+| How the tests are chosen | Fewest yes-or-no questions in the worst case |
+| --- | ---: |
+| Fix every test before seeing any response | 7 |
+| Choose the next test after seeing each response | 6 |
+
+**Why seven fixed tests?** Consider every possible test, including
+arbitrarily long texts. If some ranking passes it under the strict
+policy, [the headwords of that reading](../Panini/Whole/DeclScopeChoice.lean)
+make this test insensitive to both lexical switches for every ranking.
+All other tests fail under the strict policy regardless of ranking.
+The first group needs at least five questions to distinguish 18 ranking
+behaviors under the strict policy. The second needs at least two to
+separate three lexical behaviors with the order fixed. The groups are
+disjoint. [Seven actual tests](../Panini/Whole/DeclFixedTests.lean)
+attain this bound.
+
+**Why six adaptively?** Five binary answers can distinguish at most
+32 behaviors. The [six-level tree](../Panini/Whole/DeclAdaptive.lean)
+first asks whether the desired object beats the instrument. Depending
+on that answer, the second test uses a locative or instrumental form
+of the disputed river name. A positive answer simultaneously tells us
+that the later lexical exception is allowed and which role wins that
+contest. A negative answer takes us to a different set of tests.
+The proof checks every setting against the [actual linked inputs](../Panini/Whole/DeclSurvey.lean).
+Repeated spellings in the tests can have different event facts.
+
+Try `lake env lean --run tools/Interview.lean -- LUDI 01`.
+The order is highest first. The two bits refer to the sighting and
+the later clauses respectively. The answers are `110010`, leaving
+LUDI and LDUI with the same lexical choices. The [decoder](../Panini/Whole/DeclInterview.lean)
+receives only the answers. Either remaining setting gives the same
+count and the same report at every index on every future input in this
+model. Nothing in this experiment establishes which settings historical
+grammarians intended.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

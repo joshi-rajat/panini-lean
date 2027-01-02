@@ -1,6 +1,6 @@
 # Connections between models
 
-5351 theorems link 1137 modules, including 200 numbered modules. The list has 6389 checked pairs of dependencies, counting each theorem separately.
+5355 theorems link 1141 modules, including 200 numbered modules. The list has 6393 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21408,6 +21408,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclProfile](../Panini/Whole/DeclProfile.lean)  `Panini.Whole.DeclFeedback.exact` → `Panini.Whole.DeclProfile.profile`
 - [Panini.Whole.DeclResolve](../Panini/Whole/DeclResolve.lean)  `Panini.Whole.DeclFeedback.exact` → `Panini.Whole.DeclResolve.Resolved`
 
+## [DeclFixedTests](../Panini/Whole/DeclFixedTests.lean)
+
+**`lower`**  The lexical contrast separates the possible questions into two disjoint groups and forces different information bounds.
+
+- [Panini.Whole.DeclAdaptive](../Panini/Whole/DeclAdaptive.lean)  `Panini.Whole.DeclFixedTests.lower` → `Panini.Whole.DeclFixedTests.five` → `Panini.Whole.DeclAdaptive.bound`
+- [Panini.Whole.DeclScopeChoice](../Panini/Whole/DeclScopeChoice.lean)  `Panini.Whole.DeclFixedTests.lower` → `Panini.Whole.DeclFixedTests.Solves` → `Panini.Whole.DeclScopeChoice.Key`
+
 ## [DeclFollow](../Panini/Whole/DeclFollow.lean)
 
 **`follows_iff`**  The object inferred across the sighting's two contacts fixes the first lexical entry and party in a new unsegmented clause.
@@ -21467,6 +21474,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclProgram](../Panini/Whole/DeclProgram.lean)  `Panini.Whole.DeclIntent.bidirectional` → `Panini.Whole.DeclIntent.Approved` → `Panini.Whole.DeclProgram.Derives`
 - [Panini.Whole.DeclSlots](../Panini/Whole/DeclSlots.lean)  `Panini.Whole.DeclIntent.bidirectional` → `Panini.Whole.DeclIntent.covered` → `Panini.Whole.DeclSlots.Match`
+
+## [DeclIntervention](../Panini/Whole/DeclIntervention.lean)
+
+**`exact`**  The policy of the sighting can differ from that of all later events, even with feedback and a single shared order.
+
+- [Panini.Whole.DeclJointPath](../Panini/Whole/DeclJointPath.lean)  `Panini.Whole.DeclIntervention.exact` → `Panini.Whole.DeclJointPath.Follows`
+- [Panini.Whole.DeclRiverScope](../Panini/Whole/DeclRiverScope.lean)  `Panini.Whole.DeclIntervention.exact` → `Panini.Whole.DeclRiverScope.Policy`
+
+## [DeclInterview](../Panini/Whole/DeclInterview.lean)
+
+**`transfer`**  A representative selected by the adaptive tree implements the original conditions on every future linked derivation.
+
+- [Panini.Whole.DeclAdaptive](../Panini/Whole/DeclAdaptive.lean)  `Panini.Whole.DeclInterview.transfer` → `Panini.Whole.DeclAdaptive.ask`
+- [Panini.Whole.DeclIntervention](../Panini/Whole/DeclIntervention.lean)  `Panini.Whole.DeclInterview.transfer` → `Panini.Whole.DeclIntervention.History`
 
 ## [DeclInverse](../Panini/Whole/DeclInverse.lean)
 
@@ -21828,6 +21849,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclRoster](../Panini/Whole/DeclRoster.lean)  `Panini.Whole.DeclRosterRank.at_index` → `Panini.Whole.DeclRoster.Analysis`
 - [Panini.Whole.DeclStateRank](../Panini/Whole/DeclStateRank.lean)  `Panini.Whole.DeclRosterRank.at_index` → `_private.Panini.Whole.DeclRosterRank.0.Panini.Whole.DeclRosterRank.block_eq` → `Panini.Whole.DeclStateRank.exact`
+
+## [DeclScopeChoice](../Panini/Whole/DeclScopeChoice.lean)
+
+**`independent`**  The same linked text cannot both pass under a strict policy and discriminate lexical choices at another order.
+
+- [Panini.Whole.DeclIntervention](../Panini/Whole/DeclIntervention.lean)  `Panini.Whole.DeclScopeChoice.independent` → `Panini.Whole.DeclIntervention.Question`
+- [Panini.Whole.DeclRecover](../Panini/Whole/DeclRecover.lean)  `Panini.Whole.DeclScopeChoice.independent` → `Panini.Whole.DeclScopeChoice.move` → `Panini.Whole.DeclScopeChoice.switch` → `Panini.Whole.DeclScopeChoice.common` → `Panini.Whole.DeclRecover.determine`
 
 ## [DeclSettle](../Panini/Whole/DeclSettle.lean)
 

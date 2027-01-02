@@ -2737,6 +2737,14 @@ ROOTS = (
      "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
     ("DeclJointOrders.transfer", "Five acceptance bits suffice to choose a priority representative whose indexed reports are sound and complete for every linked history of the original order.",
      "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
+    ("DeclIntervention.exact", "Two lexical switches and one priority order independently control a sighting and arbitrary linked events. The index recovers precisely the histories satisfying those choices.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
+    ("DeclScopeChoice.independent", "A single strict acceptance at any priority makes an entire linked text independent of both lexical switches at every priority.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23"),
+    ("DeclFixedTests.lower", "Every fixed list that identifies the joint priority and scope behavior from acceptance of linked texts contains at least seven questions.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23"),
+    ("DeclInterview.transfer", "The priority and scope representative decoded from at most six adaptive acceptance answers recovers all and only the original linked histories, including episode counts.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

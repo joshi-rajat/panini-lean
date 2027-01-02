@@ -129,7 +129,7 @@ def History (s : Scene) (ss : List Scene) (p : Personal.Party) (i : Gomati.Item)
     DeclStory.linked (fill q p) b trip xs) ∧
     Valid x q b s (a,xs) ∧ Follows x q b xs ss zs
 
-private theorem journey (p : Personal.Party) (i : Gomati.Item) (u n : Nat) (xs : List Item) :
+theorem journey (p : Personal.Party) (i : Gomati.Item) (u n : Nat) (xs : List Item) :
     (∃ rg, (⟨i,u,rg⟩ : TripFord.Report) ∈ TripFord.read (fill q p) b ∧
       DeclStory.same (fill q p) xs = true ∧ rg.contains n = true) ↔
     ∃ trip, TripFord.Joint (fill q p) b i u n trip ∧
