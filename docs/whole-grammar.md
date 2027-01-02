@@ -4034,6 +4034,59 @@ nonagents are checked against the agent separately. The grammar does
 not decide discourse identity, the plausibility of an event, how many
 arguments a predicate takes or which word order to prefer.
 
+## Who sees whom?
+
+Keep *rāma* and *aśva* in that order. Assume both are masculine and
+singular. In the model, *rāmośvamatrapaśyati* makes the first the
+agent. Switch the roles and the text changes to *rāmamaśvotrapaśyati*.
+Make both dual and *rāmāvaśvāvatrapaśyataḥ* permits both readings.
+[DeclPair](../Panini/Whole/DeclPair.lean) proves exactly when this
+happens for a valid pair with known stems, genders and numbers.
+The two must both be dual, or both be neuter with the same grammatical
+number. If one spelling works both ways, every licensed spelling does.
+
+Even a complete account of the possible spellings can miss an error
+in the input. Suppose two mentions refer to the same group. A group
+of three and a group of four trigger the same plural endings.
+In [DeclIdentity](../Panini/Whole/DeclIdentity.lean), both choices
+produce *devānamarānatrapaśyati* before checking identity. The check
+requires one population per participant throughout the line. It
+accepts three and three, and points to the conflicting mentions for
+three and four.
+
+## How much can a reader recover without spaces?
+
+In the forward direction, a valid fixed line has exactly **2ᵈ**
+spellings. Count one toward *d* for each plural nominative, plural
+locative or neuter plural accusative. [DeclProduct](../Panini/Whole/DeclProduct.lean)
+proves that none of these combinations collapse to the same text.
+
+Now give [the reader](../Panini/Whole/DeclListen.lean) only the
+unspaced text. It recovers the verb and adverb, then tries cuts in
+the remaining text without knowing the number of nouns. A reading
+records stems, genders, roles and grammatical numbers. It forgets
+individual identities and exact plural counts. [DeclInverse](../Panini/Whole/DeclInverse.lean)
+proves both directions for a present event. Every returned reading
+can be realized by a consistent assignment of participants. Every
+valid input gives a reading on the list, once.
+
+[DeclFast](../Panini/Whole/DeclFast.lean) counts the readings and
+retrieves any one by its zero-based index. Both answers agree with
+listing them all. For *L* remaining characters the counting table
+scans *L(L + 1)/2* spans. This counts calls to the local scanner.
+The cost of one call depends on the length of the span.
+
+For **n + 2** remaining characters, there are at most **2 × 3ⁿ**
+different readings. [The proof](../Panini/Whole/DeclBound.lean)
+puts one digit beside each character. The first digit is fixed,
+each interior digit has three choices and the last has two. Working
+backwards, the text and digits uniquely recover a reading.
+[A family of examples](../Panini/Whole/DeclEcho.lean) reaches this
+bound at every length. Start with *t* and repeat *e* one or more
+times. For example, *teeetrapaśyati* has 18 readings. This deliberately
+tests the limits of a reader that accepts synthetic stems. It says
+little about the frequency of ambiguity in Sanskrit texts.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

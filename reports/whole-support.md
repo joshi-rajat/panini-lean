@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,295 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,307 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -28,7 +28,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 | Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 1.1 | 75 | 75 | 100.00% | 0 | 13 | [`DeclClause.alternatives`](../Panini/Whole/DeclClause.lean) |
+| 1.1 | 75 | 75 | 100.00% | 0 | 13 | [`DeclBound.attained`](../Panini/Whole/DeclBound.lean) |
 | 1.2 | 73 | 73 | 100.00% | 0 | 18 | [`RetentionWindow.grade_iff`](../Panini/Whole/RetentionWindow.lean) |
 | 1.3 | 93 | 93 | 100.00% | 0 | 33 | [`VerbVoiceSelection.simple_iff`](../Panini/Whole/VerbVoiceSelection.lean) |
 | 1.4 | 110 | 110 | 100.00% | 0 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
@@ -46,7 +46,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 4.4 | 144 | 144 | 100.00% | 0 | 41 | [`SpecialWork.complete`](../Panini/Whole/SpecialWork.lean) |
 | 5.1 | 136 | 136 | 100.00% | 0 | 23 | [`DistanceFee.complete`](../Panini/Whole/DistanceFee.lean) |
 | 5.2 | 140 | 140 | 100.00% | 0 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
-| 5.3 | 119 | 119 | 100.00% | 0 | 22 | [`DeclClause.alternatives`](../Panini/Whole/DeclClause.lean) |
+| 5.3 | 119 | 119 | 100.00% | 0 | 22 | [`DeclBound.attained`](../Panini/Whole/DeclBound.lean) |
 | 5.4 | 160 | 160 | 100.00% | 0 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
 | 6.1 | 223 | 223 | 100.00% | 0 | 23 | [`DeclRefine.generated`](../Panini/Whole/DeclRefine.lean) |
 | 6.2 | 199 | 199 | 100.00% | 0 | 23 | [`FirstToneChoice.exact_run`](../Panini/Whole/FirstToneChoice.lean) |
@@ -63,7 +63,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **94** each reach at least one local proof in every chapter. Together their paths reach **273** different entries. The largest single set among them contains **152** entries.
+Among the selected theorems, **104** each reach at least one local proof in every chapter. Together their paths reach **273** different entries. The largest single set among them contains **152** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
@@ -73,7 +73,8 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`TripContinuous.run_iff`](../Panini/Whole/TripContinuous.lean) | 3 | 130 | 64 | 9 | 8 | 7 | 9 | 9 | 9 | 15 |
 | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) | 2 | 121 | 15 | 7 | 15 | 7 | 31 | 21 | 9 | 16 |
-| [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 1 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
+| [`DeclPair.preserves`](../Panini/Whole/DeclPair.lean) | 1 | 109 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 20 |
+| [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 10 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 6 | 106 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 16 |
 | [`DeclRefine.possible_iff`](../Panini/Whole/DeclRefine.lean) | 2 | 106 | 27 | 7 | 4 | 1 | 22 | 23 | 6 | 16 |
 | [`DeclClause.inverse`](../Panini/Whole/DeclClause.lean) | 5 | 105 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 16 |
@@ -1388,6 +1389,18 @@ The table groups theorems with exactly the same set of local dependencies and li
 | For every stem and argument the whole material after the initial a survives every contact choice. | [`DeclOpen.exact`](../Panini/Whole/DeclOpen.lean) | 88 |
 | A right-to-left pass emits all and only the licensed products of contacts for an arbitrary finite argument list. | [`DeclLine.exact`](../Panini/Whole/DeclLine.lean) | 88 |
 | Recover the finite word and all admitted contacts in a clause with an arbitrary positive number of mentions. | [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 107 |
+| Recover all eligible counted roles and nominal bodies for one cut independently of the following encodable material. | [`DeclChunk.continuation`](../Panini/Whole/DeclChunk.lean) | 88 |
+| Preserve exactly the licensed clauses in which repeated participant identities keep the same cardinality across mentions. | [`DeclIdentity.complete`](../Panini/Whole/DeclIdentity.lean) | 107 |
+| Classify every role reversal for two fixed short-a nouns in a single continuous clause, including all optional pronunciations. | [`DeclPair.criterion`](../Panini/Whole/DeclPair.lean) | 107 |
+| Compare the earlier ambiguity test at pause with the entire unsegmented clause containing the adverb. | [`DeclPair.preserves`](../Panini/Whole/DeclPair.lean) | 109 |
+| Count distinct written products for a fixed argument list without generating contact alternatives | [`DeclProduct.join_size`](../Panini/Whole/DeclProduct.lean) | 88 |
+| Count distinct clauses for a fixed frame and fixed mentions including adverb and finite verb checks | [`DeclProduct.run_size`](../Panini/Whole/DeclProduct.lean) | 107 |
+| Any locally coherent interpretation has the same clause spellings as its globally consistent representative. | [`DeclRepresent.clause`](../Panini/Whole/DeclRepresent.lean) | 107 |
+| Read unmarked boundaries and an unknown number of mentions with one consistent event and no stem dictionary. | [`DeclInverse.inverse`](../Panini/Whole/DeclInverse.lean) | 107 |
+| Every locally generated spelling has a reading whose participant identities can be assigned consistently. | [`DeclInverse.restore`](../Panini/Whole/DeclInverse.lean) | 107 |
+| Retrieve any reading by its index without generating the preceding alternatives and check it against the full event. | [`DeclFast.gets`](../Panini/Whole/DeclFast.lean) | 107 |
+| No printed nominal region of length n plus two supports more than twice three to the n distinct realizable readings. | [`DeclBound.ceiling`](../Panini/Whole/DeclBound.lean) | 107 |
+| For each length, predicate, cue and agreement construct a complete list of actual readings attaining the universal ceiling. | [`DeclBound.attained`](../Panini/Whole/DeclBound.lean) | 107 |
 
 ## What the numbers mean
 

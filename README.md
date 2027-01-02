@@ -91,6 +91,16 @@ you can compare the combined count with the largest set of references
 in a single theorem. The [gap table](reports/whole-gaps.csv)
 now contains just its header.
 
+### Who sees whom?
+
+In one [test with two known nouns](docs/whole-grammar.md#who-sees-whom),
+swapping who sees whom changes the spelling when both nouns are
+singular and masculine. In the dual, both readings give exactly
+*rāmāvaśvāvatrapaśyataḥ*. We can also
+[work backwards from the unspaced text](docs/whole-grammar.md#how-much-can-a-reader-recover-without-spaces)
+without being told how many nouns to look for. This reader covers
+two genders of *a*-stems, restricted word junctions and three verbs.
+
 For example, [one combined proof](Panini/Whole/GomatiWord.lean) follows
 a possession claim into the word *gomatī*. An intermediate spelling
 hides a marker needed by a later rule. If the program forgets that

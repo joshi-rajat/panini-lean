@@ -1,6 +1,6 @@
 # Connections between models
 
-5272 theorems link 1074 modules, including 200 numbered modules. The list has 6310 checked pairs of dependencies, counting each theorem separately.
+5283 theorems link 1082 modules, including 200 numbered modules. The list has 6321 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21245,6 +21245,25 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.ClusterChanges](../Panini/Certified/ClusterChanges.lean)  `Panini.Whole.DeclBefore.licensed` → `Panini.Whole.DeclBefore.Spells` → `Panini.Whole.DeclBefore.Permitted` → `Panini.Whole.DeclBefore.turn` → `Panini.Certified.ClusterChanges.Letter`
 - [Panini.Whole.PrePause](../Panini/Whole/PrePause.lean)  `Panini.Whole.DeclBefore.licensed` → `Panini.Whole.DeclBefore.run` → `Panini.Whole.PrefixHistory`
 
+## [DeclBound](../Panini/Whole/DeclBound.lean)
+
+**`ceiling`**  An arbitrary collection of distinct readings with real participant witnesses fits within the ternary bound.
+
+- [Panini.Whole.DeclDigits](../Panini/Whole/DeclDigits.lean)  `Panini.Whole.DeclBound.ceiling` → `Panini.Whole.DeclBound.upper` → `Panini.Whole.DeclBound.cap` → `Panini.Whole.DeclBound.decode` → `Panini.Whole.DeclDigits.Allowed`
+- [Panini.Whole.DeclInverse](../Panini/Whole/DeclInverse.lean)  `Panini.Whole.DeclBound.ceiling` → `Panini.Whole.DeclInverse.Realizes`
+
+**`attained`**  The synthetic repeated-e family has this many different consistent readings for every choice of verb and terminal cue.
+
+- [Panini.Whole.DeclEcho](../Panini/Whole/DeclEcho.lean)  `Panini.Whole.DeclBound.attained` → `Panini.Whole.DeclEcho.ambiguity`
+- [Panini.Whole.DeclInverse](../Panini/Whole/DeclInverse.lean)  `Panini.Whole.DeclBound.attained` → `Panini.Whole.DeclInverse.Realizes`
+
+## [DeclChunk](../Panini/Whole/DeclChunk.lean)
+
+**`continuation`**  The single nominal reader inverts an actual step of the contact pass with any encodable continuation.
+
+- [Panini.Whole.DeclLine](../Panini/Whole/DeclLine.lean)  `Panini.Whole.DeclChunk.continuation` → `Panini.Whole.DeclLine.Item.body`
+- [Panini.Whole.DeclParse](../Panini/Whole/DeclParse.lean)  `Panini.Whole.DeclChunk.continuation` → `Panini.Whole.DeclChunk.exact` → `Panini.Whole.DeclParse.Reading`
+
 ## [DeclClause](../Panini/Whole/DeclClause.lean)
 
 **`inverse`**  Reconstruct every reading from a single actant, an adverb and a finite verb, including agreement at the case selected for the actual actor.
@@ -21274,6 +21293,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Construction](../Panini/Whole/Construction.lean)  `Panini.Whole.DeclContact.derive_iff` → `Panini.Whole.Construction`
 - [Panini.Whole.DeclBefore](../Panini/Whole/DeclBefore.lean)  `Panini.Whole.DeclContact.derive_iff` → `Panini.Whole.DeclContact.exact` → `Panini.Whole.DeclBefore.Spells`
 
+## [DeclEcho](../Panini/Whole/DeclEcho.lean)
+
+**`ambiguity`**  Repeated e gives exactly twice a power of three distinct recovered argument lists with any recognized adverb and finite word.
+
+- [Panini.Whole.DeclChunk](../Panini/Whole/DeclChunk.lean)  `Panini.Whole.DeclEcho.ambiguity` → `Panini.Whole.DeclChunk.Tag`
+- [Panini.Whole.DeclListen](../Panini/Whole/DeclListen.lean)  `Panini.Whole.DeclEcho.ambiguity` → `Panini.Whole.DeclListen.Header`
+
 ## [DeclEvidence](../Panini/Whole/DeclEvidence.lean)
 
 **`exact`**  Infer the number from a joined spelling while testing each candidate case against its own evidence.
@@ -21285,6 +21311,27 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.CellEvidenceRead](../Panini/Whole/CellEvidenceRead.lean)  `Panini.Whole.DeclEvidence.continue_pause` → `Panini.Whole.CellEvidence.read`
 - [Panini.Whole.DeclFixed](../Panini/Whole/DeclFixed.lean)  `Panini.Whole.DeclEvidence.continue_pause` → `Panini.Whole.DeclEvidence.membership` → `Panini.Whole.DeclFixed.search`
+
+## [DeclFast](../Panini/Whole/DeclFast.lean)
+
+**`gets`**  An in-range item determines one realizable scene reading and every realizable reading is returned at an index.
+
+- [Panini.Whole.DeclChartCount](../Panini/Whole/DeclChartCount.lean)  `Panini.Whole.DeclFast.gets` → `Panini.Whole.DeclFast.at_index` → `Panini.Whole.DeclChartCount.unrank`
+- [Panini.Whole.DeclInverse](../Panini/Whole/DeclInverse.lean)  `Panini.Whole.DeclFast.gets` → `Panini.Whole.DeclInverse.Realizes`
+
+## [DeclIdentity](../Panini/Whole/DeclIdentity.lean)
+
+**`complete`**  Constrain every overt occurrence and the understood agent by the same identity assignment before accepting the entire clause.
+
+- [Panini.Whole.DeclLine](../Panini/Whole/DeclLine.lean)  `Panini.Whole.DeclIdentity.complete` → `Panini.Whole.DeclLine.Frame`
+- [Panini.Whole.VerbTail](../Panini/Whole/VerbTail.lean)  `Panini.Whole.DeclIdentity.complete` → `Panini.Whole.VerbTail.read`
+
+## [DeclInverse](../Panini/Whole/DeclInverse.lean)
+
+**`inverse`**  The chart returns every licensed sequence of labels and each has one consistent scene with the same verb and adverb.
+
+- [Panini.Whole.DeclIdentity](../Panini/Whole/DeclIdentity.lean)  `Panini.Whole.DeclInverse.inverse` → `Panini.Whole.DeclIdentity.Coherent`
+- [Panini.Whole.DeclListen](../Panini/Whole/DeclListen.lean)  `Panini.Whole.DeclInverse.inverse` → `Panini.Whole.DeclListen.Reading`
 
 ## [DeclLine](../Panini/Whole/DeclLine.lean)
 
@@ -21353,6 +21400,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclVowel](../Panini/Whole/DeclVowel.lean)  `Panini.Whole.DeclOpenVowel.sound_complete` → `Panini.Whole.DeclVowel.Suffix`
 - [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.DeclOpenVowel.sound_complete` → `Panini.Whole.VowelEdge.Allows`
 
+## [DeclPair](../Panini/Whole/DeclPair.lean)
+
+**`criterion`**  The finite word fixes agreement and the direct cases force both boundaries even in a continuous spelling.
+
+- [Panini.Whole.DeclLine](../Panini/Whole/DeclLine.lean)  `Panini.Whole.DeclPair.criterion` → `Panini.Whole.DeclPair.run` → `Panini.Whole.DeclLine.Item`
+- [Panini.Whole.VerbTail](../Panini/Whole/VerbTail.lean)  `Panini.Whole.DeclPair.criterion` → `Panini.Whole.DeclPair.criterion._proof_1` → `Panini.Whole.DeclPair.reversal` → `Panini.Whole.DeclPair.necessary` → `Panini.Whole.VerbTail.unique`
+
+**`preserves`**  Under the adverb and second-body checks the two role readings exist together just when they did at separate pauses.
+
+- [Panini.Whole.DeclLine](../Panini/Whole/DeclLine.lean)  `Panini.Whole.DeclPair.preserves` → `Panini.Whole.DeclPair.analyses` → `Panini.Whole.DeclPair.run` → `Panini.Whole.DeclLine.Item`
+- [Panini.Whole.SightCriterion](../Panini/Whole/SightCriterion.lean)  `Panini.Whole.DeclPair.preserves` → `Panini.Whole.Sight.Ambiguous`
+
 ## [DeclParse](../Panini/Whole/DeclParse.lean)
 
 **`probe_iff`**  Exact cancellation of the adverb remainder leaves every possible joint span for the validated body.
@@ -21377,6 +21436,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclContact](../Panini/Whole/DeclContact.lean)  `Panini.Whole.DeclParty.read_iff` → `Panini.Whole.DeclParty.run` → `Panini.Whole.DeclParty.paths` → `Panini.Whole.DeclContact.derive`
 - [Panini.Whole.DeclParse](../Panini/Whole/DeclParse.lean)  `Panini.Whole.DeclParty.read_iff` → `Panini.Whole.DeclParse.Reading`
 
+## [DeclProduct](../Panini/Whole/DeclProduct.lean)
+
+**`run_size`**  The real adverb and agreement checks preserve every independent spelling once, or reject the entire line.
+
+- [Panini.Whole.DeclLine](../Panini/Whole/DeclLine.lean)  `Panini.Whole.DeclProduct.run_size` → `Panini.Whole.DeclLine.Frame`
+- [Panini.Whole.VowelVerb](../Panini/Whole/VowelVerb.lean)  `Panini.Whole.DeclProduct.run_size` → `Panini.Whole.VowelVerb.run`
+
 ## [DeclReading](../Panini/Whole/DeclReading.lean)
 
 **`inverse`**  Recover every admissible gender and cell, without supplying a headword, adverb or population.
@@ -21395,6 +21461,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclClause](../Panini/Whole/DeclClause.lean)  `Panini.Whole.DeclRefine.generated` → `Panini.Whole.DeclClause.Answer`
 - [Panini.Whole.VowelReadings](../Panini/Whole/VowelReadings.lean)  `Panini.Whole.DeclRefine.generated` → `Panini.Whole.VowelReadings.Answer`
+
+## [DeclRepresent](../Panini/Whole/DeclRepresent.lean)
+
+**`clause`**  Fresh indices and representative counts pass the identity test and preserve all locally licensed nominal contacts and the finite verb.
+
+- [Panini.Whole.DeclChunk](../Panini/Whole/DeclChunk.lean)  `Panini.Whole.DeclRepresent.clause` → `Panini.Whole.DeclChunk.Tag`
+- [Panini.Whole.DeclIdentity](../Panini/Whole/DeclIdentity.lean)  `Panini.Whole.DeclRepresent.clause` → `Panini.Whole.DeclIdentity.Coherent`
 
 ## [DeclSibilant](../Panini/Whole/DeclSibilant.lean)
 
