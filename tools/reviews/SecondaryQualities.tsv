@@ -1,20 +1,20 @@
-# sources ce6867d93d13f6963abdb678a43fc11eee903bd7de40922bce7ac3d632c395e2
-5.1.1	pass	The cha default covers both dative senses and the nominative possibility construction with genitive or locative target. The author correctly ends its semantic range at purchase, before lexical overrides.
-5.1.18	pass	The stack gains exactly ṭhañ for receiving clauses 19 through 114 in 5.1. The vati clause 115 is excluded.
-5.1.63	pass	The accusative merit reading passes through the earlier lexical affixes. In their absence ṭhak still reaches 63, with ṭhañ for gopuccha, numerals and measures.
-5.2.37	pass	The nominative and genitive are both checked. The first two grants require vertical measure, while mātrac extends to weight and capacity as the Nyāsa explains.
-5.2.38	pass	Both measure names receive aṇ alongside the inherited menu, with the visibility of each choice tied to the supplied dvigu analysis.
-5.2.39	pass	The three pronominal citations are exact for this reading. The amount condition blocks bare linear length and keeps the following kim and idam provision separate.
-5.2.47	pass	The equality and count tests enforce more than one share against a single like share, allowing two. Swapping goods and price implements the attested converse and the mixture reading fails.
-5.2.59	pass	The nonempty quotation must actually occur without gaps in a hymn or sāman. Its existence supplies the matvartha check, including both target cases, for cha.
-5.2.60	pass	The inherited occurrence and case tests apply to chapters and lessons. The two alternatives preserve the identity of cha even in luk.
-5.2.61	pass	All 25 Puṣpā citations through hetu match the lexicon. The aṇ proposal still needs the right genre and a witnessed quotation with matvartha support.
-5.2.62	pass	All twelve goṣadādi entries are present, including the joined citation iṣetvā. The tunable tokenization uses the same normalized text on both sides and the result is vun.
-5.2.71	pass	Both fixed designations match the Kāśikā. The regional branch requires the Brahmins to live by arms and the gruel branch tests scant grain and retains the feminine form.
-5.2.72	pass	The adverbial accusative and habitual agent tests accord with the Nyāsa. Slow and quick are paired with the proper kan stems and literal temperature fails.
-5.2.73	pass	The algorithm actually discards ārūḍha before adding kan. Both active and passive interpretations of the excess are included.
-5.2.74	pass	Agent and desire are required for both particles. Only abhi permits the long vowel, yielding exactly the three cited stems.
-5.2.77	pass	Bālamanoramā on the matching text supports instrumental ordinal and acquisition of a text. Only the ordinal formative can disappear, with kan retained either way.
-5.1.2	pass	The Puṣpā gavādi list and both u lengths are covered. Nonanatomical nābhi changes separately, śvan retains n and ties lengthening to the accent, and ūdhas gets ūdhan.
-5.1.4	pass	The full apūpādi inventory includes the productive food class. Both yat and cha are offered outside obligatory havis and u-final contexts, correctly keeping caru and saktu out.
-5.1.59	pass	The five-pāda metre and all nine groups of tens have the Kāśikā base and affix histories. The exceptional absence of pada status is limited to sixty.
+# sources 9090b65b0b216881ad0d225198c4c531d7034b6a9a2ff9eab6dceee38142f28a
+5.1.1	pass	The boundary is the purchase sense in 37. Before it, cha applies as a default to dative benefit, dative product with dedicated material, and nominative fitness with a genitive or locative correlate.
+5.1.18	pass	Puṣpā names the vati prescription at 115 as the boundary. The outgoing list appends ṭhañ only for 5.1.19–114 and leaves the preceding defaults in order.
+5.1.63	pass	The deserving relation requires an accusative. Prior lexical selections remain available. The inclusive boundary in 19 gives ṭhak here except for gopuccha, numbers and measures, which retain ṭhañ.
+5.2.37	pass	The Kāśikā prose names dvayasac and daghnac for upward measurement alone. The Nyāsa supports mātrac even for weight or capacity. Both cases are required before selection, with luk treated separately.
+5.2.38	pass	For puruṣa or hastin the conjunction adds aṇ to the measure options of 37. The analysis preserves the vertical restriction on two of those options and requires luk exactly for the supplied dvigu.
+5.2.39	pass	The nominative measure and genitive correlate continue. The Nyāsa distinguishes parimāṇa from linear extent, and vatup is confined here to yad, tad and etad. The Vedic similarity supplement is separate.
+5.2.47	pass	Each counted part must equal the single opposing portion. Two already suffices. Both directions of the exchange are attested. Unequal shares, multiple opposing portions and mixtures fail.
+5.2.59	pass	A contiguous quotation, possibly of several words, witnesses existence in the sūkta or sāman. The Nyāsa supplies the nominative and both genitive and locative readings that condition cha.
+5.2.60	pass	The commentary infers cha for an adhyāya or anuvāka from the luk instruction itself. Both visible and deleted cha require an actual occurrence and retain the inherited case tests.
+5.2.61	pass	I checked all 25 Puṣpā entries from vimukta to hetu, including daśārhapayas and the separate daśārha. The chapter or lesson must contain the citation for aṇ.
+5.2.62	pass	All 12 goṣadādi citations match Puṣpā through kṛśānu. The normalized joined key allows iṣe followed by tvā. Vun still requires the passage, genre and inherited matvartha conditions.
+5.2.71	pass	Both designations require naming use and kan. The regional reading checks the Brahmins’ livelihood by arms. The gruel reading tests little grain and supplies feminine uṣṇikā.
+5.2.72	pass	The Nyāsa supports an accusative manner expression and characteristic agency. The paired kan stems express slowness for śīta and speed for uṣṇa, excluding literal temperature.
+5.2.73	pass	The excess reading admits both kta roles. The stipulated removal of the second member ārūḍha leaves adhi, and adding kan gives the required adhika.
+5.2.74	pass	The desiring agent can be anuka from anu. Abhi permits both abhika and abhīka. The optional vowel length is limited to the latter particle.
+5.2.77	pass	The Bālamanoramā on the matching incipit reads an instrumental ordinal and learning a text. The ordinal formative alone may disappear and kan remains. The separate learner provision is excluded.
+5.1.2	pass	Lean checks accept śaṅku and vadhū and exclude nau. Every unbroken final au fails Rounded. The Puṣpā list, nonanatomical nābhi, ūdhas adjustment and paired length and accent choices for śvan agree with the commentary.
+5.1.4	pass	Both cha and yat pass for apūpa and for an offering such as āmikṣā. The 17 names and productive food class match Puṣpā. Tests preserve priority for havis, caru and saktu. A synthetic au-final food key keeps both options, while au alone gives no grant.
+5.1.59	pass	The five-pāda metre and nine collective counts match the stipulated histories from paṅkti to śata. The ṣaḍ adjustment with ti at sixty alone carries the special non-pada flag.

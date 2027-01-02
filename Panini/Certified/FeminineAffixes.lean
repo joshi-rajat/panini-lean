@@ -1,4 +1,5 @@
 import Panini.RuleExact
+import Panini.IASTFinal
 import Panini.Batch.B067
 
 /-!
@@ -147,11 +148,12 @@ theorem add_iff (marks : List Mark) (q : Query) :
     q.proposed ∈ add marks q.s ↔ ∃ m ∈ marks, Appends q m := by
   simp [add,Appends,eq_comm]
 
-def ends (s : Stem) (c : Char) : Bool := s.word.toList.getLast? == some c
-def Ends (s : Stem) (c : Char) : Prop := ∃ xs, s.word.toList = xs ++ [c]
+/-- Read final ai and au as single vowels within an unbroken lexical key. -/
+def ends (s : Stem) (c : Char) : Bool := IASTFinal.matchesEnd s.word c
+def Ends (s : Stem) (c : Char) : Prop := IASTFinal.Ending s.word c
 
-theorem ends_iff (s : Stem) (c : Char) : ends s c ↔ Ends s c := by
-  simp [ends, Ends, List.getLast?_eq_some_iff]
+theorem ends_iff (s : Stem) (c : Char) : ends s c ↔ Ends s c :=
+  IASTFinal.exact s.word c
 
 private def ask (s : Stem) (m : Mark) : Query := ⟨s,.attach s.word m⟩
 

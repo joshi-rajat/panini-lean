@@ -1,4 +1,4 @@
-import Std
+import Panini.IASTFinal
 
 /-!
 # 4.4.140–144 and 5.1.1–15 • two domains of taddhita selection
@@ -119,7 +119,7 @@ optional group includes caru and saktu to exercise pūrvavipratiṣedha.
 The only use of the designation flag is the technical use of kambala.
 -/
 
-def uFinal (s : String) : Bool := s.toList.getLast? == some 'u' || s.toList.getLast? == some 'ū'
+def uFinal (s : String) : Bool := IASTFinal.matchesEnd s 'u' || IASTFinal.matchesEnd s 'ū'
 
 def gavadi : List String :=
   ["go", "havis", "yuga", "medhā", "udara", "akṣara", "viṣa"]

@@ -1,41 +1,41 @@
-# sources 23c7630b0ffdd1ca662df5379376c4780260a4b18d748e91f7d161a7396cbaad
-4.1.31	pass	The rātri test combines the two environments and excludes jas before the stated supplementary extension.
-4.1.32	pass	Both restricted possessive formations receive vat and nuk with ṅīp, and only Vedic input permits omission of nuk.
-4.1.33	pass	The pati replacement yields patn with ṅīp across instrumental, beneficiary and analogical sacrificial uses.
-4.1.34	pass	Requires an integral preceding member and leaves both outcomes outside the sacrificial and obligatory cases.
-4.1.35	pass	The full six-item list plus Vedic dāsa forces the n form and samāna is reduced to sa.
-4.1.36	pass	The male relation controls the pūtakratu change to ai and ṅīp before later semivowel treatment.
-4.1.38	pass	All three Manu alternatives are distinguished, including the high ai branch.
-4.1.39	pass	Colour sense, final low pitch and ta ending are tested and both lexical prohibitions are respected.
-4.1.44	pass	Only quality stems in short u receive the pair of outcomes after removing the cluster, kharu and separate vasu cases.
-4.1.45	pass	The Puṣpā bahvādi inventory includes both sense-qualified entries and both productive short i classes, preserving the prior branch.
-4.1.46	pass	The full bahvādi test is shared with the ordinary rule and its prior alternative is absent under chandas.
-4.1.47	pass	The terminal bhu element is required as well as short u and Vedic status, excluding svayambhū.
-4.1.48	pass	The designation and male relationship are separately tested with gopālakādi and divine Sūryā excluded.
-4.1.49	pass	The twelve cited bases receive their distinct semantic restrictions, mātula retains both branches and ācārya blocks retroflexion.
-4.1.50	pass	The instrumental first member with final krīta and current short a excludes preformed krītā.
-4.1.51	pass	Terminal kta and the whole compound’s slightness are tested in the carried instrumental environment.
-4.1.52	pass	The mandatory body-part case includes compound type, final pitch, kta, ritual wife restriction and the lexical vetoes.
-4.1.53	pass	The non-body-part branch preserves the same qualifications and offers ṭāp as well as ṅīṣ.
-4.1.54	pass	The local grant tests subordination of a body-part member and lack of a cluster before subsequent vetoes.
-4.1.55	pass	All seven citations bypass cluster and count restrictions and remain subject to the first-member veto at its own stage.
-4.1.56	pass	The veto uses the open kroḍādi class or at least three nuclei of the last member, preserving the seven exceptions.
-4.1.57	pass	All three first-member restrictions remove the option from the regular and special seven grants alike.
-4.1.58	pass	Only naming uses of nakha or mukha undergo this veto and ṭāp survives.
-4.1.59	pass	The Vedic naming restriction and compulsory ṅīṣ over the cluster follow the explicit ca reading.
-4.1.60	pass	Directional ṅīp replaces only a surviving numbered ṅīṣ option and retains ṭāp.
-4.1.61	pass	Sanskrit Documents confirms ṅīṣ rather than ṅīp on the designated ṇvi derivative of vah, the chosen Kāśikā analysis.
-4.1.65	pass	A human jāti in short i takes ṅīṣ even after y as illustrated by audameyi.
-4.1.66	pass	Short u and human class are retained with the specific penultimate y exclusion.
-4.1.67	pass	The naming test recognizes terminal bāhu through embedded constituents as required by bāhvanta.
-4.1.68	pass	Paṅgu freely takes ūṅ under the principal feminine condition without inheriting the name restriction.
-4.1.69	pass	The actual uttarapada must be ūru in a comparison, excluding the attested embedded svāmyūru case.
-4.1.70	pass	All four initial members permit ūṅ with terminal ūru independently of comparison.
-4.1.71	pass	The two cited stems independently take ūṅ in chandas without the naming restriction.
-4.1.72	pass	The same two stems gain the complementary non-Vedic naming cases, with the union proved separately.
-4.1.74	pass	The yaṅ citation is correctly decomposed into ñyaṅ and ṣyaṅ, distinct from yañ.
-4.1.75	pass	The named yañ derivative āvaṭya receives cāp only outside the Eastern ṣpha treatment.
-4.1.77	pass	Yuvan receives a distinct taddhita ti while the later n loss is kept separate.
-4.1.78	pass	The heavy penult is computed on a derivative with at least three nuclei and ṣyaṅ replaces only the non-seer gotra affix.
-4.1.79	pass	The clan-source class licenses replacement of either stated gotra suffix without the heavy penult condition.
-4.1.81	pass	All four pinned iñ words show the ṣyaṅ substitution or ṅīṣ in both descent contexts, overriding the mandatory grant.
+# sources e67c6a74d78d5d08df92952aec55028669e94b2699a5b94d685e5fb06e36c8fd
+4.1.31	pass	For rātri either a name or Vedic usage suffices for ṅīp. Prospective jas blocks both readings, with the ajasādi supplement kept separate.
+4.1.32	pass	The special vat formations distinguish pregnancy from having a living husband. Both take ṅīp, and the cited verse allows omission of n in Vedic usage alone.
+4.1.33	pass	Each of the two sacrificial roles and the cited analogy licenses replacement of the i of pati by n with ṅīp.
+4.1.34	pass	The two choices keep the compound intact or change its final pati to patn with ṅīp. A free preceding word, a ritual use and the compulsory set are excluded.
+4.1.35	pass	The six unconditional first members match the list. Vedic dāsa joins them, and samāna alone becomes sa in the compulsory formation.
+4.1.36	pass	The commentary places pūtakratu under puṃyoga. The output changes u to ai before ṅīp, leaving ayādi to a later stage.
+4.1.38	pass	The three branches for Manu's wife preserve the distinction between accented ai, plain au and the unmodified stem. Each substitution brings ṅīp.
+4.1.39	pass	The test combines colour sense with a low final a preceded by t. The n change accompanies ṅīp, ṭāp remains available and both prohibited stems are excluded.
+4.1.44	pass	The optional ṅīṣ treatment requires quality sense and short u. Final au, a penultimate cluster, kharu and the separate vasu prescription all fall outside it.
+4.1.45	pass	All 27 unconditional Puṣpā entries and the qualified śakti and candrabhāga match. Both productive classes require short i, excluding ai, and the kṛt branch excludes ktin. Prior treatment remains possible.
+4.1.46	pass	Vedic use requires ṅīṣ across the same lexical and productive classes. Final ai fails both productive tests, and the ordinary prior branch disappears.
+4.1.47	pass	The Vedic terminal bhu analysis also requires actual short u. The check rejects au and the long vowel of svayambhū while accepting prabhu.
+4.1.48	pass	The prior male designation and the reason for feminine reference are separate inputs. Short a is carried through, with the pālaka class and divine Sūryā excluded.
+4.1.49	pass	The eight male relations and four sense-conditioned bases account for all twelve citations. Both mātula choices survive, and augmented ācārya carries the dental n restriction.
+4.1.50	pass	An instrumental member must occur within the krīta compound. The final short-a requirement excludes an already formed krītā.
+4.1.51	pass	The kta compound retains the instrumental first member and short a. Slightness qualifies the whole expression as in the sūpavilipta example.
+4.1.52	pass	The compulsory branch retains final high accent, bahuvrīhi, kta and a body-part first member. Jāta and the first-member exclusions are explicit, and pāṇigṛhīta requires ritual marriage.
+4.1.53	pass	The shared accent, compound and exclusion tests continue into the non-body-part branch, where ṭāp alternates with ṅīṣ.
+4.1.54	pass	The new option rests on the subordinate final body part and absence of a penultimate cluster. The preceding kta, accent and bahuvrīhi tests end here.
+4.1.55	pass	All seven cited final members retain internal subordination and gain the option despite a cluster or three vowels. The later first-member prohibition still applies.
+4.1.56	pass	The veto acts on the regular grant for an open kroḍādi member or three or more vowels in the last member. It spares the seven special endings and leaves ṭāp.
+4.1.57	pass	Underlying saha, nañ and vidyamāna withdraw ṅīṣ from both sorts of grant, including the nāsikā cases cited by the commentary.
+4.1.58	pass	Nakha and mukha lose the option specifically in names, independently of the previous list of first members. Descriptive uses keep the earlier grant.
+4.1.59	pass	The explicit reading of ca carries the naming condition into Vedic dīrghajihva. The fixed form requires ṅīṣ despite the cluster.
+4.1.60	pass	Directional first members substitute ṅīp for a surviving ṅīṣ proposal while retaining ṭāp. The preceding prohibitions continue to block this substitution.
+4.1.61	pass	The Sanskrit Documents Kāśikā and Bālamanoramā resolve the repeated suffix in Puṣpā in favor of ṅīṣ. The check requires terminal vāh with the ṇvi analysis.
+4.1.65	pass	A human jāti ending in short i receives ṅīṣ even after y, as in audameyi. Testing the vowel itself excludes final ai.
+4.1.66	pass	Human jāti continues into the ūṅ rule with the y exclusion restored. Kuru passes, while adhvaryu and forms ending in au fail.
+4.1.67	pass	The name condition combines with a terminal bāhu constituent, including nested final members. Mere spelling resemblance cannot supply the constituent analysis.
+4.1.68	pass	Paṅgu takes ūṅ on its own under the general feminine conditions. The preceding naming qualification has ended.
+4.1.69	pass	The comparison must be expressed by a first member with immediate final ūru. Nyāsa's embedded svāmyūru example is correctly rejected.
+4.1.70	pass	Saṃhita, śapha, lakṣaṇa and vāma each license ūṅ with final ūru without needing a comparison. The supplementary pair stays outside the stated reading.
+4.1.71	pass	Vedic kadru and kamaṇḍalu each take ūṅ regardless of name status. The additional vārttika examples are outside this two-stem rule.
+4.1.72	pass	The added naming cases are restricted to ordinary use of the same pair. The union theorem includes Vedic names through 4.1.71.
+4.1.74	pass	The general yaṅ designation covers exactly the two analyzed endings ñyaṅ and ṣyaṅ for cāp. Ordinary yañ remains distinct.
+4.1.75	pass	The particular yañ derivative āvaṭya gains cāp outside the Eastern school, where the commentary reserves treatment for ṣpha.
+4.1.77	pass	The distinct taddhita ti replaces the expected ṅīp choice for yuvan. Independent final n loss is deferred at this boundary.
+4.1.78	pass	The scan measures a heavy penult on a derivative of at least three nuclei. Gotra and non-seer restrictions apply, and only the actual aṇ or iñ is replaced by ṣyaṅ.
+4.1.79	pass	A clan designation on the source and technical gotra descent are independently required. Either affix can be replaced even with a light penult, excluding immediate descent here.
+4.1.81	pass	The four pinned iñ citations, including kāṇṭheviddhi, offer ṣyaṅ or retained iñ with ṅīṣ for both generations. The combined selector preserves that option over a mandatory substitution.

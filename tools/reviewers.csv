@@ -46,8 +46,8 @@ EndingChanges,AI-10,AI-09,,
 EndingUsage,AI-10,AI-13,AI-10,AI-13
 Exchange,AI-02,AI-06,AI-02,AI-06
 FamilyNames,AI-01,AI-10,,
-FeminineAffixes,AI-04,AI-10,,
-FeminineDerivations,AI-04,AI-05,,
+FeminineAffixes,AI-04,AI-10,AI-Root65,AI-Gerundive
+FeminineDerivations,AI-04,AI-05,AI-Root65,AI-Possess
 Feminines,AI-07,AI-13,,
 Fields,AI-11,AI-09,AI-11,AI-09
 FinalAccent,AI-07,AI-05,,
@@ -56,7 +56,7 @@ FinalConsonants,AI-12,AI-09,,
 FinalMembers,AI-09,AI-05,,
 FirstAccent,AI-05,AI-01,AI-05,AI-01
 FirstMembers,AI-05,AI-03,,
-Fitness,AI-07,AI-03,,
+Fitness,AI-07,AI-03,AI-Root65,AI-Transfer
 FurtherPitch,AI-05,AI-10,,
 FutureActions,AI-12,AI-08,,
 Genitives,AI-04,AI-05,,
@@ -120,7 +120,7 @@ RootRealization,AI-11,AI-07,,
 RootReplacements,AI-13,AI-02,AI-13,AI-02
 Sandhi,AI-13,AI-12,AI-13,AI-12
 Schools,AI-06,AI-02,,
-SecondaryQualities,AI-02,AI-04,,
+SecondaryQualities,AI-02,AI-04,AI-Root65,AI-Retention
 SemanticSuffixes,AI-02,AI-12,,
 SentenceAccent,AI-05,AI-03,,
 SibilantCases,AI-13,AI-06,,

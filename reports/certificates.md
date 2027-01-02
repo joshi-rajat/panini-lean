@@ -12812,7 +12812,7 @@ Kāśikā on the sūtra's ajasau, before the proposed extension to ajasādi and 
 
 **Inputs** — Prospective case ending, register, naming and principal stem
 
-**Review** — The rātri test combines the two environments and excludes jas before the stated supplementary extension.
+**Review** — For rātri either a name or Vedic usage suffices for ṅīp. Prospective jas blocks both readings, with the ajasādi supplement kept separate.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactNight`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -12822,7 +12822,7 @@ Kāśikā including its verse on matup, vatva and Vedic variation
 
 **Inputs** — Source word before the possessive suffix, possession sense and register
 
-**Review** — Both restricted possessive formations receive vat and nuk with ṅīp, and only Vedic input permits omission of nuk.
+**Review** — The special vat formations distinguish pregnancy from having a living husband. Both take ṅīp, and the cited verse allows omission of n in Vedic usage alone.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactPossessive`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -12832,7 +12832,7 @@ Kāśikā on participation as means or beneficiary and its upamāna extension
 
 **Inputs** — Pati as the input stem and the construed connection with sacrifice
 
-**Review** — The pati replacement yields patn with ṅīp across instrumental, beneficiary and analogical sacrificial uses.
+**Review** — Each of the two sacrificial roles and the cited analogy licenses replacement of the i of pati by n with ṅīp.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactSacrifice`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -12842,7 +12842,7 @@ Kāśikā on aprāptavibhāṣā with 4.1.35 applied as override
 
 **Inputs** — Principal compound, internal constituents, register and ritual connection
 
-**Review** — Requires an integral preceding member and leaves both outcomes outside the sacrificial and obligatory cases.
+**Review** — The two choices keep the compound intact or change its final pati to patn with ṅīp. A free preceding word, a ritual use and the compulsory set are excluded.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactPaired`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -12852,7 +12852,7 @@ Kāśikā on the full sapatnyādi list including the special first-member reduct
 
 **Inputs** — Analyzed compound members before substitutions and register
 
-**Review** — The full six-item list plus Vedic dāsa forces the n form and samāna is reduced to sa.
+**Review** — The six unconditional first members match the list. Vedic dāsa joins them, and samāna alone becomes sa in the compulsory formation.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactRequired`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -12862,7 +12862,7 @@ Kāśikā taking the three consecutive rules under puṃyoga, with no new high a
 
 **Inputs** — Principal stem and relationship, before ayādi
 
-**Review** — The male relation controls the pūtakratu change to ai and ṅīp before later semivowel treatment.
+**Review** — The commentary places pūtakratu under puṃyoga. The output changes u to ai before ṅīp, leaving ayādi to a later stage.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactPutakratu`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -12882,7 +12882,7 @@ Kāśikā on vā making both substitutions optional, with ṅīp accompanying ea
 
 **Inputs** — Relationship to Manu, prior to the semivowel rules
 
-**Review** — All three Manu alternatives are distinguished, including the high ai branch.
+**Review** — The three branches for Manu's wife preserve the distinction between accented ai, plain au and the unmodified stem. Each substitution brings ṅīp.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactManu`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -12892,7 +12892,7 @@ Kāśikā with the prohibition for asita and palita, apart from the distinct kna
 
 **Inputs** — Colour use, last-vowel pitch and spelling before deletion of a
 
-**Review** — Colour sense, final low pitch and ta ending are tested and both lexical prohibitions are respected.
+**Review** — The test combines colour sense with a low final a preceded by t. The n change accompanies ṅīp, ṭāp remains available and both prohibited stems are excluded.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactColour`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -12942,7 +12942,7 @@ Kāśikā on guṇavacana with kharu, conjunct penults and vasu removed from the
 
 **Inputs** — Quality semantics, Sanskrit cluster analysis and stem spelling
 
-**Review** — Only quality stems in short u receive the pair of outcomes after removing the cluster, kharu and separate vasu cases.
+**Review** — The optional ṅīṣ treatment requires quality sense and short u. Final au, a penultimate cluster, kharu and the separate vasu prescription all fall outside it.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactQuality`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -12952,7 +12952,7 @@ Puṣpā Kāśikā with all citations, weapon and river qualifiers, short i anim
 
 **Inputs** — Lexical senses, derivational history, register and prior branch
 
-**Review** — The Puṣpā bahvādi inventory includes both sense-qualified entries and both productive short i classes, preserving the prior branch.
+**Review** — All 27 unconditional Puṣpā entries and the qualified śakti and candrabhāga match. Both productive classes require short i, excluding ai, and the kṛt branch excludes ktin. Prior treatment remains possible.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactBahu`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -12962,7 +12962,7 @@ Kāśikā carrying the same gaṇa including its productive entries into the obl
 
 **Inputs** — Same lexical and morphological analysis as 4.1.45 with register
 
-**Review** — The full bahvādi test is shared with the ordinary rule and its prior alternative is absent under chandas.
+**Review** — Vedic use requires ṅīṣ across the same lexical and productive classes. Final ai fails both productive tests, and the ordinary prior branch disappears.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactVedicBahu`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -12972,7 +12972,7 @@ Kāśikā carrying the tapara restriction of utaḥ, excluding long ū in svayam
 
 **Inputs** — Register, actual final vowel and identity of the final formative including after a prefix
 
-**Review** — The terminal bhu element is required as well as short u and Vedic status, excluding svayambhū.
+**Review** — The Vedic terminal bhu analysis also requires actual short u. The check rejects au and the long vowel of svayambhū while accepting prabhu.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactVedicBhu`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -12982,7 +12982,7 @@ Kāśikā with its two exclusions and the short a carry, before the separate aug
 
 **Inputs** — Underlying designation, reason for its application, lexical class and deity status
 
-**Review** — The designation and male relationship are separately tested with gopālakādi and divine Sūryā excluded.
+**Review** — The prior male designation and the reason for feminine reference are separate inputs. Short a is carried through, with the pālaka class and divine Sūryā excluded.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactTitle`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -12992,7 +12992,7 @@ Kāśikā on the enumerated sūtra bases with semantic qualifiers, mātula varia
 
 **Inputs** — Source, associated male or special sense, before coalescence and retroflexion, excluding additional vārttika bases
 
-**Review** — The twelve cited bases receive their distinct semantic restrictions, mātula retains both branches and ācārya blocks retroflexion.
+**Review** — The eight male relations and four sense-conditioned bases account for all twelve citations. Both mātula choices survive, and augmented ācārya carries the dental n restriction.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactAnuk`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13002,7 +13002,7 @@ Puṣpā Kāśikā on karaṇapūrva retaining ataḥ, excluding a preceding fre
 
 **Inputs** — Compound members, semantic instrument and actual stem ending
 
-**Review** — The instrumental first member with final krīta and current short a excludes preformed krītā.
+**Review** — An instrumental member must occur within the krīta compound. The final short-a requirement excludes an already formed krītā.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactBought`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13012,7 +13012,7 @@ Kāśikā on alpa as a qualification of the whole expression, preserving karaṇ
 
 **Inputs** — Compound analysis, terminal kta, actual ending and semantic scope of smallness
 
-**Review** — Terminal kta and the whole compound’s slightness are tested in the carried instrumental environment.
+**Review** — The kta compound retains the instrumental first member and short a. Slightness qualifies the whole expression as in the sūpavilipta example.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactSlight`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13022,7 +13022,7 @@ Kāśikā with jāta and first-member exclusions, the ritual wife distinction an
 
 **Inputs** — Bahuvrīhi structure, kta, accent, time, body-part and sukhādi analyses, lexical sense
 
-**Review** — The mandatory body-part case includes compound type, final pitch, kta, ritual wife restriction and the lexical vetoes.
+**Review** — The compulsory branch retains final high accent, bahuvrīhi, kta and a body-part first member. Jāta and the first-member exclusions are explicit, and pāṇigṛhīta requires ritual marriage.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactHighKta`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13032,7 +13032,7 @@ Kāśikā carrying 4.1.52 through the option, separate from supplementary bahula
 
 **Inputs** — Same structural, accent and lexical analysis with first-member sense
 
-**Review** — The non-body-part branch preserves the same qualifications and offers ṭāp as well as ṅīṣ.
+**Review** — The shared accent, compound and exclusion tests continue into the non-body-part branch, where ṭāp alternates with ṅīṣ.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactOptionalKta`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13042,7 +13042,7 @@ Kāśikā on the initial option before later exceptions, with no carry of compou
 
 **Inputs** — Body-part analysis per the cited svāṅga definition, internal subordination, ending and Sanskrit cluster analysis
 
-**Review** — The local grant tests subordination of a body-part member and lack of a cluster before subsequent vetoes.
+**Review** — The new option rests on the subordinate final body part and absence of a penultimate cluster. The preceding kta, accent and bahuvrīhi tests end here.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactLimb`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13052,7 +13052,7 @@ Kāśikā keeping the terminal member subordinate and retaining the subsequent f
 
 **Inputs** — Pre-shortening last lexeme, actual stem and internal svāṅga analysis
 
-**Review** — All seven citations bypass cluster and count restrictions and remain subject to the first-member veto at its own stage.
+**Review** — All seven cited final members retain internal subordination and gain the option despite a cluster or three vowels. The later first-member prohibition still applies.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactSeven`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13062,7 +13062,7 @@ Kāśikā blocking the 4.1.54 grant and preserving the special seven under 4.1.5
 
 **Inputs** — Open kroḍādi ākṛtigaṇa membership of the final member, its vowel count and the compound analysis
 
-**Review** — The veto uses the open kroḍādi class or at least three nuclei of the last member, preserving the seven exceptions.
+**Review** — The veto acts on the regular grant for an open kroḍādi member or three or more vowels in the last member. It spares the seven special endings and leaves ṭāp.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactLongPart`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13072,7 +13072,7 @@ Kāśikā expressly including the 4.1.55 option in this prohibition
 
 **Inputs** — Underlying first member before loss or reduction and the same terminal analysis
 
-**Review** — All three first-member restrictions remove the option from the regular and special seven grants alike.
+**Review** — Underlying saha, nañ and vidyamāna withdraw ṅīṣ from both sorts of grant, including the nāsikā cases cited by the commentary.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactForbiddenFirst`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13082,7 +13082,7 @@ Kāśikā applying the naming prohibition independently of the preceding first-m
 
 **Inputs** — Naming use and underlying member identity before retroflexion
 
-**Review** — Only naming uses of nakha or mukha undergo this veto and ṭāp survives.
+**Review** — Nakha and mukha lose the option specifically in names, independently of the previous list of first members. Descriptive uses keep the earlier grant.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactForbiddenName`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13092,7 +13092,7 @@ Kāśikā reading ca to continue saṃjñā, with nipātana making the suffix ma
 
 **Inputs** — Stem after shortening of jihvā, register and naming
 
-**Review** — The Vedic naming restriction and compulsory ṅīṣ over the cluster follow the explicit ca reading.
+**Review** — The explicit reading of ca carries the naming condition into Vedic dīrghajihva. The fixed form requires ṅīṣ despite the cluster.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactTongue`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13102,7 +13102,7 @@ Kāśikā taking over the numbered grants and vetoes of 4.1.54 through 4.1.58, w
 
 **Inputs** — Direction sense of the first member and complete internal analysis used by the preceding rules
 
-**Review** — Directional ṅīp replaces only a surviving numbered ṅīṣ option and retains ṭāp.
+**Review** — Directional first members substitute ṅīp for a surviving ṅīṣ proposal while retaining ṭāp. The preceding prohibitions continue to block this substitution.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactDirection`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13112,7 +13112,7 @@ Kāśikā restoring ṅīṣ instead of carrying ṅīp from 4.1.60, confirmed b
 
 **Inputs** — Analyzed terminal derivative of vah before ūṭh and subsequent vowel changes
 
-**Review** — Sanskrit Documents confirms ṅīṣ rather than ṅīp on the designated ṇvi derivative of vah, the chosen Kāśikā analysis.
+**Review** — The Sanskrit Documents Kāśikā and Bālamanoramā resolve the repeated suffix in Puṣpā in favor of ṅīṣ. The check requires terminal vāh with the ṇvi analysis.
 
 [Text or commentary](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.1.61.htm) · [Lean proof of `exactCarrier`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13152,7 +13152,7 @@ Kāśikā on the repetition of jāti, with the supplementary non-jāti iñ provi
 
 **Inputs** — Jāti status and humanity of the denotation, current spelling after any elision
 
-**Review** — A human jāti in short i takes ṅīṣ even after y as illustrated by audameyi.
+**Review** — A human jāti ending in short i receives ṅīṣ even after y, as in audameyi. Testing the vowel itself excludes final ai.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactHumanI`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13162,7 +13162,7 @@ Kāśikā reinstating the ayopadha condition unlike 4.1.65, independent of the i
 
 **Inputs** — Human jāti analysis and current spelling including the penultimate sound
 
-**Review** — Short u and human class are retained with the specific penultimate y exclusion.
+**Review** — Human jāti continues into the ūṅ rule with the y exclusion restored. Kuru passes, while adhvaryu and forms ending in au fail.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactHumanU`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13172,7 +13172,7 @@ Kāśikā on bāhvanta, testing the terminal lexeme at any depth rather than mer
 
 **Inputs** — Analyzed right edge including embedded constituents and use as a name
 
-**Review** — The naming test recognizes terminal bāhu through embedded constituents as required by bāhvanta.
+**Review** — The name condition combines with a terminal bāhu constituent, including nested final members. Mere spelling resemblance cannot supply the constituent analysis.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactArm`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13182,7 +13182,7 @@ Kāśikā on the independently cited base, separate from the supplementary śva�
 
 **Inputs** — Principal feminine stem with lexical identity
 
-**Review** — Paṅgu freely takes ūṅ under the principal feminine condition without inheriting the name restriction.
+**Review** — Paṅgu takes ūṅ on its own under the general feminine conditions. The preceding naming qualification has ended.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactPangu`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13192,7 +13192,7 @@ Kāśikā and Nyāsa distinguishing ūru as uttarapada from an embedded occurren
 
 **Inputs** — Actual member boundaries before sandhi and the comparison expressed by the first member
 
-**Review** — The actual uttarapada must be ūru in a comparison, excluding the attested embedded svāmyūru case.
+**Review** — The comparison must be expressed by a first member with immediate final ūru. Nyāsa's embedded svāmyūru example is correctly rejected.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactThigh`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13202,7 +13202,7 @@ Kāśikā on the four sūtra citations, leaving the supplementary sahita and sah
 
 **Inputs** — Underlying first and immediate final constituents
 
-**Review** — All four initial members permit ūṅ with terminal ūru independently of comparison.
+**Review** — Saṃhita, śapha, lakṣaṇa and vāma each license ūṅ with final ūru without needing a comparison. The supplementary pair stays outside the stated reading.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactFourThighs`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13212,7 +13212,7 @@ Kāśikā on both sūtra stems, apart from the four additional vārttika items
 
 **Inputs** — Vedic register and principal stem
 
-**Review** — The two cited stems independently take ūṅ in chandas without the naming restriction.
+**Review** — Vedic kadru and kamaṇḍalu each take ūṅ regardless of name status. The additional vārttika examples are outside this two-stem rule.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactVedicPair`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13222,7 +13222,7 @@ Kāśikā interpreting the new contribution as acchando'rtham, with Vedic names 
 
 **Inputs** — Register, name status and principal stem
 
-**Review** — The same two stems gain the complementary non-Vedic naming cases, with the union proved separately.
+**Review** — The added naming cases are restricted to ordinary use of the same pair. The union theorem includes Vedic names through 4.1.71.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactNamedPair`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13242,7 +13242,7 @@ Kāśikā on yaṅ as a generic citation, treating the special yañ after ṣ as
 
 **Inputs** — Analyzed terminal suffix, independently of surface similarity
 
-**Review** — The yaṅ citation is correctly decomposed into ñyaṅ and ṣyaṅ, distinct from yañ.
+**Review** — The general yaṅ designation covers exactly the two analyzed endings ñyaṅ and ṣyaṅ for cāp. Ordinary yañ remains distinct.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactCap`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13252,7 +13252,7 @@ Kāśikā deriving āvaṭya from the gargādi item avaṭa and reserving ṣpha
 
 **Inputs** — Derivative identity, actual suffix and school
 
-**Review** — The named yañ derivative āvaṭya receives cāp only outside the Eastern ṣpha treatment.
+**Review** — The particular yañ derivative āvaṭya gains cāp outside the Eastern school, where the commentary reserves treatment for ṣpha.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactAvatya`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13272,7 +13272,7 @@ Kāśikā after the heading of 4.1.76, marking the distinction from an ordinary 
 
 **Inputs** — Principal lexical base, before independent final n deletion
 
-**Review** — Yuvan receives a distinct taddhita ti while the later n loss is kept separate.
+**Review** — The distinct taddhita ti replaces the expected ṅīp choice for yuvan. Independent final n loss is deferred at this boundary.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactYouth`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13282,7 +13282,7 @@ Kāśikā using the derivative for the penult test and the affix as substitution
 
 **Inputs** — Gotra patronymic use of the final suffix, seer status of its source and ordered vowel nuclei with intervening Sanskrit consonant counts
 
-**Review** — The heavy penult is computed on a derivative with at least three nuclei and ṣyaṅ replaces only the non-seer gotra affix.
+**Review** — The scan measures a heavy penult on a derivative of at least three nuclei. Gotra and non-seer restrictions apply, and only the actual aṇ or iñ is replaced by ṣyaṅ.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactHeavy`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13292,7 +13292,7 @@ Kāśikā retaining the technical gotra condition and taking the source as a kul
 
 **Inputs** — Independent open lexical class of clan names on the source, actual ending and technical descent relation
 
-**Review** — The clan-source class licenses replacement of either stated gotra suffix without the heavy penult condition.
+**Review** — A clan designation on the source and technical gotra descent are independently required. Either affix can be replaced even with a light penult, excluding immediate descent here.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactClan`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -13312,7 +13312,7 @@ Puṣpā Kāśikā on ubhayatravibhāṣā, using the pinned kāṇṭheviddhi r
 
 **Inputs** — Four cited human patronymic identities, affix source and gotra versus immediate offspring
 
-**Review** — All four pinned iñ words show the ṣyaṅ substitution or ṅīṣ in both descent contexts, overriding the mandatory grant.
+**Review** — The four pinned iñ citations, including kāṇṭheviddhi, offer ṣyaṅ or retained iñ with ṅīṣ for both generations. The combined selector preserves that option over a mandatory substitution.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/4/01/) · [Lean proof of `exactAlternation`](../Panini/Certified/FeminineAffixes.lean)
 
@@ -18862,7 +18862,7 @@ Kāśikā takes the boundary to be the purchase meaning, with lexical exceptions
 
 **Inputs** — Connected paraphrase and interpretation as in Exchange, including material and suitability relations, proposed suffix
 
-**Review** — The cha default covers both dative senses and the nominative possibility construction with genitive or locative target. The author correctly ends its semantic range at purchase, before lexical overrides.
+**Review** — The boundary is the purchase sense in 37. Before it, cha applies as a default to dative benefit, dative product with dedicated material, and nominative fitness with a genitive or locative correlate.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/01/) · [Lean proof of `exactCha`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -18872,7 +18872,7 @@ Kāśikā Puṣpā gaṇa including the tied length and final accent for śvan a
 
 **Inputs** — Canonical unit, case, anatomical sense, construction and proposed modified base, special accent status and suffix
 
-**Review** — The Puṣpā gavādi list and both u lengths are covered. Nonanatomical nābhi changes separately, śvan retains n and ties lengthening to the accent, and ūdhas gets ūdhan.
+**Review** — Lean checks accept śaṅku and vadhū and exclude nau. Every unbroken final au fails Rounded. The Puṣpā list, nonanatomical nābhi, ūdhas adjustment and paired length and accent choices for śvan agree with the commentary.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/01/) · [Lean proof of `exactGava`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -18892,7 +18892,7 @@ Kāśikā under 5.1.2 and 4 including the earlier-rule priority in caru and sakt
 
 **Inputs** — Stem identity, interpretation as a particular offering or prepared food, grammatical case, pre-purchase meaning and affix
 
-**Review** — The full apūpādi inventory includes the productive food class. Both yat and cha are offered outside obligatory havis and u-final contexts, correctly keeping caru and saktu out.
+**Review** — Both cha and yat pass for apūpa and for an offering such as āmikṣā. The 17 names and productive food class match Puṣpā. Tests preserve priority for havis, caru and saktu. A synthetic au-final food key keeps both options, while au alone gives no grant.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/01/) · [Lean proof of `exactApupa`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -19032,7 +19032,7 @@ Kāśikā heading with the boundary at tena tulyaṃ kriyā ced vatiḥ, before 
 
 **Inputs** — Address of the receiving instruction and the incoming and outgoing default lists
 
-**Review** — The stack gains exactly ṭhañ for receiving clauses 19 through 114 in 5.1. The vati clause 115 is excluded.
+**Review** — Puṣpā names the vati prescription at 115 as the boundary. The outgoing list appends ṭhañ only for 5.1.19–114 and leaves the preceding defaults in order.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/01/) · [Lean proof of `exactThanj`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -19442,7 +19442,7 @@ Kāśikā Puṣpā analysis of the ten named nipātanas, including apadatva for 
 
 **Inputs** — Canonical count, counting use including groups of ten, case support and proposed history and stem
 
-**Review** — The five-pāda metre and all nine groups of tens have the Kāśikā base and affix histories. The exceptional absence of pada status is limited to sixty.
+**Review** — The five-pāda metre and nine collective counts match the stipulated histories from paṅkti to śata. The ṣaḍ adjustment with ti at sixty alone carries the special non-pada flag.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/01/) · [Lean proof of `exactTens`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -19482,7 +19482,7 @@ Kāśikā with the yathāvihita alternatives before specific exceptions starting
 
 **Inputs** — Case and deserving-to-receive reading, lexical class and any prior lexical affix selection, marked proposal
 
-**Review** — The accusative merit reading passes through the earlier lexical affixes. In their absence ṭhak still reaches 63, with ṭhañ for gopuccha, numerals and measures.
+**Review** — The deserving relation requires an accusative. Prior lexical selections remain available. The inclusive boundary in 19 gives ṭhak here except for gopuccha, numbers and measures, which retain ṭhañ.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/01/) · [Lean proof of `exactReward`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -20582,7 +20582,7 @@ Kāśikā prose and Nyāsa on the distinction between upward and other measures,
 
 **Inputs** — Grammatical role of both members, the measure interpretation and proposed affix
 
-**Review** — The nominative and genitive are both checked. The first two grants require vertical measure, while mātrac extends to weight and capacity as the Nyāsa explains.
+**Review** — The Kāśikā prose names dvayasac and daghnac for upward measurement alone. The Nyāsa supports mātrac even for weight or capacity. Both cases are required before selection, with luk treated separately.
 
 [Text or commentary](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.2.37.htm) · [Lean proof of `exactExtent`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -20592,7 +20592,7 @@ Kāśikā on ca and its explicit mandatory dvigu luk while retaining the vertica
 
 **Inputs** — Independent dvigu analysis with the numeral if present, measured unit, case relations, dimension and affix trace
 
-**Review** — Both measure names receive aṇ alongside the inherited menu, with the visibility of each choice tied to the supplied dvigu analysis.
+**Review** — For puruṣa or hastin the conjunction adds aṇ to the measure options of 37. The analysis preserves the vertical restriction on two of those options and requires luk exactly for the supplied dvigu.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/02/) · [Lean proof of `exactAdditionalAn`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -20602,7 +20602,7 @@ Kāśikā and Nyāsa distinguish the amount reading from linear pramāṇa, excl
 
 **Inputs** — Canonical pronominal base, both grammatical cases, intended construal of the measure and proposed suffix
 
-**Review** — The three pronominal citations are exact for this reading. The amount condition blocks bare linear length and keeps the following kim and idam provision separate.
+**Review** — The nominative measure and genitive correlate continue. The Nyāsa distinguishes parimāṇa from linear extent, and vatup is confined here to yad, tad and etad. The Vedic similarity supplement is separate.
 
 [Text or commentary](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.2.39.htm) · [Lean proof of `exactAmount`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -20682,7 +20682,7 @@ Kāśikā on guṇa as an equal part, more than one including exactly two, and t
 
 **Inputs** — Real numeral interpretation, cases, direction of pricing, two portion analyses in common integral units and proposed affix
 
-**Review** — The equality and count tests enforce more than one share against a single like share, allowing two. Swapping goods and price implements the attested converse and the mixture reading fails.
+**Review** — Each counted part must equal the single opposing portion. Two already suffices. Both directions of the exchange are attested. Unequal shares, multiple opposing portions and mixtures fail.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/02/) · [Lean proof of `exactExchange`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -20802,7 +20802,7 @@ Kāśikā on anukaraṇa with Nyāsa inheriting nominative support, existence an
 
 **Inputs** — Canonical token sequences for the text and quotation, target genre, intended cases, possession reading and affix proposal
 
-**Review** — The nonempty quotation must actually occur without gaps in a hymn or sāman. Its existence supplies the matvartha check, including both target cases, for cha.
+**Review** — A contiguous quotation, possibly of several words, witnesses existence in the sūkta or sāman. The Nyāsa supplies the nominative and both genitive and locative readings that condition cha.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/02/) · [Lean proof of `exactHymn`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -20812,7 +20812,7 @@ Kāśikā and Nyāsa on the inferred grant of cha and optional loss, before the 
 
 **Inputs** — Normalized text and quotation, genre, matvartha cases and intended reading, affix and visibility
 
-**Review** — The inherited occurrence and case tests apply to chapters and lessons. The two alternatives preserve the identity of cha even in luk.
+**Review** — The commentary infers cha for an adhyāya or anuvāka from the luk instruction itself. Both visible and deleted cha require an actual occurrence and retain the inherited case tests.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/02/) · [Lean proof of `exactOptionalLoss`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -20822,7 +20822,7 @@ Kāśikā Puṣpā recension with all twenty-five citations through hetu and the
 
 **Inputs** — Genre, cases, possession reading and normalized quotation and text, proposed affix
 
-**Review** — All 25 Puṣpā citations through hetu match the lexicon. The aṇ proposal still needs the right genre and a witnessed quotation with matvartha support.
+**Review** — I checked all 25 Puṣpā entries from vimukta to hetu, including daśārhapayas and the separate daśārha. The chapter or lesson must contain the citation for aṇ.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/02/) · [Lean proof of `exactVimukta`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -20832,7 +20832,7 @@ Kāśikā Puṣpā list through kṛśānu including multiword citations, with i
 
 **Inputs** — Normalized lexical citations with sandhi and no avagraha, text tokens, genre, support cases, reading and suffix
 
-**Review** — All twelve goṣadādi entries are present, including the joined citation iṣetvā. The tunable tokenization uses the same normalized text on both sides and the result is vun.
+**Review** — All 12 goṣadādi citations match Puṣpā through kṛśānu. The normalized joined key allows iṣe followed by tvā. Vun still requires the passage, genre and inherited matvartha conditions.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/02/) · [Lean proof of `exactGosada`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -20922,7 +20922,7 @@ Kāśikā takes the pair as fixed designations, the first for a place where Brah
 
 **Inputs** — Referent including the means of subsistence or the gruel composition, naming use, proposed stem and affix
 
-**Review** — Both fixed designations match the Kāśikā. The regional branch requires the Brahmins to live by arms and the gruel branch tests scant grain and retains the feminine form.
+**Review** — Both designations require naming use and kan. The regional reading checks the Brahmins’ livelihood by arms. The gruel reading tests little grain and supplies feminine uṣṇikā.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/02/) · [Lean proof of `exactNamed`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -20932,7 +20932,7 @@ Kāśikā and Nyāsa take kārin as habitual agency and exclude physical tempera
 
 **Inputs** — Role of the derivative, grammatical case, lexical stem and characteristic manner of acting, proposed formation
 
-**Review** — The adverbial accusative and habitual agent tests accord with the Nyāsa. Slow and quick are paired with the proper kan stems and literal temperature fails.
+**Review** — The Nyāsa supports an accusative manner expression and characteristic agency. The paired kan stems express slowness for śīta and speed for uṣṇa, excluding literal temperature.
 
 [Text or commentary](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.2.72.htm) · [Lean proof of `exactPace`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -20942,7 +20942,7 @@ Kāśikā with Nyāsa on the two kta roles and the stipulated loss of ārūḍha
 
 **Inputs** — Underlying members before sandhi, excess interpretation, role and proposed formation
 
-**Review** — The algorithm actually discards ārūḍha before adding kan. Both active and passive interpretations of the excess are included.
+**Review** — The excess reading admits both kta roles. The stipulated removal of the second member ārūḍha leaves adhi, and adding kan gives the required adhika.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/02/) · [Lean proof of `exactExcess`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -20952,7 +20952,7 @@ Kāśikā and Nyāsa on the two source particles and three fixed stems
 
 **Inputs** — Underlying particle, desire event, role of referent and proposed stem and suffix
 
-**Review** — Agent and desire are required for both particles. Only abhi permits the long vowel, yielding exactly the three cited stems.
+**Review** — The desiring agent can be anuka from anu. Abhi permits both abhika and abhīka. The optional vowel length is limited to the latter particle.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/5/02/) · [Lean proof of `exactDesire`](../Panini/Certified/SecondaryQualities.lean)
 
@@ -20982,7 +20982,7 @@ Bālamanoramā on the instrumental paraphrase and bhāva reading, excluding the 
 
 **Inputs** — Canonical base and ordinal analysis including augment history, source case, object of acquisition and proposed suffix history
 
-**Review** — Bālamanoramā on the matching text supports instrumental ordinal and acquisition of a text. Only the ordinal formative can disappear, with kan retained either way.
+**Review** — The Bālamanoramā on the matching incipit reads an instrumental ordinal and learning a text. The ordinal formative alone may disappear and kan remains. The separate learner provision is excluded.
 
 [Text or commentary](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.2.77.htm) · [Lean proof of `exactLearning`](../Panini/Certified/SecondaryQualities.lean)
 

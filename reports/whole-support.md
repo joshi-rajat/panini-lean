@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,173 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,177 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -63,12 +63,13 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **57** each reach at least one local proof in every chapter. Together their paths reach **213** different entries. The largest single set among them contains **126** entries.
+Among the selected theorems, **60** each reach at least one local proof in every chapter. Together their paths reach **216** different entries. The largest single set among them contains **130** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
 | Example result | Theorems with this set | Local proofs | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [`TripContinuous.run_iff`](../Panini/Whole/TripContinuous.lean) | 3 | 130 | 64 | 9 | 8 | 7 | 9 | 9 | 9 | 15 |
 | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
 | [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 6 | 106 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 16 |
 | [`Liquid.exact`](../Panini/Whole/LiquidRun.lean) | 27 | 104 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 14 |
@@ -1253,6 +1254,10 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Identify both successive cuts and the surviving accent in anaḍuh before su | [`StemNasalPosition.Oxen.ox_iff`](../Panini/Whole/StemNasalPosition.lean) | 3 |
 | Resolve earlier-action ktvā and the yad veto before distinguishing īnam and ī in four simple absolutives | [`StemNasalPosition.Earlier.alternatives_iff`](../Panini/Whole/StemNasalPosition.lean) | 4 |
 | Recover witnessed short śi histories and prove the two paths to final ā or to āni and āṇi | [`VerseRetention.words_iff`](../Panini/Whole/VerseRetention.lean) | 6 |
+| Invert the strings and insertion grounds after independent suṭ, resolving the two pari paths and the competition at final m of sam | [`SutAfter.run_iff`](../Panini/Whole/SutAfter.lean) | 15 |
+| Continuous clauses retain the licensed onset readings at both joins across arbitrary action lists | [`TripContinuous.run_iff`](../Panini/Whole/TripContinuous.lean) | 130 |
+| The direct continuous reader recovers the full trace exactly for every generated spelling | [`TripContinuous.reader`](../Panini/Whole/TripContinuous.lean) | 130 |
+| Compute the exact range of episode counts from continuous text under a given register and school | [`TripContinuous.counts`](../Panini/Whole/TripContinuous.lean) | 130 |
 
 ## What the numbers mean
 

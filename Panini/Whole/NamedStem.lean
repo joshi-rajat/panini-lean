@@ -210,7 +210,7 @@ theorem candidates_iff (s : Stem) (r : History) (m : Stem) :
       List.mem_filter,Prod.mk.injEq]
     constructor
     · rintro ⟨a,⟨_,ha⟩,rfl,rfl⟩
-      obtain ⟨p,hp⟩ := h.2.2.1
+      obtain ⟨p,hp,_⟩ := h.2.2.1
       exact ⟨h,(choose_iff h a).mp ha,p,hp,regular s hp a⟩
     · rintro ⟨_,k,p,hp,rfl⟩
       exact ⟨r,⟨hr,(choose_iff h r).mpr k⟩,rfl,regular s hp r⟩
@@ -225,7 +225,7 @@ def selection : Pass Stem History Stem where
     intro s
     constructor
     · intro h
-      obtain ⟨p,hp⟩ := h.2.2.1
+      obtain ⟨p,hp,_⟩ := h.2.2.1
       by_cases a : Ordinary s
       · exact ⟨.replace,_,h,Or.inl a,p,hp,rfl⟩
       by_cases b : Listed s
@@ -283,7 +283,7 @@ theorem finish_iff (s : Stem) (t : Mark) (o : List Char) :
     Prod.mk.injEq,useI_iff,useYa_iff]
   constructor
   · rintro (⟨h,rfl,rfl⟩ | ⟨h,rfl,rfl⟩)
-    · obtain ⟨p,hp⟩ := h.2.2.1
+    · obtain ⟨p,hp,_⟩ := h.2.2.1
       exact Or.inl ⟨h,rfl,p,hp,by rw [hp,elide_i]⟩
     · obtain ⟨p,hp⟩ := h.2.2
       exact Or.inr ⟨h,rfl,p,hp,by rw [hp,contract_a]⟩
@@ -300,7 +300,7 @@ def spelling : Pass Stem Mark (List Char) where
     intro s
     constructor
     · rintro (h | h)
-      · obtain ⟨p,hp⟩ := h.2.2.1
+      · obtain ⟨p,hp,_⟩ := h.2.2.1
         exact ⟨.ngis,_,Or.inl ⟨h,rfl,p,hp,rfl⟩⟩
       · obtain ⟨p,hp⟩ := h.2.2
         exact ⟨.cap,_,Or.inr ⟨h,rfl,p,hp,rfl⟩⟩
@@ -401,7 +401,7 @@ theorem ambiguity (s : Stem) :
       simp [hf,ko,kl] at a b
       exact ne (a.trans b.symm)
   · rintro ⟨h,k⟩
-    obtain ⟨p,hp⟩ := h.2.2.1
+    obtain ⟨p,hp,_⟩ := h.2.2.1
     refine ⟨p ++ ['y','ā'],(complete ..).mpr ⟨h,p,hp,Or.inl ⟨Or.inr (Or.inr k),rfl⟩⟩,
       p ++ ['ī'],(complete ..).mpr ⟨h,p,hp,Or.inr ⟨Or.inl k,rfl⟩⟩,?_⟩
     simp

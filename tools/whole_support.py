@@ -2365,6 +2365,14 @@ ROOTS = (
      "3.4.21 3.4.23 7.1.48 7.1.49"),
     ("VerseRetention.words_iff", "Recover witnessed short śi histories and prove the two paths to final ā or to āni and āṇi",
      "1.1.42 6.1.70 6.4.8 7.1.72 8.2.7 8.4.2"),
+    ("SutAfter.run_iff", "Invert the strings and insertion grounds after independent suṭ, resolving the two pari paths and the competition at final m of sam",
+     "6.1.135 6.1.136 6.1.137 6.1.138 6.1.139 6.1.140 6.1.141 6.1.142 8.3.2 8.3.4 8.3.5 8.3.15 8.3.23 8.3.70 8.3.71"),
+    ("TripContinuous.run_iff", "Continuous clauses retain the licensed onset readings at both joins across arbitrary action lists",
+     "6.1.77 6.1.87 6.1.88 6.1.101 8.4.47 8.4.51 8.4.52"),
+    ("TripContinuous.reader", "The direct continuous reader recovers the full trace exactly for every generated spelling",
+     "6.1.77 8.4.47 8.4.51 8.4.52"),
+    ("TripContinuous.counts", "Compute the exact range of episode counts from continuous text under a given register and school",
+     "6.1.77 8.4.47 8.4.51 8.4.52"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

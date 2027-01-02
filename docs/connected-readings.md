@@ -111,3 +111,38 @@ the meaning of the base through a change or loss of its suffix.
 inserting *iṭ*, including vetoes and exceptions. [NamedSut](../Panini/Whole/NamedSut.lean)
 checks how grade and the change of *c* to *k* feed the accent test for
 *pāka*. Each of these arguments uses its own domain of analyzed inputs.
+
+## When does a spelling test go wrong?
+
+Two earlier checks passed because their programs and specifications
+shared the same assumption. The tests below now compare each assumption
+with a separate representation.
+
+* The stem-ending consonant list omitted SLP1 `R` (retroflex ṇ). Lean
+  now proves equality with all three earlier tables for every character.
+  [Seven regression tests](../tools/CheckStemEndings.lean) also compare
+  with the decoded *haL* class and exercise the affected rules in 6.4.
+* In a normalized IAST lexical key, *nau* ends in the diphthong *au*.
+  Treating the final character as *u* incorrectly selected *yat* in
+  the benefit model. The shared [ending test](../Panini/IASTFinal.lean)
+  excludes final *ai* and *au* from short-*i* and short-*u* tests for
+  every prefix. [Regression tests](../tools/CheckIASTFinal.lean) check
+  feminine suffix choices, the benefit choices for *nau* and *guru*,
+  and the special treatment of offerings. These include synthetic keys
+  to isolate the spelling condition. The test assumes an explicit
+  boundary for hiatus.
+
+## What happens at a new contact?
+
+[TripContinuous](../Panini/Whole/TripContinuous.lean) joins a possessive
+subject, a derivative of *kṛ* and a sequence of earlier actions ending
+in *vrajati*. It checks both new contacts, including when *p* or *v*
+may double before *r*. The inverse reader recovers a history for a given
+request. When the request is unknown it computes the possible numbers
+of intervening episodes under the selected school and register.
+
+[SutAfter](../Panini/Whole/SutAfter.lean) follows the inserted *s* into
+the next sound changes. It distinguishes the two treatments after
+*pari* with an intervening augment. For *sam* directly before the
+insertion it proves that the special *ru* rule wins over ordinary
+anusvāra. This route stops at the intermediate visarga.

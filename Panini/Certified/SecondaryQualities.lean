@@ -1,4 +1,5 @@
 import Panini.RuleExact
+import Panini.IASTFinal
 import Panini.Certified.Exchange
 import Panini.Certified.Measure
 import Panini.Certified.Possession
@@ -617,14 +618,13 @@ structure BaseStep where
   adjusted : String
   specialFinalAccent : Bool
 
-def finalU (w : String) := w.toList.getLast?.any (fun c => c == 'u' || c == 'ū')
+/-- Precomposed lexical IAST. Final au is a diphthong, not short u. -/
+def finalU (w : String) := IASTFinal.matchesEnd w 'u' || IASTFinal.matchesEnd w 'ū'
 
-def Rounded (w : String) :=
-  ∃ p, w.toList = p ++ ['u'] ∨ w.toList = p ++ ['ū']
+def Rounded (w : String) := IASTFinal.Ending w 'u' ∨ IASTFinal.Ending w 'ū'
 
 theorem finalU_iff (w : String) : finalU w = true ↔ Rounded w := by
-  simp only [finalU,Rounded,exists_or,← List.getLast?_eq_some_iff]
-  cases h : w.toList.getLast? <;> simp
+  simp only [finalU,Rounded,Bool.or_eq_true,IASTFinal.exact]
 
 def plainWords := ["go","havis","barhiṣ","khaṭa","aṣṭakā","yuga","medhā","sraj",
   "kūpa","udara","khara","skhada","akṣara","viṣa"]

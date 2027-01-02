@@ -221,7 +221,7 @@ theorem pick_iff (s : Stem) (p : Plan) : pick s = some p ↔ Wins s p := by
     have na : ¬ Age s := by
       intro a
       have hu := (ends_iff _ _).mpr u.2.2.1
-      simp [FeminineAffixes.ends,a.2.1] at hu
+      simp [FeminineAffixes.ends,IASTFinal.matchesEnd,a.2.1] at hu
     by_cases g : HasGrant s
     · have ne := (grants u).mpr g
       cases p <;> simp [pick,short_iff,u,ne,Wins,g,nc,na]
@@ -490,7 +490,9 @@ theorem feeds : selection.Feeds spelling := by
   change Fit w k
   rw [hw]
   cases k with
-  | unchanged | ung => exact h.1.2.2.1
+  | unchanged | ung =>
+    obtain ⟨p,e,_⟩ := h.1.2.2.1
+    exact ⟨p,e⟩
   | cap | spha => exact h.1.2.1
   | ti => exact h.2.1
 

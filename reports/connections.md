@@ -1,6 +1,6 @@
 # Connections between models
 
-5153 theorems link 1010 modules, including 200 numbered modules. The list has 6183 checked pairs of dependencies, counting each theorem separately.
+5157 theorems link 1014 modules, including 200 numbered modules. The list has 6189 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -31280,6 +31280,23 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.Nominal.edges_agree` → `Panini.Grammar.Paradigm.pause`
 - [Panini.PluralTrace](../Panini/PluralTrace.lean)  `Panini.Whole.Nominal.edges_agree` → `Panini.Conflict.Transfer.Trace.final_s`
 
+## [SutAfter](../Panini/Whole/SutAfter.lean)
+
+**`run_iff`**  The placement history recovered from the inserted word distinguishes mandatory direct ṣ from the aṭ alternative and the unextended copy path.
+
+- [Panini.Certified.SibilantCases](../Panini/Certified/SibilantCases.lean)  `Panini.Whole.SutAfter.run_iff` → `Panini.Whole.SutAfter.continuation` → `Panini.Whole.SutAfter.choices` → `Panini.Whole.SutAfter.license` → `Panini.Certified.SibilantCases.Verbal`
+- [Panini.Whole.SutContact](../Panini/Whole/SutContact.lean)  `Panini.Whole.SutAfter.run_iff` → `Panini.Whole.SutContact.Cause`
+
+**`run_iff`**  The very suṭ inserted before k can meet sam directly, producing both licensed nasal treatments only at the preverb edge.
+
+- [Panini.Certified.SibilantLimits](../Panini/Certified/SibilantLimits.lean)  `Panini.Whole.SutAfter.run_iff` → `Panini.Whole.SutAfter.continuation` → `Panini.Whole.SutAfter.preceding` → `Panini.Certified.SibilantLimits.sam`
+- [Panini.Whole.SutContact](../Panini/Whole/SutContact.lean)  `Panini.Whole.SutAfter.run_iff` → `Panini.Whole.SutContact.Cause`
+
+**`run_iff`**  Visarga from the winning ru route and ordinary final-m substitution apply at different contacts with the same preverb.
+
+- [Panini.Certified.Pause](../Panini/Certified/Pause.lean)  `Panini.Whole.SutAfter.run_iff` → `Panini.Whole.SutAfter.continuation` → `Panini.Whole.SutAfter.preceding` → `Panini.Whole.SutAfter.nasalForms` → `Panini.Certified.Pause.VisargaQuery.result`
+- [Panini.Certified.Sibilants](../Panini/Certified/Sibilants.lean)  `Panini.Whole.SutAfter.run_iff` → `Panini.Whole.SutAfter.Spelling` → `Panini.Whole.SutAfter.Prefix` → `Panini.Whole.SutAfter.BeforeHal` → `Panini.Certified.Sibilants.Hal`
+
 ## [SutContact](../Panini/Whole/SutContact.lean)
 
 **`accept_iff`**  The six lexical and semantic clauses apply at precisely the position licensed by the scope and intervention checks.
@@ -31800,6 +31817,23 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.BhujGrammar](../Panini/Whole/BhujGrammar.lean)  `Panini.Whole.Trip.exact` → `Panini.Whole.Bhuj.Derives`
 - [Panini.Whole.CarrierClause](../Panini/Whole/CarrierClause.lean)  `Panini.Whole.Trip.exact` → `Panini.Whole.Carrier.Allowed`
+
+## [TripContinuous](../Panini/Whole/TripContinuous.lean)
+
+**`run_iff`**  The subject and the actual continuation supply two new vowel and consonant contacts for the same chain of actions.
+
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.TripContinuous.run_iff` → `Panini.Whole.TripContinuous.Junctions` → `Panini.Whole.TripContinuous.Contact` → `Panini.Certified.Consonants.Ban.all`
+- [Panini.Whole.CarrierClause](../Panini/Whole/CarrierClause.lean)  `Panini.Whole.TripContinuous.run_iff` → `Panini.Whole.Carrier.Allowed`
+
+**`reader`**  Restore the two word junctions, then read each arbitrarily long continuation under the original agent and clock.
+
+- [Panini.Whole.BhujRead](../Panini/Whole/BhujRead.lean)  `Panini.Whole.TripContinuous.reader` → `Panini.Whole.TripContinuous.readAs` → `Panini.Whole.Bhuj.read`
+- [Panini.Whole.TripReader](../Panini/Whole/TripReader.lean)  `Panini.Whole.TripContinuous.reader` → `_private.Panini.Whole.TripContinuous.0.Panini.Whole.TripContinuous.read_as` → `Panini.Whole.TripContinuous.read_as._proof_8` → `Panini.Whole.Trip.checks`
+
+**`counts`**  Checked reversal of permissible doubling preserves exactly the possible event counts for a register.
+
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.TripContinuous.counts` → `Panini.Whole.TripContinuous.restore` → `Panini.Whole.TripContinuous.check` → `Panini.Whole.TripContinuous.test` → `Panini.Certified.Consonants.Ban.all`
+- [Panini.Whole.TripReplay](../Panini/Whole/TripReplay.lean)  `Panini.Whole.TripContinuous.counts` → `Panini.Whole.Trip.Witness`
 
 ## [TripReplay](../Panini/Whole/TripReplay.lean)
 

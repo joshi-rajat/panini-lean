@@ -114,3 +114,4 @@ lake env lean -DwarningAsError=true --run tools/DivEdge.lean
 lake env lean -DwarningAsError=true --run tools/SutContact.lean
 lake env lean -DwarningAsError=true tools/CheckStemEndings.lean
 lake env lean -DwarningAsError=true --run tools/NamePool.lean
+lake env lean -DwarningAsError=true tools/CheckIASTFinal.lean

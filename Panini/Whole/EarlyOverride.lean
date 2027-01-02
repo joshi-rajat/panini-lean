@@ -485,7 +485,8 @@ private theorem spelling {x : Input} {b : ColorStem.Input} {a : Choice}
     (e : ColorStem.word b = x.s.word) (h : Licensed x a) (w : String) :
     spell b a = w ↔ Written b a w := by
   have f : Ends x.s 'a' ↔ b.vowel = .a := by
-    rw [Ends,← e,← List.getLast?_eq_some_iff]
+    change (∃ p, x.s.word.toList = p ++ ['a']) ↔ _
+    rw [← e,← List.getLast?_eq_some_iff]
     cases v : b.vowel <;> simp [ColorStem.word,ColorStem.letter,v]
   have j := (ColorStem.joined b .regular _).mp rfl
   cases a with

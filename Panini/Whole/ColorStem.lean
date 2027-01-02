@@ -7,6 +7,7 @@ import Panini.Whole.Pass
 # Feminine short-vowel stems, 4.1.39–46
 
 The input is a segmented, simple IAST citation with final short a, i or u.
+Reject a segment split inside an unbroken final ai or au.
 The analysis supplies the accent, sense, school, register, Sanskrit cluster
 analysis and contextual lexical and marker histories. The colour bit is
 derived from the same sense that 4.1.42 sees. Bahu itself denotes a quality.
@@ -87,7 +88,8 @@ def base (x : Input) : Feminines.Stem :=
 
 def Domain (x : Input) :=
   FeminineAffixes.Principal (stem x) ∧ word x ≠ "vasu" ∧ word x ≠ "piśaṅga" ∧
-    (word x = "jānapada" → x.sense = .livelihood)
+    (word x = "jānapada" → x.sense = .livelihood) ∧
+    (x.vowel = .a ∨ x.front.toList.getLast? ≠ some 'a')
 
 private theorem principal {x : Input} (h : Domain x) : Feminines.Principal (base x) := by
   obtain ⟨d,f,b⟩ := h.1
@@ -99,17 +101,18 @@ private theorem principal {x : Input} (h : Domain x) : Feminines.Principal (base
 def admitStem (x : Input) :=
   FeminineAffixes.active (stem x) && word x != "vasu" && word x != "piśaṅga" &&
     (word x != "jānapada" || x.sense == .livelihood) &&
+    (x.vowel == .a || x.front.toList.getLast? != some 'a') &&
     (x.vowel != .a || Feminines.run Feminines.regularA ⟨base x,word x,.tap⟩)
 
 theorem admitted (x : Input) : admitStem x ↔ Domain x := by
   simp only [admitStem,Bool.and_eq_true,Bool.or_eq_true,bne_iff_ne,beq_iff_eq,
     FeminineAffixes.active_iff,Feminines.exactTap.iff_spec]
   constructor
-  · rintro ⟨⟨⟨⟨p,a⟩,b⟩,c⟩,_⟩
-    exact ⟨p,a,b,fun eq => c.resolve_left (fun ne => ne eq)⟩
+  · rintro ⟨⟨⟨⟨⟨p,a⟩,b⟩,c⟩,v⟩,_⟩
+    exact ⟨p,a,b,(fun eq => c.resolve_left (fun ne => ne eq)),v⟩
   · intro h
-    refine ⟨⟨⟨⟨h.1,h.2.1⟩,h.2.2.1⟩,
-      (if e : word x = "jānapada" then .inr (h.2.2.2 e) else .inl e)⟩,?_⟩
+    refine ⟨⟨⟨⟨⟨h.1,h.2.1⟩,h.2.2.1⟩,
+      (if e : word x = "jānapada" then .inr (h.2.2.2.1 e) else .inl e)⟩,h.2.2.2.2⟩,?_⟩
     by_cases v : x.vowel = .a
     · exact .inr ⟨(principal h).1,.inr ⟨x.front.toList,by
         change (word x).toList = _
@@ -207,9 +210,14 @@ private theorem quality_iff {x : Input} (h : Domain x) : quality x ↔ Quality x
   rw [quality,FeminineAffixes.exactQuality.iff_spec]
   simp only [FeminineAffixes.qualityUSpec,h.1,true_and,FeminineAffixes.Appends,
     eq_self_iff_true,true_or,and_true]
-  change ((x.quality || word x == "bahu") = true ∧
-    (∃ p, (word x).toList = p ++ [letter .u]) ∧ _ ∧ _ ∧ _) ↔ _
-  rw [ending,Bool.or_eq_true,beq_iff_eq]
+  have u : FeminineAffixes.Ends (stem x) 'u' ↔ x.vowel = .u := by
+    constructor
+    · rintro ⟨p,e,_⟩
+      exact (ending x .u).mp ⟨p,e⟩
+    · intro e
+      exact ⟨x.front.toList,by simp [word,stem,e,letter],
+        h.2.2.2.2.resolve_left (by simp [e])⟩
+  rw [u]
   simp [Quality,stem]
 
 private theorem must_iff {x : Input} (h : Domain x) : must x ↔ Must x := by
