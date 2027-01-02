@@ -3552,6 +3552,38 @@ classification and regenerate the table. A [second calculation](../tools/test_ik
 uses Romanized vowels to check all 1,274 outputs and their edit counts.
 Both calculations use the same grammatical assumptions.
 
+### Can we recover every answer without trying every order?
+
+For this two-rule experiment, **yes**. First choose which neighboring
+vowels to contract. Then choose which glides to form. Discard unfinished
+outputs and remove duplicates. [IkOutputs.complete](../Panini/Whole/IkOutputs.lean)
+proves that this gives exactly the finished outputs of the original search
+for every finite input, including consonants and the empty string. A
+result also determines its edit count. Each step consumes one vowel.
+
+Why does the rearrangement work? [IkSwap](../Panini/Whole/IkSwap.lean)
+exchanges a glide followed by a contraction. If the two steps touch
+different sounds the edits commute. If they share a vowel, the
+contraction leaves that vowel in the same sound family, so the earlier
+glide is still available. Repeating the exchange puts all contractions
+first. **We may have to leave a possible contraction unused.** In
+*i + i + a*, using the first contraction would lose *iya*.
+
+The [first scan](../Panini/Whole/IkMergeScan.lean) groups homogeneous
+vowels. The [second scan](../Panini/Whole/IkSlideScan.lean) tries
+subsets of eligible glide sites. For *n* positive input positions the
+[combined bound](../Panini/Whole/IkBudget.lean) is **2ⁿ⁻¹ candidate
+entries** before filtering. This bound concerns the size of the list.
+On twelve short *i* vowels the original proof gives 39,916,800 complete
+histories. The two scans produce 597 candidates and one finished answer,
+*ī*. The alternative search does not retain the individual histories.
+
+Run `lake env lean --run tools/IkChain.lean -- --check-all` to compare
+the answers and edit counts on all 637 overlapping triples and all
+4,459 four-vowel inputs with three initial *ik* vowels. The 12-vowel
+test runs the scans and uses the proved factorial formula for the
+history count.
+
 ## When must two vowels stay separate?
 
 The [word boundary proof](../Panini/Whole/WordContact.lean) adds a

@@ -2447,6 +2447,18 @@ ROOTS = (
      "3.3.120 5.2.94 6.1.77 8.4.47 8.4.52"),
     ("FordEvidence.counterexample", "Two passes over positive evidence recover at most two incompatible observations whenever no one linked policy works.",
      "3.3.120 5.2.94 6.1.77 8.4.52"),
+    ("IkPhases.sound", "Reconstruct a legal complete history from two consecutive blocks of vowel edits and a finality check.",
+     "1.4.109 6.1.72 6.1.77 6.1.101"),
+    ("IkSwap.swap", "Interchange one glide and a following contraction at any pair of positions, including their one possible overlap",
+     "6.1.77 6.1.101"),
+    ("IkSlideScan.scan_iff", "Enumerate every partial or complete glide result once by choosing a subset of the original sites in left to right order",
+     "1.1.9 6.1.77 6.1.101"),
+    ("IkMergeScan.scan_iff", "A scan of homogeneous blocks reaches exactly the endpoints of all contraction schedules, including partial ones.",
+     "6.1.77 6.1.101"),
+    ("IkBudget.invariant", "The number of glide sites survives every sequence of homogeneous contractions including the liquid family",
+     "1.1.9 6.1.77 6.1.101"),
+    ("IkOutputs.complete", "A contraction phase followed by a glide phase recovers all and only the outputs of arbitrary interleavings on every finite phone string.",
+     "1.1.9 1.1.50 1.1.69 1.1.71 1.4.109 6.1.72 6.1.77 6.1.101"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

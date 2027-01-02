@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,214 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,220 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -1303,6 +1303,12 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Check every step and the admission evidence for a complete singular history under a fixed recitation policy | [`FordExecution.derivation`](../Panini/Whole/FordExecution.lean) | 78 |
 | Accept continuous evidence exactly when a licensed nominal analysis survives a fixed treatment of both junctions. | [`FordEvidence.check_iff`](../Panini/Whole/FordEvidence.lean) | 100 |
 | Two passes over positive evidence recover at most two incompatible observations whenever no one linked policy works. | [`FordEvidence.counterexample`](../Panini/Whole/FordEvidence.lean) | 100 |
+| Reconstruct a legal complete history from two consecutive blocks of vowel edits and a finality check. | [`IkPhases.sound`](../Panini/Whole/IkPhases.lean) | 8 |
+| Interchange one glide and a following contraction at any pair of positions, including their one possible overlap | [`IkSwap.swap`](../Panini/Whole/IkSwap.lean) | 8 |
+| Enumerate every partial or complete glide result once by choosing a subset of the original sites in left to right order | [`IkSlideScan.scan_iff`](../Panini/Whole/IkSlideScan.lean) | 8 |
+| A scan of homogeneous blocks reaches exactly the endpoints of all contraction schedules, including partial ones. | [`IkMergeScan.scan_iff`](../Panini/Whole/IkMergeScan.lean) | 6 |
+| The number of glide sites survives every sequence of homogeneous contractions including the liquid family | [`IkBudget.invariant`](../Panini/Whole/IkBudget.lean) | 6 |
+| A contraction phase followed by a glide phase recovers all and only the outputs of arbitrary interleavings on every finite phone string. | [`IkOutputs.complete`](../Panini/Whole/IkOutputs.lean) | 8 |
 
 ## What the numbers mean
 

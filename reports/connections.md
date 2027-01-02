@@ -1,6 +1,6 @@
 # Connections between models
 
-5194 theorems link 1029 modules, including 200 numbered modules. The list has 6228 checked pairs of dependencies, counting each theorem separately.
+5199 theorems link 1033 modules, including 200 numbered modules. The list has 6233 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -24493,6 +24493,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.NasalPositions](../Panini/Certified/NasalPositions.lean)  `Panini.Whole.HymnPast.sound_complete` → `Panini.Whole.HymnPast.expand` → `Panini.Whole.HymnPast.nominative` → `Panini.Certified.NasalPositions.markerN`
 - [Panini.Certified.Tense](../Panini/Certified/Tense.lean)  `Panini.Whole.HymnPast.sound_complete` → `Panini.Whole.HymnPast.Admitted` → `Panini.Certified.Tense.Past`
 
+## [IkBudget](../Panini/Whole/IkBudget.lean)
+
+**`invariant`**  Contraction removes an ineligible gap and preserves glide eligibility on both sides.
+
+- [Panini.Whole.IkMergeScan](../Panini/Whole/IkMergeScan.lean)  `Panini.Whole.IkBudget.invariant` → `Panini.Whole.IkMergeScan.contract_iff`
+- [Panini.Whole.IkSlideScan](../Panini/Whole/IkSlideScan.lean)  `Panini.Whole.IkBudget.invariant` → `Panini.Whole.IkSlideScan.eligible`
+
 ## [IkChainCount](../Panini/Whole/IkChainCount.lean)
 
 **`upper`**  The exact drop in vowel count bounds the number of distinct maximal histories across all scheduling choices.
@@ -24532,6 +24539,34 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.TimedIkContact](../Panini/Whole/TimedIkContact.lean)  `Panini.Whole.IkChain.offer_iff` → `Panini.Whole.TimedIk.Left`
 - [Panini.Whole.TimedIkReplay](../Panini/Whole/TimedIkReplay.lean)  `Panini.Whole.IkChain.offer_iff` → `Panini.Whole.TimedIk.History`
+
+## [IkMergeScan](../Panini/Whole/IkMergeScan.lean)
+
+**`scan_iff`**  Segmenting homogeneous blocks gives precisely all endpoints of arbitrary lengthening schedules, even before finality.
+
+- [Panini.Whole.IkPhases](../Panini/Whole/IkPhases.lean)  `Panini.Whole.IkMergeScan.scan_iff` → `Panini.Whole.IkPhases.Steps`
+- [Panini.Whole.TimedIkLaws](../Panini/Whole/TimedIkLaws.lean)  `Panini.Whole.IkMergeScan.scan_iff` → `Panini.Whole.IkMergeScan.complete` → `Panini.Whole.IkMergeScan.contract_iff` → `Panini.Whole.IkMergeScan.proposal_iff` → `Panini.Whole.TimedIk.first`
+
+## [IkOutputs](../Panini/Whole/IkOutputs.lean)
+
+**`complete`**  Contracting selected blocks before looking for glides preserves every final spelling of every finite input.
+
+- [Panini.Whole.IkSlideScan](../Panini/Whole/IkSlideScan.lean)  `Panini.Whole.IkOutputs.complete` → `Panini.Whole.IkOutputs.scan` → `Panini.Whole.IkSlideScan.scan`
+- [Panini.Whole.IkSwap](../Panini/Whole/IkSwap.lean)  `Panini.Whole.IkOutputs.complete` → `Panini.Whole.IkSwap.swap`
+
+## [IkSlideScan](../Panini/Whole/IkSlideScan.lean)
+
+**`scan_iff`**  One local family comparison at the original right neighbour suffices for every reachable glide result.
+
+- [Panini.Whole.IkChainSites](../Panini/Whole/IkChainSites.lean)  `Panini.Whole.IkSlideScan.scan_iff` → `Panini.Whole.IkPhases.Edit` → `Panini.Whole.IkChain.Step` → `Panini.Whole.IkChain.Proposal`
+- [Panini.Whole.TimedIkReplay](../Panini/Whole/TimedIkReplay.lean)  `Panini.Whole.IkSlideScan.scan_iff` → `Panini.Whole.IkPhases.Edit` → `Panini.Whole.TimedIk.History.cause`
+
+## [IkSwap](../Panini/Whole/IkSwap.lean)
+
+**`swap`**  Moving one contraction before a glide preserves the original glide even when both use the same right vowel.
+
+- [Panini.Whole.IkPhases](../Panini/Whole/IkPhases.lean)  `Panini.Whole.IkSwap.swap` → `Panini.Whole.IkPhases.Contract`
+- [Panini.Whole.TimedIkChoice](../Panini/Whole/TimedIkChoice.lean)  `Panini.Whole.IkSwap.swap` → `Panini.Whole.IkPhases.Contract` → `Panini.Whole.TimedIk.Cause.length`
 
 ## [ImperativeEnd](../Panini/Whole/ImperativeEnd.lean)
 
