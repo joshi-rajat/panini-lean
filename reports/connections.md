@@ -1,6 +1,6 @@
 # Connections between models
 
-5367 theorems link 1151 modules, including 200 numbered modules. The list has 6405 checked pairs of dependencies, counting each theorem separately.
+5368 theorems link 1152 modules, including 200 numbered modules. The list has 6406 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21426,7 +21426,7 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 **`lower`**  The lexical contrast separates the possible questions into two disjoint groups and forces different information bounds.
 
-- [Panini.Whole.DeclAdaptive](../Panini/Whole/DeclAdaptive.lean)  `Panini.Whole.DeclFixedTests.lower` → `Panini.Whole.DeclFixedTests.five` → `Panini.Whole.DeclAdaptive.bound`
+- [Panini.Whole.DeclAdaptive](../Panini/Whole/DeclAdaptive.lean)  `Panini.Whole.DeclFixedTests.lower` → `Panini.Whole.DeclFixedTests.Binary.lower` → `Panini.Whole.DeclFixedTests.Binary.five` → `Panini.Whole.DeclAdaptive.bound`
 - [Panini.Whole.DeclScopeChoice](../Panini/Whole/DeclScopeChoice.lean)  `Panini.Whole.DeclFixedTests.lower` → `Panini.Whole.DeclFixedTests.Solves` → `Panini.Whole.DeclScopeChoice.Key`
 
 ## [DeclFollow](../Panini/Whole/DeclFollow.lean)
@@ -21835,6 +21835,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclListen](../Panini/Whole/DeclListen.lean)  `Panini.Whole.DeclReplay.pair` → `Panini.Whole.DeclListen.Reading`
 - [Panini.Whole.DeclPair](../Panini/Whole/DeclPair.lean)  `Panini.Whole.DeclReplay.pair` → `Panini.Whole.DeclPair.Name.party`
+
+## [DeclReportTests](../Panini/Whole/DeclReportTests.lean)
+
+**`lower`**  The split between priority and lexical tests persists for every binary property of one set of reports.
+
+- [Panini.Whole.DeclFixedTests](../Panini/Whole/DeclFixedTests.lean)  `Panini.Whole.DeclReportTests.lower` → `Panini.Whole.DeclFixedTests.Binary.lower`
+- [Panini.Whole.DeclScopeChoice](../Panini/Whole/DeclScopeChoice.lean)  `Panini.Whole.DeclReportTests.lower` → `Panini.Whole.DeclReportTests.separation` → `Panini.Whole.DeclScopeChoice.move`
 
 ## [DeclRepresent](../Panini/Whole/DeclRepresent.lean)
 

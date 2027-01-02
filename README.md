@@ -112,7 +112,9 @@ Hide both the role ranking and where the reader allows an exception
 for a river name. Now 96 settings give 54 different behaviors. If we
 choose all the test sentences in advance, we need **seven** yes-or-no
 answers in the worst case. Choosing the next test after each answer
-takes **six**. [See why both numbers are optimal](docs/whole-grammar.md#can-an-earlier-answer-save-a-question)
+takes **six**. The seven-question minimum holds even if each question
+can ask about any property of the set of readings for one input.
+[See why both numbers are optimal](docs/whole-grammar.md#can-an-earlier-answer-save-a-question)
 or run `lake env lean --run tools/Interview.lean -- LUDI 01`.
 
 ### What if two people have the same name?

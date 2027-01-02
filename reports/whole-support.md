@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,375 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,376 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -63,7 +63,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **159** each reach at least one local proof in every chapter. Together their paths reach **322** different entries. The largest single set among them contains **268** entries.
+Among the selected theorems, **160** each reach at least one local proof in every chapter. Together their paths reach **322** different entries. The largest single set among them contains **268** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
@@ -76,7 +76,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`DeclFollow.exact`](../Panini/Whole/DeclFollow.lean) | 1 | 219 | 78 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
 | [`DeclPitch.exact`](../Panini/Whole/DeclPitch.lean) | 2 | 154 | 32 | 7 | 4 | 1 | 22 | 22 | 6 | 60 |
 | [`TripFord.complete`](../Panini/Whole/TripFord.lean) | 1 | 152 | 64 | 9 | 19 | 7 | 9 | 13 | 12 | 19 |
-| [`DeclScopeChoice.independent`](../Panini/Whole/DeclScopeChoice.lean) | 2 | 135 | 32 | 7 | 15 | 1 | 31 | 22 | 9 | 18 |
+| [`DeclScopeChoice.independent`](../Panini/Whole/DeclScopeChoice.lean) | 3 | 135 | 32 | 7 | 15 | 1 | 31 | 22 | 9 | 18 |
 | [`TripContinuous.run_iff`](../Panini/Whole/TripContinuous.lean) | 3 | 130 | 64 | 9 | 8 | 7 | 9 | 9 | 9 | 15 |
 | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) | 2 | 121 | 15 | 7 | 15 | 7 | 31 | 21 | 9 | 16 |
@@ -1479,6 +1479,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | In catalog order one index checks a journey and sighting, linked event interpretations, all schedules of contacts and the finite accents that the recovered actors permit. | [`DeclPitchReport.standard`](../Panini/Whole/DeclPitchReport.lean) | 268 |
 | An observed finite pitch contour filters the catalog histories of each linked event before composition, keeping each reading exactly when there is a compatible accent derivation. | [`DeclHeard.exact`](../Panini/Whole/DeclHeard.lean) | 268 |
 | With an unknown comparison actor, the reader uses each adjacent pair to interpret the heard finite-verb tones and retains exactly the compatible linked reports. | [`DeclAdjacent.exact`](../Panini/Whole/DeclAdjacent.lean) | 268 |
+| Seven fixed binary questions remain necessary even when each answer may be any property of the entire set of grammatical reports for one linked input. | [`DeclReportTests.lower`](../Panini/Whole/DeclReportTests.lean) | 135 |
 
 ## What the numbers mean
 

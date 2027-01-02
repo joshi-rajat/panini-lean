@@ -4752,6 +4752,16 @@ separate three lexical behaviors with the order fixed. The groups are
 disjoint. [Seven actual tests](../Panini/Whole/DeclFixedTests.lean)
 attain this bound.
 
+The [same lower bound](../Panini/Whole/DeclReportTests.lean) holds
+even if a question can ask **any yes-or-no property of the whole set
+of readings for one input**. For example, it can ask whether a particular
+sequence of actors fits the pitch evidence. In the first group of tests
+the entire set of reports stays unchanged when we vary lexical policy
+at a fixed ranking. In the second group every ranking gives the empty
+set under the strict policy. Changing the property we ask about cannot
+remove that split. Each question still concerns one linked input and
+the order in which readings are listed carries no information.
+
 **Why six adaptively?** Five binary answers can distinguish at most
 32 behaviors. The [six-level tree](../Panini/Whole/DeclAdaptive.lean)
 first asks whether the desired object beats the instrument. Depending
