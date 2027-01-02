@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 901 selected theorems have paths to 2686 distinct local rule proofs among 3,983 catalog entries.
+The 910 selected theorems have paths to 2800 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -12,15 +12,15 @@ Count each sūtra number once, even if several results use it. These percentages
 | ---: | ---: | ---: | ---: | ---: |
 | 1 | 261 | 351 | 74.36% | 90 |
 | 2 | 175 | 268 | 65.30% | 93 |
-| 3 | 338 | 631 | 53.57% | 293 |
+| 3 | 429 | 631 | 67.99% | 202 |
 | 4 | 635 | 635 | 100.00% | 0 |
-| 5 | 396 | 555 | 71.35% | 159 |
-| 6 | 402 | 736 | 54.62% | 334 |
+| 5 | 398 | 555 | 71.71% | 157 |
+| 6 | 423 | 736 | 57.47% | 313 |
 | 7 | 242 | 438 | 55.25% | 196 |
 | 8 | 237 | 369 | 64.23% | 132 |
-| **All** | **2,686** | **3,983** | **67.44%** | **1,297** |
+| **All** | **2,800** | **3,983** | **70.30%** | **1,183** |
 
-The [remaining 1,297 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
+The [remaining 1,183 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
 
 ### Milestones for dependency paths
 
@@ -32,11 +32,11 @@ The [remaining 1,297 entries](whole-gaps.csv) already have local proofs. Each ro
 | 40% | 1,594 | 0 |
 | 50% | 1,992 | 0 |
 | 60% | 2,390 | 0 |
-| 70% | 2,789 | 103 |
-| 75% | 2,988 | 302 |
-| 80% | 3,187 | 501 |
-| 90% | 3,585 | 899 |
-| 100% | 3,983 | 1,297 |
+| 70% | 2,789 | 0 |
+| 75% | 2,988 | 188 |
+| 80% | 3,187 | 387 |
+| 90% | 3,585 | 785 |
+| 100% | 3,983 | 1,183 |
 
 ### Does the rest of the library already use a missing proof?
 
@@ -59,8 +59,8 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 2.3 | 73 | 73 | 100.00% | 0 | 18 | [`CellEvidence.bound`](../Panini/Whole/CellEvidenceRead.lean) |
 | 2.4 | 44 | 85 | 51.76% | 41 | 5 | [`GroupCount.sound_complete`](../Panini/Whole/GroupCount.lean) |
 | 3.1 | 88 | 150 | 58.67% | 62 | 6 | [`AffixScope.sound_complete`](../Panini/Whole/AffixScope.lean) |
-| 3.2 | 92 | 188 | 48.94% | 96 | 7 | [`CoverLoss.sound_complete`](../Panini/Whole/CoverLoss.lean) |
-| 3.3 | 64 | 176 | 36.36% | 112 | 9 | [`NearTime.sound_complete`](../Panini/Whole/NearTime.lean) |
+| 3.2 | 128 | 188 | 68.09% | 60 | 25 | [`CustomaryAgent.run_iff`](../Panini/Whole/CustomaryAgent.lean) |
+| 3.3 | 119 | 176 | 67.61% | 57 | 32 | [`EventGrants.sound_complete`](../Panini/Whole/EventGrants.lean) |
 | 3.4 | 94 | 117 | 80.34% | 23 | 12 | [`LeaveStem.sound_complete`](../Panini/Whole/LeaveStem.lean) |
 | 4.1 | 178 | 178 | 100.00% | 0 | 29 | [`TradeDescent.succession_progress`](../Panini/Whole/TradeDescent.lean) |
 | 4.2 | 145 | 145 | 100.00% | 0 | 38 | [`SchoolFrontier.complete`](../Panini/Whole/SchoolFrontier.lean) |
@@ -69,9 +69,9 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 5.1 | 110 | 136 | 80.88% | 26 | 23 | [`DistanceFee.complete`](../Panini/Whole/DistanceFee.lean) |
 | 5.2 | 92 | 140 | 65.71% | 48 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
 | 5.3 | 104 | 119 | 87.39% | 15 | 21 | [`CaseChoice.complete`](../Panini/Whole/CaseChoice.lean) |
-| 5.4 | 90 | 160 | 56.25% | 70 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
+| 5.4 | 92 | 160 | 57.50% | 68 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
 | 6.1 | 122 | 223 | 54.71% | 101 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
-| 6.2 | 105 | 199 | 52.76% | 94 | 13 | [`SchoolTone.complete`](../Panini/Whole/SchoolTone.lean) |
+| 6.2 | 126 | 199 | 63.32% | 73 | 21 | [`FinalToneChoice.complete`](../Panini/Whole/FinalToneChoice.lean) |
 | 6.3 | 70 | 139 | 50.36% | 69 | 9 | [`KinJoin.run_iff`](../Panini/Whole/KinJoin.lean) |
 | 6.4 | 105 | 175 | 60.00% | 70 | 10 | [`TeacherNasal.sound_complete`](../Panini/Whole/TeacherNasal.lean) |
 | 7.1 | 50 | 103 | 48.54% | 53 | 7 | [`Clitic.certified`](../Panini/Whole/CliticSentence.lean) |
@@ -1003,6 +1003,15 @@ The table groups theorems with exactly the same set of local dependencies and li
 | At most three distinct authorizing rules | [`SutContact.bound`](../Panini/Whole/SutContact.lean) | 8 |
 | Intervening units require the right history even if the sounds agree | [`SutContact.rejects_opaque`](../Panini/Whole/SutContact.lean) | 8 |
 | Agreement with the actor and purpose condition in the verse derivation | [`SutContact.scratch_iff`](../Panini/Whole/SutContact.lean) | 2 |
+| From an ava derivative to exactly the licensed case forms | [`FordWord.sound_complete`](../Panini/Whole/FordWord.lean) | 7 |
+| When the non-name reading adds a word after inflection | [`FordWord.difference`](../Panini/Whole/FordWord.lean) | 7 |
+| Every positive count at a river crossing and the two ablative singular outcomes | [`FordWord.persists`](../Panini/Whole/FordWord.lean) | 7 |
+| Resolve the early ghañ grants against ac and ap, preserve the changed ci host and carry reciprocal and pervasion histories to their same-meaning suffixes. | [`EventGrants.sound_complete`](../Panini/Whole/EventGrants.lean) | 34 |
+| Resolve a whole preverb span before competing nominal grants, retaining optional suffixes and feeding lexical ap to glaha | [`EventChoice.sound_complete`](../Panini/Whole/EventChoice.lean) | 49 |
+| Project the optional and competing compound accent proposals through every vowel, enforcing the name restriction and the dependent svarita veto. | [`FinalToneChoice.complete`](../Panini/Whole/FinalToneChoice.lean) | 23 |
+| Enumerate the special agent grants, their surviving suffixes, primary designations and śap opportunities | [`AgentGrant.run_iff`](../Panini/Whole/AgentGrant.lean) | 25 |
+| Derive independent śatṛ and qualified marked alternatives from one event, resolving both yuc prohibitions and the competing adornment proposal. | [`CustomaryAgent.run_iff`](../Panini/Whole/CustomaryAgent.lean) | 26 |
+| Select all special nominal grants with lexical ghu, parse their markers and derive the two routes to initial gh in han | [`RelationGrants.run_iff`](../Panini/Whole/RelationGrants.lean) | 27 |
 
 ## What the numbers mean
 

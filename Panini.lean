@@ -1,3 +1,10 @@
+import Panini.Whole.EventGrants
+import Panini.Whole.EventChoice
+import Panini.Whole.FinalToneChoice
+import Panini.Whole.AgentGrant
+import Panini.Whole.CustomaryAgent
+import Panini.Whole.RelationGrants
+import Panini.Whole.FordWord
 import Panini.Whole.SutContact
 import Panini.Whole.ShortGrantCount
 import Panini.Whole.DivEdge

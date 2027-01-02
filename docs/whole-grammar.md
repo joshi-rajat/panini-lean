@@ -16,6 +16,9 @@ The [support report](../reports/whole-support.md) traces selected derivation
 theorems back to specific local proof terms. The verification script
 regenerates the paths and checks that the expected dependencies survive.
 
+See [how a disputed suffix affects the final word](connected-readings.md)
+and which steps of noun formation the newer proofs cover.
+
 ## One word, with the decisions left in
 
 Take *phala* in the instrumental plural. The count picks the plural column.

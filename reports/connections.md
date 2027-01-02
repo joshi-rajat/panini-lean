@@ -1,6 +1,6 @@
 # Connections between models
 
-4875 theorems link 996 modules, including 200 numbered modules. The list has 5840 checked pairs of dependencies, counting each theorem separately.
+4888 theorems link 997 modules, including 200 numbered modules. The list has 5856 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -18340,6 +18340,23 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.AgendaUnique](../Panini/Whole/AgendaUnique.lean)  `Panini.Whole.Agenda.exchange` → `Panini.Whole.Agenda.permutation` → `Panini.Whole.Agenda.once`
 - [Panini.Whole.TripClause](../Panini/Whole/TripClause.lean)  `Panini.Whole.Agenda.exchange` → `Panini.Whole.Trip.Request`
 
+## [AgentGrant](../Panini/Whole/AgentGrant.lean)
+
+**`mark_iff`**  Judge a single original position by the final and both applicable onset rules before removing anything.
+
+- [Panini.Certified.ItMarkers](../Panini/Certified/ItMarkers.lean)  `Panini.Whole.AgentGrant.mark_iff` → `Panini.Certified.ItMarkers.Effect.mark`
+- [Panini.Certified.RemainingVoices](../Panini/Certified/RemainingVoices.lean)  `Panini.Whole.AgentGrant.mark_iff` → `Panini.Certified.RemainingVoices.MarkQuery`
+
+**`run_iff`**  A licensed formation supplies the original citation for simultaneous marking and deletion.
+
+- [Panini.Certified.AgentNouns](../Panini/Certified/AgentNouns.lean)  `Panini.Whole.AgentGrant.run_iff` → `Panini.Certified.AgentNouns.Decision.grant`
+- [Panini.Certified.ItMarkers](../Panini/Certified/ItMarkers.lean)  `Panini.Whole.AgentGrant.run_iff` → `Panini.Certified.ItMarkers.Block`
+
+**`run_iff`**  Pass each classification from the deleted markers to the agent śap test on the same verbal base.
+
+- [Panini.Certified.Absolutives](../Panini/Certified/Absolutives.lean)  `Panini.Whole.AgentGrant.run_iff` → `Panini.Whole.AgentGrant.classify` → `Panini.Certified.Absolutives.assigns`
+- [Panini.Certified.PastStems](../Panini/Certified/PastStems.lean)  `Panini.Whole.AgentGrant.run_iff` → `Panini.Certified.PastStems.Marker`
+
 ## [AgentKrt](../Panini/Whole/AgentKrt.lean)
 
 **`competition`**  The pre-affix ā supplies the common final required for the overlapping grants.
@@ -20678,6 +20695,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.CowJoin.join_iff` → `Panini.Whole.CowJoin.attempt` → `Panini.Certified.Hiatus.Contact.out`
 - [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.CowJoin.join_iff` → `Panini.Whole.CowJoin.Form` → `Panini.Certified.Sandhi.Letter`
 
+## [CustomaryAgent](../Panini/Whole/CustomaryAgent.lean)
+
+**`offer_iff`**  Vedic unextended bhū and the two ṇi derivations join the lexical iṣṇuc proposals for the same qualified agent.
+
+- [Panini.Certified.Habitual](../Panini/Certified/Habitual.lean)  `Panini.Whole.CustomaryAgent.offer_iff` → `Panini.Certified.Habitual.EightSpec`
+- [Panini.Certified.KrtQualifications](../Panini/Certified/KrtQualifications.lean)  `Panini.Whole.CustomaryAgent.offer_iff` → `Panini.Certified.KrtQualifications.Becoming`
+
+**`run_iff`**  The same participant must pass the independence test, the sponsor test at suñ and the applicable semantic restrictions.
+
+- [Panini.Certified.Habitual](../Panini/Certified/Habitual.lean)  `Panini.Whole.CustomaryAgent.run_iff` → `Panini.Certified.Habitual.Formation`
+- [Panini.Certified.Relations](../Panini/Certified/Relations.lean)  `Panini.Whole.CustomaryAgent.run_iff` → `Panini.Whole.CustomaryAgent.Agent` → `Panini.Certified.Relations.Principal`
+
 ## [DativeWitness](../Panini/Whole/DativeWitness.lean)
 
 **`graph_agreement`**  Expanding actual part and owner pairs into single limb readings agrees with the graph certificate on every canonical singular citation after excluding self-links.
@@ -21961,6 +21990,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.ItMarkers](../Panini/Certified/ItMarkers.lean)  `Panini.Whole.Eti.citation` → `Panini.Certified.ItMarkers.Deletion`
 - [Panini.Derivation.Markers](../Panini/Derivation/Markers.lean)  `Panini.Whole.Eti.citation` → `Panini.Derivation.Markers.Reading.rootLog`
 
+## [EventChoice](../Panini/Whole/EventChoice.lean)
+
+**`sound_complete`**  Only a valid span supplies the word-ordered preverbs for specific grants, fixed stems and the surviving default.
+
+- [Panini.Certified.ActionNouns](../Panini/Certified/ActionNouns.lean)  `Panini.Whole.EventChoice.sound_complete` → `Panini.Certified.ActionNouns.Preverb`
+- [Panini.Whole.StackSearch](../Panini/Whole/StackSearch.lean)  `Panini.Whole.EventChoice.sound_complete` → `Panini.Whole.EventChoice.Span` → `Panini.Whole.Stack.Valid`
+
+## [EventGrants](../Panini/Whole/EventGrants.lean)
+
+**`sound_complete`**  The winning suffix passes its identity to the obligatory secondary grant, including the distinct result-gender condition on añ.
+
+- [Panini.Certified.ActionNouns](../Panini/Certified/ActionNouns.lean)  `Panini.Whole.EventGrants.sound_complete` → `Panini.Certified.ActionNouns.Product`
+- [Panini.Certified.PrefixMeanings](../Panini/Certified/PrefixMeanings.lean)  `Panini.Whole.EventGrants.sound_complete` → `Panini.Certified.PrefixMeanings.Edit`
+
 ## [EvidenceRow](../Panini/Whole/EvidenceRow.lean)
 
 **`permission`**  Validate the role and expression at one occurrence before checking a complete transmitted text in its keyed frame.
@@ -22331,6 +22374,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.ClusterChanges](../Panini/Certified/ClusterChanges.lean)  `Panini.Whole.FinalR.exact_run` → `Panini.Whole.FinalR.census` → `Panini.Whole.FinalR.retroflex` → `Panini.Certified.ClusterChanges.adjacent`
 - [Panini.Certified.EndingChanges](../Panini/Certified/EndingChanges.lean)  `Panini.Whole.FinalR.exact_run` → `Panini.Whole.FinalR.Derives` → `Panini.Certified.EndingChanges.Grade`
 
+## [FinalToneChoice](../Panini/Whole/FinalToneChoice.lean)
+
+**`complete`**  The surviving compound proposals produce exactly the connected contours with a school-dependent decision at every low after a high.
+
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.FinalToneChoice.complete` → `Panini.Whole.FinalToneChoice.collect` → `Panini.Whole.FinalToneChoice.scan` → `Panini.Whole.FinalToneChoice.pronounce` → `Panini.Certified.Consonants.pitchRun`
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.FinalToneChoice.complete` → `Panini.Certified.FinalAccent.Frame`
+
+**`optional_contrast`**  With no independent prior svarita the two treatments of the prefixed first member remain distinct exactly when the prior did not already accent its last vowel alone.
+
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.FinalToneChoice.optional_contrast` → `Panini.Whole.FinalToneChoice.scan` → `Panini.Whole.FinalToneChoice.pronounce` → `Panini.Certified.Consonants.pitchRun`
+- [Panini.Certified.FinalAccent](../Panini/Certified/FinalAccent.lean)  `Panini.Whole.FinalToneChoice.optional_contrast` → `Panini.Certified.FinalAccent.Frame`
+
 ## [FirstAction](../Panini/Whole/FirstAction.lean)
 
 **`resolution`**  Compare every episode with the motion and resolve the two suffixes and deferral under each scope of the veto.
@@ -22450,6 +22505,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.RecurringActs](../Panini/Certified/RecurringActs.lean)  `Panini.Whole.FoodKrt.words_iff` → `Panini.Whole.FoodKrt.grammar` → `Panini.Whole.FoodKrt.first` → `Panini.Whole.FoodKrt.first._proof_11` → `Panini.Whole.FoodKrt.special` → `Panini.Certified.RecurringActs.attachAs`
 - [Panini.Derivation.Feminine](../Panini/Derivation/Feminine.lean)  `Panini.Whole.FoodKrt.words_iff` → `Panini.Whole.FoodKrt.Surface` → `Panini.Derivation.Feminine.tail`
+
+## [FordWord](../Panini/Whole/FordWord.lean)
+
+**`stems_iff`**  A live ghañ license and the marker in its citation yield the raised stem.
+
+- [Panini.Certified.InstrumentNames](../Panini/Certified/InstrumentNames.lean)  `Panini.Whole.FordWord.stems_iff` → `Panini.Certified.InstrumentNames.Frame`
+- [Panini.Certified.VerbAlternation](../Panini/Certified/VerbAlternation.lean)  `Panini.Whole.FordWord.stems_iff` → `Panini.Certified.VerbAlternation.lastRun`
+
+**`sound_complete`**  All and only the case forms with a licensed interpretation of the crossing or spreading event.
+
+- [Panini.ReadingContrast](../Panini/ReadingContrast.lean)  `Panini.Whole.FordWord.sound_complete` → `Panini.Whole.FordWord.Allowed` → `Panini.ReadingContrast.RiverException`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.FordWord.sound_complete` → `Panini.Whole.Nominal.History`
 
 ## [ForecastWitness](../Panini/Whole/ForecastWitness.lean)
 
@@ -27347,6 +27414,33 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.Attachment](../Panini/Whole/Attachment.lean)  `Panini.Whole.RegionWord.two_numbers` → `Panini.Whole.Nominal.Affixed`
 - [Panini.Whole.EasternBase](../Panini/Whole/EasternBase.lean)  `Panini.Whole.RegionWord.two_numbers` → `Panini.Whole.EasternBase.Derives`
+
+## [RelationGrants](../Panini/Whole/RelationGrants.lean)
+
+**`ki_iff`**  A lexical ghu is required on both routes. Only the second route needs an object word naming a locus derivation.
+
+- [Panini.Certified.ActionRelations](../Panini/Certified/ActionRelations.lean)  `Panini.Whole.RelationGrants.ki_iff` → `Panini.Certified.ActionRelations.Fact`
+- [Panini.Certified.PronounScope](../Panini/Certified/PronounScope.lean)  `Panini.Whole.RelationGrants.ki_iff` → `Panini.Certified.PronounScope.ghuRoots`
+
+**`prepare_iff`**  The initial test sees n exposed by loss, or the marker on the actual suffix.
+
+- [Panini.Certified.RootGrades](../Panini/Certified/RootGrades.lean)  `Panini.Whole.RelationGrants.prepare_iff` → `Panini.Whole.RelationGrants.Velar` → `Panini.Certified.RootGrades.Han`
+- [Panini.Certified.StemElisions](../Panini/Certified/StemElisions.lean)  `Panini.Whole.RelationGrants.prepare_iff` → `Panini.Whole.RelationGrants.Loss` → `Panini.Certified.StemElisions.Five`
+
+**`run_iff`**  Each licensed attachment supplies its own original citation to the span and deletion tests.
+
+- [Panini.Certified.ActionRelations](../Panini/Certified/ActionRelations.lean)  `Panini.Whole.RelationGrants.run_iff` → `Panini.Certified.ActionRelations.Context`
+- [Panini.Certified.ItMarkers](../Panini/Certified/ItMarkers.lean)  `Panini.Whole.RelationGrants.run_iff` → `Panini.Whole.RelationGrants.Parsed` → `Panini.Certified.ItMarkers.Block`
+
+**`run_iff`**  The ka and ap choices after stamba supply different hosts and triggers to medial loss.
+
+- [Panini.Certified.ActionRelations](../Panini/Certified/ActionRelations.lean)  `Panini.Whole.RelationGrants.run_iff` → `Panini.Certified.ActionRelations.Context`
+- [Panini.Certified.StemElisions](../Panini/Certified/StemElisions.lean)  `Panini.Whole.RelationGrants.run_iff` → `Panini.Whole.RelationGrants.Prepared` → `Panini.Whole.RelationGrants.Loss` → `Panini.Certified.StemElisions.Five`
+
+**`run_iff`**  The proximity form reaches gh through exposed n while the unchanged killing alternative reaches it through ñ.
+
+- [Panini.Certified.ActionRelations](../Panini/Certified/ActionRelations.lean)  `Panini.Whole.RelationGrants.run_iff` → `Panini.Certified.ActionRelations.Context`
+- [Panini.Certified.RootGrades](../Panini/Certified/RootGrades.lean)  `Panini.Whole.RelationGrants.run_iff` → `Panini.Whole.RelationGrants.Prepared` → `Panini.Whole.RelationGrants.Velar` → `Panini.Certified.RootGrades.Han`
 
 ## [Relational](../Panini/Whole/Relational.lean)
 
