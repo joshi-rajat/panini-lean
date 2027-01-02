@@ -1,6 +1,6 @@
 # Connections between models
 
-5336 theorems link 1123 modules, including 200 numbered modules. The list has 6374 checked pairs of dependencies, counting each theorem separately.
+5338 theorems link 1125 modules, including 200 numbered modules. The list has 6376 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21352,6 +21352,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclInverse](../Panini/Whole/DeclInverse.lean)  `Panini.Whole.DeclExtremal.classify` → `Panini.Whole.DeclInverse.Realizes`
 - [Panini.Whole.DeclSaturate](../Panini/Whole/DeclSaturate.lean)  `Panini.Whole.DeclExtremal.classify` → `Panini.Whole.DeclExtremal.count` → `Panini.Whole.DeclExtremal.blocks` → `Panini.Whole.DeclSaturate.full`
 
+## [DeclFactor](../Panini/Whole/DeclFactor.lean)
+
+**`exact`**  The selected report retains the episode range, inferred sighting patient and all mentions in order.
+
+- [Panini.Whole.DeclChartCount](../Panini/Whole/DeclChartCount.lean)  `Panini.Whole.DeclFactor.exact` → `Panini.Whole.DeclFactor.at_index` → `Panini.Whole.DeclChartCount.seek`
+- [Panini.Whole.DeclInfer](../Panini/Whole/DeclInfer.lean)  `Panini.Whole.DeclFactor.exact` → `Panini.Whole.DeclInfer.Input`
+
 ## [DeclFast](../Panini/Whole/DeclFast.lean)
 
 **`gets`**  An in-range item determines one realizable scene reading and every realizable reading is returned at an index.
@@ -21842,6 +21849,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclFew](../Panini/Whole/DeclFew.lean)  `Panini.Whole.DeclTwo.ceiling` → `Panini.Whole.DeclFew.bound`
 - [Panini.Whole.DeclRefer](../Panini/Whole/DeclRefer.lean)  `Panini.Whole.DeclTwo.ceiling` → `Panini.Whole.DeclRefer.Disjoint`
+
+## [DeclUnique](../Panini/Whole/DeclUnique.lean)
+
+**`exact`**  Preserving the recovered identities makes the interval and index unique even if many histories underlie the same report.
+
+- [Panini.Whole.DeclFactor](../Panini/Whole/DeclFactor.lean)  `Panini.Whole.DeclUnique.exact` → `Panini.Whole.DeclFactor.Result`
+- [Panini.Whole.DeclRosterExact](../Panini/Whole/DeclRosterExact.lean)  `Panini.Whole.DeclUnique.exact` → `Panini.Whole.DeclStory.History` → `Panini.Whole.DeclStory.Replays` → `Panini.Whole.DeclRosterExact.ask`
 
 ## [DeclVowel](../Panini/Whole/DeclVowel.lean)
 

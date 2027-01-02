@@ -4485,6 +4485,22 @@ itself, including its schedule. It also checks that the new clause can
 be generated in every permissible order of its nominal contacts, and
 that every sequence of role changes run to completion gives its roles.
 
+Run `lake env lean --run tools/Story.lean` to see how the possible
+identities change. In the combined example there are three possible
+travelers (4, 7 and 8) and two readings of the last line. Of the six
+pairs, two would make the traveler and the person seen identical.
+That leaves **four reports**.
+
+[DeclFactor](../Panini/Whole/DeclFactor.lean) proves this counting rule
+for any traveler list and any number of eligible last-line readings.
+Multiply the two counts, then subtract one for each reading whose first
+participant is among the possible travelers. A direct lookup can skip
+whole blocks of pairs. [DeclUnique](../Panini/Whole/DeclUnique.lean)
+proves that each report has a unique index. A report retains a range
+of possible episode counts, which may be unbounded. The number of
+reports counts neither the individual episode histories nor the possible
+orders in which the role rules ran.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

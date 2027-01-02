@@ -124,6 +124,7 @@ python3 tools/test_borders.py
 lake env lean -DwarningAsError=true --run tools/Intent.lean -- --check-all
 lake env lean -DwarningAsError=true --run tools/RoleOrders.lean -- --check-all > .lake/role-orders.tsv
 python3 tools/test_role_orders.py .lake/role-orders.tsv
+lake env lean -DwarningAsError=true --run tools/Story.lean -- --check-all
 lake env lean -DwarningAsError=true --run tools/ShortGrant.lean
 lake env lean -DwarningAsError=true --run tools/DivEdge.lean
 lake env lean -DwarningAsError=true --run tools/SutContact.lean

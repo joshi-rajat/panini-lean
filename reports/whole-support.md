@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,344 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,346 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -28,10 +28,10 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 | Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 1.1 | 75 | 75 | 100.00% | 0 | 18 | [`DeclFollow.exact`](../Panini/Whole/DeclFollow.lean) |
+| 1.1 | 75 | 75 | 100.00% | 0 | 18 | [`DeclFactor.exact`](../Panini/Whole/DeclFactor.lean) |
 | 1.2 | 73 | 73 | 100.00% | 0 | 18 | [`RetentionWindow.grade_iff`](../Panini/Whole/RetentionWindow.lean) |
 | 1.3 | 93 | 93 | 100.00% | 0 | 33 | [`VerbVoiceSelection.simple_iff`](../Panini/Whole/VerbVoiceSelection.lean) |
-| 1.4 | 110 | 110 | 100.00% | 0 | 58 | [`DeclInfer.exact`](../Panini/Whole/DeclInfer.lean) |
+| 1.4 | 110 | 110 | 100.00% | 0 | 58 | [`DeclFactor.exact`](../Panini/Whole/DeclFactor.lean) |
 | 2.1 | 72 | 72 | 100.00% | 0 | 30 | [`CaseHead.exact_run`](../Panini/Whole/CaseHead.lean) |
 | 2.2 | 38 | 38 | 100.00% | 0 | 18 | [`CompoundJoinOrder.orders_iff`](../Panini/Whole/CompoundJoinOrder.lean) |
 | 2.3 | 73 | 73 | 100.00% | 0 | 18 | [`CellEvidence.bound`](../Panini/Whole/CellEvidenceRead.lean) |
@@ -48,7 +48,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 5.2 | 140 | 140 | 100.00% | 0 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
 | 5.3 | 119 | 119 | 100.00% | 0 | 22 | [`DeclBound.attained`](../Panini/Whole/DeclBound.lean) |
 | 5.4 | 160 | 160 | 100.00% | 0 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 223 | 223 | 100.00% | 0 | 25 | [`DeclFollow.exact`](../Panini/Whole/DeclFollow.lean) |
+| 6.1 | 223 | 223 | 100.00% | 0 | 25 | [`DeclFactor.exact`](../Panini/Whole/DeclFactor.lean) |
 | 6.2 | 199 | 199 | 100.00% | 0 | 23 | [`FirstToneChoice.exact_run`](../Panini/Whole/FirstToneChoice.lean) |
 | 6.3 | 139 | 139 | 100.00% | 0 | 35 | [`StemJoining.contact_iff`](../Panini/Whole/StemJoining.lean) |
 | 6.4 | 175 | 175 | 100.00% | 0 | 12 | [`StemElisionChoice.medial_iff`](../Panini/Whole/StemElisionChoice.lean) |
@@ -63,13 +63,13 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **131** each reach at least one local proof in every chapter. Together their paths reach **280** different entries. The largest single set among them contains **226** entries.
+Among the selected theorems, **133** each reach at least one local proof in every chapter. Together their paths reach **280** different entries. The largest single set among them contains **226** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
 | Example result | Theorems with this set | Local proofs | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [`DeclStory.exact`](../Panini/Whole/DeclStory.lean) | 3 | 226 | 85 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
+| [`DeclStory.exact`](../Panini/Whole/DeclStory.lean) | 5 | 226 | 85 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
 | [`DeclFollow.exact`](../Panini/Whole/DeclFollow.lean) | 1 | 219 | 78 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
 | [`TripFord.complete`](../Panini/Whole/TripFord.lean) | 1 | 152 | 64 | 9 | 19 | 7 | 9 | 13 | 12 | 19 |
 | [`TripContinuous.run_iff`](../Panini/Whole/TripContinuous.lean) | 3 | 130 | 64 | 9 | 8 | 7 | 9 | 9 | 9 | 15 |
@@ -1443,6 +1443,8 @@ The table groups theorems with exactly the same set of local dependencies and li
 | The sighting's patient must keep its actual identity in a third event whose roles settle under every maximal update sequence and whose text replays under every contact schedule. | [`DeclStory.exact`](../Panini/Whole/DeclStory.lean) | 226 |
 | Read the three texts without specifying the traveler, episode count, final controller or mention sequence, retaining exactly the histories with linked identities. | [`DeclStory.recover`](../Panini/Whole/DeclStory.lean) | 226 |
 | Infer the sighting's patient jointly with the traveler, episode count and third-clause analysis without assuming any of those choices. | [`DeclInfer.exact`](../Panini/Whole/DeclInfer.lean) | 226 |
+| Selecting a linked report by position without forming all traveler and patient pairs finds every valid three-clause history. | [`DeclFactor.exact`](../Panini/Whole/DeclFactor.lean) | 226 |
+| A compatible history determines one index and episode interval from the recovered patient, traveler and complete third-clause analysis. | [`DeclUnique.exact`](../Panini/Whole/DeclUnique.lean) | 226 |
 
 ## What the numbers mean
 

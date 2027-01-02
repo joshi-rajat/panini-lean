@@ -101,6 +101,14 @@ two are adjacent in the ranking, swapping them leaves every output
 unchanged. [Five yes or no questions](docs/whole-grammar.md#can-the-text-reveal-which-rule-has-priority)
 distinguish all 18 behaviors. Lean proves that four cannot suffice.
 
+### What if two people have the same name?
+
+In a [three-clause example](docs/whole-grammar.md#can-the-third-clause-tell-us-who-was-seen),
+either of two participants could be the subject of the final clause.
+The earlier clauses can rule one out even when every word stays the
+same. Run `lake env lean --run tools/Story.lean` to see the possible
+identities change as the evidence changes.
+
 ### Who sees whom?
 
 In one [test with two known nouns](docs/whole-grammar.md#does-joining-the-nouns-hide-the-agent),

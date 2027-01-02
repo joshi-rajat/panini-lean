@@ -1,3 +1,5 @@
+import Panini.Whole.DeclUnique
+import Panini.Whole.DeclFactor
 import Panini.Whole.DeclInfer
 import Panini.Whole.DeclStory
 import Panini.Whole.DeclChanges
