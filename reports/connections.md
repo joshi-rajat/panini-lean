@@ -1,6 +1,6 @@
 # Connections between models
 
-5252 theorems link 1062 modules, including 200 numbered modules. The list has 6289 checked pairs of dependencies, counting each theorem separately.
+5260 theorems link 1065 modules, including 200 numbered modules. The list has 6297 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21245,6 +21245,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.ClusterChanges](../Panini/Certified/ClusterChanges.lean)  `Panini.Whole.DeclBefore.licensed` → `Panini.Whole.DeclBefore.Spells` → `Panini.Whole.DeclBefore.Permitted` → `Panini.Whole.DeclBefore.turn` → `Panini.Certified.ClusterChanges.Letter`
 - [Panini.Whole.PrePause](../Panini/Whole/PrePause.lean)  `Panini.Whole.DeclBefore.licensed` → `Panini.Whole.DeclBefore.run` → `Panini.Whole.PrefixHistory`
 
+## [DeclClause](../Panini/Whole/DeclClause.lean)
+
+**`inverse`**  Reconstruct every reading from a single actant, an adverb and a finite verb, including agreement at the case selected for the actual actor.
+
+- [Panini.Whole.DeclParty](../Panini/Whole/DeclParty.lean)  `Panini.Whole.DeclClause.inverse` → `Panini.Whole.DeclParty.Coherent`
+- [Panini.Whole.VerbTail](../Panini/Whole/VerbTail.lean)  `Panini.Whole.DeclClause.inverse` → `Panini.Whole.VerbTail.read`
+
+**`alternatives`**  The character string can hide a change of stem only in the ebhyo class, and can never hide a change of predicate.
+
+- [Panini.Whole.DeclAmbiguity](../Panini/Whole/DeclAmbiguity.lean)  `Panini.Whole.DeclClause.alternatives` → `Panini.Whole.DeclAmbiguity.Match`
+- [Panini.Whole.DeclParty](../Panini/Whole/DeclParty.lean)  `Panini.Whole.DeclClause.alternatives` → `Panini.Whole.DeclClause.Possible` → `Panini.Whole.DeclParty.View`
+
 ## [DeclContact](../Panini/Whole/DeclContact.lean)
 
 **`history`**  The internal and final treatments must be licensed in one and the same nominal derivation.
@@ -21262,6 +21274,30 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Construction](../Panini/Whole/Construction.lean)  `Panini.Whole.DeclContact.derive_iff` → `Panini.Whole.Construction`
 - [Panini.Whole.DeclBefore](../Panini/Whole/DeclBefore.lean)  `Panini.Whole.DeclContact.derive_iff` → `Panini.Whole.DeclContact.exact` → `Panini.Whole.DeclBefore.Spells`
 
+## [DeclEvidence](../Panini/Whole/DeclEvidence.lean)
+
+**`exact`**  Infer the number from a joined spelling while testing each candidate case against its own evidence.
+
+- [Panini.Whole.CellEvidenceGate](../Panini/Whole/CellEvidenceGate.lean)  `Panini.Whole.DeclEvidence.exact` → `Panini.Whole.CellEvidence.Ground`
+- [Panini.Whole.DeclContact](../Panini/Whole/DeclContact.lean)  `Panini.Whole.DeclEvidence.exact` → `Panini.Whole.DeclEvidence.generate` → `Panini.Whole.DeclContact.derive`
+
+**`continue_pause`**  Every admitted pause reading has a continuation and all of its joined variants preserve the entire contextual list.
+
+- [Panini.Whole.CellEvidenceRead](../Panini/Whole/CellEvidenceRead.lean)  `Panini.Whole.DeclEvidence.continue_pause` → `Panini.Whole.CellEvidence.read`
+- [Panini.Whole.DeclFixed](../Panini/Whole/DeclFixed.lean)  `Panini.Whole.DeclEvidence.continue_pause` → `Panini.Whole.DeclEvidence.membership` → `Panini.Whole.DeclFixed.search`
+
+## [DeclMultiplicity](../Panini/Whole/DeclMultiplicity.lean)
+
+**`local_size`**  Any one accepted cell fixes the number of readings at its own base.
+
+- [Panini.Whole.DeclAmbiguity](../Panini/Whole/DeclAmbiguity.lean)  `Panini.Whole.DeclMultiplicity.local_size` → `Panini.Whole.DeclMultiplicity.width` → `Panini.Whole.DeclAmbiguity.Group`
+- [Panini.Whole.DeclParse](../Panini/Whole/DeclParse.lean)  `Panini.Whole.DeclMultiplicity.local_size` → `Panini.Whole.DeclParse.Reading`
+
+**`size`**  A successful reading and the independent check for a second cut determine the total number of readings and distinct bases.
+
+- [Panini.Whole.DeclAmbiguity](../Panini/Whole/DeclAmbiguity.lean)  `Panini.Whole.DeclMultiplicity.size` → `Panini.Whole.DeclMultiplicity.shifted` → `Panini.Whole.DeclAmbiguity.Group`
+- [Panini.Whole.DeclParse](../Panini/Whole/DeclParse.lean)  `Panini.Whole.DeclMultiplicity.size` → `Panini.Whole.DeclParse.Reading`
+
 ## [DeclParse](../Panini/Whole/DeclParse.lean)
 
 **`probe_iff`**  Exact cancellation of the adverb remainder leaves every possible joint span for the validated body.
@@ -21273,6 +21309,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclCode](../Panini/Whole/DeclCode.lean)  `Panini.Whole.DeclParse.exact` → `Panini.Whole.DeclCode.forms`
 - [Panini.Whole.VowelWritten](../Panini/Whole/VowelWritten.lean)  `Panini.Whole.DeclParse.exact` → `Panini.Whole.DeclParse.probe` → `Panini.Whole.VowelWritten.strip`
+
+## [DeclParty](../Panini/Whole/DeclParty.lean)
+
+**`run_iff`**  One prior expression of the agent selects the focused nominal case before its connected adverb.
+
+- [Panini.Whole.Arguments](../Panini/Whole/Arguments.lean)  `Panini.Whole.DeclParty.run_iff` → `Panini.Whole.DeclParty.paths` → `Panini.Whole.Arguments.simple`
+- [Panini.Whole.DeclContact](../Panini/Whole/DeclContact.lean)  `Panini.Whole.DeclParty.run_iff` → `Panini.Whole.DeclParty.paths` → `Panini.Whole.DeclContact.derive`
+
+**`read_iff`**  The parser admits exactly the specified role, number, stem, gender and cue on the licensed construction.
+
+- [Panini.Whole.DeclContact](../Panini/Whole/DeclContact.lean)  `Panini.Whole.DeclParty.read_iff` → `Panini.Whole.DeclParty.run` → `Panini.Whole.DeclParty.paths` → `Panini.Whole.DeclContact.derive`
+- [Panini.Whole.DeclParse](../Panini/Whole/DeclParse.lean)  `Panini.Whole.DeclParty.read_iff` → `Panini.Whole.DeclParse.Reading`
 
 ## [DeclReading](../Panini/Whole/DeclReading.lean)
 

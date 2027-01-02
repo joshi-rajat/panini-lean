@@ -1,3 +1,7 @@
+import Panini.Whole.DeclMultiplicity
+import Panini.Whole.DeclEvidence
+import Panini.Whole.DeclParty
+import Panini.Whole.DeclClause
 import Panini.Whole.DeclBefore
 import Panini.Whole.DeclCode
 import Panini.Whole.DeclFixed

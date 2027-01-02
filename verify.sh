@@ -115,6 +115,8 @@ lake env lean -DwarningAsError=true --run tools/ContactOrders.lean -- --report >
 python3 tools/test_contact_orders.py
 lake env lean -DwarningAsError=true --run tools/Clause.lean -- --check-all > .lake/clauses.tsv
 python3 tools/test_clauses.py .lake/clauses.tsv
+lake env lean -DwarningAsError=true --run tools/Declension.lean -- --check-all > .lake/declension.tsv
+python3 tools/test_declension.py .lake/declension.tsv
 lake env lean -DwarningAsError=true --run tools/ShortGrant.lean
 lake env lean -DwarningAsError=true --run tools/DivEdge.lean
 lake env lean -DwarningAsError=true --run tools/SutContact.lean

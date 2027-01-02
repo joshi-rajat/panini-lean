@@ -2571,6 +2571,22 @@ ROOTS = (
      "1.4.22 4.1.2 5.3.10 5.3.17 6.1.109 8.2.39 8.2.66"),
     ("DeclReading.fixed", "Recover an entire joined paradigm by restricting the corresponding analysis at pause to one number.",
      "1.4.22 4.1.2 5.3.10 5.3.17 6.1.109 8.2.39 8.2.66"),
+    ("DeclEvidence.exact", "Recover exactly the cells generated at some population from a fixed short-a headword, gender, case ground and adverb",
+     "1.4.21 1.4.22 2.3.4 2.3.15 2.3.17 2.3.21 2.3.22 2.3.23 2.3.25 2.3.26 2.3.27 2.3.34 2.3.35 2.3.37 2.3.38 2.3.39 2.3.40 2.3.42 2.3.43 2.3.44 4.1.2 5.3.5 5.3.10 5.3.17"),
+    ("DeclEvidence.size_of_output", "A generated form has one reading except in two dual pairs whose spelling and licensing grounds are characterized exactly",
+     "1.4.21 1.4.22 2.3.4 2.3.15 2.3.17 2.3.21 2.3.22 2.3.23 2.3.25 2.3.26 2.3.27 2.3.34 2.3.35 2.3.37 2.3.38 2.3.39 2.3.40 2.3.42 2.3.43 2.3.44 4.1.2 5.3.5 5.3.10 5.3.17"),
+    ("DeclParty.run_iff", "A coherent actor and focus select one of six rows at every positive count before the licensed adverb.",
+     "1.4.21 1.4.22 2.3.1 2.3.2 2.3.13 2.3.18 2.3.28 2.3.36 2.3.46 4.1.2 5.3.5 5.3.10 5.3.17"),
+    ("DeclParty.read_iff", "Check an unsegmented noun and adverb against the focused role and count of the same event.",
+     "1.4.21 1.4.22 2.3.1 2.3.2 2.3.13 2.3.18 2.3.28 2.3.36 2.3.46 4.1.2 5.3.5 5.3.10 5.3.17"),
+    ("DeclClause.inverse", "Recover stem, case, gender, nominal and verbal numbers, adverb and verb without supplied word cuts or headwords.",
+     "1.4.22 2.3.2 2.3.36 2.3.46 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66"),
+    ("DeclClause.alternatives", "Characterize every alternative scene after a single successful reading.",
+     "1.4.22 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66"),
+    ("DeclClause.nonsingular", "A dual or plural finite word forces a unique stem spelling and grammatical number even when the noun and adverb are unsegmented.",
+     "1.4.22 2.3.1 2.3.13 2.3.28 3.2.123 4.1.2 5.3.10 6.1.109 8.2.66"),
+    ("DeclClause.singular", "For either plural in ebhyo a longer nominative competes exactly when the verb is singular.",
+     "1.4.22 2.3.1 2.3.13 2.3.28 3.2.123 4.1.2 5.3.10 6.1.109 8.2.66"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,276 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,284 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -28,7 +28,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 | Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 1.1 | 75 | 75 | 100.00% | 0 | 13 | [`DeclContact.derive_iff`](../Panini/Whole/DeclContact.lean) |
+| 1.1 | 75 | 75 | 100.00% | 0 | 13 | [`DeclClause.alternatives`](../Panini/Whole/DeclClause.lean) |
 | 1.2 | 73 | 73 | 100.00% | 0 | 18 | [`RetentionWindow.grade_iff`](../Panini/Whole/RetentionWindow.lean) |
 | 1.3 | 93 | 93 | 100.00% | 0 | 33 | [`VerbVoiceSelection.simple_iff`](../Panini/Whole/VerbVoiceSelection.lean) |
 | 1.4 | 110 | 110 | 100.00% | 0 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
@@ -46,9 +46,9 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 4.4 | 144 | 144 | 100.00% | 0 | 41 | [`SpecialWork.complete`](../Panini/Whole/SpecialWork.lean) |
 | 5.1 | 136 | 136 | 100.00% | 0 | 23 | [`DistanceFee.complete`](../Panini/Whole/DistanceFee.lean) |
 | 5.2 | 140 | 140 | 100.00% | 0 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
-| 5.3 | 119 | 119 | 100.00% | 0 | 22 | [`DeclContact.derive_iff`](../Panini/Whole/DeclContact.lean) |
+| 5.3 | 119 | 119 | 100.00% | 0 | 22 | [`DeclClause.alternatives`](../Panini/Whole/DeclClause.lean) |
 | 5.4 | 160 | 160 | 100.00% | 0 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 223 | 223 | 100.00% | 0 | 21 | [`DeclContact.derive_iff`](../Panini/Whole/DeclContact.lean) |
+| 6.1 | 223 | 223 | 100.00% | 0 | 22 | [`DeclClause.alternatives`](../Panini/Whole/DeclClause.lean) |
 | 6.2 | 199 | 199 | 100.00% | 0 | 23 | [`FirstToneChoice.exact_run`](../Panini/Whole/FirstToneChoice.lean) |
 | 6.3 | 139 | 139 | 100.00% | 0 | 35 | [`StemJoining.contact_iff`](../Panini/Whole/StemJoining.lean) |
 | 6.4 | 175 | 175 | 100.00% | 0 | 12 | [`StemElisionChoice.medial_iff`](../Panini/Whole/StemElisionChoice.lean) |
@@ -63,7 +63,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **86** each reach at least one local proof in every chapter. Together their paths reach **271** different entries. The largest single set among them contains **152** entries.
+Among the selected theorems, **90** each reach at least one local proof in every chapter. Together their paths reach **273** different entries. The largest single set among them contains **152** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
@@ -74,6 +74,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) | 2 | 121 | 15 | 7 | 15 | 7 | 31 | 21 | 9 | 16 |
 | [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 6 | 106 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 16 |
+| [`DeclClause.inverse`](../Panini/Whole/DeclClause.lean) | 4 | 105 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 16 |
 | [`Liquid.exact`](../Panini/Whole/LiquidRun.lean) | 27 | 104 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 14 |
 | [`Carrier.exact`](../Panini/Whole/CarrierClause.lean) | 4 | 100 | 59 | 8 | 7 | 7 | 9 | 4 | 4 | 2 |
 | [`FordCounted.exact`](../Panini/Whole/FordCounted.lean) | 4 | 100 | 16 | 7 | 15 | 7 | 9 | 7 | 5 | 34 |
@@ -1366,6 +1367,14 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Two readings with any output in common agree on the complete ordered list of options in the short-a adverb experiment. | [`DeclReading.indistinguishable`](../Panini/Whole/DeclReading.lean) | 80 |
 | Characterize indistinguishable readings even if both stems, numbers, genders and adverb requests are unknown. | [`DeclReading.criterion`](../Panini/Whole/DeclReading.lean) | 80 |
 | Recover an entire joined paradigm by restricting the corresponding analysis at pause to one number. | [`DeclReading.fixed`](../Panini/Whole/DeclReading.lean) | 80 |
+| Recover exactly the cells generated at some population from a fixed short-a headword, gender, case ground and adverb | [`DeclEvidence.exact`](../Panini/Whole/DeclEvidence.lean) | 98 |
+| A generated form has one reading except in two dual pairs whose spelling and licensing grounds are characterized exactly | [`DeclEvidence.size_of_output`](../Panini/Whole/DeclEvidence.lean) | 100 |
+| A coherent actor and focus select one of six rows at every positive count before the licensed adverb. | [`DeclParty.run_iff`](../Panini/Whole/DeclParty.lean) | 87 |
+| Check an unsegmented noun and adverb against the focused role and count of the same event. | [`DeclParty.read_iff`](../Panini/Whole/DeclParty.lean) | 87 |
+| Recover stem, case, gender, nominal and verbal numbers, adverb and verb without supplied word cuts or headwords. | [`DeclClause.inverse`](../Panini/Whole/DeclClause.lean) | 105 |
+| Characterize every alternative scene after a single successful reading. | [`DeclClause.alternatives`](../Panini/Whole/DeclClause.lean) | 105 |
+| A dual or plural finite word forces a unique stem spelling and grammatical number even when the noun and adverb are unsegmented. | [`DeclClause.nonsingular`](../Panini/Whole/DeclClause.lean) | 105 |
+| For either plural in ebhyo a longer nominative competes exactly when the verb is singular. | [`DeclClause.singular`](../Panini/Whole/DeclClause.lean) | 105 |
 
 ## What the numbers mean
 

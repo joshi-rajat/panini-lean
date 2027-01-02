@@ -3967,6 +3967,38 @@ without assuming a dictionary or an upper bound on the number of people
 or objects. The counts here distinguish stem spellings. They do not
 count the ways to divide a spelling into phones.
 
+Try `lake env lean --run tools/Declension.lean -- devebhyotra phaletra phaleatra`.
+The [counting proof](../Panini/Whole/DeclMultiplicity.lean) finds
+every possible number of readings from zero through six. **Exactly
+five** means the stem boundary is ambiguous. Four readings come from
+the shorter base and one from the longer. Six arise at a single cut,
+where instrumental, dative and ablative dual each allow both genders.
+The [independent check](../tools/test_declension.py) tries every
+nonempty prefix. It compares 1,008 forward requests and 1,161 readings
+of 503 strings, including 25 with two candidate stems.
+
+### What does the surrounding grammar settle?
+
+With a known headword and one of the fifteen grounds in
+[CellEvidence](../Panini/Whole/CellEvidenceGate.lean), the ambiguity
+can already be narrower at pause. For those grounds the adverb
+preserves exactly the list of admitted cells. Only two pairs of cases
+can remain, both in the dual. One is instrumental and ablative,
+the other genitive and locative. [The proof](../Panini/Whole/DeclEvidence.lean)
+exhibits derivations of both pairs.
+
+In a separate experiment, take one of six ordinary event roles and
+add the active verb used earlier. [DeclParty](../Panini/Whole/DeclParty.lean)
+calculates the case from the participant and prior expression. This
+plan excludes the genitive. A nominative has to agree with the verb.
+Consequently *devebhyotra* admits all five readings with *paśyati*
+but only the four plural readings with *paśyataḥ* or *paśyanti*.
+For **any dual or plural verb** in this test, the complete unspaced
+text determines the stem spelling and noun number, even without
+the gender or a dictionary. [DeclClause](../Panini/Whole/DeclClause.lean)
+checks the correspondence with concrete scenes and the exact condition
+under which the longer spelling is possible.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
