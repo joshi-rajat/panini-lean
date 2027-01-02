@@ -123,6 +123,11 @@ The earlier clauses can rule one out even when every word stays the
 same. Run `lake env lean --run tools/Story.lean` to see the possible
 identities change as the evidence changes.
 
+A [pitch observation](docs/whole-grammar.md#can-a-pitch-tell-us-who-was-seen)
+can also distinguish the two people in a constructed example. Move
+one particle next to the verb and that clue disappears. Try
+`lake env lean --run tools/Pitch.lean`.
+
 ### Who sees whom?
 
 In one [test with two known nouns](docs/whole-grammar.md#does-joining-the-nouns-hide-the-agent),

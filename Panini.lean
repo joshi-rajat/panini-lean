@@ -1,3 +1,9 @@
+import Panini.Whole.DeclHeard
+import Panini.Whole.DeclHeardRelay
+import Panini.Whole.DeclPitchTrack
+import Panini.Whole.DeclPitchReport
+import Panini.Whole.DeclPitch
+import Panini.Whole.DeclPitchActor
 import Panini.Whole.DeclSaved
 import Panini.Whole.DeclWave
 import Panini.Whole.DeclFiniteChanges

@@ -1,6 +1,6 @@
 # Connections between models
 
-5360 theorems link 1147 modules, including 200 numbered modules. The list has 6398 checked pairs of dependencies, counting each theorem separately.
+5366 theorems link 1150 modules, including 200 numbered modules. The list has 6404 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21456,6 +21456,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclCore](../Panini/Whole/DeclCore.lean)  `Panini.Whole.DeclGrid.reduction` → `Panini.Whole.DeclGrid.half_or_all` → `Panini.Whole.DeclCore.agents`
 - [Panini.Whole.DeclProgram](../Panini/Whole/DeclProgram.lean)  `Panini.Whole.DeclGrid.reduction` → `Panini.Whole.DeclGrid.Possible` → `Panini.Whole.DeclProgram.Input`
 
+## [DeclHeard](../Panini/Whole/DeclHeard.lean)
+
+**`exact`**  A single heard contour accepts a grammatical report once even when retention and lowering sound the same.
+
+- [Panini.Whole.DeclChain](../Panini/Whole/DeclChain.lean)  `Panini.Whole.DeclHeard.exact` → `Panini.Whole.DeclChain.Follows`
+- [Panini.Whole.DeclPitch](../Panini/Whole/DeclPitch.lean)  `Panini.Whole.DeclHeard.exact` → `Panini.Whole.DeclHeard.Fits` → `Panini.Whole.DeclPitch.Derives`
+
 ## [DeclIdentity](../Panini/Whole/DeclIdentity.lean)
 
 **`complete`**  Constrain every overt occurrence and the understood agent by the same identity assignment before accepting the entire clause.
@@ -21659,6 +21666,37 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclContact](../Panini/Whole/DeclContact.lean)  `Panini.Whole.DeclParty.read_iff` → `Panini.Whole.DeclParty.run` → `Panini.Whole.DeclParty.paths` → `Panini.Whole.DeclContact.derive`
 - [Panini.Whole.DeclParse](../Panini/Whole/DeclParse.lean)  `Panini.Whole.DeclParty.read_iff` → `Panini.Whole.DeclParse.Reading`
+
+## [DeclPitch](../Panini/Whole/DeclPitch.lean)
+
+**`exact`**  Recovering a finite verb supplies both its agreement and the local left context for sentence accent.
+
+- [Panini.Whole.DeclIntent](../Panini/Whole/DeclIntent.lean)  `Panini.Whole.DeclPitch.exact` → `Panini.Whole.DeclPitch.recover` → `Panini.Whole.DeclIntent.Request`
+- [Panini.Whole.TinSentence](../Panini/Whole/TinSentence.lean)  `Panini.Whole.DeclPitch.exact` → `Panini.Whole.Tin.Derives`
+
+## [DeclPitchReport](../Panini/Whole/DeclPitchReport.lean)
+
+**`exact`**  The finite-word pitches depend on the actors and preceding words of the actual indexed report.
+
+- [Panini.Whole.DeclInterview](../Panini/Whole/DeclInterview.lean)  `Panini.Whole.DeclPitchReport.exact` → `Panini.Whole.DeclInterview.decode`
+- [Panini.Whole.DeclPitchTrack](../Panini/Whole/DeclPitchTrack.lean)  `Panini.Whole.DeclPitchReport.exact` → `Panini.Whole.DeclPitchTrack.Track`
+
+**`stable`**  Every terminal role schedule leads to the same test of the finite word's allowable pitch histories.
+
+- [Panini.Whole.DeclPitch](../Panini/Whole/DeclPitch.lean)  `Panini.Whole.DeclPitchReport.stable` → `Panini.Whole.DeclPitchReport.Sheet.question` → `Panini.Whole.DeclPitch.Score`
+- [Panini.Whole.DeclStablePath](../Panini/Whole/DeclStablePath.lean)  `Panini.Whole.DeclPitchReport.stable` → `Panini.Whole.DeclStablePath.History`
+
+**`standard`**  The catalog chain's recovered actors and the heard verb endings determine the accent tests for each event.
+
+- [Panini.Whole.DeclChainIndex](../Panini/Whole/DeclChainIndex.lean)  `Panini.Whole.DeclPitchReport.standard` → `Panini.Whole.DeclChainIndex.Block`
+- [Panini.Whole.DeclPitch](../Panini/Whole/DeclPitch.lean)  `Panini.Whole.DeclPitchReport.standard` → `Panini.Whole.DeclPitch.Score`
+
+## [DeclPitchTrack](../Panini/Whole/DeclPitchTrack.lean)
+
+**`exact`**  Shared suffix blocks index histories of sentence accent for an arbitrary finite sequence.
+
+- [Panini.Whole.DeclChainIndex](../Panini/Whole/DeclChainIndex.lean)  `Panini.Whole.DeclPitchTrack.exact` → `Panini.Whole.DeclPitchTrack.build` → `Panini.Whole.DeclChainIndex.Block`
+- [Panini.Whole.DeclPitch](../Panini/Whole/DeclPitch.lean)  `Panini.Whole.DeclPitchTrack.exact` → `Panini.Whole.DeclPitchTrack.Aligned` → `Panini.Whole.DeclPitch.Score`
 
 ## [DeclProbe](../Panini/Whole/DeclProbe.lean)
 

@@ -2755,6 +2755,18 @@ ROOTS = (
      "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54"),
     ("DeclSaved.sharp", "Computing a role once per visit preserves the sharp reverse-pass bound on every nonempty line of controlled participants.",
      "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54"),
+    ("DeclPitch.exact", "The finite verb's pitch is derived for the actual controller, case-marked preceding mentions, adverb and present form recovered from the unspaced text.",
+     "8.1.16 8.1.17 8.1.18 8.1.28 8.1.58 8.1.62 8.1.63"),
+    ("DeclPitchTrack.exact", "The finite accent index addresses precisely the allowed retention and lowering histories for every aligned sequence of decoded clauses.",
+     "8.1.16 8.1.17 8.1.18 8.1.28 8.1.58 8.1.62 8.1.63"),
+    ("DeclPitchReport.exact", "An inferred priority and scope recover precisely the linked grammatical histories and their permitted finite-verb accent histories, with actor identities taken from each event.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.1.16 8.1.17 8.1.18 8.1.28 8.1.58 8.1.62 8.1.63 8.3.23 8.4.47"),
+    ("DeclPitchReport.stable", "When the support dependencies are acyclic the same pitch index is sound and complete for the readings surviving all terminal role schedules in the connected derivation.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.1.28 8.1.58 8.1.62 8.1.63 8.3.23 8.4.47"),
+    ("DeclPitchReport.standard", "In catalog order one index checks a journey and sighting, linked event interpretations, all schedules of contacts and the finite accents that the recovered actors permit.",
+     "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.1.16 8.1.17 8.1.18 8.1.28 8.1.58 8.1.62 8.1.63 8.3.23 8.4.47"),
+    ("DeclHeard.exact", "An observed finite pitch contour filters the catalog histories of each linked event before composition, keeping each reading exactly when there is a compatible accent derivation.",
+     "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.1.16 8.1.17 8.1.18 8.1.28 8.1.58 8.1.62 8.1.63 8.3.23 8.4.47"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

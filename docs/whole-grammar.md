@@ -4828,6 +4828,55 @@ for any visit sequence. These results concern the modeled role changes
 within one event. They leave termination for arbitrary grammatical
 rules open.
 
+## Can a pitch tell us who was seen?
+
+Return to the two people called *avatāra*. The unaccented text allows
+either person 7 or person 8 to be seen and then to act. In this example
+a later verb has agent 7. The context supplies emphatic *eva* separated
+from the current verb by one intervening word. The omitted particle and
+the incoming pitches are also supplied. With one initial high followed
+by two lows in the input, the [reader](../Panini/Whole/DeclPitchActor.lean)
+returns these possibilities.
+
+| Understood particle | All three pitches heard low | Initial high preserved |
+| --- | --- | --- |
+| *ca* | 8 | 7 or 8 |
+| *aha* | 7 | 7 or 8 |
+| *vā* | 7 or 8 | 7 or 8 |
+
+In the adopted readings of 8.1.62–63, retention is obligatory with
+restrictive *eva* and understood *ca* for the same agent, or *aha*
+for different agents. The other branch permits lowering. Move *eva*
+next to the verb and 8.1.58 requires retention in both cases. A fully
+low output then rejects both readings. If the input was already low,
+retention and lowering sound alike. These are constructed contrasts
+under stated discourse assumptions.
+
+[DeclPitch](../Panini/Whole/DeclPitch.lean) takes the actual finite
+word at the right edge of the unspaced text, checks its number against
+the actor, and supplies the recovered nominal words and adverb to the
+sentence accent rules. It uses the current actor for the first agent
+of the ellipsis test. Other discourse context, the comparison agent
+and three incoming vowel pitches are inputs. Only the finite verbs
+after the sighting receive pitch contours, before phonetic sandhi.
+The written vowels and consonants are unchanged.
+
+The [combined report](../Panini/Whole/DeclPitchReport.lean) has a
+grammar index and a separate index of retention and lowering histories.
+For a given grammatical report with *k* optional decisions, there are
+exactly **2^k histories**. The [listener](../Panini/Whole/DeclHeard.lean)
+tests for at least one history matching each observed contour and keeps
+each grammatical report once. Lean checks that testing pitch before
+joining the clauses gives the same ordered reports as filtering afterward.
+
+In [the linked example](../Panini/Whole/DeclHeardRelay.lean), keep the
+same *ca* context and comparison agent 7 for every event. On the lines
+where either namesake can act, low selects person 8. If *m* of those
+lines retain their initial high and the other such lines are low, the
+count is exactly **2^m grammatical reports**. Intervening verbs retain
+the high. Run `lake env lean --run tools/Pitch.lean` to compare the
+eight and one readings of a seven-clause example.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
