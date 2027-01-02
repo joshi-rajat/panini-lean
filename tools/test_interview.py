@@ -36,6 +36,7 @@ def check(path):
     assert len(codes) == len(classes) == 54
     assert all(not a.startswith(b) for a in codes for b in codes if a != b)
     counts = Counter(map(len, codes))
+    assert counts == {5: 10, 6: 44} and sum(map(len, codes)) == 314
     print(f"Checked all 96 settings and 54 distinct transcripts. "
           f"Number of behaviors by question count {dict(sorted(counts.items()))}.")
 

@@ -1,3 +1,4 @@
+import Panini.Whole.DeclMean
 import Panini.Whole.DeclAdaptive
 import Panini.Whole.DeclFixedTests
 import Panini.Whole.DeclInterview

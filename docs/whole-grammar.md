@@ -4762,6 +4762,13 @@ contest. A negative answer takes us to a different set of tests.
 The proof checks every setting against the [actual linked inputs](../Panini/Whole/DeclSurvey.lean).
 Repeated spellings in the tests can have different event facts.
 
+With **equal weight on the 54 behaviors**, the same strategy
+[minimizes the average](../Panini/Whole/DeclMean.lean). Ten behaviors
+take five answers and 44 take six, a total of 314. No binary decision
+tree can use fewer in total, even if it can ask other questions or run
+longer than six steps on some inputs. Giving equal weight to all 96
+settings would be a different problem.
+
 Try `lake env lean --run tools/Interview.lean -- LUDI 01`.
 The order is highest first. The two bits refer to the sighting and
 the later clauses respectively. The answers are `110010`, leaving
