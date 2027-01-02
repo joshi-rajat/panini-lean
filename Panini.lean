@@ -1,3 +1,10 @@
+import Panini.Whole.DeclQuestions
+import Panini.Whole.DeclResolve
+import Panini.Whole.DeclPriority
+import Panini.Whole.DeclProfile
+import Panini.Whole.DeclRosterFilter
+import Panini.Whole.DeclOrders
+import Panini.Whole.DeclProbe
 import Panini.Whole.DeclRefer
 import Panini.Whole.DeclFew
 import Panini.Whole.DeclTwo

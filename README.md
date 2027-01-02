@@ -91,6 +91,16 @@ you can compare the combined count with the largest set of references
 in a single theorem. The [gap table](reports/whole-gaps.csv)
 now contains just its header.
 
+### Can we tell which rule won?
+
+We tried all 24 ways of ranking four rules that assign grammatical
+roles. In this model, **only 18 behaviors can be told apart**, even
+if we see every clause the generator can produce. Two rules assign
+the object role under mutually exclusive conditions. Whenever those
+two are adjacent in the ranking, swapping them leaves every output
+unchanged. [Five yes or no questions](docs/whole-grammar.md#can-the-text-reveal-which-rule-has-priority)
+distinguish all 18 behaviors. Lean proves that four cannot suffice.
+
 ### Who sees whom?
 
 In one [test with two known nouns](docs/whole-grammar.md#does-joining-the-nouns-hide-the-agent),

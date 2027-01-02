@@ -4023,7 +4023,8 @@ nominal mentions, one of the two adverbs and a verb at pause. Every
 noun after the first must begin in short *a*. It works from right
 to left. When the next junction needs phones, the program
 [chooses a segmentation](../Panini/Whole/DeclPhones.lean) of the
-entire material to its right. All permitted ways of dividing that
+remainder through the adverb. The verb at pause is appended separately.
+All permitted ways of dividing that
 material into phones give the same remaining text. The analysis of
 the contact still matters.
 
@@ -4172,6 +4173,7 @@ This count lets each mention have independent evidence.
 
 ## What does the 28-word vocabulary settle?
 
+Only *adhyāya*, *avatāra* and *avastāra* can follow the first noun.
 Within this inventory, two successful readings of the same unspaced
 text have the **same ordered headwords and grammatical numbers**.
 They even agree on the cuts and the endings after contact. The proof
@@ -4199,6 +4201,7 @@ keeps **all, half or none** of the readings. If a reading survives,
 at most two positions can offer a choice of agent or object. With
 one such choice only one assignment works. With two, two of the
 four assignments work. The other roles are unaffected.
+The table counts role sequences before assigning participants.
 
 | Constructed input | Before | After |
 | --- | ---: | ---: |
@@ -4232,11 +4235,12 @@ proves the collision under any contact order. Allowing extra locative
 mentions gives infinitely many longer examples. This is a test of
 the vocabulary assumption. We have no attestation for the added entry.
 
-### A shared name across three clauses
+### Two links across three clauses
 
 [DeclFollow](../Panini/Whole/DeclFollow.lean) extends the earlier
 [journey and sighting](../Panini/Whole/TripFord.lean) by a third
-unspaced clause. Its first mention must use the same name for the
+unspaced clause. A participant in the journey is the observer in the
+second clause. The first mention in the third must use the same name for the
 singular participant seen in the second clause. The third role is
 open. In the constructed test the earlier object is *avatāra*.
 Both *avatārovastāramatrapaśyati* and *avastārovatāramatrapaśyati*
@@ -4274,7 +4278,9 @@ effect and this constructed input has no analysis.
 Give the program a roster of possible participants, their populations
 and names, facts about the event, the time, adverb and overt role test.
 Withhold the actor, which participants were mentioned, how often,
-and in what order. [DeclRosterExact](../Panini/Whole/DeclRosterExact.lean)
+and in what order. An eligible actor is a listed participant with no
+incoming control relation. The unrestricted plan permits an unmentioned
+actor. [DeclRosterExact](../Panini/Whole/DeclRosterExact.lean)
 proves that the indexed reader agrees with generation for every
 finite list of mentions. The same controller and complete assignment
 cannot occupy two indices. The program can return one assignment
@@ -4287,9 +4293,10 @@ and allow additional instruments and locations. There are
 Two require a dual verb and exactly two direct-case positions
 contributing *āva*. The event facts can still exclude a candidate.
 In particular, this reader has no recipient or source proposals.
-Their absence removes the earlier ambiguity at *ābhyāma* and *ebhyo*.
+In this four-role analysis *ebhyo* is unavailable and *ābhyāma*
+retains only the instrumental.
 
-Both assumptions about names matter. The dual
+The bound also depends on names being unshared. The dual
 *rāmāvavatārāvatrapaśyataḥ* can have two different controllers when
 the names are unshared. With shared names even the singular
 *rāmovatāramatrapaśyati* can have arbitrarily many interpretations.
@@ -4297,6 +4304,81 @@ In [one family of event descriptions](../Panini/Whole/DeclShared.lean)
 there are *k* possible referents for *rāma* and *l* for *avatāra*.
 The case endings settle the roles, but each of the **k × l** choices
 of who those words refer to gives a distinct interpretation.
+
+## Can the text reveal which rule has priority?
+
+Suppose one participant qualifies both as the means of an action and
+as its location. In a constructed test with the name *rāma*, choosing
+the instrumental gives *rāmeṇātrapaśyati*. Choosing the locative gives
+*rāmetrapaśyati*. The spelling tells us which rule won this contest.
+Can enough such observations tell us the whole priority order?
+
+In [this experiment](../Panini/Whole/DeclOrders.lean), four rules can
+compete for a single designation at one position. We try all 24 strict
+orders. Each order uses the same event, vocabulary, morphology and
+contact rules.
+
+| Letter | Rule | Proposal in this reading |
+| --- | --- | --- |
+| I | 1.4.42 | Instrument |
+| L | 1.4.45 | Location |
+| D | 1.4.49 | Object with a positive, highest goal rank |
+| U | 1.4.50 | Incidental object with rank zero and a matching effect |
+
+**The 24 orders produce 18 distinguishable behaviors.** D and U cannot
+apply to the same participant together. If they are neighbors in the
+order, swapping them changes nothing. If another rule lies between
+them, we can test it against D or U separately. These adjacent swaps
+explain every indistinguishable pair. Twelve orders stand alone and
+the other twelve form six pairs.
+
+[DeclProfile](../Panini/Whole/DeclProfile.lean) proves that exactly 13
+sets of proposals can arise at a position, including no proposal and
+the agent alone. It constructs an event for each. In the branch where
+a single designation must win, [DeclPriority](../Panini/Whole/DeclPriority.lean)
+uses 1.4.1 and 1.4.2 under the independent-scope reading. With the
+later rule preferred, the order is U, D, L, I. The actor is handled
+separately by 1.4.54. We compute proposals once from the supplied facts.
+For example, a potential object can support a location even if it
+later loses its own contest.
+
+[DeclResolve](../Panini/Whole/DeclResolve.lean) proves that the indexed
+reader returns precisely the derivable analyses in which each chosen
+role beats its competitors. It also proves that two orders give the
+same **sets of strings** on every generation request if and only if
+they agree on [five one-noun tests](../Panini/Whole/DeclProbe.lean).
+This includes requests with arbitrarily many mentions.
+
+### Five yes or no questions
+
+Give the reader the event and a spelling. Ask only whether the reader
+finds any analysis. In each row the two letters give the only competing
+proposals for the named participant. The verb's actor is unspoken.
+
+| Competing proposals | Does the reader accept this spelling? | What a yes means |
+| --- | --- | --- |
+| I and L | *rāmeṇātrapaśyati* | I wins over L |
+| I and D | *rāmeṇātrapaśyati* | I wins over D |
+| I and U | *rāmeṇātrapaśyati* | I wins over U |
+| L and D | *rāmetrapaśyati* | L wins over D |
+| L and U | *rāmetrapaśyati* | L wins over U |
+
+[DeclQuestions](../Panini/Whole/DeclQuestions.lean) proves that these
+five answers determine the output behavior, and that four binary
+questions cannot always suffice. Even if each question depends on the
+previous replies, four answers can distinguish at most 16 possibilities.
+Counting binary questions says nothing about how many full sentences
+are needed when the entire response is visible.
+
+Run `lake env lean --run tools/RoleOrders.lean` to see the orders
+grouped by their replies. The [Python check](../tools/test_role_orders.py)
+reconstructs all 24 orders and compares predictions with generated
+strings and 1,248 reader decisions.
+
+These are constructed events. The alternative orders test what can be
+learned from the output. They carry no attribution to grammatical schools.
+The experiment excludes co-designations, special promotions and vetoes,
+and changes to the evidence while resolving conflicts.
 
 ## Open obligations
 

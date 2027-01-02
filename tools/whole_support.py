@@ -2685,6 +2685,14 @@ ROOTS = (
      "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
     ("DeclShared.count", "Shared names multiply the exact number of referential readings of one fixed singular clause under the core role plan.",
      "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54"),
+    ("DeclPriority.resolve_iff", "Compare every live role against all rivals with independent scope on one visible slot, including three-way competition.",
+     "1.4.1 1.4.2"),
+    ("DeclProfile.proposed", "The five tests on the shared event give exactly the unranked role grants, distinguishing desired from incidental objects",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54"),
+    ("DeclProbe.spoken", "At every attainable set of competing proposals, the selected designation can be read back from the generated unspaced clause.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54"),
+    ("DeclResolve.exact", "For fixed event evidence, reading after single-name resolution finds precisely the assignments that win all their role comparisons and derive the surface text.",
+     "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

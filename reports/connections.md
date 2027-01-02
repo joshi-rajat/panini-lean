@@ -1,6 +1,6 @@
 # Connections between models
 
-5320 theorems link 1110 modules, including 200 numbered modules. The list has 6358 checked pairs of dependencies, counting each theorem separately.
+5326 theorems link 1116 modules, including 200 numbered modules. The list has 6364 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21517,12 +21517,26 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclContact](../Panini/Whole/DeclContact.lean)  `Panini.Whole.DeclParty.read_iff` → `Panini.Whole.DeclParty.run` → `Panini.Whole.DeclParty.paths` → `Panini.Whole.DeclContact.derive`
 - [Panini.Whole.DeclParse](../Panini/Whole/DeclParse.lean)  `Panini.Whole.DeclParty.read_iff` → `Panini.Whole.DeclParse.Reading`
 
+## [DeclProbe](../Panini/Whole/DeclProbe.lean)
+
+**`spoken`**  The fixed one-mention inputs convert a comparison of grants into an observation of actual text.
+
+- [Panini.Whole.DeclIntent](../Panini/Whole/DeclIntent.lean)  `Panini.Whole.DeclProbe.spoken` → `Panini.Whole.DeclProbe.result` → `Panini.Whole.DeclIntent.Request.actor`
+- [Panini.Whole.DeclProfile](../Panini/Whole/DeclProfile.lean)  `Panini.Whole.DeclProbe.spoken` → `Panini.Whole.DeclProbe.result` → `Panini.Whole.DeclProfile.profile`
+
 ## [DeclProduct](../Panini/Whole/DeclProduct.lean)
 
 **`run_size`**  The real adverb and agreement checks preserve every independent spelling once, or reject the entire line.
 
 - [Panini.Whole.DeclLine](../Panini/Whole/DeclLine.lean)  `Panini.Whole.DeclProduct.run_size` → `Panini.Whole.DeclLine.Frame`
 - [Panini.Whole.VowelVerb](../Panini/Whole/VowelVerb.lean)  `Panini.Whole.DeclProduct.run_size` → `Panini.Whole.VowelVerb.run`
+
+## [DeclProfile](../Panini/Whole/DeclProfile.lean)
+
+**`proposed`**  The designation candidates preserve every local role alternative with the two sources of karman counted as one role.
+
+- [Panini.Whole.DeclGround](../Panini/Whole/DeclGround.lean)  `Panini.Whole.DeclProfile.proposed` → `Panini.Whole.DeclGround.Affected`
+- [Panini.Whole.DeclPriority](../Panini/Whole/DeclPriority.lean)  `Panini.Whole.DeclProfile.proposed` → `Panini.Whole.DeclPriority.Profile.desired`
 
 ## [DeclProgram](../Panini/Whole/DeclProgram.lean)
 
@@ -21547,6 +21561,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclInverse](../Panini/Whole/DeclInverse.lean)  `Panini.Whole.DeclQuery.gets` → `Panini.Whole.DeclInverse.Realizes`
 - [Panini.Whole.DeclStateRank](../Panini/Whole/DeclStateRank.lean)  `Panini.Whole.DeclQuery.gets` → `Panini.Whole.DeclQuery.at_index` → `Panini.Whole.DeclStateRank.exact`
+
+## [DeclQuestions](../Panini/Whole/DeclQuestions.lean)
+
+**`all_iff`**  Agreement on acceptance of every input is equivalent to agreement on the output language of every generation request.
+
+- [Panini.Whole.DeclResolve](../Panini/Whole/DeclResolve.lean)  `Panini.Whole.DeclQuestions.all_iff` → `Panini.Whole.DeclResolve.SameText`
+- [Panini.Whole.DeclRosterFilter](../Panini/Whole/DeclRosterFilter.lean)  `Panini.Whole.DeclQuestions.all_iff` → `Panini.Whole.DeclRosterFilter.count`
 
 ## [DeclReading](../Panini/Whole/DeclReading.lean)
 
@@ -21620,6 +21641,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclChunk](../Panini/Whole/DeclChunk.lean)  `Panini.Whole.DeclRepresent.clause` → `Panini.Whole.DeclChunk.Tag`
 - [Panini.Whole.DeclIdentity](../Panini/Whole/DeclIdentity.lean)  `Panini.Whole.DeclRepresent.clause` → `Panini.Whole.DeclIdentity.Coherent`
 
+## [DeclResolve](../Panini/Whole/DeclResolve.lean)
+
+**`exact`**  Each name must prevail over its competitors at its own slot in a full analysis with unknown actor and mention order.
+
+- [Panini.Whole.DeclPriority](../Panini/Whole/DeclPriority.lean)  `Panini.Whole.DeclResolve.exact` → `Panini.Whole.DeclResolve.Selected` → `Panini.Whole.DeclPriority.BeatsAll`
+- [Panini.Whole.DeclRosterExact](../Panini/Whole/DeclRosterExact.lean)  `Panini.Whole.DeclResolve.exact` → `Panini.Whole.DeclRosterExact.Valid`
+
+**`universal`**  Equality of five observations characterizes agreement of the text languages of all requests.
+
+- [Panini.Whole.DeclOrders](../Panini/Whole/DeclOrders.lean)  `Panini.Whole.DeclResolve.universal` → `Panini.Whole.DeclOrders.Rank`
+- [Panini.Whole.DeclProbe](../Panini/Whole/DeclProbe.lean)  `Panini.Whole.DeclResolve.universal` → `Panini.Whole.DeclProbe.classify`
+
 ## [DeclRoles](../Panini/Whole/DeclRoles.lean)
 
 **`continuation`**  The role list at a fixed masculine cut gives exactly the tags preserved by the full contact with any encodable remainder.
@@ -21638,6 +21671,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclIntent](../Panini/Whole/DeclIntent.lean)  `Panini.Whole.DeclRosterExact.generate` → `Panini.Whole.DeclIntent.Approved`
 - [Panini.Whole.DeclRosterRank](../Panini/Whole/DeclRosterRank.lean)  `Panini.Whole.DeclRosterExact.generate` → `Panini.Whole.DeclRosterRank.get`
+
+## [DeclRosterFilter](../Panini/Whole/DeclRosterFilter.lean)
+
+**`at_index`**  Blocking individual transitions preserves the order of roster analyses satisfying every local role test.
+
+- [Panini.Whole.DeclRosterRank](../Panini/Whole/DeclRosterRank.lean)  `Panini.Whole.DeclRosterFilter.at_index` → `Panini.Whole.DeclRoster.all.eq_1`
+- [Panini.Whole.DeclStateRank](../Panini/Whole/DeclStateRank.lean)  `Panini.Whole.DeclRosterFilter.at_index` → `_private.Panini.Whole.DeclRosterFilter.0.Panini.Whole.DeclRosterFilter.block_eq` → `Panini.Whole.DeclStateRank.exact`
 
 ## [DeclRosterRank](../Panini/Whole/DeclRosterRank.lean)
 
