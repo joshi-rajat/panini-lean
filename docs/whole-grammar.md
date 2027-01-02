@@ -15,6 +15,8 @@ operations. Their count gives no percentage for this target.
 The [support report](../reports/whole-support.md) traces selected derivation
 theorems back to specific local proof terms. The verification script
 regenerates the paths and checks that the expected dependencies survive.
+It also fails if any numbered entry loses its last path, even if every
+theorem still meets its individual minimum.
 
 On 1 January 2027, 1,173 selected theorems first reached all 3,983
 local proofs. At that checkpoint, 57 results each referenced at least

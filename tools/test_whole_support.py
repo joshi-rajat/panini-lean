@@ -1,7 +1,7 @@
 """Small dependency graphs that make false positives and losses observable."""
 import unittest
 
-from whole_support import quarter_counts, unselected_paths
+from whole_support import quarter_counts, unselected_paths, require_full_support
 from whole_support import audit, witnesses, chapter_counts, milestones, spanning_groups, outside_paths
 
 
@@ -71,6 +71,20 @@ class Support(unittest.TestCase):
         exported["A", "d"] = "1"
         with self.assertRaisesRegex(ValueError, "unique local proof"):
             outside_paths(refs, set(), exported)
+
+    def test_loss_outside_declared_minimum_fails_full_support(self):
+        exported = {(self.owners[t], t): ref for t, ref in self.exact.items()}
+        self.edges["middle"].extend(["b", "c"])
+
+        def check():
+            results = self.run_audit(expected="1")
+            reached = {r for _, paths in results.values() for r in paths}
+            require_full_support(outside_paths(["1", "2", "3"], reached, exported))
+
+        check()
+        self.edges["middle"].remove("c")
+        with self.assertRaisesRegex(ValueError, r"Lost all selected paths.*\(3\)"):
+            check()
 
     def test_quarter_union_is_not_a_single_theorem(self):
         refs = ["1.1.1", "1.2.1", "1.2.2", "1.2.3", "8.1.1"]

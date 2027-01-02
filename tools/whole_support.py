@@ -2391,6 +2391,44 @@ ROOTS = (
      "2.3.2 3.3.119 3.3.120 3.3.124 4.1.6 5.2.94 6.1.77 7.2.115 8.4.59"),
     ("FordJoined.six_or_zero", "Adding the disputed reading to any finite pool of rivals contributes either six new connected spellings or none.",
      "1.3.2 2.3.2 3.3.120 4.1.6 5.2.94 6.1.77 7.2.115 8.4.47 8.4.59"),
+    ("FordCatalog.image_iff", "Compute the 28 attainable stems across all analyses and verify a witness for each under both readings",
+     "3.3.118 3.3.119 3.3.120 3.3.121 3.3.122 3.3.123 3.3.124 3.3.125"),
+    ("FordSchools.run_iff", "Recover exactly the connected readings licensed by a fixed hiatus and doubling policy",
+     "6.1.77 6.1.127 8.3.23 8.4.47 8.4.50 8.4.51 8.4.52 8.4.58 8.4.59"),
+    ("FordSchools.inclusion", "Decide inclusion of two reading policies for every supported object and either initial treatment",
+     "6.1.127 8.4.47 8.4.51"),
+    ("FordSchools.linked_variants", "Single ty is shared while tty and shortened ti distinguish the linked policy settings for each nasal",
+     "6.1.77 6.1.127 8.3.23 8.4.47 8.4.51 8.4.59"),
+    ("FordLanguage.closure", "One fixed lexical inventory reproduces any spoken observation admitted by either reading of the crossing rule.",
+     "3.3.118 3.3.119 3.3.120 3.3.124 4.1.6 5.2.94 6.1.77 7.2.115 8.4.59"),
+    ("FordLanguage.language_iff", "Exhaust all continuous strings over the allowed participants and analyses at one fixed reading policy.",
+     "3.3.120 4.1.6 5.2.94 6.1.77 8.4.47"),
+    ("FordAdverb.run_iff", "The singular seeing event reaches both local i and y spellings for the licensed place or time adverb after the subject and object junctions",
+     "5.3.5 5.3.10 5.3.17 6.1.77 6.1.101 6.1.125 6.1.127 8.3.18 8.3.19 8.3.23 8.4.47 8.4.58 8.4.59"),
+    ("FordAdverb.visible_iff", "The fourth word preserves the disputed river reading exactly when an eligible event and locative leave avatāra unmasked",
+     "3.3.120 5.3.5 5.3.10 5.3.17 6.1.77 6.1.127 8.3.23 8.4.47 8.4.59"),
+    ("FordSchedule.ordered", "Recover the exact local readings and possible event orders for each surface of an eligible triple",
+     "6.1.77 6.1.101 6.1.125 6.1.127 8.3.18 8.3.19 8.3.23 8.4.47 8.4.58 8.4.59"),
+    ("FordPlural.citation_iff", "Recover the object case, number and sup citation from completed nominal histories",
+     "1.4.21 1.4.22 2.3.1 2.3.2 4.1.2"),
+    ("FordPlural.exact", "Derive every licensed triple for a singular possessor and an arbitrary positive object count",
+     "1.4.21 1.4.22 2.3.1 2.3.2 2.3.46 4.1.2"),
+    ("FordProtection.run_iff", "Derive the protected dual and the released feminine singular from ordinary matup through to the first join",
+     "1.1.11 1.1.19 1.4.22 6.1.68 6.1.125 6.1.127 7.1.19 7.1.70 7.1.72"),
+    ("FordProtection.clause_join", "Discharge the unprotected ī assumption on every generated ford clause with the actual role and possessor history",
+     "1.1.11 1.1.19 1.4.22 6.1.68 6.1.125"),
+    ("FordProtection.front_choices", "Recover the original front choices of every generated event and exclude protected hiatus from its actual subject",
+     "1.1.11 1.1.19 1.4.22 6.1.68 6.1.125 6.1.127"),
+    ("TripFord.complete", "Recover the shared possessive subject, every admissible bearer and all possible episode counts from two continuous sentences.",
+     "3.2.123 8.2.9 8.2.10 6.1.68"),
+    ("FordTests.identifies", "Three annotated judgments separate all observable settings for the river rule and the two first-contact options.",
+     "3.3.120 4.1.6 5.2.94 6.1.77 8.4.47"),
+    ("FordTests.unannotated", "No collection of positive or negative spelling judgments with free lexical explanations can separate the two naming readings.",
+     "3.3.120 4.1.6 5.2.94 7.2.115"),
+    ("FordNumberEdge.dual_history", "Recover the single diphthong of auṭ, excluding dual pragṛhya and expansion before p.",
+     "1.3.3 1.3.9 1.1.11 6.1.78"),
+    ("FordNumberEdge.bySchool_iff", "Classify all three accusatives at pa with teacher-dependent doubling of plural n, retention of dual au and the singular nasal options.",
+     "1.1.11 1.3.3 1.3.9 6.1.78 8.2.1 8.2.39 8.2.64 8.3.5 8.3.6 8.3.7 8.3.8 8.3.9 8.3.10 8.3.11 8.3.12 8.3.23 8.3.24 8.3.30 8.3.31 8.3.32 8.4.37 8.4.40 8.4.41 8.4.45 8.4.47 8.4.50 8.4.51 8.4.52 8.4.55 8.4.58 8.4.59 8.4.64"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
@@ -2515,6 +2553,13 @@ def outside_paths(refs, reached, exported):
             "Expected a unique local proof for each numbered entry")
     require(set(reached) <= set(refs), "Unknown catalog reference in dependency paths")
     return [(r, *lookup[r]) for r in refs if r not in reached]
+
+
+def require_full_support(remaining):
+    """Fail on any lost entry, even one beyond the declared minima for each root."""
+    missing = ", ".join(ref for ref, _, _ in remaining[:8])
+    require(not remaining, f"Lost all selected paths for {len(remaining)} entries "
+            f"({missing}). See whole-gaps.csv for the missing certificates.")
 
 
 def write(owners, edges, names, refs, out, path=Path(".lake/exact.tsv")):
@@ -2652,3 +2697,5 @@ def write(owners, edges, names, refs, out, path=Path(".lake/exact.tsv")):
         "interactions still require separate work.", "",
     ])
     (out / "whole-support.md").write_text("\n".join(lines), encoding="utf8")
+    # Preserve all reports to diagnose a regression before failing verification.
+    require_full_support(remaining)

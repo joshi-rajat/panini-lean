@@ -45,7 +45,10 @@ and 147 comparisons across the 21 case and number combinations.
 ### Can we still hear the difference in a sentence?
 
 Take the constructed example *gomatī avatāram paśyati*, “The woman
-who owns cattle sees a river crossing.” The three words are shown
+with many cattle sees a river crossing.” Following the
+[Nyāsa on 5.2.94](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.2.94.htm),
+each accepted record of cattle represents an abundant holding. A single
+record can therefore stand for many cows. The three words are shown
 separately here so the two contacts are visible. The input records a
 possession claim, who sees what, time, counts and candidate readings
 of the object. A wrong bearer, repeated participant ID or incompatible
@@ -81,11 +84,52 @@ the choice of interpretation without evidence about meaning.
 This is a constructed test. The six spellings pool choices across
 readings. Their count does not establish which ones a single school
 would use. The contact model assumes the stated initial vowel and
-verb, and omits further pronunciation and accent changes.
+verb. It tests only *t* for doubling. It omits supplementary doubling
+of *y* (see the discussions of [1.1.58](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.58.htm)
+and [8.4.47](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.47.htm)).
+It does not repeat the doubling step after nasal assimilation or model accent.
 
 Run `lake env lean --run tools/Ford.lean` to print the spellings.
-Add `-- --check-all` to run 189 comparisons, replay 270 outputs and
-reject 540 altered strings.
+Add `-- --check-all` to run 189 comparisons, replay 270 outputs, reject
+540 altered strings and check all 16 combinations described below.
+
+### Which observations would settle the question?
+
+Suppose we can specify the meaning and ask whether a spelling is
+permitted. For this singular construction, try just these three questions.
+
+| Permitted meaning of *avatāra* | Proposed spelling | What a yes tells us |
+| --- | --- | --- |
+| River crossing only, outside the naming restriction | gomatyavatāraṃpaśyati | The broader reading is in use. |
+| Conventional name only | gomatiavatāraṃpaśyati | Shortened hiatus is available. |
+| Conventional name only | gomattyavatāraṃpaśyati | The *t* may double. |
+
+[FordTests](../Panini/Whole/FordTests.lean) varies the naming reading,
+the availability of hiatus and four treatments of doubling independently.
+The 16 combinations give eight answer patterns. Two settings agree on
+these three questions **if and only if** they agree on every spelling
+question in this experiment, for every event and candidate list. Two
+yes-or-no questions cannot do that, even if we choose the second after
+hearing the first answer. These are hypothetical grammatical judgments.
+A missing corpus example cannot by itself supply a negative judgment.
+
+If we allow any lexical explanation, the naming distinction disappears.
+[FordCatalog](../Panini/Whole/FordCatalog.lean) finds 38 stem and source
+pairs under the strict reading and 39 under the broader one. Either way
+there are 28 stems. Only three begin with short *a* in this inventory,
+as required at the first contact. [FordLanguage](../Panini/Whole/FordLanguage.lean)
+checks the complete set of spellings for those three objects and the three
+possible possessive subjects. Linking the two Śākalya provisions, or
+omitting the hiatus option when using the other doubling views, gives
+four spellings per pair and **36** altogether. Pooling the options gives
+six per pair and **54** altogether. These combinations test assumptions
+in [FordSchools](../Panini/Whole/FordSchools.lean). They do not count
+historical schools.
+
+The [order of work](../Panini/Whole/FordSchedule.lean) poses a different
+question. Once we have the three citation words, we can interleave the
+steps at the two contacts. The proof checks all permitted orders and
+rules out infinite runs in this contact system.
 
 ## From an event to a noun
 
@@ -176,6 +220,12 @@ with a separate representation.
   and the special treatment of offerings. These include synthetic keys
   to isolate the spelling condition. The test assumes an explicit
   boundary for hiatus.
+* At the join of *devas* and *aṅge*, the spelling *aṅge* had displaced
+  the supplied lexical key *aṅga*. This lost an exception that preserves
+  the initial *a*. [BeforeContact](../Panini/Whole/BeforeContact.lean)
+  now preserves the supplied key while taking the next sound from the
+  actual form. Its tests cover *aṅge* in the specified Yajus context
+  and *avratās* in the same verse quarter, with and without lexical keys.
 
 ## What happens at a new contact?
 

@@ -285,10 +285,18 @@ theorem inside_iff (i : Input) (h : Exposed i) :
 def Domain (i : Input) :=
   Exposed i ∧ Window i ∧ (i.last = .s ∨ i.last = .d ∨ Fixed i)
 
+/-- Use the right lexical key for inflected forms. If the caller has
+no separate key, use the surface spelling. Site.recital still computes
+the following sound from the actual phones. -/
 def across (i : Input) : Ru.Site :=
   let f := if i.vedic then i.recital else {}
   {body := Ru.spell i.front, right := i.right,
-   context := {f with left := i.key, right := Ru.spell i.right}}
+   context := {f with left := i.key, right := if f.right = "" then Ru.spell i.right else f.right}}
+
+theorem inflected_key (i : Input) (v : i.vedic = true) (k : i.recital.right ≠ "") :
+    (across i).recital.right = i.recital.right ∧
+    (across i).recital.afterA = i.right.tail.head?.map Phone.radical := by
+  simp [across,Ru.Site.recital,v,k]
 
 def onset (i : Input) (x : Exit) (y : Phone) : Hiatus.RSite :=
   let next : Hiatus.Letter := {value := some y}
@@ -630,6 +638,24 @@ theorem vedic_controls :
     run {avas with right := asti} = [(.ru,"avosti"),(.repha,"avarasti")] ∧
     run {avas with right := asti,recital := verse} =
       [(.ru,"avoasti"),(.repha,"avarasti")] := by decide
+
+private def ange : Input :=
+  {key := "devas",front := [.p .d,.p .e,.p .v],before := .p .a,last := .s,vedic := true,
+   right := [.p .a,.p .«ṅ»,.p .g,.p .e],recital := {yajus := true,right := "aṅga",tone := .high}}
+
+private def avratas : Input :=
+  {ange with
+   right := [.p .a,.p .v,.p .r,.p .a,.p .t,.aa,.p .s],
+   recital := {verse with right := "avrata"}}
+
+theorem inflected_controls :
+    Ru.blockers (across ange).recital = [.limb] ∧
+    run ange = [(.ru,"devoaṅge")] ∧
+    run {ange with recital := {ange.recital with right := ""}} = [(.ru,"devoṅge")] ∧
+    Ru.blockers (across avratas).recital = [.seven] ∧
+    run avratas = [(.ru,"devoavratās")] ∧
+    run {avratas with recital := verse} = [(.ru,"devovratās")] ∧
+    run {avratas with vedic := false} = [(.ru,"devovratās")] := by decide
 
 private def bhuvas : Input :=
   {avas with

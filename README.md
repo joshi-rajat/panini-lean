@@ -101,6 +101,10 @@ The same word enters a [test of rule 3.3.120](docs/connected-readings.md#can-we-
 Try `lake env lean --run tools/Ford.lean`. In one constructed sentence,
 adding a river-crossing interpretation doubles the number of derivations
 from six to twelve. A reader still sees exactly six spellings.
+If we can specify what the word means, [three yes-or-no questions](docs/connected-readings.md#which-observations-would-settle-the-question)
+distinguish every observable setting in this singular example. Two
+questions cannot do it. If every meaning is allowed, even the full list
+of spellings leaves the naming rule undecided.
 
 ### How far can we follow a word?
 

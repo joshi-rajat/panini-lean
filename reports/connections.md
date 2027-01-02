@@ -1,6 +1,6 @@
 # Connections between models
 
-5163 theorems link 1017 modules, including 200 numbered modules. The list has 6196 checked pairs of dependencies, counting each theorem separately.
+5184 theorems link 1023 modules, including 200 numbered modules. The list has 6218 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -23198,6 +23198,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.RecurringActs](../Panini/Certified/RecurringActs.lean)  `Panini.Whole.FoodKrt.words_iff` → `Panini.Whole.FoodKrt.grammar` → `Panini.Whole.FoodKrt.first` → `Panini.Whole.FoodKrt.first._proof_11` → `Panini.Whole.FoodKrt.special` → `Panini.Certified.RecurringActs.attachAs`
 - [Panini.Derivation.Feminine](../Panini/Derivation/Feminine.lean)  `Panini.Whole.FoodKrt.words_iff` → `Panini.Whole.FoodKrt.Surface` → `Panini.Derivation.Feminine.tail`
 
+## [FordAdverb](../Panini/Whole/FordAdverb.lean)
+
+**`run_iff`**  Both earlier junctions preserve the vowel consumed by the final adverb contact.
+
+- [Panini.Whole.DrinkGrade](../Panini/Whole/DrinkGrade.lean)  `Panini.Whole.FordAdverb.run_iff` → `Panini.Whole.FordAdverb.Request.cue` → `Panini.Whole.DrinkGrade.Cue`
+- [Panini.Whole.FordJoined](../Panini/Whole/FordJoined.lean)  `Panini.Whole.FordAdverb.run_iff` → `Panini.Whole.FordJoined.Reading`
+
+## [FordCatalog](../Panini/Whole/FordCatalog.lean)
+
+**`image_iff`**  The shared spelling catalog is exhaustive and has a checked witness for each entry at either reading.
+
+- [Panini.Whole.FordWord](../Panini/Whole/FordWord.lean)  `Panini.Whole.FordCatalog.image_iff` → `Panini.Whole.FordCatalog.Grant` → `Panini.Whole.FordWord.Allowed`
+- [Panini.Whole.ToolRivals](../Panini/Whole/ToolRivals.lean)  `Panini.Whole.FordCatalog.image_iff` → `Panini.Whole.ToolRivals.Input`
+
 ## [FordContact](../Panini/Whole/FordContact.lean)
 
 **`front_iff`**  The outcome at ī plus a determines whether the preceding t can double.
@@ -23217,6 +23231,74 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.FordContact](../Panini/Whole/FordContact.lean)  `Panini.Whole.FordJoined.exact` → `Panini.Whole.FordContact.Derives`
 - [Panini.Whole.FordSight](../Panini/Whole/FordSight.lean)  `Panini.Whole.FordJoined.exact` → `Panini.Whole.FordSight.Event`
 
+## [FordLanguage](../Panini/Whole/FordLanguage.lean)
+
+**`exact`**  Fix a single availability of shortened hiatus and doubling throughout a continuous reading.
+
+- [Panini.Whole.FordJoined](../Panini/Whole/FordJoined.lean)  `Panini.Whole.FordLanguage.exact` → `Panini.Whole.FordJoined.Recover`
+- [Panini.Whole.FordSchools](../Panini/Whole/FordSchools.lean)  `Panini.Whole.FordLanguage.exact` → `Panini.Whole.FordSchools.Derives`
+
+## [FordNumberEdge](../Panini/Whole/FordNumberEdge.lean)
+
+**`dual_history`**  After deleting ṭ the dual ends in au and fails the pragṛhya test.
+
+- [Panini.Certified.ItMarkers](../Panini/Certified/ItMarkers.lean)  `Panini.Whole.FordNumberEdge.dual_history` → `Panini.Certified.ItMarkers.Deletion`
+- [Panini.Certified.Opening](../Panini/Certified/Opening.lean)  `Panini.Whole.FordNumberEdge.dual_history` → `Panini.Certified.Opening.DualQuery`
+
+**`bySchool_iff`**  Distinguish word-final m becoming anusvāra from word-final n retained as a copy target.
+
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.FordNumberEdge.bySchool_iff` → `Panini.Certified.Consonants.Ban.triple`
+- [Panini.Certified.Sibilants](../Panini/Certified/Sibilants.lean)  `Panini.Whole.FordNumberEdge.bySchool_iff` → `Panini.Whole.FordContact.Nasal` → `Panini.Certified.Sibilants.FinalMSpec`
+
+## [FordPlural](../Panini/Whole/FordPlural.lean)
+
+**`cell`**  The agent expression leaves the object slot open and its cardinal count selects the citation taken to the surface.
+
+- [Panini.Whole.Arguments](../Panini/Whole/Arguments.lean)  `Panini.Whole.FordPlural.cell` → `Panini.Whole.Arguments.simple`
+- [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.FordPlural.cell` → `Panini.Whole.Nominal.History`
+
+**`citation_iff`**  The case prescription on a proposed citation agrees with the actual suffix history of every admitted object stem.
+
+- [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.FordPlural.citation_iff` → `Panini.Certified.CaseAssignment.Argument`
+- [Panini.Whole.FordScene](../Panini/Whole/FordScene.lean)  `Panini.Whole.FordPlural.citation_iff` → `Panini.Whole.FordScene.ready`
+
+**`exact`**  Lexical candidates feed the object's own cardinal cell while the attested bearer controls paśyati.
+
+- [Panini.Whole.FordScene](../Panini/Whole/FordScene.lean)  `Panini.Whole.FordPlural.exact` → `Panini.Whole.FordScene.Licenses`
+- [Panini.Whole.FordSight](../Panini/Whole/FordSight.lean)  `Panini.Whole.FordPlural.exact` → `Panini.Whole.FordSight.Event`
+
+**`decode_iff`**  Replaying the restored stem permits one number even where two cases are possible.
+
+- [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.FordPlural.decode_iff` → `Panini.Grammar.Paradigm.Cell`
+- [Panini.Whole.Unknown](../Panini/Whole/Unknown.lean)  `Panini.Whole.FordPlural.decode_iff` → `Panini.Whole.Unknown.restore`
+
+**`difference`**  A single count-free object parse transfers the bare-stem contrast to all three accusative columns.
+
+- [Panini.Whole.FordScene](../Panini/Whole/FordScene.lean)  `Panini.Whole.FordPlural.difference` → `Panini.Whole.FordScene.Visible`
+- [Panini.Whole.Unknown](../Panini/Whole/Unknown.lean)  `Panini.Whole.FordPlural.difference` → `Panini.Whole.FordPlural.decode` → `Panini.Whole.Unknown.restore`
+
+## [FordProtection](../Panini/Whole/FordProtection.lean)
+
+**`run_iff`**  The same printed ī from feminine ṅīp or neuter dual śī has opposite designation and contact consequences.
+
+- [Panini.Certified.Opening](../Panini/Certified/Opening.lean)  `Panini.Whole.FordProtection.run_iff` → `Panini.Whole.FordProtection.run_iff._proof_12` → `Panini.Whole.FordProtection.designation_iff` → `Panini.Certified.Opening.Request.context`
+- [Panini.Whole.GomatiWord](../Panini/Whole/GomatiWord.lean)  `Panini.Whole.FordProtection.run_iff` → `Panini.Whole.Gomati.Item.expected`
+
+**`run_iff`**  Only long śī in the dual branch forces unshortened hiatus before a.
+
+- [Panini.Certified.Declension](../Panini/Certified/Declension.lean)  `Panini.Whole.FordProtection.run_iff` → `Panini.Certified.Declension.Gender`
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.FordProtection.run_iff` → `Panini.Whole.FordContact.Front` → `Panini.Certified.Hiatus.DifferentSpec`
+
+**`clause_join`**  Every derived subject passes the independent nominative and protection check, preserving the full list of joins.
+
+- [Panini.Whole.FordContact](../Panini/Whole/FordContact.lean)  `Panini.Whole.FordProtection.clause_join` → `Panini.Whole.FordContact.join`
+- [Panini.Whole.FordSight](../Panini/Whole/FordSight.lean)  `Panini.Whole.FordProtection.clause_join` → `Panini.Whole.FordSight.Event`
+
+**`front_choices`**  Invert a whole generated event to recover precisely the same front choices without assuming an unmarked subject.
+
+- [Panini.Whole.FordContact](../Panini/Whole/FordContact.lean)  `Panini.Whole.FordProtection.front_choices` → `Panini.Whole.FordContact.Front`
+- [Panini.Whole.FordSight](../Panini/Whole/FordSight.lean)  `Panini.Whole.FordProtection.front_choices` → `Panini.Whole.FordSight.Event`
+
 ## [FordScene](../Panini/Whole/FordScene.lean)
 
 **`selection`**  All sources of a candidate stem share one lexical frame before case selection.
@@ -23224,12 +23306,43 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.FordWord](../Panini/Whole/FordWord.lean)  `Panini.Whole.FordScene.selection` → `Panini.Whole.FordWord.Allowed`
 - [Panini.Whole.ToolRivals](../Panini/Whole/ToolRivals.lean)  `Panini.Whole.FordScene.selection` → `Panini.Whole.ToolRivals.Input`
 
+## [FordSchedule](../Panini/Whole/FordSchedule.lean)
+
+**`ordered`**  Shuffles retain the two contact readings with a distinct length for the new ty site.
+
+- [Panini.Whole.FordContact](../Panini/Whole/FordContact.lean)  `Panini.Whole.FordSchedule.ordered` → `Panini.Whole.FordContact.Cut`
+- [Panini.Whole.Interleave](../Panini/Whole/Interleave.lean)  `Panini.Whole.FordSchedule.ordered` → `Panini.Whole.Interleave.Fits`
+
+**`same_outputs`**  Every preference on open sides enumerates the same join list up to permutation.
+
+- [Panini.Integration.Engine](../Panini/Integration/Engine.lean)  `Panini.Whole.FordSchedule.same_outputs` → `Panini.Integration.Engine.outcomes`
+- [Panini.Whole.FordContact](../Panini/Whole/FordContact.lean)  `Panini.Whole.FordSchedule.same_outputs` → `Panini.Whole.FordContact.Reading`
+
+## [FordSchools](../Panini/Whole/FordSchools.lean)
+
+**`checked`**  Hold the doubling view fixed even on the release branch of the optional hiatus.
+
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.FordSchools.checked` → `Panini.Certified.Consonants.Ban.all`
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.FordSchools.checked` → `Panini.Certified.Hiatus.DifferentSpec`
+
+**`run_iff`**  Recover the cluster and check the singleton restriction without disturbing either object-final nasal.
+
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.FordSchools.run_iff` → `Panini.Whole.FordContact.Front` → `Panini.Certified.Consonants.Direct`
+- [Panini.Whole.FordContact](../Panini/Whole/FordContact.lean)  `Panini.Whole.FordSchools.run_iff` → `Panini.Whole.FordContact.Front`
+
 ## [FordSight](../Panini/Whole/FordSight.lean)
 
 **`clause_iff`**  The observed bearer must be the singular agent expressed by the present verb.
 
 - [Panini.Whole.GomatiWord](../Panini/Whole/GomatiWord.lean)  `Panini.Whole.FordSight.clause_iff` → `Panini.Whole.Gomati.Item.expected`
 - [Panini.Whole.PresentGrade](../Panini/Whole/PresentGrade.lean)  `Panini.Whole.FordSight.clause_iff` → `Panini.Whole.PresentGrade.run`
+
+## [FordTests](../Panini/Whole/FordTests.lean)
+
+**`identifies`**  Three spelling judgments determine all predictions across every permitted lexical analysis and event.
+
+- [Panini.Whole.FordLanguage](../Panini/Whole/FordLanguage.lean)  `Panini.Whole.FordTests.identifies` → `Panini.Whole.FordTests.accepts` → `Panini.Whole.FordLanguage.license`
+- [Panini.Whole.FordSchools](../Panini/Whole/FordSchools.lean)  `Panini.Whole.FordTests.identifies` → `Panini.Whole.FordTests.answers` → `Panini.Whole.FordSchools.Policy`
 
 ## [FordWord](../Panini/Whole/FordWord.lean)
 
@@ -31879,6 +31992,23 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.TripContinuous.counts` → `Panini.Whole.TripContinuous.restore` → `Panini.Whole.TripContinuous.check` → `Panini.Whole.TripContinuous.test` → `Panini.Certified.Consonants.Ban.all`
 - [Panini.Whole.TripReplay](../Panini/Whole/TripReplay.lean)  `Panini.Whole.TripContinuous.counts` → `Panini.Whole.Trip.Witness`
+
+## [TripFord](../Panini/Whole/TripFord.lean)
+
+**`complete`**  The item recovered at the trip contact must also license the sighting with the same evidence and a bearer distinct from the patient.
+
+- [Panini.Whole.FordJoined](../Panini/Whole/FordJoined.lean)  `Panini.Whole.TripFord.complete` → `Panini.Whole.FordJoined.Reading`
+- [Panini.Whole.TripContinuous](../Panini/Whole/TripContinuous.lean)  `Panini.Whole.TripFord.complete` → `Panini.Whole.TripFord.Joint` → `Panini.Whole.TripContinuous.Witness`
+
+**`sound`**  Reassign the reconstructed episodes to the possessor of the sighting while preserving the trip schedule and count.
+
+- [Panini.Whole.LooseTransfer](../Panini/Whole/LooseTransfer.lean)  `Panini.Whole.TripFord.sound` → `Panini.Whole.TripFord.transfer` → `Panini.Whole.Loose.transfer`
+- [Panini.Whole.TripContinuous](../Panini/Whole/TripContinuous.lean)  `Panini.Whole.TripFord.sound` → `Panini.Whole.TripContinuous.Witness`
+
+**`extra_iff`**  The naming difference is observable exactly for a common bearer at each supported action count, with the trip subject fixed by the first text.
+
+- [Panini.Whole.FordJoined](../Panini/Whole/FordJoined.lean)  `Panini.Whole.TripFord.extra_iff` → `Panini.Whole.FordJoined.Reading`
+- [Panini.Whole.TripContinuous](../Panini/Whole/TripContinuous.lean)  `Panini.Whole.TripFord.extra_iff` → `Panini.Whole.TripFord.Joint` → `Panini.Whole.TripContinuous.Witness`
 
 ## [TripReplay](../Panini/Whole/TripReplay.lean)
 

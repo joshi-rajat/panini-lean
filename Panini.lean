@@ -1,3 +1,13 @@
+import Panini.Whole.FordAdverb
+import Panini.Whole.FordSchedule
+import Panini.Whole.FordPlural
+import Panini.Whole.FordProtection
+import Panini.Whole.TripFord
+import Panini.Whole.FordTests
+import Panini.Whole.FordNumberEdge
+import Panini.Whole.FordCatalog
+import Panini.Whole.FordSchools
+import Panini.Whole.FordLanguage
 import Panini.Whole.FordContact
 import Panini.Whole.FordSight
 import Panini.Whole.FordJoined

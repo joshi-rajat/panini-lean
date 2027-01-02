@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,186 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,205 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -46,9 +46,9 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 4.4 | 144 | 144 | 100.00% | 0 | 41 | [`SpecialWork.complete`](../Panini/Whole/SpecialWork.lean) |
 | 5.1 | 136 | 136 | 100.00% | 0 | 23 | [`DistanceFee.complete`](../Panini/Whole/DistanceFee.lean) |
 | 5.2 | 140 | 140 | 100.00% | 0 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
-| 5.3 | 119 | 119 | 100.00% | 0 | 21 | [`CaseChoice.complete`](../Panini/Whole/CaseChoice.lean) |
+| 5.3 | 119 | 119 | 100.00% | 0 | 22 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) |
 | 5.4 | 160 | 160 | 100.00% | 0 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 223 | 223 | 100.00% | 0 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
+| 6.1 | 223 | 223 | 100.00% | 0 | 21 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) |
 | 6.2 | 199 | 199 | 100.00% | 0 | 23 | [`FirstToneChoice.exact_run`](../Panini/Whole/FirstToneChoice.lean) |
 | 6.3 | 139 | 139 | 100.00% | 0 | 35 | [`StemJoining.contact_iff`](../Panini/Whole/StemJoining.lean) |
 | 6.4 | 175 | 175 | 100.00% | 0 | 12 | [`StemElisionChoice.medial_iff`](../Panini/Whole/StemElisionChoice.lean) |
@@ -63,21 +63,26 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **64** each reach at least one local proof in every chapter. Together their paths reach **228** different entries. The largest single set among them contains **130** entries.
+Among the selected theorems, **74** each reach at least one local proof in every chapter. Together their paths reach **244** different entries. The largest single set among them contains **152** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
 | Example result | Theorems with this set | Local proofs | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [`TripFord.complete`](../Panini/Whole/TripFord.lean) | 1 | 152 | 64 | 9 | 19 | 7 | 9 | 13 | 12 | 19 |
 | [`TripContinuous.run_iff`](../Panini/Whole/TripContinuous.lean) | 3 | 130 | 64 | 9 | 8 | 7 | 9 | 9 | 9 | 15 |
 | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
+| [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) | 2 | 121 | 15 | 7 | 15 | 7 | 31 | 21 | 9 | 16 |
 | [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 6 | 106 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 16 |
 | [`Liquid.exact`](../Panini/Whole/LiquidRun.lean) | 27 | 104 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 14 |
 | [`Carrier.exact`](../Panini/Whole/CarrierClause.lean) | 4 | 100 | 59 | 8 | 7 | 7 | 9 | 4 | 4 | 2 |
 | [`Quench.exact`](../Panini/Whole/QuenchRun.lean) | 8 | 84 | 13 | 7 | 4 | 1 | 21 | 20 | 6 | 12 |
+| [`FordLanguage.closure`](../Panini/Whole/FordLanguage.lean) | 4 | 78 | 15 | 7 | 15 | 7 | 9 | 7 | 5 | 13 |
 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) | 4 | 75 | 29 | 7 | 11 | 1 | 5 | 10 | 1 | 11 |
 | [`FordJoined.exact`](../Panini/Whole/FordJoined.lean) | 3 | 75 | 15 | 7 | 15 | 7 | 9 | 7 | 5 | 10 |
-| [`FordSight.exact`](../Panini/Whole/FordSight.lean) | 1 | 65 | 15 | 7 | 15 | 7 | 9 | 3 | 5 | 4 |
+| [`FordProtection.front_choices`](../Panini/Whole/FordProtection.lean) | 1 | 72 | 26 | 7 | 4 | 7 | 9 | 7 | 5 | 7 |
+| [`FordProtection.clause_join`](../Panini/Whole/FordProtection.lean) | 1 | 66 | 26 | 7 | 4 | 7 | 9 | 4 | 5 | 4 |
+| [`FordSight.exact`](../Panini/Whole/FordSight.lean) | 2 | 65 | 15 | 7 | 15 | 7 | 9 | 3 | 5 | 4 |
 
 ## Selected theorems
 
@@ -1269,6 +1274,25 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Recover a licensed derivation of the continuous clause from its possession evidence, object formation and two junctions. | [`FordJoined.exact`](../Panini/Whole/FordJoined.lean) | 75 |
 | Identify every continuous spelling gained under the non-name river reading, allowing competing lexical analyses. | [`FordJoined.extra_iff`](../Panini/Whole/FordJoined.lean) | 75 |
 | Adding the disputed reading to any finite pool of rivals contributes either six new connected spellings or none. | [`FordJoined.six_or_zero`](../Panini/Whole/FordJoined.lean) | 75 |
+| Compute the 28 attainable stems across all analyses and verify a witness for each under both readings | [`FordCatalog.image_iff`](../Panini/Whole/FordCatalog.lean) | 15 |
+| Recover exactly the connected readings licensed by a fixed hiatus and doubling policy | [`FordSchools.run_iff`](../Panini/Whole/FordSchools.lean) | 13 |
+| Decide inclusion of two reading policies for every supported object and either initial treatment | [`FordSchools.inclusion`](../Panini/Whole/FordSchools.lean) | 13 |
+| Single ty is shared while tty and shortened ti distinguish the linked policy settings for each nasal | [`FordSchools.linked_variants`](../Panini/Whole/FordSchools.lean) | 13 |
+| One fixed lexical inventory reproduces any spoken observation admitted by either reading of the crossing rule. | [`FordLanguage.closure`](../Panini/Whole/FordLanguage.lean) | 78 |
+| Exhaust all continuous strings over the allowed participants and analyses at one fixed reading policy. | [`FordLanguage.language_iff`](../Panini/Whole/FordLanguage.lean) | 78 |
+| The singular seeing event reaches both local i and y spellings for the licensed place or time adverb after the subject and object junctions | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) | 121 |
+| The fourth word preserves the disputed river reading exactly when an eligible event and locative leave avatāra unmasked | [`FordAdverb.visible_iff`](../Panini/Whole/FordAdverb.lean) | 121 |
+| Recover the exact local readings and possible event orders for each surface of an eligible triple | [`FordSchedule.ordered`](../Panini/Whole/FordSchedule.lean) | 10 |
+| Recover the object case, number and sup citation from completed nominal histories | [`FordPlural.citation_iff`](../Panini/Whole/FordPlural.lean) | 27 |
+| Derive every licensed triple for a singular possessor and an arbitrary positive object count | [`FordPlural.exact`](../Panini/Whole/FordPlural.lean) | 65 |
+| Derive the protected dual and the released feminine singular from ordinary matup through to the first join | [`FordProtection.run_iff`](../Panini/Whole/FordProtection.lean) | 47 |
+| Discharge the unprotected ī assumption on every generated ford clause with the actual role and possessor history | [`FordProtection.clause_join`](../Panini/Whole/FordProtection.lean) | 66 |
+| Recover the original front choices of every generated event and exclude protected hiatus from its actual subject | [`FordProtection.front_choices`](../Panini/Whole/FordProtection.lean) | 72 |
+| Recover the shared possessive subject, every admissible bearer and all possible episode counts from two continuous sentences. | [`TripFord.complete`](../Panini/Whole/TripFord.lean) | 152 |
+| Three annotated judgments separate all observable settings for the river rule and the two first-contact options. | [`FordTests.identifies`](../Panini/Whole/FordTests.lean) | 78 |
+| No collection of positive or negative spelling judgments with free lexical explanations can separate the two naming readings. | [`FordTests.unannotated`](../Panini/Whole/FordTests.lean) | 78 |
+| Recover the single diphthong of auṭ, excluding dual pragṛhya and expansion before p. | [`FordNumberEdge.dual_history`](../Panini/Whole/FordNumberEdge.lean) | 4 |
+| Classify all three accusatives at pa with teacher-dependent doubling of plural n, retention of dual au and the singular nasal options. | [`FordNumberEdge.bySchool_iff`](../Panini/Whole/FordNumberEdge.lean) | 32 |
 
 ## What the numbers mean
 

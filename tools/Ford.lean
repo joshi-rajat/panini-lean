@@ -1,6 +1,41 @@
 import Panini.Whole.FordJoined
+import Panini.Whole.FordTests
 
 open Panini.Whole FordSight FordScene
+
+private def views : List Panini.Batch.B200.Doubling :=
+  [.unrestricted,.sakatayana,.sakalya,.teachers]
+
+private def checkQuestions : IO Unit := do
+  let mut codes : List FordTests.Code := []
+  let mut checked := 0
+  for b in [false,true] do
+    unless (FordCatalog.rows b).length == (if b then 39 else 38) &&
+        FordCatalog.catalog.length == 28 do
+      throw <| IO.userError "Changed inventory of object names."
+    for d in views do
+      let linked := FordSchools.linked d
+      unless (FordLanguage.language linked).eraseDups.length == 36 do
+        throw <| IO.userError "Unexpected number of linked spellings."
+      for h in [false,true] do
+        let m : FordTests.Model := ⟨b,h,d⟩
+        let code := FordTests.ask m
+        unless code == (b,h,decide (d ≠ .sakalya)) do
+          throw <| IO.userError "A controlled question failed to isolate its setting."
+        codes := code :: codes
+        let expected := FordLanguage.language m.policy
+        let mut produced := []
+        for i in [Gomati.Item.cow,.tree,.barley] do
+          let ws := FordLanguage.license b FordLanguage.witnesses (FordSight.sample i) m.policy
+          produced := ws ++ produced
+        unless produced.eraseDups.length == expected.length &&
+            expected.all produced.contains && produced.all expected.contains do
+          throw <| IO.userError "The generated spellings differ from the predicted language."
+        checked := checked + 1
+  unless checked == 16 && codes.eraseDups.length == 8 &&
+      (FordLanguage.language FordLanguage.pooled).eraseDups.length == 54 do
+    throw <| IO.userError "Changed coverage of the controlled questions."
+  IO.println s!"Checked {checked} settings. Three questions gave {codes.eraseDups.length} distinct answer patterns."
 
 private def trial (i : Gomati.Item) (n : Nat) :=
   let e := FordSight.sample i
@@ -46,7 +81,9 @@ private def checkAll : IO Unit := do
   IO.println s!"Checked {tests} comparisons. {visible} gained six forms, {hidden} gained derivations only. Read {read} outputs and rejected {2 * read} alterations."
 
 def main (args : List String) : IO Unit := do
-  if args.contains "--check-all" then return ← checkAll
+  if args.contains "--check-all" then
+    checkAll
+    return ← checkQuestions
   let e := FordSight.sample .cow
   IO.println "Constructed example with a non-name river crossing"
   for w in FordSight.run true [river] e do

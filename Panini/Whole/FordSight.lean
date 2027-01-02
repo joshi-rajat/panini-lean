@@ -11,6 +11,8 @@ FordScene are *objects* of seeing, regardless of which role the noun
 encodes in its own etymology. The naming reading of 3.3.120 is the
 only switch. Keep both proposed referent counts as inputs so a wrong
 number, an invalid bearer or an unsuitable tense can be rejected.
+In the cattle example each qualifying record stands for a currently
+abundant holding (Nyāsa on 5.2.94). It does not count individual cows.
 -/
 
 namespace Panini.Whole.FordSight

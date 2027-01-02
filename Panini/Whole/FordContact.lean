@@ -29,6 +29,9 @@ each route. No choice at that contact is tied to a school in the
 cited local rules. Only new junctions and the resulting ty cluster
 are in scope. No further internal edits, recitation, accent, Vedic
 supplements or special lexical protections are modeled.
+Only t is tested for doubling. We omit supplementary doubling of y
+(yaṇo mayaḥ) and do not restart doubling after nasal assimilation.
+See the Nyāsa on 1.1.58 and the discussion at 8.4.47.
 -/
 
 namespace Panini.Whole.FordContact
