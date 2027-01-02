@@ -1,6 +1,6 @@
 # Connections between models
 
-5347 theorems link 1133 modules, including 200 numbered modules. The list has 6385 checked pairs of dependencies, counting each theorem separately.
+5349 theorems link 1134 modules, including 200 numbered modules. The list has 6387 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21474,6 +21474,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclIdentity](../Panini/Whole/DeclIdentity.lean)  `Panini.Whole.DeclInverse.inverse` → `Panini.Whole.DeclIdentity.Coherent`
 - [Panini.Whole.DeclListen](../Panini/Whole/DeclListen.lean)  `Panini.Whole.DeclInverse.inverse` → `Panini.Whole.DeclListen.Reading`
+
+## [DeclJoint](../Panini/Whole/DeclJoint.lean)
+
+**`exact`**  Check one solution for all visible roles after inferring a participant sequence and actor.
+
+- [Panini.Whole.DeclEquilibria](../Panini/Whole/DeclEquilibria.lean)  `Panini.Whole.DeclJoint.exact` → `Panini.Whole.DeclJoint.accepts` → `Panini.Whole.DeclEquilibria.solve`
+- [Panini.Whole.DeclRosterExact](../Panini/Whole/DeclRosterExact.lean)  `Panini.Whole.DeclJoint.exact` → `Panini.Whole.DeclRosterExact.Valid`
+
+**`catalog_eq`**  A single joint solution for the whole analysis gives the existing ranked list under catalog priority.
+
+- [Panini.Whole.DeclEquilibria](../Panini/Whole/DeclEquilibria.lean)  `Panini.Whole.DeclJoint.catalog_eq` → `Panini.Whole.DeclJoint.accepts` → `Panini.Whole.DeclEquilibria.solve`
+- [Panini.Whole.DeclResolve](../Panini/Whole/DeclResolve.lean)  `Panini.Whole.DeclJoint.catalog_eq` → `Panini.Whole.DeclResolve.Selected`
 
 ## [DeclLastActor](../Panini/Whole/DeclLastActor.lean)
 

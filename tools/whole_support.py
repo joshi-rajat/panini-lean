@@ -2729,6 +2729,10 @@ ROOTS = (
      "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
     ("DeclDelay.no_window", "No fixed initial window of linked clauses predicts elimination by the strict river policy, even with the total length and number of broad reports.",
      "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
+    ("DeclJoint.exact", "For any ranking of the four grants, keep exactly those unranked readings whose overt roles admit one common simultaneous assignment, including the unmentioned participants.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclJoint.catalog_eq", "Solving the simultaneous object and location equations and retaining one common solution for all mentions returns the catalog reader in its original order.",
+     "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

@@ -1,3 +1,6 @@
+import Panini.Whole.DeclCoupled
+import Panini.Whole.DeclEquilibria
+import Panini.Whole.DeclJoint
 import Panini.Whole.DeclDelay
 import Panini.Whole.DeclChainRiver
 import Panini.Whole.DeclRelay

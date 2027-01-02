@@ -4451,6 +4451,41 @@ therefore become available but cannot disappear. Once a role has been
 written it can need at most one correction. Idle visits do not count.
 The executable procedure records the participant changed at each step.
 
+## Is it enough to check each mention separately?
+
+No. In [this constructed event](../Panini/Whole/DeclCoupled.lean), two
+possible objects support each other as locations. Give the location
+rule priority over both object rules. Exactly one person can then be
+the object. The other must be the location.
+
+| First noun | Second noun | Each word possible separately | One assignment for both |
+| --- | --- | --- | --- |
+| Accusative | Accusative | Yes | No |
+| Accusative | Locative | Yes | Yes |
+| Locative | Accusative | Yes | Yes |
+| Locative | Locative | Yes | No |
+
+These four tests generate and reread unspaced strings in the model.
+A fifth test mentions only the actor. Both assignments then give the
+same visible reading. Replace the two-way link with the triangle above
+and that same actor-only text has no reading. The graph of the
+unmentioned participants is doing all the work.
+
+[DeclEquilibria](../Panini/Whole/DeclEquilibria.lean) solves the
+simultaneous equations for any of the 24 rankings. Start by treating
+no one as a certain object and everyone as a possible one. Allowing
+more objects adds potential support for locations, so it can only
+reduce the set of winners for the object role. This gives successively
+tighter bounds. The solver tries the unresolved choices and checks
+each against the original equations. It returns each consistent set
+exactly once, even with cycles or repeated identifiers. In the worst
+case it may try exponentially many choices.
+
+[DeclJoint](../Panini/Whole/DeclJoint.lean) keeps a proposed reading
+if one solution accounts for all its mentions together. The number
+of rounds spent tightening the bounds cannot change any answer or
+its position. The catalog order reproduces the earlier reader exactly.
+
 ## Can the third clause tell us who was seen?
 
 [DeclStory](../Panini/Whole/DeclStory.lean) replaces the free exchange

@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,355 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,357 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -63,7 +63,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **142** each reach at least one local proof in every chapter. Together their paths reach **280** different entries. The largest single set among them contains **226** entries.
+Among the selected theorems, **143** each reach at least one local proof in every chapter. Together their paths reach **280** different entries. The largest single set among them contains **226** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
@@ -77,7 +77,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) | 2 | 121 | 15 | 7 | 15 | 7 | 31 | 21 | 9 | 16 |
 | [`DeclRecover.determine`](../Panini/Whole/DeclRecover.lean) | 3 | 121 | 27 | 7 | 15 | 1 | 22 | 22 | 9 | 18 |
 | [`DeclResolve.exact`](../Panini/Whole/DeclResolve.lean) | 5 | 114 | 34 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
-| [`DeclIntent.complete`](../Panini/Whole/DeclIntent.lean) | 5 | 112 | 32 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
+| [`DeclIntent.complete`](../Panini/Whole/DeclIntent.lean) | 6 | 112 | 32 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`DeclPair.preserves`](../Panini/Whole/DeclPair.lean) | 1 | 109 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 20 |
 | [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 20 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 6 | 106 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 16 |
@@ -1454,6 +1454,8 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Selecting a path by index in a suffix table reaches every compatible finite continuation of the journey and sighting, without expanding the set of full histories. | [`DeclChainIndex.exact`](../Panini/Whole/DeclChainIndex.lean) | 226 |
 | One indexed report determines whether the strict river reading eliminates every report across an arbitrary finite sequence of linked clauses. | [`DeclChainRiver.observed`](../Panini/Whole/DeclChainRiver.lean) | 226 |
 | No fixed initial window of linked clauses predicts elimination by the strict river policy, even with the total length and number of broad reports. | [`DeclDelay.no_window`](../Panini/Whole/DeclDelay.lean) | 226 |
+| For any ranking of the four grants, keep exactly those unranked readings whose overt roles admit one common simultaneous assignment, including the unmentioned participants. | [`DeclJoint.exact`](../Panini/Whole/DeclJoint.lean) | 112 |
+| Solving the simultaneous object and location equations and retaining one common solution for all mentions returns the catalog reader in its original order. | [`DeclJoint.catalog_eq`](../Panini/Whole/DeclJoint.lean) | 7 |
 
 ## What the numbers mean
 
