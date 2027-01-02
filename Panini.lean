@@ -1,3 +1,6 @@
+import Panini.Whole.DeclLastActor
+import Panini.Whole.DeclAnchored
+import Panini.Whole.DeclReferents
 import Panini.Whole.DeclUnique
 import Panini.Whole.DeclFactor
 import Panini.Whole.DeclInfer

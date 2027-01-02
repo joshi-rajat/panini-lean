@@ -1,4 +1,4 @@
-import Panini.Whole.DeclUnique
+import Panini.Whole.DeclLastActor
 import Panini.Whole.DeclOne
 
 /-! Three fixed text observations. Vary which participants can be
@@ -65,15 +65,32 @@ private def updates : IO Unit := do
   unless solved == 8 && DeclChanges.schedule DeclOrders.catalog third 0 == [2,1,2,0] do
     throw (IO.userError "Incorrect order classification or missing correction")
 
+private def lastActors (u : Nat) :=
+  (DeclInfer.read (event [u]) true DeclLastActor.scene DeclLastActor.line).filterMap fun z =>
+    (z.2.2.2.find? fun noun => noun.role == .object).map fun obj =>
+      (z.1.id,z.2.2.1,obj.focus.id)
+
+private def checkNumbers : IO Unit := do
+  let q := event [4]
+  for (m,n,expected) in [(1,2,[7]),(2,1,[8]),(1,1,[7,8]),(3,4,[]),(2,3,[])] do
+    let r := DeclReferents.sizePair m n
+    let got := (DeclInfer.read q true r line).map fun z => z.1.id
+    unless got == expected do throw (IO.userError s!"Incorrect number test {m}, {n}")
+    if decide (DeclReferents.Separated r) && got.length > 1 then
+      throw (IO.userError "Two direct arguments retained an unexpected alternative")
+  unless lastActors 4 == [(7,8,9),(7,9,8)] && lastActors 7 == [] do
+    throw (IO.userError "Incorrect dual reversal or observer exclusion")
+
 def main (args : List String) : IO Unit := do
   if args.contains "--check-all" then
     updates
+    checkNumbers
     let mut total := 0
     for ids in [[],[4],[7],[8],[7,8],[4,7,8,4]] do
       total := total + (← check ids true line)
     for w in [line,"avastārovatāramatrapaśyati",line ++ "x"] do
       let _ ← check [4,7,8] (w != line) w
-    IO.println s!"Checked {total} linked results across six traveler lists and three negative controls. Checked 32 convergent runs and 256 proposed states on 16 three-participant cycles with no solution."
+    IO.println s!"Checked {total} linked results across six traveler lists and three negative controls. Checked five population pairs and a dual reversal. Checked 32 convergent runs and 256 proposed states on 16 three-participant cycles with no solution."
     return
   IO.println "Two participants, 7 and 8, are both named avatāra."
   IO.println "The observer in the second line traveled in the first."
@@ -89,3 +106,7 @@ def main (args : List String) : IO Unit := do
       let some (p,t,a,_) := DeclFactor.get q true twins line k
         | throw (IO.userError "Missing index")
       IO.println s!"  Traveler {t.agent} sees {p.id}. The third actor is {a}."
+  IO.println "Now the first noun is an instrument. The other two nouns are dual."
+  IO.println s!"  {DeclLastActor.line}"
+  for (patient,actor,target) in lastActors 4 do
+    IO.println s!"  Traveler 4 sees {patient}. In the final clause group {actor} sees group {target}."

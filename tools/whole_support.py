@@ -2711,6 +2711,12 @@ ROOTS = (
      "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
     ("DeclUnique.exact", "A compatible history determines one index and episode interval from the recovered patient, traveler and complete third-clause analysis.",
      "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
+    ("DeclReferents.index", "When a name and grammatical number specify one referent, the traveler and last controller identify a unique three-clause report across episode counts.",
+     "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
+    ("DeclAnchored.index", "With exactly two overt direct participants and names distinguished by number, the earlier traveler alone determines the complete report.",
+     "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
+    ("DeclLastActor.core", "If headword and number specify one referent, a traveler has at most two three-clause reports even with additional instruments and locations.",
+     "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

@@ -1,6 +1,6 @@
 # Connections between models
 
-5338 theorems link 1125 modules, including 200 numbered modules. The list has 6376 checked pairs of dependencies, counting each theorem separately.
+5341 theorems link 1128 modules, including 200 numbered modules. The list has 6379 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21235,6 +21235,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclLine](../Panini/Whole/DeclLine.lean)  `Panini.Whole.DeclAgenda.exact` → `Panini.Whole.DeclLine.Frame`
 - [Panini.Whole.DeclPhones](../Panini/Whole/DeclPhones.lean)  `Panini.Whole.DeclAgenda.exact` → `Panini.Whole.DeclAgenda.execute_iff` → `Panini.Whole.DeclAgenda.build` → `Panini.Whole.DeclAgenda.keep` → `Panini.Whole.DeclAgenda.known` → `Panini.Whole.DeclPhones.core_known`
 
+## [DeclAnchored](../Panini/Whole/DeclAnchored.lean)
+
+**`index`**  The singular patient blocks a dual reversal of roles when the last clause contains exactly the two direct mentions.
+
+- [Panini.Whole.DeclFew](../Panini/Whole/DeclFew.lean)  `Panini.Whole.DeclAnchored.index` → `Panini.Whole.DeclAnchored.controller` → `Panini.Whole.DeclAnchored.same_roles` → `Panini.Whole.DeclFew.reduced`
+- [Panini.Whole.DeclReferents](../Panini/Whole/DeclReferents.lean)  `Panini.Whole.DeclAnchored.index` → `Panini.Whole.DeclReferents.Separated`
+
 ## [DeclBefore](../Panini/Whole/DeclBefore.lean)
 
 **`run_iff`**  Use the attached number and the resolved tail with the internal nasal scan, preserving all final consonants.
@@ -21439,6 +21446,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclIdentity](../Panini/Whole/DeclIdentity.lean)  `Panini.Whole.DeclInverse.inverse` → `Panini.Whole.DeclIdentity.Coherent`
 - [Panini.Whole.DeclListen](../Panini/Whole/DeclListen.lean)  `Panini.Whole.DeclInverse.inverse` → `Panini.Whole.DeclListen.Reading`
+
+## [DeclLastActor](../Panini/Whole/DeclLastActor.lean)
+
+**`core`**  A singular patient and two duals leave room for two controllers with additional mentions.
+
+- [Panini.Whole.DeclAnchored](../Panini/Whole/DeclAnchored.lean)  `Panini.Whole.DeclLastActor.core` → `Panini.Whole.DeclAnchored.tags`
+- [Panini.Whole.DeclFew](../Panini/Whole/DeclFew.lean)  `Panini.Whole.DeclLastActor.core` → `Panini.Whole.DeclFew.bound`
 
 ## [DeclLimit](../Panini/Whole/DeclLimit.lean)
 
@@ -21653,6 +21667,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclGround](../Panini/Whole/DeclGround.lean)  `Panini.Whole.DeclRefer.injective` → `Panini.Whole.DeclRefer.recovered` → `Panini.Whole.DeclGround.Grants`
 - [Panini.Whole.DeclRosterCuts](../Panini/Whole/DeclRosterCuts.lean)  `Panini.Whole.DeclRefer.injective` → `Panini.Whole.DeclRefer.overt` → `Panini.Whole.DeclRosterCuts.read_iff`
+
+## [DeclReferents](../Panini/Whole/DeclReferents.lean)
+
+**`index`**  The two agents suffice to identify the full report because headwords with numbers determine referents and the last controller determines all their roles.
+
+- [Panini.Whole.DeclRecover](../Panini/Whole/DeclRecover.lean)  `Panini.Whole.DeclReferents.index` → `Panini.Whole.DeclReferents.determined` → `Panini.Whole.DeclReferents.lexical` → `Panini.Whole.DeclRecover.determine`
+- [Panini.Whole.DeclUnique](../Panini/Whole/DeclUnique.lean)  `Panini.Whole.DeclReferents.index` → `Panini.Whole.DeclUnique.interval`
 
 ## [DeclRefine](../Panini/Whole/DeclRefine.lean)
 

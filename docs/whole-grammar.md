@@ -4501,6 +4501,30 @@ of possible episode counts, which may be unbounded. The number of
 reports counts neither the individual episode histories nor the possible
 orders in which the role rules ran.
 
+### When is the final actor unique?
+
+A name can belong to more than one group. Suppose the name **together
+with its grammatical number** identifies at most one group on the roster.
+A singular and a dual may share *avatāra*. Populations of three and four
+are both plural, so a shared name in that case fails the test.
+
+Under this condition [DeclReferents](../Panini/Whole/DeclReferents.lean)
+shows that the ordered sequence of groups is fixed by the third line.
+Given the traveler and final controller there is at most one report.
+What if only the traveler is known?
+
+* With just one overt agent and one overt object,
+  [at most one report](../Panini/Whole/DeclAnchored.lean) survives.
+  The earlier sighting forces a singular first mention. The potential
+  interchange of agent and object requires two duals.
+* Allow additional instruments and locations and
+  [at most two reports](../Panini/Whole/DeclLastActor.lean) survive.
+  The bound is attained. In the constructed line
+  *avatāreṇāvatārāvavastārāvatrapaśyataḥ*, participant 7 from the
+  sighting is now an instrument. The two duals can exchange roles.
+  Either group 8 sees group 9 or group 9 sees group 8. The roster,
+  all three texts and the traveler are the same in both readings.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited
