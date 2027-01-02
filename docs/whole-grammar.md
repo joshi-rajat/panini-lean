@@ -4215,6 +4215,54 @@ include *avatāra*, the pool supplies the river interpretation without
 a conventional name for that stem, and all other mentions also have
 the required support.
 
+### A single extra entry changes the answer
+
+The guarantee about the cuts depends on the vocabulary. Add the
+synthetic masculine headword *amadhyāya*. The same text now has
+two analyses even if we require an object and an agent.
+
+| Division before the adverb tail and verb | First headword, object | Second headword, agent |
+| --- | --- | --- |
+| *ākhānama · dhyāyo* | *ākhāna*, singular | *adhyāya*, singular |
+| *ākhāna · madhyāyo* | *ākha*, plural | *amadhyāya*, singular |
+
+Both give *ākhānamadhyāyotrapaśyati*. Only the first works with
+the original vocabulary. [DeclLimit](../Panini/Whole/DeclLimit.lean)
+proves the collision under any contact order. Allowing extra locative
+mentions gives infinitely many longer examples. This is a test of
+the vocabulary assumption. We have no attestation for the added entry.
+
+### A shared name across three clauses
+
+[DeclFollow](../Panini/Whole/DeclFollow.lean) extends the earlier
+[journey and sighting](../Panini/Whole/TripFord.lean) by a third
+unspaced clause. Its first mention must use the same name for the
+singular participant seen in the second clause. The third role is
+open. In the constructed test the earlier object is *avatāra*.
+Both *avatārovastāramatrapaśyati* and *avastārovatāramatrapaśyati*
+work in isolation. Only the first satisfies the link. The check
+shares the lexical evidence and the participant across clauses.
+It imposes no chronological relation between the events.
+
+## Can the roles come from the event itself?
+
+[DeclGround](../Panini/Whole/DeclGround.lean) starts with participants,
+control relations, rankings of goals and assistance, recorded effects,
+reference examples and locations. A participant can be a foremost
+goal of the actor. Even an unintended participant can qualify as an
+object if the effect on it matches the effect on a foremost goal in
+a reference event of the same kind. That object can in turn supply
+evidence for a location. The caller supplies the observations and
+rankings. The procedure determines which proposals they justify.
+
+[DeclIntent](../Panini/Whole/DeclIntent.lean) takes the active actor,
+an ordered list of groups and candidate names for each. It derives
+roles before asking for cases. Each returned assignment can produce
+the text and every licensed assignment can be retrieved by an index.
+The result covers the ordinary agent, object, instrument and locus.
+It retains competing readings independently. It leaves recipient,
+source, special promotions and the truth of the supplied evidence open.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

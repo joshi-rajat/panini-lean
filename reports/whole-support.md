@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,321 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,327 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -28,10 +28,10 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 | Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 1.1 | 75 | 75 | 100.00% | 0 | 13 | [`DeclAgenda.exact`](../Panini/Whole/DeclAgenda.lean) |
+| 1.1 | 75 | 75 | 100.00% | 0 | 18 | [`DeclFollow.exact`](../Panini/Whole/DeclFollow.lean) |
 | 1.2 | 73 | 73 | 100.00% | 0 | 18 | [`RetentionWindow.grade_iff`](../Panini/Whole/RetentionWindow.lean) |
 | 1.3 | 93 | 93 | 100.00% | 0 | 33 | [`VerbVoiceSelection.simple_iff`](../Panini/Whole/VerbVoiceSelection.lean) |
-| 1.4 | 110 | 110 | 100.00% | 0 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
+| 1.4 | 110 | 110 | 100.00% | 0 | 51 | [`DeclFollow.exact`](../Panini/Whole/DeclFollow.lean) |
 | 2.1 | 72 | 72 | 100.00% | 0 | 30 | [`CaseHead.exact_run`](../Panini/Whole/CaseHead.lean) |
 | 2.2 | 38 | 38 | 100.00% | 0 | 18 | [`CompoundJoinOrder.orders_iff`](../Panini/Whole/CompoundJoinOrder.lean) |
 | 2.3 | 73 | 73 | 100.00% | 0 | 18 | [`CellEvidence.bound`](../Panini/Whole/CellEvidenceRead.lean) |
@@ -48,7 +48,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 5.2 | 140 | 140 | 100.00% | 0 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
 | 5.3 | 119 | 119 | 100.00% | 0 | 22 | [`DeclBound.attained`](../Panini/Whole/DeclBound.lean) |
 | 5.4 | 160 | 160 | 100.00% | 0 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 223 | 223 | 100.00% | 0 | 23 | [`DeclRefine.generated`](../Panini/Whole/DeclRefine.lean) |
+| 6.1 | 223 | 223 | 100.00% | 0 | 25 | [`DeclFollow.exact`](../Panini/Whole/DeclFollow.lean) |
 | 6.2 | 199 | 199 | 100.00% | 0 | 23 | [`FirstToneChoice.exact_run`](../Panini/Whole/FirstToneChoice.lean) |
 | 6.3 | 139 | 139 | 100.00% | 0 | 35 | [`StemJoining.contact_iff`](../Panini/Whole/StemJoining.lean) |
 | 6.4 | 175 | 175 | 100.00% | 0 | 12 | [`StemElisionChoice.medial_iff`](../Panini/Whole/StemElisionChoice.lean) |
@@ -63,19 +63,21 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **116** each reach at least one local proof in every chapter. Together their paths reach **273** different entries. The largest single set among them contains **152** entries.
+Among the selected theorems, **120** each reach at least one local proof in every chapter. Together their paths reach **278** different entries. The largest single set among them contains **219** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
 | Example result | Theorems with this set | Local proofs | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [`DeclFollow.exact`](../Panini/Whole/DeclFollow.lean) | 1 | 219 | 78 | 9 | 19 | 7 | 31 | 28 | 16 | 31 |
 | [`TripFord.complete`](../Panini/Whole/TripFord.lean) | 1 | 152 | 64 | 9 | 19 | 7 | 9 | 13 | 12 | 19 |
 | [`TripContinuous.run_iff`](../Panini/Whole/TripContinuous.lean) | 3 | 130 | 64 | 9 | 8 | 7 | 9 | 9 | 9 | 15 |
 | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) | 2 | 121 | 15 | 7 | 15 | 7 | 31 | 21 | 9 | 16 |
 | [`DeclRecover.determine`](../Panini/Whole/DeclRecover.lean) | 3 | 121 | 27 | 7 | 15 | 1 | 22 | 22 | 9 | 18 |
+| [`DeclIntent.complete`](../Panini/Whole/DeclIntent.lean) | 2 | 112 | 32 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`DeclPair.preserves`](../Panini/Whole/DeclPair.lean) | 1 | 109 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 20 |
-| [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 19 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
+| [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 20 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 6 | 106 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 16 |
 | [`DeclRefine.possible_iff`](../Panini/Whole/DeclRefine.lean) | 2 | 106 | 27 | 7 | 4 | 1 | 22 | 23 | 6 | 16 |
 | [`DeclClause.inverse`](../Panini/Whole/DeclClause.lean) | 5 | 105 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 16 |
@@ -1416,6 +1418,12 @@ The table groups theorems with exactly the same set of local dependencies and li
 | In the instrument and locus vocabulary the joined spelling determines the ordered headwords and every grammatical number under either lexical policy. | [`DeclRecover.determine`](../Panini/Whole/DeclRecover.lean) | 121 |
 | Within the 28 headwords, asking for exactly one agent and one object eliminates all readings or keeps half or all of them. | [`DeclGrid.reduction`](../Panini/Whole/DeclGrid.lean) | 121 |
 | A supplied river analysis changes the readings of a complete utterance exactly when no supplied name masks it and a realizable event using the crossing noun has lexical evidence for every mention | [`DeclSupply.observable`](../Panini/Whole/DeclSupply.lean) | 121 |
+| Adding one synthetic masculine entry permits two distinct headword sequences with different object numbers in the same spelling under every full schedule. | [`DeclLimit.collision`](../Panini/Whole/DeclLimit.lean) | 107 |
+| Recover a journey, a sighting and a further joined clause whose first mention names the same patient. | [`DeclFollow.exact`](../Panini/Whole/DeclFollow.lean) | 219 |
+| Derive the active agent and alternative object, instrument and support proposals from one unlabelled event. | [`DeclGround.exact`](../Panini/Whole/DeclGround.lean) | 5 |
+| With no positive goals and no principal bearer, support requires the effect of a chief reference goal on an actual participant. | [`DeclGround.incidental_support`](../Panini/Whole/DeclGround.lean) | 5 |
+| From an ordered list of unlabelled referents, derive all permitted roles and names, check their cases, and realize the clause in the supplied order. | [`DeclIntent.complete`](../Panini/Whole/DeclIntent.lean) | 112 |
+| Without supplied grammatical roles, indexed recognition of the unspaced clause returns exactly the fully realized participant assignments under any valid schedule. | [`DeclIntent.bidirectional`](../Panini/Whole/DeclIntent.lean) | 112 |
 
 ## What the numbers mean
 

@@ -1,6 +1,6 @@
 # Connections between models
 
-5304 theorems link 1100 modules, including 200 numbered modules. The list has 6342 checked pairs of dependencies, counting each theorem separately.
+5312 theorems link 1103 modules, including 200 numbered modules. The list has 6350 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21340,6 +21340,33 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclChartCount](../Panini/Whole/DeclChartCount.lean)  `Panini.Whole.DeclFast.gets` → `Panini.Whole.DeclFast.at_index` → `Panini.Whole.DeclChartCount.unrank`
 - [Panini.Whole.DeclInverse](../Panini/Whole/DeclInverse.lean)  `Panini.Whole.DeclFast.gets` → `Panini.Whole.DeclInverse.Realizes`
 
+## [DeclFollow](../Panini/Whole/DeclFollow.lean)
+
+**`follows_iff`**  The object inferred across the sighting's two contacts fixes the first lexical entry and party in a new unsegmented clause.
+
+- [Panini.Whole.DeclProgram](../Panini/Whole/DeclProgram.lean)  `Panini.Whole.DeclFollow.follows_iff` → `Panini.Whole.DeclProgram.Input`
+- [Panini.Whole.FordJoined](../Panini/Whole/FordJoined.lean)  `Panini.Whole.DeclFollow.follows_iff` → `Panini.Whole.FordJoined.Reading`
+
+**`shared_name`**  A single input licenses the headword whose accusative enters the joined sighting and whose entry heads the later clause.
+
+- [Panini.Whole.DeclLexicon](../Panini/Whole/DeclLexicon.lean)  `Panini.Whole.DeclFollow.shared_name` → `Panini.Whole.DeclLexicon.nouns`
+- [Panini.Whole.FordSight](../Panini/Whole/FordSight.lean)  `Panini.Whole.DeclFollow.shared_name` → `Panini.Whole.FordSight.Event`
+
+**`complete`**  Each proposed bearer and episode count must replay with the recovered sighting object as the first party of the additional clause.
+
+- [Panini.Whole.DeclProgram](../Panini/Whole/DeclProgram.lean)  `Panini.Whole.DeclFollow.complete` → `Panini.Whole.DeclProgram.Input`
+- [Panini.Whole.TripFord](../Panini/Whole/TripFord.lean)  `Panini.Whole.DeclFollow.complete` → `Panini.Whole.TripFord.Input`
+
+**`exact`**  One shared licensed name and the actual singular patient link the three observations at every permitted order of the third clause.
+
+- [Panini.Whole.DeclProgram](../Panini/Whole/DeclProgram.lean)  `Panini.Whole.DeclFollow.exact` → `Panini.Whole.DeclFollow.History` → `Panini.Whole.DeclProgram.Input`
+- [Panini.Whole.TripFord](../Panini/Whole/TripFord.lean)  `Panini.Whole.DeclFollow.exact` → `Panini.Whole.TripFord.Input`
+
+**`compare`**  One full derivation exposes the three nominal fields needed for the cross-clause test regardless of ambiguous roles.
+
+- [Panini.Whole.DeclRecover](../Panini/Whole/DeclRecover.lean)  `Panini.Whole.DeclFollow.compare` → `Panini.Whole.DeclRecover.determine`
+- [Panini.Whole.FordContact](../Panini/Whole/FordContact.lean)  `Panini.Whole.DeclFollow.compare` → `Panini.Whole.FordContact.read`
+
 ## [DeclGrid](../Panini/Whole/DeclGrid.lean)
 
 **`reduction`**  Every string retaining a consistent interpretation with the two overt roles keeps exactly half or all of its readings.
@@ -21354,12 +21381,31 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclLine](../Panini/Whole/DeclLine.lean)  `Panini.Whole.DeclIdentity.complete` → `Panini.Whole.DeclLine.Frame`
 - [Panini.Whole.VerbTail](../Panini/Whole/VerbTail.lean)  `Panini.Whole.DeclIdentity.complete` → `Panini.Whole.VerbTail.read`
 
+## [DeclIntent](../Panini/Whole/DeclIntent.lean)
+
+**`complete`**  Roles inferred from rankings, effects and control links enter a single scheduled noun and verb derivation.
+
+- [Panini.Whole.DeclGround](../Panini/Whole/DeclGround.lean)  `Panini.Whole.DeclIntent.complete` → `Panini.Whole.DeclIntent.Licensed` → `Panini.Whole.DeclGround.Grants`
+- [Panini.Whole.DeclProgram](../Panini/Whole/DeclProgram.lean)  `Panini.Whole.DeclIntent.complete` → `Panini.Whole.DeclProgram.Derives`
+
+**`bidirectional`**  The finite selector reattaches actual parties and recognizes the same histories of roles and names as generation.
+
+- [Panini.Whole.DeclProgram](../Panini/Whole/DeclProgram.lean)  `Panini.Whole.DeclIntent.bidirectional` → `Panini.Whole.DeclIntent.Approved` → `Panini.Whole.DeclProgram.Derives`
+- [Panini.Whole.DeclSlots](../Panini/Whole/DeclSlots.lean)  `Panini.Whole.DeclIntent.bidirectional` → `Panini.Whole.DeclIntent.covered` → `Panini.Whole.DeclSlots.Match`
+
 ## [DeclInverse](../Panini/Whole/DeclInverse.lean)
 
 **`inverse`**  The chart returns every licensed sequence of labels and each has one consistent scene with the same verb and adverb.
 
 - [Panini.Whole.DeclIdentity](../Panini/Whole/DeclIdentity.lean)  `Panini.Whole.DeclInverse.inverse` → `Panini.Whole.DeclIdentity.Coherent`
 - [Panini.Whole.DeclListen](../Panini/Whole/DeclListen.lean)  `Panini.Whole.DeclInverse.inverse` → `Panini.Whole.DeclListen.Reading`
+
+## [DeclLimit](../Panini/Whole/DeclLimit.lean)
+
+**`collision`**  One additional headword suffices to change both the ordered entries and grammatical numbers while preserving the full text for any contact schedules.
+
+- [Panini.Whole.DeclProgram](../Panini/Whole/DeclProgram.lean)  `Panini.Whole.DeclLimit.collision` → `Panini.Whole.DeclProgram.Input`
+- [Panini.Whole.DeclReplay](../Panini/Whole/DeclReplay.lean)  `Panini.Whole.DeclLimit.collision` → `Panini.Whole.DeclLimit.run_iff` → `Panini.Whole.DeclReplay.Compatible`
 
 ## [DeclLine](../Panini/Whole/DeclLine.lean)
 

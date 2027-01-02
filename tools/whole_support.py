@@ -2661,6 +2661,18 @@ ROOTS = (
      "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
     ("DeclSupply.observable", "A supplied river analysis changes the readings of a complete utterance exactly when no supplied name masks it and a realizable event using the crossing noun has lexical evidence for every mention",
      "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 3.3.120 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclLimit.collision", "Adding one synthetic masculine entry permits two distinct headword sequences with different object numbers in the same spelling under every full schedule.",
+     "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclFollow.exact", "Recover a journey, a sighting and a further joined clause whose first mention names the same patient.",
+     "1.4.22 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
+    ("DeclGround.exact", "Derive the active agent and alternative object, instrument and support proposals from one unlabelled event.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54"),
+    ("DeclGround.incidental_support", "With no positive goals and no principal bearer, support requires the effect of a chief reference goal on an actual participant.",
+     "1.4.45 1.4.49 1.4.50 1.4.54"),
+    ("DeclIntent.complete", "From an ordered list of unlabelled referents, derive all permitted roles and names, check their cases, and realize the clause in the supplied order.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclIntent.bidirectional", "Without supplied grammatical roles, indexed recognition of the unspaced clause returns exactly the fully realized participant assignments under any valid schedule.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

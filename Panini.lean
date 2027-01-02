@@ -1,3 +1,9 @@
+import Panini.Whole.DeclName
+import Panini.Whole.DeclGround
+import Panini.Whole.DeclIntent
+import Panini.Whole.DeclLimit
+import Panini.Whole.DeclFollow
+import Panini.Whole.DeclSlots
 import Panini.Whole.DeclSupply
 import Panini.Whole.DeclCore
 import Panini.Whole.DeclGrid
