@@ -1,6 +1,6 @@
 # Pāṇini in Lean 4
 
-[Read the three-page paper (PDF)](output/pdf/panini-lookup.pdf) · [Read online](docs/paper.md)
+[Read the three-page paper (PDF)](output/pdf/panini-lookup.pdf) · [Read online](docs/paper.md) · [Literature review and new results](docs/2026-12-31-novelty-review.md)
 
 Pāṇini’s *Aṣṭādhyāyī* (“Eight Chapters”) describes how to build Sanskrit words
 using short rules called *sūtras*. Some rules repeat word for word. If all
