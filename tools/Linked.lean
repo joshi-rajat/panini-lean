@@ -1,3 +1,4 @@
+import Panini.Whole.DeclDelay
 import Panini.Whole.DeclRelay
 
 /-! Retrieve whole interpretations of a sequence with exponentially
@@ -34,9 +35,30 @@ private def run (n : Nat) : IO Unit := do
     for i in [0,1,size/3,size/2,size-2,size-1] do checkAt b n i
   IO.println s!"{2*n+3} clauses, {size} distinct reports."
 
+private def late (n : Nat) : IO Unit := do
+  let before := DeclDelay.pairs n
+  let measure := DeclChainIndex.build DeclRiverScope.later
+  let size := 2^(n+1)
+  for line in [DeclDelay.ordinary, DeclDelay.last] do
+    let ss := before ++ [line]
+    let broad := measure true DeclDelay.first ss
+    let strict := measure false DeclDelay.first ss
+    let changes := line.text == DeclDelay.last.text
+    unless broad.1 == size && strict.1 == (if changes then 0 else size) do
+      throw (IO.userError "Unexpected lexical contrast")
+    for i in [0,size/2,size-1] do
+      let some r := broad.2 i | throw (IO.userError "Missing broad report")
+      let names := DeclChainRiver.entries r
+      unless names.length == 2*(ss.length+1) &&
+          names.contains (DeclOrigins.noun "avatāra") == changes &&
+          strict.2 i == (if changes then none else some r) do
+        throw (IO.userError s!"Wrong lexical evidence at position {i}")
+  IO.println s!"{2*n+4} clauses. Changing only the final name removes all {size} strict reports."
+
 def main (args : List String) : IO Unit := do
   if args.contains "--check-all" then
     for n in [0,1,2,3,64] do run n
+    for n in [0,3,64] do late n
     let incompatible := {backward with roster := {backward.roster with
       pop := fun i => if i == 9 then 2 else 1}}
     unless (DeclChainIndex.build q true forward [forward]).1 == 0 &&

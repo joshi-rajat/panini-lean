@@ -4627,6 +4627,17 @@ report therefore faces the same lexical test on each line. This
 conclusion relies on this vocabulary and these rules for reading a
 clause. It need not hold with additional ambiguous headwords.
 
+[DeclDelay](../Panini/Whole/DeclDelay.lean) gives two sequences of
+the same length. They share the journey, the sighting and every later
+clause except the last. In that last clause only the object name
+changes. The two names are *avastāra* and *avatāra*. With *n* pairs
+of intervening clauses the broader reading gives 2^(n + 1) reports for
+each text. The stricter one keeps them all for the first text and
+none for the second. No fixed opening sample suffices to decide which
+outcome to expect, even given the total length and the broader count.
+This is a limit on reading a prefix. A reader can still scan each
+clause once to check for that headword.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

@@ -1,6 +1,6 @@
 # Connections between models
 
-5346 theorems link 1132 modules, including 200 numbered modules. The list has 6384 checked pairs of dependencies, counting each theorem separately.
+5347 theorems link 1133 modules, including 200 numbered modules. The list has 6385 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21353,6 +21353,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclFeedback](../Panini/Whole/DeclFeedback.lean)  `Panini.Whole.DeclCycle.agreement` → `Panini.Whole.DeclFeedback.Fixed`
 - [Panini.Whole.DeclOrders](../Panini/Whole/DeclOrders.lean)  `Panini.Whole.DeclCycle.agreement` → `Panini.Whole.DeclOrders.Rank`
+
+## [DeclDelay](../Panini/Whole/DeclDelay.lean)
+
+**`no_window`**  Pairs of inputs of the same length and broad count can defer detection of an exceptional name arbitrarily long.
+
+- [Panini.Whole.DeclChainIndex](../Panini/Whole/DeclChainIndex.lean)  `Panini.Whole.DeclDelay.no_window` → `Panini.Whole.DeclChainIndex.Block`
+- [Panini.Whole.DeclChainRiver](../Panini/Whole/DeclChainRiver.lean)  `Panini.Whole.DeclDelay.no_window` → `Panini.Whole.DeclDelay.separate` → `Panini.Whole.DeclChainRiver.same_index`
 
 ## [DeclEcho](../Panini/Whole/DeclEcho.lean)
 
