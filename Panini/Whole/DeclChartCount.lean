@@ -101,14 +101,14 @@ theorem positive (first : Bool) (cs : List Char) :
 /-! ## Retrieval by position -/
 
 /-- Skip whole blocks by size. Only the chosen block needs to be opened. -/
-private def seek {β γ : Type} (block : β → Nat × (Nat → Option γ)) :
+def seek {β γ : Type} (block : β → Nat × (Nat → Option γ)) :
     List β → Nat → Option γ
   | [], _ => none
   | x :: xs, k =>
     let b := block x
     if k < b.1 then b.2 k else seek block xs (k - b.1)
 
-private theorem seek_eq {β γ : Type} (block : β → Nat × (Nat → Option γ))
+theorem seek_eq {β γ : Type} (block : β → Nat × (Nat → Option γ))
     (f : β → List γ) (xs : List β) (k : Nat)
     (hw : ∀ x ∈ xs, (block x).1 = (f x).length)
     (hr : ∀ x ∈ xs, ∀ j, (block x).2 j = (f x)[j]?) :

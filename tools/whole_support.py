@@ -2633,6 +2633,8 @@ ROOTS = (
      "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
     ("DeclBound.attained", "For each length, predicate, cue and agreement construct a complete list of actual readings attaining the universal ceiling.",
      "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclExtremal.classify", "Characterize all unspaced inputs admitting the maximum number of distinct readings with consistent participant assignments.",
+     "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

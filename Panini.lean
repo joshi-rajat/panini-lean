@@ -1,3 +1,7 @@
+import Panini.Whole.DeclSaturate
+import Panini.Whole.DeclLast
+import Panini.Whole.DeclRepeat
+import Panini.Whole.DeclExtremal
 import Panini.Whole.DeclDigits
 import Panini.Whole.DeclCapacity
 import Panini.Whole.DeclEcho

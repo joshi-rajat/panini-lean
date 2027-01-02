@@ -4034,7 +4034,7 @@ nonagents are checked against the agent separately. The grammar does
 not decide discourse identity, the plausibility of an event, how many
 arguments a predicate takes or which word order to prefer.
 
-## Who sees whom?
+## Does joining the nouns hide the agent?
 
 Keep *rāma* and *aśva* in that order. Assume both are masculine and
 singular. In the model, *rāmośvamatrapaśyati* makes the first the
@@ -4086,6 +4086,16 @@ bound at every length. Start with *t* and repeat *e* one or more
 times. For example, *teeetrapaśyati* has 18 readings. This deliberately
 tests the limits of a reader that accepts synthetic stems. It says
 little about the frequency of ambiguity in Sanskrit texts.
+
+Can a very different spelling tie that record?
+[DeclExtremal](../Panini/Whole/DeclExtremal.lean) shows that only
+the first character can vary. Any character from the stem alphabet
+works there. Every subsequent character must be *e*. To see why,
+attaining the bound requires using every possible digit string.
+Two of those strings [force a final *e*](../Panini/Whole/DeclLast.lean).
+Now take any shorter code and append a 1. Its last noun must consume
+exactly that final *e*. Removing it shows that every shorter code
+still works for the prefix. Repeat down to two characters.
 
 ## Open obligations
 

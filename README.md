@@ -93,7 +93,7 @@ now contains just its header.
 
 ### Who sees whom?
 
-In one [test with two known nouns](docs/whole-grammar.md#who-sees-whom),
+In one [test with two known nouns](docs/whole-grammar.md#does-joining-the-nouns-hide-the-agent),
 swapping who sees whom changes the spelling when both nouns are
 singular and masculine. In the dual, both readings give exactly
 *rāmāvaśvāvatrapaśyataḥ*. We can also

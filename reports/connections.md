@@ -1,6 +1,6 @@
 # Connections between models
 
-5283 theorems link 1082 modules, including 200 numbered modules. The list has 6321 checked pairs of dependencies, counting each theorem separately.
+5284 theorems link 1083 modules, including 200 numbered modules. The list has 6322 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21311,6 +21311,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.CellEvidenceRead](../Panini/Whole/CellEvidenceRead.lean)  `Panini.Whole.DeclEvidence.continue_pause` → `Panini.Whole.CellEvidence.read`
 - [Panini.Whole.DeclFixed](../Panini/Whole/DeclFixed.lean)  `Panini.Whole.DeclEvidence.continue_pause` → `Panini.Whole.DeclEvidence.membership` → `Panini.Whole.DeclFixed.search`
+
+## [DeclExtremal](../Panini/Whole/DeclExtremal.lean)
+
+**`classify`**  Equality in the reading bound forces a run of e after the first character and every supported initial works.
+
+- [Panini.Whole.DeclInverse](../Panini/Whole/DeclInverse.lean)  `Panini.Whole.DeclExtremal.classify` → `Panini.Whole.DeclInverse.Realizes`
+- [Panini.Whole.DeclSaturate](../Panini/Whole/DeclSaturate.lean)  `Panini.Whole.DeclExtremal.classify` → `Panini.Whole.DeclExtremal.count` → `Panini.Whole.DeclExtremal.blocks` → `Panini.Whole.DeclSaturate.full`
 
 ## [DeclFast](../Panini/Whole/DeclFast.lean)
 

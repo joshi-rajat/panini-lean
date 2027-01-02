@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,307 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,308 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -63,7 +63,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **104** each reach at least one local proof in every chapter. Together their paths reach **273** different entries. The largest single set among them contains **152** entries.
+Among the selected theorems, **105** each reach at least one local proof in every chapter. Together their paths reach **273** different entries. The largest single set among them contains **152** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
@@ -74,7 +74,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) | 2 | 121 | 15 | 7 | 15 | 7 | 31 | 21 | 9 | 16 |
 | [`DeclPair.preserves`](../Panini/Whole/DeclPair.lean) | 1 | 109 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 20 |
-| [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 10 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
+| [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 11 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 6 | 106 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 16 |
 | [`DeclRefine.possible_iff`](../Panini/Whole/DeclRefine.lean) | 2 | 106 | 27 | 7 | 4 | 1 | 22 | 23 | 6 | 16 |
 | [`DeclClause.inverse`](../Panini/Whole/DeclClause.lean) | 5 | 105 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 16 |
@@ -1401,6 +1401,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Retrieve any reading by its index without generating the preceding alternatives and check it against the full event. | [`DeclFast.gets`](../Panini/Whole/DeclFast.lean) | 107 |
 | No printed nominal region of length n plus two supports more than twice three to the n distinct realizable readings. | [`DeclBound.ceiling`](../Panini/Whole/DeclBound.lean) | 107 |
 | For each length, predicate, cue and agreement construct a complete list of actual readings attaining the universal ceiling. | [`DeclBound.attained`](../Panini/Whole/DeclBound.lean) | 107 |
+| Characterize all unspaced inputs admitting the maximum number of distinct readings with consistent participant assignments. | [`DeclExtremal.classify`](../Panini/Whole/DeclExtremal.lean) | 107 |
 
 ## What the numbers mean
 
