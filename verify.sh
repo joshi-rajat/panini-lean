@@ -121,6 +121,7 @@ lake env lean -DwarningAsError=true --run tools/Listen.lean -- --check-all > .la
 lake env lean -DwarningAsError=true --run tools/Listen.lean -- --check-books > .lake/listen-books.tsv
 python3 tools/test_listen.py .lake/listen.tsv .lake/listen-books.tsv
 python3 tools/test_borders.py
+lake env lean -DwarningAsError=true --run tools/Intent.lean -- --check-all
 lake env lean -DwarningAsError=true --run tools/ShortGrant.lean
 lake env lean -DwarningAsError=true --run tools/DivEdge.lean
 lake env lean -DwarningAsError=true --run tools/SutContact.lean

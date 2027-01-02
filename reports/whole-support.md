@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,327 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,333 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -63,7 +63,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **120** each reach at least one local proof in every chapter. Together their paths reach **278** different entries. The largest single set among them contains **219** entries.
+Among the selected theorems, **123** each reach at least one local proof in every chapter. Together their paths reach **278** different entries. The largest single set among them contains **219** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
@@ -75,7 +75,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) | 2 | 121 | 15 | 7 | 15 | 7 | 31 | 21 | 9 | 16 |
 | [`DeclRecover.determine`](../Panini/Whole/DeclRecover.lean) | 3 | 121 | 27 | 7 | 15 | 1 | 22 | 22 | 9 | 18 |
-| [`DeclIntent.complete`](../Panini/Whole/DeclIntent.lean) | 2 | 112 | 32 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
+| [`DeclIntent.complete`](../Panini/Whole/DeclIntent.lean) | 5 | 112 | 32 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`DeclPair.preserves`](../Panini/Whole/DeclPair.lean) | 1 | 109 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 20 |
 | [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 20 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 6 | 106 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 16 |
@@ -1424,6 +1424,12 @@ The table groups theorems with exactly the same set of local dependencies and li
 | With no positive goals and no principal bearer, support requires the effect of a chief reference goal on an actual participant. | [`DeclGround.incidental_support`](../Panini/Whole/DeclGround.lean) | 5 |
 | From an ordered list of unlabelled referents, derive all permitted roles and names, check their cases, and realize the clause in the supplied order. | [`DeclIntent.complete`](../Panini/Whole/DeclIntent.lean) | 112 |
 | Without supplied grammatical roles, indexed recognition of the unspaced clause returns exactly the fully realized participant assignments under any valid schedule. | [`DeclIntent.bidirectional`](../Panini/Whole/DeclIntent.lean) | 112 |
+| Find every controller and arbitrary finite sequence of participant mentions compatible with a text, without assuming their number or order. | [`DeclRosterExact.exact`](../Panini/Whole/DeclRosterExact.lean) | 112 |
+| A complete controller and assignment occurs at a single address precisely when every full schedule can generate the text with those referents. | [`DeclRosterExact.generate`](../Panini/Whole/DeclRosterExact.lean) | 112 |
+| With disjoint names and the core plan, a recovered tag sequence uniquely determines the actor and the entire route. | [`DeclRefer.injective`](../Panini/Whole/DeclRefer.lean) | 5 |
+| For disjoint names in the 28-entry vocabulary and one overt agent and object there are at most two full participant assignments. | [`DeclTwo.ceiling`](../Panini/Whole/DeclTwo.lean) | 20 |
+| The singular spelling fixes both roles while every pair of referents from the two name groups yields a licensed event analysis. | [`DeclShared.valid`](../Panini/Whole/DeclShared.lean) | 112 |
+| Shared names multiply the exact number of referential readings of one fixed singular clause under the core role plan. | [`DeclShared.count`](../Panini/Whole/DeclShared.lean) | 5 |
 
 ## What the numbers mean
 

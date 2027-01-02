@@ -4263,6 +4263,41 @@ The result covers the ordinary agent, object, instrument and locus.
 It retains competing readings independently. It leaves recipient,
 source, special promotions and the truth of the supplied evidence open.
 
+Run `lake env lean --run tools/Intent.lean` to see the role choices.
+For example, the object in *rāmośvamavatāretrapaśyati* qualifies
+through a recorded effect on a reference goal. The same object
+supplies the evidence for the location. Remove that reference
+effect and this constructed input has no analysis.
+
+## Can the reader identify the participants?
+
+Give the program a roster of possible participants, their populations
+and names, facts about the event, the time, adverb and overt role test.
+Withhold the actor, which participants were mentioned, how often,
+and in what order. [DeclRosterExact](../Panini/Whole/DeclRosterExact.lean)
+proves that the indexed reader agrees with generation for every
+finite list of mentions. The same controller and complete assignment
+cannot occupy two indices. The program can return one assignment
+without listing the others.
+
+In the 28-word inventory, suppose no name refers to two different
+participants. Require exactly one overt agent and one overt object
+and allow additional instruments and locations. There are
+[at most two complete assignments](../Panini/Whole/DeclTwo.lean).
+Two require a dual verb and exactly two direct-case positions
+contributing *āva*. The event facts can still exclude a candidate.
+In particular, this reader has no recipient or source proposals.
+Their absence removes the earlier ambiguity at *ābhyāma* and *ebhyo*.
+
+Both assumptions about names matter. The dual
+*rāmāvavatārāvatrapaśyataḥ* can have two different controllers when
+the names are unshared. With shared names even the singular
+*rāmovatāramatrapaśyati* can have arbitrarily many interpretations.
+In [one family of event descriptions](../Panini/Whole/DeclShared.lean)
+there are *k* possible referents for *rāma* and *l* for *avatāra*.
+The case endings settle the roles, but each of the **k × l** choices
+of who those words refer to gives a distinct interpretation.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

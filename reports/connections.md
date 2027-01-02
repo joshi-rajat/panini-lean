@@ -1,6 +1,6 @@
 # Connections between models
 
-5312 theorems link 1103 modules, including 200 numbered modules. The list has 6350 checked pairs of dependencies, counting each theorem separately.
+5320 theorems link 1110 modules, including 200 numbered modules. The list has 6358 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21567,6 +21567,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclBorder](../Panini/Whole/DeclBorder.lean)  `Panini.Whole.DeclRecover.determine` → `Panini.Whole.DeclRecover.observation` → `Panini.Whole.DeclRecover.unique` → `Panini.Whole.DeclRecover.step` → `Panini.Whole.DeclBorder.Label`
 - [Panini.Whole.DeclReplay](../Panini/Whole/DeclReplay.lean)  `Panini.Whole.DeclRecover.determine` → `Panini.Whole.DeclRecover.recover` → `Panini.Whole.DeclReplay.Compatible`
 
+## [DeclRefer](../Panini/Whole/DeclRefer.lean)
+
+**`project`**  Every admitted roster route within the book retains its lexical reading when participant labels are forgotten.
+
+- [Panini.Whole.DeclLexicon](../Panini/Whole/DeclLexicon.lean)  `Panini.Whole.DeclRefer.project` → `Panini.Whole.DeclLexicon.Book`
+- [Panini.Whole.DeclRosterCuts](../Panini/Whole/DeclRosterCuts.lean)  `Panini.Whole.DeclRefer.project` → `Panini.Whole.DeclRosterCuts.read_iff`
+
+**`injective`**  Disjoint nominal entries recover every participant from the lexical tags and an overt agent fixes the controlling identity.
+
+- [Panini.Whole.DeclGround](../Panini/Whole/DeclGround.lean)  `Panini.Whole.DeclRefer.injective` → `Panini.Whole.DeclRefer.recovered` → `Panini.Whole.DeclGround.Grants`
+- [Panini.Whole.DeclRosterCuts](../Panini/Whole/DeclRosterCuts.lean)  `Panini.Whole.DeclRefer.injective` → `Panini.Whole.DeclRefer.overt` → `Panini.Whole.DeclRosterCuts.read_iff`
+
 ## [DeclRefine](../Panini/Whole/DeclRefine.lean)
 
 **`generated`**  Lift a full written clause to the neuter e analysis exactly when its cell is shared and its base can be spelled with the available phones.
@@ -21614,6 +21626,37 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclChunk](../Panini/Whole/DeclChunk.lean)  `Panini.Whole.DeclRoles.continuation` → `Panini.Whole.DeclChunk.Tag`
 - [Panini.Whole.DeclLine](../Panini/Whole/DeclLine.lean)  `Panini.Whole.DeclRoles.continuation` → `Panini.Whole.DeclLine.add`
+
+## [DeclRosterExact](../Panini/Whole/DeclRosterExact.lean)
+
+**`exact`**  The chart with unknown controller and mention order recovers all assignments licensed by the event rules.
+
+- [Panini.Whole.DeclIntent](../Panini/Whole/DeclIntent.lean)  `Panini.Whole.DeclRosterExact.exact` → `Panini.Whole.DeclIntent.read`
+- [Panini.Whole.DeclRosterRank](../Panini/Whole/DeclRosterRank.lean)  `Panini.Whole.DeclRosterExact.exact` → `Panini.Whole.DeclRosterRank.at_index`
+
+**`generate`**  Every scheduled generation agrees with a unique controller and participant analysis at a recoverable index.
+
+- [Panini.Whole.DeclIntent](../Panini/Whole/DeclIntent.lean)  `Panini.Whole.DeclRosterExact.generate` → `Panini.Whole.DeclIntent.Approved`
+- [Panini.Whole.DeclRosterRank](../Panini/Whole/DeclRosterRank.lean)  `Panini.Whole.DeclRosterExact.generate` → `Panini.Whole.DeclRosterRank.get`
+
+## [DeclRosterRank](../Panini/Whole/DeclRosterRank.lean)
+
+**`at_index`**  Rank within one controller after skipping whole controller blocks in the same order as the roster reader.
+
+- [Panini.Whole.DeclRoster](../Panini/Whole/DeclRoster.lean)  `Panini.Whole.DeclRosterRank.at_index` → `Panini.Whole.DeclRoster.Analysis`
+- [Panini.Whole.DeclStateRank](../Panini/Whole/DeclStateRank.lean)  `Panini.Whole.DeclRosterRank.at_index` → `_private.Panini.Whole.DeclRosterRank.0.Panini.Whole.DeclRosterRank.block_eq` → `Panini.Whole.DeclStateRank.exact`
+
+## [DeclShared](../Panini/Whole/DeclShared.lean)
+
+**`valid`**  Recover exactly the choices of the two participants of the fixed singular clause even when each has many namesakes.
+
+- [Panini.Whole.DeclRefer](../Panini/Whole/DeclRefer.lean)  `Panini.Whole.DeclShared.valid` → `Panini.Whole.DeclShared.routes` → `_private.Panini.Whole.DeclShared.0.Panini.Whole.DeclShared.shape` → `Panini.Whole.DeclRefer.project`
+- [Panini.Whole.DeclRosterExact](../Panini/Whole/DeclRosterExact.lean)  `Panini.Whole.DeclShared.valid` → `Panini.Whole.DeclRosterExact.Valid`
+
+**`count`**  Each independent controller bearing the first name can take each bearer of the second name as a chief goal, with no further analyses.
+
+- [Panini.Whole.DeclGround](../Panini/Whole/DeclGround.lean)  `Panini.Whole.DeclShared.count` → `Panini.Whole.DeclRosterRank.distinct` → `Panini.Whole.DeclGround.Facts.participants`
+- [Panini.Whole.DeclRosterRank](../Panini/Whole/DeclRosterRank.lean)  `Panini.Whole.DeclShared.count` → `Panini.Whole.DeclRosterRank.count`
 
 ## [DeclSibilant](../Panini/Whole/DeclSibilant.lean)
 
@@ -21686,6 +21729,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclProgram](../Panini/Whole/DeclProgram.lean)  `Panini.Whole.DeclSupply.observable` → `Panini.Whole.DeclProgram.Input`
 - [Panini.Whole.FordScene](../Panini/Whole/FordScene.lean)  `Panini.Whole.DeclSupply.observable` → `Panini.Whole.FordScene.Visible`
+
+## [DeclTwo](../Panini/Whole/DeclTwo.lean)
+
+**`ceiling`**  With at most one referent per entry, controller recovery leaves at most the two assignments in the reduced grid.
+
+- [Panini.Whole.DeclFew](../Panini/Whole/DeclFew.lean)  `Panini.Whole.DeclTwo.ceiling` → `Panini.Whole.DeclFew.bound`
+- [Panini.Whole.DeclRefer](../Panini/Whole/DeclRefer.lean)  `Panini.Whole.DeclTwo.ceiling` → `Panini.Whole.DeclRefer.Disjoint`
 
 ## [DeclVowel](../Panini/Whole/DeclVowel.lean)
 

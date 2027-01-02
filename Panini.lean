@@ -1,3 +1,11 @@
+import Panini.Whole.DeclRefer
+import Panini.Whole.DeclFew
+import Panini.Whole.DeclTwo
+import Panini.Whole.DeclShared
+import Panini.Whole.DeclRoster
+import Panini.Whole.DeclRosterCuts
+import Panini.Whole.DeclRosterRank
+import Panini.Whole.DeclRosterExact
 import Panini.Whole.DeclName
 import Panini.Whole.DeclGround
 import Panini.Whole.DeclIntent

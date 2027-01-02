@@ -2673,6 +2673,18 @@ ROOTS = (
      "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
     ("DeclIntent.bidirectional", "Without supplied grammatical roles, indexed recognition of the unspaced clause returns exactly the fully realized participant assignments under any valid schedule.",
      "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclRosterExact.exact", "Find every controller and arbitrary finite sequence of participant mentions compatible with a text, without assuming their number or order.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclRosterExact.generate", "A complete controller and assignment occurs at a single address precisely when every full schedule can generate the text with those referents.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclRefer.injective", "With disjoint names and the core plan, a recovered tag sequence uniquely determines the actor and the entire route.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54"),
+    ("DeclTwo.ceiling", "For disjoint names in the 28-entry vocabulary and one overt agent and object there are at most two full participant assignments.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54"),
+    ("DeclShared.valid", "The singular spelling fixes both roles while every pair of referents from the two name groups yields a licensed event analysis.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclShared.count", "Shared names multiply the exact number of referential readings of one fixed singular clause under the core role plan.",
+     "1.4.42 1.4.45 1.4.49 1.4.50 1.4.54"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
