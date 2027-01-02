@@ -16,6 +16,12 @@ The [support report](../reports/whole-support.md) traces selected derivation
 theorems back to specific local proof terms. The verification script
 regenerates the paths and checks that the expected dependencies survive.
 
+On 1 January 2027, 1,173 selected theorems first reached all 3,983
+local proofs. At that checkpoint, 57 results each referenced at least
+one local proof in all eight chapters. The largest such set had 126
+entries. See the [current breakdown](../reports/whole-support.md#which-individual-results-draw-on-all-eight-chapters).
+The [open obligations](#open-obligations) remain.
+
 See [how a disputed suffix affects the final word](connected-readings.md)
 and which steps of noun formation the newer proofs cover.
 

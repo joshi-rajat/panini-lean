@@ -2299,6 +2299,72 @@ ROOTS = (
      "8.3.55 8.3.98 8.4.41"),
     ("SoundContactSites.Hymn.variants_iff", "Recover the governing class and resolve the san restriction and lexical sah grant against the general Vedic option.",
      "8.3.57 8.3.106 8.3.108 8.3.109"),
+    ("BeforeContact.exact_run", "Derive the exposed final, resolve ordinary ru against the lexical and personal alternatives, and compute the joined or paused spelling.",
+     "6.1.68 6.1.87 6.1.109 6.1.113 6.1.114 8.2.66 8.2.70 8.2.71 8.2.72 8.2.73 8.2.74 8.2.75 8.3.15 8.4.53 8.4.56"),
+    ("BeforeContact.ambiguity_iff", "An output has two distinct underlying finals exactly for the Vedic double r prescription at pause.",
+     "6.1.68 6.1.87 6.1.109 6.1.113 6.1.114 8.2.66 8.2.70 8.2.71 8.2.72 8.2.73 8.2.74 8.2.75 8.3.15 8.4.53 8.4.56"),
+    ("DesignationOrder.dental_iff", "Resolve the sit exception and competing svādi, onset and possessive grants to determine whether t voices to d",
+     "1.4.1 1.4.16 1.4.17 1.4.18 1.4.19 8.2.39"),
+    ("DesignationOrder.reading_iff", "Characterize ordinary and specially licensed Vedic stems including the mixed effects required by ṛkvat",
+     "1.4.1 1.4.16 1.4.17 1.4.18 1.4.19 1.4.20"),
+    ("DesignationOrder.instrumental_iff", "Recover all conditions on a connected genitive, compound status and Vedic register from the patyā and patinā alternatives",
+     "1.4.8 1.4.9 7.3.120 6.1.77"),
+    ("JunctionScope.join_iff", "Compute liquid grade and internal us against every competing ordinary output, retaining the right tail",
+     "6.1.87 6.1.88 6.1.90 6.1.91 6.1.92 6.1.96"),
+    ("JunctionScope.direct_iff", "Separate independent and optional bars on the direct-case contraction and grade an a-vowel after release",
+     "6.1.87 6.1.88 6.1.102 6.1.104 6.1.105 6.1.106"),
+    ("JunctionScope.resolve_iff", "Suppress ec expansion for e and o while retaining ai and au expansion and deriving the glide before the ending edit",
+     "6.1.77 6.1.78 6.1.110 6.1.111 6.1.112"),
+    ("JunctionScope.readings_iff", "Compute demonstrative loss, Vedic retention and subsequent vowel junction across a complete pair of words",
+     "6.1.87 6.1.88 6.1.101 6.1.132 6.1.133 6.1.134"),
+    ("JunctionScope.hearing_iff", "Derive ḍāc eligibility from the repeated phones and recover the surviving material of both copies",
+     "5.4.57 6.1.100"),
+    ("NamePool.difference_iff", "Identify all words that distinguish two readings of the river rule in a pool of rival analyses.",
+     "3.3.120 7.2.115 4.1.2"),
+    ("NamePool.observable", "Exact conditions on the analyses and count under which inflected words distinguish the river exception.",
+     "3.3.120 7.2.115 4.1.2"),
+    ("PossessiveEdges.possess_iff", "Derive the possessive stems through matup, lexical priority, obligatory or optional v and Vedic nuṭ",
+     "5.2.94 1.4.17 1.4.18 8.2.7 8.2.9 8.2.10 8.2.11 8.2.12 8.2.13 8.2.14 8.2.15 8.2.16"),
+    ("PossessiveEdges.degree_words", "Recover the ranked comparative or superlative after n-lopa and the Vedic onset conditioned by its history",
+     "1.1.22 1.4.17 1.4.18 5.3.58 8.2.7 8.2.17"),
+    ("PossessiveEdges.ay_member", "Check the governing preverb and recover the joined ay member including the two intervening sounds of prati",
+     "1.4.59 1.4.60 6.1.77 6.1.101 8.2.19"),
+    ("PossessiveEdges.pari_members", "Recover both variants of the pari compound and invert the immediate neighbor from the result of the contact",
+     "8.2.22 6.1.77 6.1.101"),
+    ("PossessiveEdges.bar_words", "Derive parigha and paligha from the instrument name and recover the root, governing prefix and sense",
+     "3.3.84 8.2.22"),
+    ("PronounBoundary.check_iff", "Resolve both directional cases and marked substitution extent, transferring an edge operation only to a lone sound",
+     "1.1.21 1.1.52 1.1.54 1.1.55 1.1.66 1.1.67"),
+    ("PronounBoundary.Glide.run_iff", "Place the yaṇ proposal on the adjacent left term with an explicit singleton history and untouched flanks",
+     "1.1.21 1.1.52 1.1.66 6.1.77"),
+    ("PronounBoundary.Sitting.run_iff", "Trace middle śānac through marker removal, adjacency and the initial ī replacement of sitting ās",
+     "1.1.54 1.1.67 3.2.123 3.2.124 3.2.125 3.2.126 3.2.127 7.2.83"),
+    ("PronounBoundary.Visibility.front_iff", "Resolve the intervening sup and expose the single-referent pronoun edit before a suffix or a compound member",
+     "1.1.63 2.4.71 7.2.98"),
+    ("PronounBoundary.Visibility.names_iff", "Enumerate the rai and jarā proposals only with a surviving ending, preserving optionality and shortened compound members",
+     "1.1.63 2.4.71 7.2.85 7.2.101"),
+    ("RepeatedAffix.future_iff", "Form tāsi and determine the actual suffix that removes its s or turns it into h",
+     "2.4.85 3.1.33 3.4.79 3.4.80 7.4.50 7.4.51 7.4.52"),
+    ("RepeatedAffix.being_eq", "Preserve the identity of the s of as after the a loss induced by an apit sārvadhātuka",
+     "1.2.4 6.4.111 7.4.50 7.4.51 7.4.52"),
+    ("RepeatedAffix.longWord_iff", "Apply the dīdhīṅ and vevīṅ grade prohibition before testing surviving ī for loss",
+     "1.1.6 7.3.84 7.4.53"),
+    ("RepeatedAffix.contactWord_iff", "Resolve overlapping short u grants on the root before lengthening at the unaltered liquid",
+     "7.4.88 7.4.89 8.2.77"),
+    ("RepeatedAffix.Verse.recover_iff", "Recover every licensed lexical entry and reduplication history of a Vedic citation under finite or nominal agreement",
+     "3.4.78 3.4.79 3.4.82 3.4.86 4.1.2 7.4.65"),
+    ("SibilantExceptions.readings_iff", "Resolve lexical, affix and preverb sources of retroflexion with shape, motion, repetition and source-specific prohibitions",
+     "8.3.56 8.3.59 8.3.60 8.3.65 8.3.67 8.3.70 8.3.71 8.3.110 8.3.111 8.3.113 8.3.114 8.3.115 8.3.116 8.3.117"),
+    ("StemNasalPosition.Strong.strong_iff", "Derive strong status and resolve the competing num licenses and reduplicated participial exceptions",
+     "1.1.42 1.1.43 7.1.20 7.1.70 7.1.71 7.1.72 7.1.78 7.1.79"),
+    ("StemNasalPosition.Neuter.neuter_iff", "Recover the accented lexical substitution or the treatment of an ordinary neuter at its actual case boundary",
+     "7.1.73 7.1.74 7.1.75 7.1.76 7.1.77"),
+    ("StemNasalPosition.Oxen.ox_iff", "Identify both successive cuts and the surviving accent in anaḍuh before su",
+     "7.1.82 7.1.98 7.1.99"),
+    ("StemNasalPosition.Earlier.alternatives_iff", "Resolve earlier-action ktvā and the yad veto before distinguishing īnam and ī in four simple absolutives",
+     "3.4.21 3.4.23 7.1.48 7.1.49"),
+    ("VerseRetention.words_iff", "Recover witnessed short śi histories and prove the two paths to final ā or to āni and āṇi",
+     "1.1.42 6.1.70 6.4.8 7.1.72 8.2.7 8.4.2"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}
@@ -2434,7 +2500,7 @@ def write(owners, edges, names, refs, out, path=Path(".lake/exact.tsv")):
         writer = csv.writer(file, lineterminator="\n")
         writer.writerow(["sutra", "module", "certificate"])
         writer.writerows(remaining)
-    summary = (f"The {len(results)} selected theorems have paths to {len(reached)} distinct "
+    summary = (f"The {len(results):,} selected theorems have paths to {len(reached):,} distinct "
                f"local rule proofs among {len(refs):,} catalog entries.")
     print(summary)
     lines = [
@@ -2458,34 +2524,43 @@ def write(owners, edges, names, refs, out, path=Path(".lake/exact.tsv")):
     lines.extend([
         f"| **All** | **{count:,}** | **{total:,}** | **{count / total:.2%}** | "
         f"**{total - count:,}** |", "",
-        f"The [remaining {len(remaining):,} entries](whole-gaps.csv) already have local proofs. "
-        "Each row identifies the exact theorem to reuse. Only its absence from "
-        "the selected dependency paths is established. Some rules may already "
-        "occur in other results or in computations using their definitions.", "",
-        "### Milestones for dependency paths", "",
-        "| Share | Distinct entries needed | Additional entries needed |",
-        "| ---: | ---: | ---: |",
     ])
-    for percent, target, missing in milestones(total, count):
-        lines.append(f"| {percent}% | {target:,} | {missing:,} |")
-    candidates = unselected_paths(owners, edges, names, exported, reached)
-    lines.extend([
-        "", "### Does the rest of the library already use a missing proof?", "",
-        "Before assigning new work, the audit also searches from **all** Lean theorems "
-        "with an identified owner in `Panini.Whole`, including private and generated "
-        "lemmas. It follows the same paths and stops at the first local certificate. "
-        "A match here calls for inspection. It does not enter the selected count automatically.", "",
-    ])
-    if candidates:
-        lines.extend([f"**{len(candidates):,}** entries outside the selected paths have "
-                      "another reference. Each line gives one shortest chain.", ""])
-        for ref in refs:
-            if ref in candidates:
-                chain = " → ".join(f"`{t}`" for t in candidates[ref])
-                lines.append(f"- {ref} through {chain}")
+    if not remaining:
+        lines.extend([
+            "Every local proof has at least one path. The [gap table](whole-gaps.csv) "
+            "contains just its header. The next question is how much of that support "
+            "occurs together in a single result.",
+        ])
     else:
-        lines.append("This search found no additional entries. A procedure may still "
-                     "be used without a reference to its proof.")
+        lines.extend([
+            f"The [remaining {len(remaining):,} entries](whole-gaps.csv) already have local proofs. "
+            "Each row identifies the exact theorem to reuse. Only its absence from "
+            "the selected dependency paths is established. Some rules may already "
+            "occur in other results or in computations using their definitions.", "",
+            "### Milestones for dependency paths", "",
+            "| Share | Distinct entries needed | Additional entries needed |",
+            "| ---: | ---: | ---: |",
+        ])
+        for percent, target, missing in milestones(total, count):
+            lines.append(f"| {percent}% | {target:,} | {missing:,} |")
+        candidates = unselected_paths(owners, edges, names, exported, reached)
+        lines.extend([
+            "", "### Does the rest of the library already use a missing proof?", "",
+            "Before assigning new work, the audit also searches from **all** Lean theorems "
+            "with an identified owner in `Panini.Whole`, including private and generated "
+            "lemmas. It follows the same paths and stops at the first local certificate. "
+            "A match here calls for inspection. It does not enter the selected count automatically.", "",
+        ])
+        if candidates:
+            lines.extend([f"**{len(candidates):,}** entries outside the selected paths have "
+                          "another reference. Each line gives one shortest chain.", ""])
+            for ref in refs:
+                if ref in candidates:
+                    chain = " → ".join(f"`{t}`" for t in candidates[ref])
+                    lines.append(f"- {ref} through {chain}")
+        else:
+            lines.append("This search found no additional entries. A procedure may still "
+                         "be used without a reference to its proof.")
     lines.extend([
         "", "## How much of a quarter does one theorem reach?", "",
         "Each chapter has four quarters (*pādas*). Compare the union of all selected "

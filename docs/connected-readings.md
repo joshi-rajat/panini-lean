@@ -17,6 +17,31 @@ singular. Lean proves the difference for **every case and positive count**.
 It also proves the converse. Only the non-name river analysis creates an
 extra word through this route. Other routes to the same word remain open.
 
+### What if we hear the word without its intended meaning?
+
+Suppose two explanations are available for *avatāraḥ*. One treats it as
+a conventional name, the other as the river crossing. The stricter reading
+returns the word once and the broader one twice. A listener who hears only
+the spelling cannot tell which reading was used.
+
+[NamePool.observable](../Panini/Whole/NamePool.lean) checks arbitrary
+lists of competing analyses. Given a positive count, the two readings
+produce different sets of spellings exactly when a non-name river analysis
+is present and no other route already supplies *avatāra*. In particular,
+*avastāra* cannot hide the difference. This works for all seven cases.
+
+The proof uses a general fact about ordinary masculine and neuter
+short-*a* nouns in this model. With gender, case and number fixed,
+all permitted endings have the same length in precomposed IAST characters.
+Remove that many characters, restore *a*, then check the recovered stem
+by generating the word again. Both *avatārāt* and *avatārād* recover
+*avatāra*. The decoder rejects *avatārena* in the instrumental singular,
+where this model requires *ṇ*. It assumes the stated paradigm and a
+word at pause.
+
+Run `lake env lean --run tools/NamePool.lean` for 220 recovery tests
+and 147 comparisons across the 21 case and number combinations.
+
 ## From an event to a noun
 
 * [EventGrants](../Panini/Whole/EventGrants.lean) follows the interpretation

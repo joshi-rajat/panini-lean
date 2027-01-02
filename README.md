@@ -74,17 +74,22 @@ derivations are possible.
 
 ### What the two counts measure
 
-All **3,983 individual rule proofs** are in the local index. The
-[derivation report](reports/whole-support.md) counts how many of those
-same proofs the selected combined theorems refer to, directly or through
-other results. A rule used by ten derivations still counts once.
-The percentage describes reuse. There is no known percentage for the
-correctness of the entire grammar.
+**All 3,983 entries have individual proofs.** Each also appears on a
+[checked dependency path](reports/whole-support.csv) from at least one
+of the selected results about interacting rules. The two counts now
+agree. A proof used in ten results still counts once.
+
+**The full grammar remains open.** The paths start from many different
+theorems, often with different inputs. A reference can come from a
+branch that a particular example never takes. To see the difference,
+compare the [combined and single-theorem counts](reports/whole-support.md)
+or try the [river-crossing example](docs/connected-readings.md).
+There is no measured percentage for the correctness of the entire grammar.
 
 For each of the [32 quarters](reports/whole-support.md#how-much-of-a-quarter-does-one-theorem-reach),
 you can compare the combined count with the largest set of references
-in a single theorem. The report also checks for overlooked results in
-the rest of the `Panini.Whole` library before listing gaps.
+in a single theorem. The [gap table](reports/whole-gaps.csv)
+now contains just its header.
 
 For example, [one combined proof](Panini/Whole/GomatiWord.lean) follows
 a possession claim into the word *gomatī*. An intermediate spelling
@@ -209,8 +214,7 @@ shows when a single theorem uses local results from all eight chapters.
 
 Can a word in another sentence reveal where to split the text?
 [The joint reader](docs/whole-grammar.md#can-another-sentence-settle-the-missing-breaks)
-checks when this works. The [remaining entries](reports/whole-gaps.csv)
-list the existing local proofs outside the selected derivations.
+checks when this works.
 
 How many roads does *pathaḥ* refer to? In the noun table it could be
 one or several. [As the reference point for ‘near’](docs/whole-grammar.md#how-much-can-case-context-tell-us),

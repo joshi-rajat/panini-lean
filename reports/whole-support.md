@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1140 selected theorems have paths to 3925 distinct local rule proofs among 3,983 catalog entries.
+The 1,173 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -10,39 +10,17 @@ Count each sūtra number once, even if several results use it. These percentages
 
 | Chapter | Reached | Catalog entries | Share | Still outside the paths |
 | ---: | ---: | ---: | ---: | ---: |
-| 1 | 342 | 351 | 97.44% | 9 |
+| 1 | 351 | 351 | 100.00% | 0 |
 | 2 | 268 | 268 | 100.00% | 0 |
 | 3 | 631 | 631 | 100.00% | 0 |
 | 4 | 635 | 635 | 100.00% | 0 |
 | 5 | 555 | 555 | 100.00% | 0 |
-| 6 | 726 | 736 | 98.64% | 10 |
-| 7 | 419 | 438 | 95.66% | 19 |
-| 8 | 349 | 369 | 94.58% | 20 |
-| **All** | **3,925** | **3,983** | **98.54%** | **58** |
+| 6 | 736 | 736 | 100.00% | 0 |
+| 7 | 438 | 438 | 100.00% | 0 |
+| 8 | 369 | 369 | 100.00% | 0 |
+| **All** | **3,983** | **3,983** | **100.00%** | **0** |
 
-The [remaining 58 entries](whole-gaps.csv) already have local proofs. Each row identifies the exact theorem to reuse. Only its absence from the selected dependency paths is established. Some rules may already occur in other results or in computations using their definitions.
-
-### Milestones for dependency paths
-
-| Share | Distinct entries needed | Additional entries needed |
-| ---: | ---: | ---: |
-| 10% | 399 | 0 |
-| 20% | 797 | 0 |
-| 30% | 1,195 | 0 |
-| 40% | 1,594 | 0 |
-| 50% | 1,992 | 0 |
-| 60% | 2,390 | 0 |
-| 70% | 2,789 | 0 |
-| 75% | 2,988 | 0 |
-| 80% | 3,187 | 0 |
-| 90% | 3,585 | 0 |
-| 100% | 3,983 | 58 |
-
-### Does the rest of the library already use a missing proof?
-
-Before assigning new work, the audit also searches from **all** Lean theorems with an identified owner in `Panini.Whole`, including private and generated lemmas. It follows the same paths and stops at the first local certificate. A match here calls for inspection. It does not enter the selected count automatically.
-
-This search found no additional entries. A procedure may still be used without a reference to its proof.
+Every local proof has at least one path. The [gap table](whole-gaps.csv) contains just its header. The next question is how much of that support occurs together in a single result.
 
 ## How much of a quarter does one theorem reach?
 
@@ -50,10 +28,10 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 | Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 1.1 | 72 | 75 | 96.00% | 3 | 13 | [`DivEdge.alternatives`](../Panini/Whole/DivEdge.lean) |
+| 1.1 | 75 | 75 | 100.00% | 0 | 13 | [`DivEdge.alternatives`](../Panini/Whole/DivEdge.lean) |
 | 1.2 | 73 | 73 | 100.00% | 0 | 18 | [`RetentionWindow.grade_iff`](../Panini/Whole/RetentionWindow.lean) |
 | 1.3 | 93 | 93 | 100.00% | 0 | 33 | [`VerbVoiceSelection.simple_iff`](../Panini/Whole/VerbVoiceSelection.lean) |
-| 1.4 | 104 | 110 | 94.55% | 6 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
+| 1.4 | 110 | 110 | 100.00% | 0 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
 | 2.1 | 72 | 72 | 100.00% | 0 | 30 | [`CaseHead.exact_run`](../Panini/Whole/CaseHead.lean) |
 | 2.2 | 38 | 38 | 100.00% | 0 | 18 | [`CompoundJoinOrder.orders_iff`](../Panini/Whole/CompoundJoinOrder.lean) |
 | 2.3 | 73 | 73 | 100.00% | 0 | 18 | [`CellEvidence.bound`](../Panini/Whole/CellEvidenceRead.lean) |
@@ -70,17 +48,17 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 5.2 | 140 | 140 | 100.00% | 0 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
 | 5.3 | 119 | 119 | 100.00% | 0 | 21 | [`CaseChoice.complete`](../Panini/Whole/CaseChoice.lean) |
 | 5.4 | 160 | 160 | 100.00% | 0 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 213 | 223 | 95.52% | 10 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
+| 6.1 | 223 | 223 | 100.00% | 0 | 21 | [`Liquid.all_genders`](../Panini/Whole/LiquidReplay.lean) |
 | 6.2 | 199 | 199 | 100.00% | 0 | 23 | [`FirstToneChoice.exact_run`](../Panini/Whole/FirstToneChoice.lean) |
 | 6.3 | 139 | 139 | 100.00% | 0 | 35 | [`StemJoining.contact_iff`](../Panini/Whole/StemJoining.lean) |
 | 6.4 | 175 | 175 | 100.00% | 0 | 12 | [`StemElisionChoice.medial_iff`](../Panini/Whole/StemElisionChoice.lean) |
-| 7.1 | 93 | 103 | 90.29% | 10 | 8 | [`AugmentPlaces.Roots.nasal_iff`](../Panini/Whole/AugmentPlaces.lean) |
-| 7.2 | 114 | 118 | 96.61% | 4 | 44 | [`ItArbitration.participles_iff`](../Panini/Whole/ItArbitration.lean) |
+| 7.1 | 103 | 103 | 100.00% | 0 | 8 | [`AugmentPlaces.Roots.nasal_iff`](../Panini/Whole/AugmentPlaces.lean) |
+| 7.2 | 118 | 118 | 100.00% | 0 | 44 | [`ItArbitration.participles_iff`](../Panini/Whole/ItArbitration.lean) |
 | 7.3 | 120 | 120 | 100.00% | 0 | 21 | [`DerivedGrade.complete`](../Panini/Whole/DerivedGrade.lean) |
-| 7.4 | 92 | 97 | 94.85% | 5 | 26 | [`DoubledBase.desire_iff`](../Panini/Whole/DoubledBase.lean) |
+| 7.4 | 97 | 97 | 100.00% | 0 | 26 | [`DoubledBase.desire_iff`](../Panini/Whole/DoubledBase.lean) |
 | 8.1 | 74 | 74 | 100.00% | 0 | 47 | [`AfterVerb.languages`](../Panini/Whole/GotraCensure.lean) |
-| 8.2 | 96 | 108 | 88.89% | 12 | 21 | [`FinalChoice.sound_complete`](../Panini/Whole/FinalChoice.lean) |
-| 8.3 | 111 | 119 | 93.28% | 8 | 12 | [`RetroflexDomain.run_iff`](../Panini/Whole/RetroflexDomain.lean) |
+| 8.2 | 108 | 108 | 100.00% | 0 | 21 | [`FinalChoice.sound_complete`](../Panini/Whole/FinalChoice.lean) |
+| 8.3 | 119 | 119 | 100.00% | 0 | 14 | [`SibilantExceptions.readings_iff`](../Panini/Whole/SibilantExceptions.lean) |
 | 8.4 | 68 | 68 | 100.00% | 0 | 24 | [`ClusterWindow.surface_iff`](../Panini/Whole/ClusterWindow.lean) |
 
 ## Which individual results draw on all eight chapters?
@@ -1242,6 +1220,39 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Carry the stanbh, svan and three-prefix prescriptions through the inherited operation and right-hand place change. | [`SoundContactSites.Right.verbal_iff`](../Panini/Whole/SoundContactSites.lean) | 6 |
 | Realize the enumerated lexical pairs through the inherited ṣ and the adjacent retroflex contact. | [`SoundContactSites.Right.compounds_iff`](../Panini/Whole/SoundContactSites.lean) | 3 |
 | Recover the governing class and resolve the san restriction and lexical sah grant against the general Vedic option. | [`SoundContactSites.Hymn.variants_iff`](../Panini/Whole/SoundContactSites.lean) | 4 |
+| Derive the exposed final, resolve ordinary ru against the lexical and personal alternatives, and compute the joined or paused spelling. | [`BeforeContact.exact_run`](../Panini/Whole/BeforeContact.lean) | 29 |
+| An output has two distinct underlying finals exactly for the Vedic double r prescription at pause. | [`BeforeContact.ambiguity_iff`](../Panini/Whole/BeforeContact.lean) | 29 |
+| Resolve the sit exception and competing svādi, onset and possessive grants to determine whether t voices to d | [`DesignationOrder.dental_iff`](../Panini/Whole/DesignationOrder.lean) | 6 |
+| Characterize ordinary and specially licensed Vedic stems including the mixed effects required by ṛkvat | [`DesignationOrder.reading_iff`](../Panini/Whole/DesignationOrder.lean) | 6 |
+| Recover all conditions on a connected genitive, compound status and Vedic register from the patyā and patinā alternatives | [`DesignationOrder.instrumental_iff`](../Panini/Whole/DesignationOrder.lean) | 4 |
+| Compute liquid grade and internal us against every competing ordinary output, retaining the right tail | [`JunctionScope.join_iff`](../Panini/Whole/JunctionScope.lean) | 6 |
+| Separate independent and optional bars on the direct-case contraction and grade an a-vowel after release | [`JunctionScope.direct_iff`](../Panini/Whole/JunctionScope.lean) | 6 |
+| Suppress ec expansion for e and o while retaining ai and au expansion and deriving the glide before the ending edit | [`JunctionScope.resolve_iff`](../Panini/Whole/JunctionScope.lean) | 5 |
+| Compute demonstrative loss, Vedic retention and subsequent vowel junction across a complete pair of words | [`JunctionScope.readings_iff`](../Panini/Whole/JunctionScope.lean) | 6 |
+| Derive ḍāc eligibility from the repeated phones and recover the surviving material of both copies | [`JunctionScope.hearing_iff`](../Panini/Whole/JunctionScope.lean) | 2 |
+| Identify all words that distinguish two readings of the river rule in a pool of rival analyses. | [`NamePool.difference_iff`](../Panini/Whole/NamePool.lean) | 7 |
+| Exact conditions on the analyses and count under which inflected words distinguish the river exception. | [`NamePool.observable`](../Panini/Whole/NamePool.lean) | 7 |
+| Derive the possessive stems through matup, lexical priority, obligatory or optional v and Vedic nuṭ | [`PossessiveEdges.possess_iff`](../Panini/Whole/PossessiveEdges.lean) | 12 |
+| Recover the ranked comparative or superlative after n-lopa and the Vedic onset conditioned by its history | [`PossessiveEdges.degree_words`](../Panini/Whole/PossessiveEdges.lean) | 6 |
+| Check the governing preverb and recover the joined ay member including the two intervening sounds of prati | [`PossessiveEdges.ay_member`](../Panini/Whole/PossessiveEdges.lean) | 5 |
+| Recover both variants of the pari compound and invert the immediate neighbor from the result of the contact | [`PossessiveEdges.pari_members`](../Panini/Whole/PossessiveEdges.lean) | 3 |
+| Derive parigha and paligha from the instrument name and recover the root, governing prefix and sense | [`PossessiveEdges.bar_words`](../Panini/Whole/PossessiveEdges.lean) | 4 |
+| Resolve both directional cases and marked substitution extent, transferring an edge operation only to a lone sound | [`PronounBoundary.check_iff`](../Panini/Whole/PronounBoundary.lean) | 6 |
+| Place the yaṇ proposal on the adjacent left term with an explicit singleton history and untouched flanks | [`PronounBoundary.Glide.run_iff`](../Panini/Whole/PronounBoundary.lean) | 7 |
+| Trace middle śānac through marker removal, adjacency and the initial ī replacement of sitting ās | [`PronounBoundary.Sitting.run_iff`](../Panini/Whole/PronounBoundary.lean) | 12 |
+| Resolve the intervening sup and expose the single-referent pronoun edit before a suffix or a compound member | [`PronounBoundary.Visibility.front_iff`](../Panini/Whole/PronounBoundary.lean) | 3 |
+| Enumerate the rai and jarā proposals only with a surviving ending, preserving optionality and shortened compound members | [`PronounBoundary.Visibility.names_iff`](../Panini/Whole/PronounBoundary.lean) | 4 |
+| Form tāsi and determine the actual suffix that removes its s or turns it into h | [`RepeatedAffix.future_iff`](../Panini/Whole/RepeatedAffix.lean) | 7 |
+| Preserve the identity of the s of as after the a loss induced by an apit sārvadhātuka | [`RepeatedAffix.being_eq`](../Panini/Whole/RepeatedAffix.lean) | 5 |
+| Apply the dīdhīṅ and vevīṅ grade prohibition before testing surviving ī for loss | [`RepeatedAffix.longWord_iff`](../Panini/Whole/RepeatedAffix.lean) | 3 |
+| Resolve overlapping short u grants on the root before lengthening at the unaltered liquid | [`RepeatedAffix.contactWord_iff`](../Panini/Whole/RepeatedAffix.lean) | 3 |
+| Recover every licensed lexical entry and reduplication history of a Vedic citation under finite or nominal agreement | [`RepeatedAffix.Verse.recover_iff`](../Panini/Whole/RepeatedAffix.lean) | 6 |
+| Resolve lexical, affix and preverb sources of retroflexion with shape, motion, repetition and source-specific prohibitions | [`SibilantExceptions.readings_iff`](../Panini/Whole/SibilantExceptions.lean) | 14 |
+| Derive strong status and resolve the competing num licenses and reduplicated participial exceptions | [`StemNasalPosition.Strong.strong_iff`](../Panini/Whole/StemNasalPosition.lean) | 8 |
+| Recover the accented lexical substitution or the treatment of an ordinary neuter at its actual case boundary | [`StemNasalPosition.Neuter.neuter_iff`](../Panini/Whole/StemNasalPosition.lean) | 5 |
+| Identify both successive cuts and the surviving accent in anaḍuh before su | [`StemNasalPosition.Oxen.ox_iff`](../Panini/Whole/StemNasalPosition.lean) | 3 |
+| Resolve earlier-action ktvā and the yad veto before distinguishing īnam and ī in four simple absolutives | [`StemNasalPosition.Earlier.alternatives_iff`](../Panini/Whole/StemNasalPosition.lean) | 4 |
+| Recover witnessed short śi histories and prove the two paths to final ā or to āni and āṇi | [`VerseRetention.words_iff`](../Panini/Whole/VerseRetention.lean) | 6 |
 
 ## What the numbers mean
 

@@ -1,3 +1,13 @@
+import Panini.Whole.BeforeContact
+import Panini.Whole.DesignationOrder
+import Panini.Whole.JunctionScope
+import Panini.Whole.NamePool
+import Panini.Whole.PossessiveEdges
+import Panini.Whole.PronounBoundary
+import Panini.Whole.RepeatedAffix
+import Panini.Whole.SibilantExceptions
+import Panini.Whole.StemNasalPosition
+import Panini.Whole.VerseRetention
 import Panini.Whole.VerbalPitchShift
 import Panini.Whole.StemShift
 import Panini.Whole.GradeBoundaries
