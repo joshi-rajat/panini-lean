@@ -45,7 +45,7 @@ EchoVowels,AI-11,AI-07,AI-11,AI-07
 EndingChanges,AI-10,AI-09,,
 EndingUsage,AI-10,AI-13,AI-10,AI-13
 Exchange,AI-02,AI-06,AI-02,AI-06
-FamilyNames,AI-01,AI-10,,
+FamilyNames,AI-01,AI-10,AI-Root65,AI-Possess
 FeminineAffixes,AI-04,AI-10,AI-Root65,AI-Gerundive
 FeminineDerivations,AI-04,AI-05,AI-Root65,AI-Possess
 Feminines,AI-07,AI-13,,
@@ -72,7 +72,7 @@ KrtQualifications,AI-12,AI-08,,
 LengthConditions,AI-03,AI-10,,
 LexicalChanges,AI-06,AI-13,,
 LexicalNumber,AI-11,AI-07,AI-11,AI-01
-Lineage,AI-07,AI-13,AI-07,AI-13
+Lineage,AI-07,AI-13,AI-Root65,AI-Possess
 Materials,AI-04,AI-07,,
 Measure,AI-02,AI-01,,
 MeasuresOfTime,AI-02,AI-09,,
@@ -105,7 +105,7 @@ Reduplication,AI-10,AI-06,AI-10,AI-09
 RegionalDerivation,AI-02,AI-07,AI-02,AI-07
 RegionalNames,AI-06,AI-12,,
 RegionalSense,AI-01,AI-04,AI-01,AI-04
-RegionalUsage,AI-07,AI-06,,
+RegionalUsage,AI-07,AI-06,AI-Root65,AI-Possess
 Relations,AI-09,AI-07,AI-09,AI-07
 RemainingVoices,AI-03,AI-04,AI-03,AI-09
 RepeatedBase,AI-03,AI-06,AI-03,AI-06
