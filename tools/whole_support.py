@@ -2721,6 +2721,10 @@ ROOTS = (
      "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
     ("DeclRiverScope.exact", "Independently varying the river reading in the sighting and the final clause returns precisely the reports derivable under both chosen policies.",
      "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
+    ("DeclChain.exact", "Any finite continuation of the three observations preserves the actual object and headword at each link, with complete role and spelling replay in every line.",
+     "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
+    ("DeclChainIndex.exact", "Selecting a path by index in a suffix table reaches every compatible finite continuation of the journey and sighting, without expanding the set of full histories.",
+     "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 3.2.123 3.3.120 4.1.2 5.2.94 6.1.109 6.1.127 8.3.23 8.4.47"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

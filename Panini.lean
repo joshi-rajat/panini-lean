@@ -1,3 +1,6 @@
+import Panini.Whole.DeclRelay
+import Panini.Whole.DeclChainIndex
+import Panini.Whole.DeclChain
 import Panini.Whole.DeclRiverScope
 import Panini.Whole.DeclRiver
 import Panini.Whole.DeclLastActor

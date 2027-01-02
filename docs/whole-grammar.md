@@ -4565,6 +4565,51 @@ control, adding a conventional name makes both readings accept the
 same two reports. These switches are an experiment on the assumptions
 of the model.
 
+## Can we keep adding clauses?
+
+[DeclChain](../Panini/Whole/DeclChain.lean) takes the journey and sighting
+and any positive number of additional lines. Each new line has its own
+event, time, roster and test for overt roles. All share the same pool
+of lexical analyses. Here we impose one extra condition. When another
+line follows, exactly one object must be mentioned. That participant or
+group must be named first in the next line under the same headword.
+The comparison restores the initial *a* involved in a contact.
+
+This is a constraint on the constructed examples. It leaves other
+participants and the temporal order between lines open. The terminal
+line need not provide another object.
+
+### How many readings can survive every link?
+
+In [one family](../Panini/Whole/DeclRelay.lean), participants 7 and 8
+share the name *avatāra*. Participant 9 is named *avastāra*. First,
+either 7 or 8 sees 9. Then 9 sees either 7 or 8, and that person must
+be the next to see 9. The last two lines can repeat any number of times.
+
+| Total clauses including the journey and sighting | Distinct reports |
+| ---: | ---: |
+| 3 | 2 |
+| 5 | 4 |
+| 7 | 8 |
+| 9 | 16 |
+| 131 | 36,893,488,147,419,103,232 |
+
+After *n* extra pairs the count is exactly **2^(n + 1)**. This identity
+is proved for every natural *n*. It counts choices of referents. Each
+report still carries the interval of possible episode counts.
+
+[DeclChainIndex](../Panini/Whole/DeclChainIndex.lean) stores how many
+continuations each local reading has. It uses these counts to skip
+whole blocks when retrieving a report. Local alternatives for a line
+and the initial three-clause reports are still enumerated. Lean proves
+that the index agrees with full enumeration at every position, including
+out-of-range positions.
+
+Run `lake env lean --run tools/Linked.lean` for a short demonstration.
+With `-- --check-all`, the test compares every report through nine
+clauses with enumeration. For 131 clauses it checks six positions
+against the binary choices of referents and tests both upper boundaries.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

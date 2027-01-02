@@ -1,6 +1,6 @@
 # Connections between models
 
-5343 theorems link 1129 modules, including 200 numbered modules. The list has 6381 checked pairs of dependencies, counting each theorem separately.
+5345 theorems link 1130 modules, including 200 numbered modules. The list has 6383 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21277,6 +21277,20 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclEcho](../Panini/Whole/DeclEcho.lean)  `Panini.Whole.DeclBound.attained` → `Panini.Whole.DeclEcho.ambiguity`
 - [Panini.Whole.DeclInverse](../Panini/Whole/DeclInverse.lean)  `Panini.Whole.DeclBound.attained` → `Panini.Whole.DeclInverse.Realizes`
+
+## [DeclChain](../Panini/Whole/DeclChain.lean)
+
+**`exact`**  A path of arbitrary finite length checks the next initial mention against the preceding overt object.
+
+- [Panini.Whole.DeclInfer](../Panini/Whole/DeclInfer.lean)  `Panini.Whole.DeclChain.exact` → `Panini.Whole.DeclInfer.Input`
+- [Panini.Whole.DeclStory](../Panini/Whole/DeclStory.lean)  `Panini.Whole.DeclChain.exact` → `Panini.Whole.DeclStory.History`
+
+## [DeclChainIndex](../Panini/Whole/DeclChainIndex.lean)
+
+**`exact`**  The suffix counts and deferred decoders preserve complete multi-clause interpretations in order.
+
+- [Panini.Whole.DeclChain](../Panini/Whole/DeclChain.lean)  `Panini.Whole.DeclChainIndex.exact` → `Panini.Whole.DeclChain.Follows`
+- [Panini.Whole.DeclChartCount](../Panini/Whole/DeclChartCount.lean)  `Panini.Whole.DeclChainIndex.exact` → `Panini.Whole.DeclChainIndex.build` → `Panini.Whole.DeclChainIndex.merge` → `Panini.Whole.DeclChartCount.seek`
 
 ## [DeclChanges](../Panini/Whole/DeclChanges.lean)
 
