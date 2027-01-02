@@ -1,4 +1,4 @@
-import Std
+import Panini.IASTFinal
 
 /-!
 # Apatya stems, Aṣṭādhyāyī 4.1.111–130
@@ -299,12 +299,17 @@ batch are returned. The phiñ alternative mentioned under 112 is external.
 -/
 
 def shortI (s : String) (fromInj : Bool) : Bool :=
-  s.toList.getLast? == some 'i' && vowels s.toList == 2 && !fromInj
+  IASTFinal.matchesEnd s 'i' && vowels s.toList == 2 && !fromInj
 
 theorem shortIConditions (s : String) (fromInj : Bool) :
     shortI s fromInj = true ↔
-      s.toList.getLast? = some 'i' ∧ vowels s.toList = 2 ∧ fromInj = false := by
-  simp [shortI, and_assoc]
+      IASTFinal.Ending s 'i' ∧ vowels s.toList = 2 ∧ fromInj = false := by
+  simp [shortI, IASTFinal.exact, and_assoc]
+
+/-- A lexical diphthong ends in the letter i but cannot supply short i. -/
+theorem finalAi (p : String) (fromInj : Bool) :
+    shortI (p ++ "ai") fromInj = false := by
+  simp [shortI,(IASTFinal.diphthongs p).1]
 
 def shivadi : List String := ["śiva", "caṇḍa", "gaṅgā"]
 
@@ -344,7 +349,7 @@ def nameForms (s : String) : List String := forms s (namePlans s false)
 
 -- coverage: 4.1.122 | shortIResult | A disyllabic short-i base without prior iñ takes ḍhak before the lexical class checks and yields a strengthened stem with eya.
 theorem shortIResult (s : String) (fromInj : Bool)
-    (hi : s.toList.getLast? = some 'i') (hn : vowels s.toList = 2)
+    (hi : IASTFinal.Ending s 'i') (hn : vowels s.toList = 2)
     (hd : fromInj = false) :
     namePlans s fromInj = [plain .dhak] ∧
     forms s (namePlans s fromInj) =

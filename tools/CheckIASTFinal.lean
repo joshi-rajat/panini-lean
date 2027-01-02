@@ -1,3 +1,4 @@
+import Panini.Batch.B069
 import Panini.Certified.Bases
 import Panini.Whole.BenefitName
 import Panini.Whole.ColorStem
@@ -11,6 +12,13 @@ of the synthetic meaning assignments are outside these checks.
 -/
 
 namespace Panini.EndControls
+
+open Batch.B069 in
+example : vowels "kakai".toList = 2 ∧ vowels "kaki".toList = 2 ∧
+    shortI "kakai" false = false ∧ shortI "kaki" false = true ∧
+    shortI "kaki" true = false ∧ namePlans "kakai" false ≠ [plain .dhak] := by
+  decide +kernel
+
 open Certified SecondaryQualities.Defaults
 
 example (p : String) :
