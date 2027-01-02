@@ -3842,6 +3842,45 @@ test for this ambiguity for any valid stem body. A possible continuation
 must lack an initial vowel, or the possibilities must include both some
 sequence and that same sequence with short *a* prefixed.
 
+## Can we tell who sees whom?
+
+Suppose a listener hears *mitre atra paśyataḥ*. Could the two friends
+be the ones seeing? Could they be the ones seen? In this constructed
+example either answer works. Change just the verb to *paśyati*
+(one person sees) and only the object reading survives.
+
+| Noun and adverb after contact | Verb at pause | Possible roles of the overt noun |
+| --- | --- | --- |
+| *mitre atra* | *paśyati* | Object |
+| *mitre atra* | *paśyataḥ* | Agent or object |
+| *mitre atra* | *paśyanti* | Object |
+| *mitretra* | *paśyataḥ* | Locus |
+
+The spaces in the first column show where the two vowels remain
+separate. In the last row the *a* of *atra* disappears after the
+locative singular. The listener gets the phones of that entire column
+with no word break, plus the verb. A successful reading identifies the
+stem body, noun count, adverb, event and grammatical number of the
+agent. **A second role is possible exactly when both the noun and the
+verb are dual.** Neither the identities of silent participants nor the
+exact number of agents in a plural can be read off the forms.
+
+The [case selection](../Panini/Whole/VowelCase.lean) and
+[finite verb](../Panini/Whole/VowelVerb.lean) use the same agent
+identity and count. The [reader](../Panini/Whole/VowelTail.lean)
+works back from the next word, even with an unknown stem.
+[VowelClause](../Panini/Whole/VowelClause.lean) proves the exact
+ambiguity criterion and constructs a scene for every proposed
+reading. [VowelScene](../Panini/Whole/VowelScene.lean) also derives
+and identifies the adverb from the place and time choices
+[*atra* and *adhunā*](../Panini/Whole/VowelAdverb.lean).
+
+The experiment considers only regular neuter short-*a* stems inflected
+to *e*, the three roles shown, the two adverbs and the third-person
+active present of seeing, drinking or crossing. It allows other
+participants to be silent. These are tests of form. No dictionary,
+judgment of plausibility, discourse or accent is used.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

@@ -1,6 +1,6 @@
 # Connections between models
 
-5222 theorems link 1046 modules, including 200 numbered modules. The list has 6256 checked pairs of dependencies, counting each theorem separately.
+5233 theorems link 1052 modules, including 200 numbered modules. The list has 6267 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -32771,6 +32771,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.AgreementEndings](../Panini/Certified/AgreementEndings.lean)  `Panini.Whole.VoiceTense.utter_iff` → `Panini.Certified.AgreementEndings.Augmented`
 - [Panini.Certified.Mood](../Panini/Certified/Mood.lean)  `Panini.Whole.VoiceTense.utter_iff` → `Panini.Certified.Mood.Affix`
 
+## [VowelAdverb](../Panini/Whole/VowelAdverb.lean)
+
+**`sound_complete`**  The licensed adverb supplies the onset and remainder for both nominal e readings.
+
+- [Panini.Whole.FordAdverb](../Panini/Whole/FordAdverb.lean)  `Panini.Whole.VowelAdverb.sound_complete` → `Panini.Whole.FordAdverb.Request`
+- [Panini.Whole.VowelDual](../Panini/Whole/VowelDual.lean)  `Panini.Whole.VowelAdverb.sound_complete` → `Panini.Whole.VowelDual.Body`
+
 ## [VowelAlternatives](../Panini/Whole/VowelAlternatives.lean)
 
 **`output_count`**  Finishing pending contacts adds a second realization of vocative o and distinguishes ar and al from hiatus after a or ā.
@@ -32805,12 +32812,41 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.LineFactorial](../Panini/Whole/LineFactorial.lean)  `Panini.Whole.VowelBound.maximal_iff` → `Panini.Whole.Line.total_length`
 - [Panini.Whole.VowelChain](../Panini/Whole/VowelChain.lean)  `Panini.Whole.VowelBound.maximal_iff` → `Panini.Whole.VowelChain.State`
 
+## [VowelCase](../Panini/Whole/VowelCase.lean)
+
+**`paths_iff`**  The event fixes the row of each counted inflection and determines which of its ordinary vowel contacts survive.
+
+- [Panini.Whole.Arguments](../Panini/Whole/Arguments.lean)  `Panini.Whole.VowelCase.paths_iff` → `Panini.Whole.VowelCase.select` → `Panini.Whole.Arguments.simple`
+- [Panini.Whole.VowelDual](../Panini/Whole/VowelDual.lean)  `Panini.Whole.VowelCase.paths_iff` → `Panini.Whole.VowelDual.Body`
+
+**`run_iff`**  An already expressed agent contrasts with the open object and locus before vowel resolution at an identical citation.
+
+- [Panini.Certified.CaseAssignment](../Panini/Certified/CaseAssignment.lean)  `Panini.Whole.VowelCase.run_iff` → `Panini.Whole.VowelCase.paths` → `Panini.Whole.VowelCase.select` → `Panini.Certified.CaseAssignment.Argument`
+- [Panini.Whole.VowelDual](../Panini/Whole/VowelDual.lean)  `Panini.Whole.VowelCase.run_iff` → `Panini.Whole.VowelDual.Body`
+
+**`technical`**  The inflection's actual au, auṭ or ṅi and its own word annotation reach the licensed external contact.
+
+- [Panini.Whole.Cases](../Panini/Whole/Cases.lean)  `Panini.Whole.VowelCase.technical` → `Panini.Whole.VowelCase.Cited` → `Panini.Whole.Cases.Test.plan`
+- [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.VowelCase.technical` → `Panini.Whole.VowelCase.Cited` → `Panini.Whole.VowelEdge.Allows`
+
 ## [VowelChain](../Panini/Whole/VowelChain.lean)
 
 **`exact`**  Terminal histories use the current exposed vowels and resolve any open eligible contact without a fuel cutoff.
 
 - [Panini.Whole.Ranked](../Panini/Whole/Ranked.lean)  `Panini.Whole.VowelChain.exact` → `Panini.Whole.Implements.exact_runs`
 - [Panini.Whole.VowelReader](../Panini/Whole/VowelReader.lean)  `Panini.Whole.VowelChain.exact` → `Panini.Whole.VowelChain.checked` → `Panini.Whole.VowelChain.moves_iff` → `Panini.Whole.VowelChain.License` → `Panini.Whole.VowelReader.request`
+
+## [VowelClause](../Panini/Whole/VowelClause.lean)
+
+**`forward`**  The same acting party must license the finite agreement and the case seen before contact.
+
+- [Panini.Whole.VowelCase](../Panini/Whole/VowelCase.lean)  `Panini.Whole.VowelClause.forward` → `Panini.Whole.VowelCase.Coherent`
+- [Panini.Whole.VowelVerb](../Panini/Whole/VowelVerb.lean)  `Panini.Whole.VowelClause.forward` → `Panini.Whole.VowelVerb.parse`
+
+**`inverse`**  Recover all possible roles without a candidate dictionary, taking the verbal number from the separate word.
+
+- [Panini.Whole.VowelTail](../Panini/Whole/VowelTail.lean)  `Panini.Whole.VowelClause.inverse` → `Panini.Whole.VowelTail.read`
+- [Panini.Whole.VowelVerb](../Panini/Whole/VowelVerb.lean)  `Panini.Whole.VowelClause.inverse` → `Panini.Whole.VowelVerb.parse`
 
 ## [VowelCollisions](../Panini/Whole/VowelCollisions.lean)
 
@@ -32881,6 +32917,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Ranked](../Panini/Whole/Ranked.lean)  `Panini.Whole.VowelSafety.finished` → `Panini.Whole.Rules.Complete`
 - [Panini.Whole.VowelChain](../Panini/Whole/VowelChain.lean)  `Panini.Whole.VowelSafety.finished` → `Panini.Whole.VowelChain.History`
 
+## [VowelScene](../Panini/Whole/VowelScene.lean)
+
+**`run_iff`**  Only a licensed adverb can supply the following word for the case and agreement derivation.
+
+- [Panini.Whole.VowelAdverb](../Panini/Whole/VowelAdverb.lean)  `Panini.Whole.VowelScene.run_iff` → `Panini.Whole.VowelAdverb.next`
+- [Panini.Whole.VowelClause](../Panini/Whole/VowelClause.lean)  `Panini.Whole.VowelScene.run_iff` → `Panini.Whole.VowelClause.Sound`
+
+**`inverse`**  Derive every interpretation from actual participant and adverb requests, including both dual roles.
+
+- [Panini.Whole.VowelAdverb](../Panini/Whole/VowelAdverb.lean)  `Panini.Whole.VowelScene.inverse` → `Panini.Whole.VowelAdverb.next`
+- [Panini.Whole.VowelClause](../Panini/Whole/VowelClause.lean)  `Panini.Whole.VowelScene.inverse` → `Panini.Whole.VowelClause.Possible`
+
 ## [VowelScope](../Panini/Whole/VowelScope.lean)
 
 **`grant_iff`**  The same past reading supplies the two k-marked candidates whose roles separate their continuations.
@@ -32919,6 +32967,25 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.VowelShort.reasons_iff` → `Panini.Whole.ShortGrant.grants` → `Panini.Certified.Hiatus.angRun`
 - [Panini.Certified.Opening](../Panini/Certified/Opening.lean)  `Panini.Whole.VowelShort.reasons_iff` → `Panini.Whole.VowelShort.grants_iff` → `_private.Panini.Whole.VowelShort.0.Panini.Whole.VowelShort.different_iff` → `Panini.Certified.Opening.Pair`
+
+## [VowelTail](../Panini/Whole/VowelTail.lean)
+
+**`read_iff`**  The decisive phone identifies the suffix width and exact oral serialization recovers the unknown inflectional body.
+
+- [Panini.Whole.VowelDual](../Panini/Whole/VowelDual.lean)  `Panini.Whole.VowelTail.read_iff` → `Panini.Whole.VowelDual.Body`
+- [Panini.Whole.WordContact](../Panini/Whole/WordContact.lean)  `Panini.Whole.VowelTail.read_iff` → `Panini.Whole.WordContact.Next`
+
+## [VowelVerb](../Panini/Whole/VowelVerb.lean)
+
+**`spoken_iff`**  Recover all six active present readings and the controller's number from one word after pause treatment.
+
+- [Panini.Grammar.Paradigm](../Panini/Grammar/Paradigm.lean)  `Panini.Whole.VowelVerb.spoken_iff` → `Panini.Grammar.Paradigm.pause`
+- [Panini.Whole.PresentGrade](../Panini/Whole/PresentGrade.lean)  `Panini.Whole.VowelVerb.spoken_iff` → `Panini.Whole.PresentGrade.Reading`
+
+**`run_iff`**  Parse an active event and the controller's number at pause, with final s becoming visarga in the dual.
+
+- [Panini.Certified.Pause](../Panini/Certified/Pause.lean)  `Panini.Whole.VowelVerb.run_iff` → `Panini.Whole.VowelVerb.spoken_iff` → `Panini.Whole.VowelVerb.at_pause` → `_private.Panini.Whole.VowelVerb.0.Panini.Whole.VowelVerb.dual_end` → `Panini.Certified.Pause.Environment`
+- [Panini.Whole.SightSentence](../Panini/Whole/SightSentence.lean)  `Panini.Whole.VowelVerb.run_iff` → `Panini.Whole.VowelVerb.spoken_iff` → `Panini.Whole.VowelVerb.at_pause` → `Panini.Whole.Sight.ending`
 
 ## [VrddhiStem](../Panini/Whole/VrddhiStem.lean)
 

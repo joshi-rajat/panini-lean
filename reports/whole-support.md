@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,241 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,254 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -63,7 +63,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **79** each reach at least one local proof in every chapter. Together their paths reach **263** different entries. The largest single set among them contains **152** entries.
+Among the selected theorems, **82** each reach at least one local proof in every chapter. Together their paths reach **271** different entries. The largest single set among them contains **152** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
@@ -78,6 +78,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`Carrier.exact`](../Panini/Whole/CarrierClause.lean) | 4 | 100 | 59 | 8 | 7 | 7 | 9 | 4 | 4 | 2 |
 | [`FordCounted.exact`](../Panini/Whole/FordCounted.lean) | 4 | 100 | 16 | 7 | 15 | 7 | 9 | 7 | 5 | 34 |
 | [`Quench.exact`](../Panini/Whole/QuenchRun.lean) | 8 | 84 | 13 | 7 | 4 | 1 | 21 | 20 | 6 | 12 |
+| [`VowelScene.run_iff`](../Panini/Whole/VowelScene.lean) | 3 | 81 | 27 | 7 | 4 | 1 | 22 | 12 | 6 | 2 |
 | [`FordLanguage.closure`](../Panini/Whole/FordLanguage.lean) | 5 | 78 | 15 | 7 | 15 | 7 | 9 | 7 | 5 | 13 |
 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) | 4 | 75 | 29 | 7 | 11 | 1 | 5 | 10 | 1 | 11 |
 | [`FordJoined.exact`](../Panini/Whole/FordJoined.lean) | 3 | 75 | 15 | 7 | 15 | 7 | 9 | 7 | 5 | 10 |
@@ -1330,6 +1331,19 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Recover each edit of a complete schedule and prove the exact phone and vowel balances, consonant order and preservation of vowel-free blocks. | [`VowelSafety.finished`](../Panini/Whole/VowelSafety.lean) | 25 |
 | Characterize attainment of the sharp history count by the existence of two distinct licensed spans at every reachable boundary. | [`VowelBound.maximal_iff`](../Panini/Whole/VowelBound.lean) | 25 |
 | Classify all triples by the two sets of completed sound strings after choosing the left or right site first | [`VowelCollisions.classification`](../Panini/Whole/VowelCollisions.lean) | 25 |
+| Derive the precise case and number of an agent, object or locus in final e and check the full joined phrase. | [`VowelCase.paths_iff`](../Panini/Whole/VowelCase.lean) | 37 |
+| Check a proposed technical citation and its numbered case against the same nominal history that supplies the final e. | [`VowelCase.technical`](../Panini/Whole/VowelCase.lean) | 37 |
+| Recover both the unknown body and count from any joined neuter e before a known continuation | [`VowelTail.read_iff`](../Panini/Whole/VowelTail.lean) | 30 |
+| Read all eighteen third-person present citations back to lexical reading and grammatical number. | [`VowelVerb.spoken_iff`](../Panini/Whole/VowelVerb.lean) | 23 |
+| Identify the three Sight events in all three number columns with a separate word at pause. | [`VowelVerb.run_iff`](../Panini/Whole/VowelVerb.lean) | 23 |
+| Connected locative adverbs distinguish retained dual hiatus from singular pūrvarūpa after nominal e. | [`VowelAdverb.sound_complete`](../Panini/Whole/VowelAdverb.lean) | 57 |
+| The output determines the entire connected adverb analysis even across different nominal bodies and cases. | [`VowelAdverb.unique_request`](../Panini/Whole/VowelAdverb.lean) | 57 |
+| Recognize a whole event view from one noun contact and a separate paused verb. | [`VowelClause.forward`](../Panini/Whole/VowelClause.lean) | 55 |
+| Give an actual realizing scene for every reading of the two observed pieces and recover every possible scene up to its audible fields. | [`VowelClause.inverse`](../Panini/Whole/VowelClause.lean) | 55 |
+| Two distinct compatible scene readings exist exactly when both the joined noun and the finite verb are dual. | [`VowelClause.ambiguity`](../Panini/Whole/VowelClause.lean) | 55 |
+| Verify a shared event through the selected adverb, case, agreement and joined noun. | [`VowelScene.run_iff`](../Panini/Whole/VowelScene.lean) | 81 |
+| Recover all phrase readings without a supplied adverb, stem dictionary, noun boundary or verb analysis. | [`VowelScene.inverse`](../Panini/Whole/VowelScene.lean) | 81 |
+| Without any supplied adverb request, a second scene can change only the role, and requires two duals. | [`VowelScene.unique`](../Panini/Whole/VowelScene.lean) | 81 |
 
 ## What the numbers mean
 

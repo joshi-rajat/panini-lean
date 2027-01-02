@@ -1,3 +1,9 @@
+import Panini.Whole.VowelCase
+import Panini.Whole.VowelTail
+import Panini.Whole.VowelVerb
+import Panini.Whole.VowelAdverb
+import Panini.Whole.VowelClause
+import Panini.Whole.VowelScene
 import Panini.Whole.VowelOrders
 import Panini.Whole.VowelEvidence
 import Panini.Whole.VowelSafety
