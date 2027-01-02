@@ -4112,6 +4112,64 @@ the endpoints of a synthetic example with 41 copies of *e*.
 Its 24,315,330,918,113,857,602 readings exceed the range of an
 unsigned 64-bit counter.
 
+## What happens when the reader knows the vocabulary?
+
+Give the reader *rāmāvaśvāvatrapaśyataḥ*. Without a dictionary,
+the reader finds six analyses. Supply only masculine *rāma* and
+*aśva* and four remain. The dual endings allow each word to be
+either agent or object. Require one of each and there are two
+readings. To see the second one, run
+
+```sh
+lake env lean --run tools/Listen.lean -- --pair rāmāvaśvāvatrapaśyataḥ 1 rāma:m aśva:m
+```
+
+Use `--book` to restrict only the vocabulary. Use `--core` to require
+one agent and one object while allowing other roles. In the test
+*rāmośvamambareṇātrapaśyati*, adding neuter *ambara* to the two
+entries leaves a reading with an instrument. A strict pair would
+exclude it. These options express evidence supplied by the caller.
+The grammar does not require every speaker to mention both parties.
+
+* [DeclLexicon](../Panini/Whole/DeclLexicon.lean) restores the
+  initial and final vowels before looking up a noun and its gender.
+  Duplicate entries do not create additional readings.
+* [DeclQuery](../Panini/Whole/DeclQuery.lean) accepts any finite
+  machine that tests each successive noun. The counting table remembers
+  the state of this test. Retrieving an answer by its position gives
+  exactly the same result as listing all readings, then discarding
+  those that fail the test.
+* [DeclReplay](../Panini/Whole/DeclReplay.lean) checks a proposed
+  interpretation against a reading. Plural counts may change as long
+  as the assigned number and all identity constraints still hold.
+* [DeclProgram](../Panini/Whole/DeclProgram.lean) proves that a
+  successful interpretation picks out exactly one position in the
+  restricted list. Every returned reading has a witness that
+  derives the text in **every order** of the nominal junctions.
+
+The last statement uses [DeclAgenda](../Panini/Whole/DeclAgenda.lean).
+Each step chooses one unfinished noun and reads the current material
+to its right. A pending noun contributes its stored body plus the
+thematic *a*. The initial short *a* needed by its left neighbour
+is reserved throughout. Each step finishes exactly one position.
+Any valid partial history can finish in any order of the remaining
+positions. This argument relies on stable onsets. It does not resolve
+the order of changes that create or destroy a later rule's input.
+
+## Which nouns can be derived from an earlier lexical analysis?
+
+We can replace a supplied word list with the
+[28 headwords](../Panini/Whole/FordCatalog.lean) from the instrument
+and locus study. Use the ordinary masculine paradigm for each,
+as in that study. [DeclOrigins](../Panini/Whole/DeclOrigins.lean)
+checks that every admitted headword has at least one source.
+Adding the river reading of 3.3.120 leaves this vocabulary unchanged.
+For each mention of *avatāra* it adds a third possible lexical origin
+to the two already present. If the reading contains *k* such mentions,
+they contribute **2ᵏ** or **3ᵏ** choices to the number of histories.
+Other headwords contribute the same factor under both policies.
+This count lets each mention have independent evidence.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

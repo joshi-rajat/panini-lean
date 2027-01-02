@@ -118,7 +118,8 @@ python3 tools/test_clauses.py .lake/clauses.tsv
 lake env lean -DwarningAsError=true --run tools/Declension.lean -- --check-all > .lake/declension.tsv
 python3 tools/test_declension.py .lake/declension.tsv
 lake env lean -DwarningAsError=true --run tools/Listen.lean -- --check-all > .lake/listen.tsv
-python3 tools/test_listen.py .lake/listen.tsv
+lake env lean -DwarningAsError=true --run tools/Listen.lean -- --check-books > .lake/listen-books.tsv
+python3 tools/test_listen.py .lake/listen.tsv .lake/listen-books.tsv
 lake env lean -DwarningAsError=true --run tools/ShortGrant.lean
 lake env lean -DwarningAsError=true --run tools/DivEdge.lean
 lake env lean -DwarningAsError=true --run tools/SutContact.lean

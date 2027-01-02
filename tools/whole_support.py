@@ -2635,6 +2635,22 @@ ROOTS = (
      "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
     ("DeclExtremal.classify", "Characterize all unspaced inputs admitting the maximum number of distinct readings with consistent participant assignments.",
      "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclAgenda.exact", "Every order that visits each nominal junction once yields all and only the licensed joined texts.",
+     "1.4.22 2.3.1 2.3.2 2.3.36 4.1.2 6.1.109 8.2.39 8.2.66 8.3.23 8.4.37"),
+    ("DeclQuery.gets", "Indexed selection recovers every realizable clause reading accepted by a finite machine on the nominal tags.",
+     "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclReplay.replay", "Specialize an unspaced reading to every compatible assignment of participants and recover all conditions for its replay.",
+     "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 6.1.109 8.2.66"),
+    ("DeclReplay.check_iff", "Decide whether one returned reading matches a concrete assignment and genuinely replays the observation.",
+     "1.4.22 2.3.1 2.3.2 3.2.123 5.3.5 5.3.10 5.3.17 6.1.109 8.2.66"),
+    ("DeclReplay.pair", "Recover a two-party interpretation from the general chart with no supplied word boundaries.",
+     "1.4.22 2.3.1 2.3.2 3.2.123 4.1.2 6.1.109 8.2.66"),
+    ("DeclProgram.complete", "Licit noun entries, roles, shared identities and agreement give exactly the produced clauses for any permutation of the contacts.",
+     "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclProgram.inverse", "Each retrieved reading has a vocabulary-supported event giving the same text in every full contact order, and every such reading is retrieved.",
+     "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclProgram.position", "A concrete interpretation of a licensed line checks at precisely one address in the constrained reader.",
+     "1.4.22 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

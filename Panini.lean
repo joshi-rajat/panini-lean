@@ -1,3 +1,11 @@
+import Panini.Whole.DeclQuery
+import Panini.Whole.DeclReplay
+import Panini.Whole.DeclProgram
+import Panini.Whole.DeclOrigins
+import Panini.Whole.DeclAgenda
+import Panini.Whole.DeclState
+import Panini.Whole.DeclStateRank
+import Panini.Whole.DeclLexicon
 import Panini.Whole.DeclSaturate
 import Panini.Whole.DeclLast
 import Panini.Whole.DeclRepeat

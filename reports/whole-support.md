@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,308 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,316 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -28,7 +28,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 | Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 1.1 | 75 | 75 | 100.00% | 0 | 13 | [`DeclBound.attained`](../Panini/Whole/DeclBound.lean) |
+| 1.1 | 75 | 75 | 100.00% | 0 | 13 | [`DeclAgenda.exact`](../Panini/Whole/DeclAgenda.lean) |
 | 1.2 | 73 | 73 | 100.00% | 0 | 18 | [`RetentionWindow.grade_iff`](../Panini/Whole/RetentionWindow.lean) |
 | 1.3 | 93 | 93 | 100.00% | 0 | 33 | [`VerbVoiceSelection.simple_iff`](../Panini/Whole/VerbVoiceSelection.lean) |
 | 1.4 | 110 | 110 | 100.00% | 0 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
@@ -63,7 +63,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **105** each reach at least one local proof in every chapter. Together their paths reach **273** different entries. The largest single set among them contains **152** entries.
+Among the selected theorems, **112** each reach at least one local proof in every chapter. Together their paths reach **273** different entries. The largest single set among them contains **152** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
@@ -74,7 +74,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`Trip.exact`](../Panini/Whole/TripClause.lean) | 8 | 126 | 64 | 9 | 8 | 7 | 9 | 8 | 9 | 12 |
 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) | 2 | 121 | 15 | 7 | 15 | 7 | 31 | 21 | 9 | 16 |
 | [`DeclPair.preserves`](../Panini/Whole/DeclPair.lean) | 1 | 109 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 20 |
-| [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 11 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
+| [`DeclLine.complete`](../Panini/Whole/DeclLine.lean) | 18 | 107 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 18 |
 | [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 6 | 106 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 16 |
 | [`DeclRefine.possible_iff`](../Panini/Whole/DeclRefine.lean) | 2 | 106 | 27 | 7 | 4 | 1 | 22 | 23 | 6 | 16 |
 | [`DeclClause.inverse`](../Panini/Whole/DeclClause.lean) | 5 | 105 | 27 | 7 | 4 | 1 | 22 | 22 | 6 | 16 |
@@ -1402,6 +1402,14 @@ The table groups theorems with exactly the same set of local dependencies and li
 | No printed nominal region of length n plus two supports more than twice three to the n distinct realizable readings. | [`DeclBound.ceiling`](../Panini/Whole/DeclBound.lean) | 107 |
 | For each length, predicate, cue and agreement construct a complete list of actual readings attaining the universal ceiling. | [`DeclBound.attained`](../Panini/Whole/DeclBound.lean) | 107 |
 | Characterize all unspaced inputs admitting the maximum number of distinct readings with consistent participant assignments. | [`DeclExtremal.classify`](../Panini/Whole/DeclExtremal.lean) | 107 |
+| Every order that visits each nominal junction once yields all and only the licensed joined texts. | [`DeclAgenda.exact`](../Panini/Whole/DeclAgenda.lean) | 88 |
+| Indexed selection recovers every realizable clause reading accepted by a finite machine on the nominal tags. | [`DeclQuery.gets`](../Panini/Whole/DeclQuery.lean) | 107 |
+| Specialize an unspaced reading to every compatible assignment of participants and recover all conditions for its replay. | [`DeclReplay.replay`](../Panini/Whole/DeclReplay.lean) | 107 |
+| Decide whether one returned reading matches a concrete assignment and genuinely replays the observation. | [`DeclReplay.check_iff`](../Panini/Whole/DeclReplay.lean) | 107 |
+| Recover a two-party interpretation from the general chart with no supplied word boundaries. | [`DeclReplay.pair`](../Panini/Whole/DeclReplay.lean) | 107 |
+| Licit noun entries, roles, shared identities and agreement give exactly the produced clauses for any permutation of the contacts. | [`DeclProgram.complete`](../Panini/Whole/DeclProgram.lean) | 107 |
+| Each retrieved reading has a vocabulary-supported event giving the same text in every full contact order, and every such reading is retrieved. | [`DeclProgram.inverse`](../Panini/Whole/DeclProgram.lean) | 107 |
+| A concrete interpretation of a licensed line checks at precisely one address in the constrained reader. | [`DeclProgram.position`](../Panini/Whole/DeclProgram.lean) | 107 |
 
 ## What the numbers mean
 

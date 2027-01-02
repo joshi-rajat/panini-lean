@@ -1,6 +1,6 @@
 # Connections between models
 
-5284 theorems link 1083 modules, including 200 numbered modules. The list has 6322 checked pairs of dependencies, counting each theorem separately.
+5296 theorems link 1093 modules, including 200 numbered modules. The list has 6334 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21228,6 +21228,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.DebtStem.sound_complete` → `Panini.Whole.DebtStem.Input` → `Panini.Whole.DebtStem.Input.mk` → `Panini.Certified.ConsonantChoice.Ending`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.DebtStem.sound_complete` → `Panini.Whole.Nominal.History`
 
+## [DeclAgenda](../Panini/Whole/DeclAgenda.lean)
+
+**`exact`**  Visiting any permutation with the current right contexts realizes precisely the independent list of pieces.
+
+- [Panini.Whole.DeclLine](../Panini/Whole/DeclLine.lean)  `Panini.Whole.DeclAgenda.exact` → `Panini.Whole.DeclLine.Frame`
+- [Panini.Whole.DeclPhones](../Panini/Whole/DeclPhones.lean)  `Panini.Whole.DeclAgenda.exact` → `Panini.Whole.DeclAgenda.execute_iff` → `Panini.Whole.DeclAgenda.build` → `Panini.Whole.DeclAgenda.keep` → `Panini.Whole.DeclAgenda.known` → `Panini.Whole.DeclPhones.core_known`
+
 ## [DeclBefore](../Panini/Whole/DeclBefore.lean)
 
 **`run_iff`**  Use the attached number and the resolved tail with the internal nasal scan, preserving all final consonants.
@@ -21407,6 +21414,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclVowel](../Panini/Whole/DeclVowel.lean)  `Panini.Whole.DeclOpenVowel.sound_complete` → `Panini.Whole.DeclVowel.Suffix`
 - [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.DeclOpenVowel.sound_complete` → `Panini.Whole.VowelEdge.Allows`
 
+## [DeclOrigins](../Panini/Whole/DeclOrigins.lean)
+
+**`allows`**  Each restored headword must have a lexical grant while the event roles must meet the independent participant plan.
+
+- [Panini.Whole.DeclLexicon](../Panini/Whole/DeclLexicon.lean)  `Panini.Whole.DeclOrigins.allows` → `Panini.Whole.DeclLexicon.Book`
+- [Panini.Whole.FordCatalog](../Panini/Whole/FordCatalog.lean)  `Panini.Whole.DeclOrigins.allows` → `Panini.Whole.DeclOrigins.book` → `Panini.Whole.FordCatalog.Origin`
+
 ## [DeclPair](../Panini/Whole/DeclPair.lean)
 
 **`criterion`**  The finite word fixes agreement and the direct cases force both boundaries even in a continuous spelling.
@@ -21450,6 +21464,30 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.DeclLine](../Panini/Whole/DeclLine.lean)  `Panini.Whole.DeclProduct.run_size` → `Panini.Whole.DeclLine.Frame`
 - [Panini.Whole.VowelVerb](../Panini/Whole/VowelVerb.lean)  `Panini.Whole.DeclProduct.run_size` → `Panini.Whole.VowelVerb.run`
 
+## [DeclProgram](../Panini/Whole/DeclProgram.lean)
+
+**`complete`**  The current right contexts and the participant consistency test allow every licensed spelling under every full schedule.
+
+- [Panini.Whole.DeclAgenda](../Panini/Whole/DeclAgenda.lean)  `Panini.Whole.DeclProgram.complete` → `Panini.Whole.DeclProgram.output` → `Panini.Whole.DeclAgenda.run`
+- [Panini.Whole.DeclIdentity](../Panini/Whole/DeclIdentity.lean)  `Panini.Whole.DeclProgram.complete` → `Panini.Whole.DeclIdentity.Coherent`
+
+**`inverse`**  Recover the same event across all orders using only vocabulary and overt role constraints in the chart.
+
+- [Panini.Whole.DeclAgenda](../Panini/Whole/DeclAgenda.lean)  `Panini.Whole.DeclProgram.inverse` → `Panini.Whole.DeclProgram.output` → `Panini.Whole.DeclAgenda.run`
+- [Panini.Whole.DeclQuery](../Panini/Whole/DeclQuery.lean)  `Panini.Whole.DeclProgram.inverse` → `Panini.Whole.DeclQuery.gets`
+
+**`position`**  Check the supplied interpretation at a unique position without enumerating the filtered readings.
+
+- [Panini.Whole.DeclQuery](../Panini/Whole/DeclQuery.lean)  `Panini.Whole.DeclProgram.position` → `Panini.Whole.DeclQuery.at_index`
+- [Panini.Whole.DeclReplay](../Panini/Whole/DeclReplay.lean)  `Panini.Whole.DeclProgram.position` → `Panini.Whole.DeclReplay.Compatible`
+
+## [DeclQuery](../Panini/Whole/DeclQuery.lean)
+
+**`gets`**  Retrieve exactly the clause readings with a consistent participant assignment whose nominal tags pass the finite machine.
+
+- [Panini.Whole.DeclInverse](../Panini/Whole/DeclInverse.lean)  `Panini.Whole.DeclQuery.gets` → `Panini.Whole.DeclInverse.Realizes`
+- [Panini.Whole.DeclStateRank](../Panini/Whole/DeclStateRank.lean)  `Panini.Whole.DeclQuery.gets` → `Panini.Whole.DeclQuery.at_index` → `Panini.Whole.DeclStateRank.exact`
+
 ## [DeclReading](../Panini/Whole/DeclReading.lean)
 
 **`inverse`**  Recover every admissible gender and cell, without supplying a headword, adverb or population.
@@ -21468,6 +21506,33 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclClause](../Panini/Whole/DeclClause.lean)  `Panini.Whole.DeclRefine.generated` → `Panini.Whole.DeclClause.Answer`
 - [Panini.Whole.VowelReadings](../Panini/Whole/VowelReadings.lean)  `Panini.Whole.DeclRefine.generated` → `Panini.Whole.VowelReadings.Answer`
+
+## [DeclReplay](../Panini/Whole/DeclReplay.lean)
+
+**`exact`**  A supplied clause succeeds precisely when its consistent participant assignment describes a returned reading.
+
+- [Panini.Whole.DeclIdentity](../Panini/Whole/DeclIdentity.lean)  `Panini.Whole.DeclReplay.exact` → `Panini.Whole.DeclIdentity.Coherent`
+- [Panini.Whole.DeclListen](../Panini/Whole/DeclListen.lean)  `Panini.Whole.DeclReplay.exact` → `Panini.Whole.DeclListen.Reading`
+
+**`replay`**  For each chart reading the supplied parties may have arbitrary indices and counts subject to the recovered number and identity constraints.
+
+- [Panini.Whole.DeclListen](../Panini/Whole/DeclListen.lean)  `Panini.Whole.DeclReplay.replay` → `Panini.Whole.DeclListen.Reading`
+- [Panini.Whole.DeclRepresent](../Panini/Whole/DeclRepresent.lean)  `Panini.Whole.DeclReplay.replay` → `Panini.Whole.DeclRepresent.Matches`
+
+**`check_iff`**  The test on one returned reading checks the adverb and present time jointly with the proposed participant interpretation.
+
+- [Panini.Certified.Tense](../Panini/Certified/Tense.lean)  `Panini.Whole.DeclReplay.check_iff` → `Panini.Certified.Tense.Base`
+- [Panini.Whole.FordAdverb](../Panini/Whole/FordAdverb.lean)  `Panini.Whole.DeclReplay.check_iff` → `Panini.Whole.FordAdverb.Request`
+
+**`position`**  A supplied interpretation produces the observed line exactly when it passes the check at one unique chart index.
+
+- [Panini.Whole.DeclFast](../Panini/Whole/DeclFast.lean)  `Panini.Whole.DeclReplay.position` → `Panini.Whole.DeclFast.at_index`
+- [Panini.Whole.DeclIdentity](../Panini/Whole/DeclIdentity.lean)  `Panini.Whole.DeclReplay.position` → `Panini.Whole.DeclIdentity.run`
+
+**`pair`**  Determine each two-party role assignment from the corresponding tag sequence in the unrestricted reader.
+
+- [Panini.Whole.DeclListen](../Panini/Whole/DeclListen.lean)  `Panini.Whole.DeclReplay.pair` → `Panini.Whole.DeclListen.Reading`
+- [Panini.Whole.DeclPair](../Panini/Whole/DeclPair.lean)  `Panini.Whole.DeclReplay.pair` → `Panini.Whole.DeclPair.Name.party`
 
 ## [DeclRepresent](../Panini/Whole/DeclRepresent.lean)
 
@@ -21509,6 +21574,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclClause](../Panini/Whole/DeclClause.lean)  `Panini.Whole.DeclSpectrum.possible_spectrum` → `Panini.Whole.DeclClause.Answer`
 - [Panini.Whole.DeclMultiplicity](../Panini/Whole/DeclMultiplicity.lean)  `Panini.Whole.DeclSpectrum.possible_spectrum` → `Panini.Whole.DeclSpectrum.spectrum` → `Panini.Whole.DeclSpectrum.measured` → `Panini.Whole.DeclMultiplicity.bases`
+
+## [DeclStateRank](../Panini/Whole/DeclStateRank.lean)
+
+**`exact`**  Retrieve one accepted segmentation in the order of the filtered chart by skipping cuts and labels using successor-state counts.
+
+- [Panini.Whole.DeclChartCount](../Panini/Whole/DeclChartCount.lean)  `Panini.Whole.DeclStateRank.exact` → `_private.Panini.Whole.DeclStateRank.0.Panini.Whole.DeclStateRank.walk.eq_1` → `_private.Panini.Whole.DeclStateRank.0.Panini.Whole.DeclStateRank.choose` → `Panini.Whole.DeclChartCount.seek`
+- [Panini.Whole.DeclState](../Panini/Whole/DeclState.lean)  `Panini.Whole.DeclStateRank.exact` → `Panini.Whole.DeclState.Machine`
 
 ## [DeclStops](../Panini/Whole/DeclStops.lean)
 
