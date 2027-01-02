@@ -1,6 +1,6 @@
 # Connections between models
 
-5240 theorems link 1056 modules, including 200 numbered modules. The list has 6274 checked pairs of dependencies, counting each theorem separately.
+5252 theorems link 1062 modules, including 200 numbered modules. The list has 6289 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21227,6 +21227,95 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.DebtStem.sound_complete` → `Panini.Whole.DebtStem.Input` → `Panini.Whole.DebtStem.Input.mk` → `Panini.Certified.ConsonantChoice.Ending`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.DebtStem.sound_complete` → `Panini.Whole.Nominal.History`
+
+## [DeclBefore](../Panini/Whole/DeclBefore.lean)
+
+**`run_iff`**  Use the attached number and the resolved tail with the internal nasal scan, preserving all final consonants.
+
+- [Panini.Whole.PrePause](../Panini/Whole/PrePause.lean)  `Panini.Whole.DeclBefore.run_iff` → `Panini.Whole.PrefixHistory`
+- [Panini.Whole.Surface](../Panini/Whole/Surface.lean)  `Panini.Whole.DeclBefore.run_iff` → `Panini.Whole.Nominal.scan`
+
+**`licensed`**  Reachable same-word sources govern internal ṇ while the final dental of masculine accusative plural survives.
+
+- [Panini.Certified.ClusterChanges](../Panini/Certified/ClusterChanges.lean)  `Panini.Whole.DeclBefore.licensed` → `Panini.Whole.DeclBefore.Spells` → `Panini.Whole.DeclBefore.Permitted` → `Panini.Whole.DeclBefore.turn` → `Panini.Certified.ClusterChanges.Letter`
+- [Panini.Certified.SoundRestrictions](../Panini/Certified/SoundRestrictions.lean)  `Panini.Whole.DeclBefore.licensed` → `Panini.Whole.DeclBefore.Spells` → `Panini.Whole.DeclBefore.Permitted` → `Panini.Whole.DeclBefore.turn` → `Panini.Certified.SoundRestrictions.EdgeCheck.mk`
+
+**`licensed`**  A trigger must reach the n of the ending actually chosen by the affix and conflict passes.
+
+- [Panini.Certified.ClusterChanges](../Panini/Certified/ClusterChanges.lean)  `Panini.Whole.DeclBefore.licensed` → `Panini.Whole.DeclBefore.Spells` → `Panini.Whole.DeclBefore.Permitted` → `Panini.Whole.DeclBefore.turn` → `Panini.Certified.ClusterChanges.Letter`
+- [Panini.Whole.PrePause](../Panini/Whole/PrePause.lean)  `Panini.Whole.DeclBefore.licensed` → `Panini.Whole.DeclBefore.run` → `Panini.Whole.PrefixHistory`
+
+## [DeclContact](../Panini/Whole/DeclContact.lean)
+
+**`history`**  The internal and final treatments must be licensed in one and the same nominal derivation.
+
+- [Panini.Whole.DeclBefore](../Panini/Whole/DeclBefore.lean)  `Panini.Whole.DeclContact.history` → `Panini.Whole.DeclBefore.Spells`
+- [Panini.Whole.DeclStops](../Panini/Whole/DeclStops.lean)  `Panini.Whole.DeclContact.history` → `Panini.Whole.DeclContact.join` → `Panini.Whole.DeclStops.run`
+
+**`outputs`**  Derive the actual affix and right context before checking the entire list, including all permitted alternatives.
+
+- [Panini.Whole.DeclBefore](../Panini/Whole/DeclBefore.lean)  `Panini.Whole.DeclContact.outputs` → `Panini.Whole.DeclBefore.ending`
+- [Panini.Whole.FordAdverb](../Panini/Whole/FordAdverb.lean)  `Panini.Whole.DeclContact.outputs` → `Panini.Whole.FordAdverb.Request`
+
+**`derive_iff`**  Case selection and the pre-pause nominal history must agree on the same number in every emitted pair.
+
+- [Panini.Whole.Construction](../Panini/Whole/Construction.lean)  `Panini.Whole.DeclContact.derive_iff` → `Panini.Whole.Construction`
+- [Panini.Whole.DeclBefore](../Panini/Whole/DeclBefore.lean)  `Panini.Whole.DeclContact.derive_iff` → `Panini.Whole.DeclContact.exact` → `Panini.Whole.DeclBefore.Spells`
+
+## [DeclParse](../Panini/Whole/DeclParse.lean)
+
+**`probe_iff`**  Exact cancellation of the adverb remainder leaves every possible joint span for the validated body.
+
+- [Panini.Whole.DeclCode](../Panini/Whole/DeclCode.lean)  `Panini.Whole.DeclParse.probe_iff` → `Panini.Whole.DeclCode.core`
+- [Panini.Whole.VowelWritten](../Panini/Whole/VowelWritten.lean)  `Panini.Whole.DeclParse.probe_iff` → `Panini.Whole.VowelWritten.strip`
+
+**`exact`**  Recover the complete unsegmented spelling across both adverbs and every gender, case and number without a stem dictionary.
+
+- [Panini.Whole.DeclCode](../Panini/Whole/DeclCode.lean)  `Panini.Whole.DeclParse.exact` → `Panini.Whole.DeclCode.forms`
+- [Panini.Whole.VowelWritten](../Panini/Whole/VowelWritten.lean)  `Panini.Whole.DeclParse.exact` → `Panini.Whole.DeclParse.probe` → `Panini.Whole.VowelWritten.strip`
+
+## [DeclReading](../Panini/Whole/DeclReading.lean)
+
+**`inverse`**  Recover every admissible gender and cell, without supplying a headword, adverb or population.
+
+- [Panini.Whole.DeclContact](../Panini/Whole/DeclContact.lean)  `Panini.Whole.DeclReading.inverse` → `Panini.Whole.DeclContact.exact`
+- [Panini.Whole.DeclParse](../Panini/Whole/DeclParse.lean)  `Panini.Whole.DeclReading.inverse` → `Panini.Whole.DeclParse.Reading`
+
+**`fixed`**  Replacing pause with the adverb removes exactly the readings with another grammatical number for a known headword and gender.
+
+- [Panini.Whole.DeclContact](../Panini/Whole/DeclContact.lean)  `Panini.Whole.DeclReading.fixed` → `Panini.Whole.DeclReading.Realizes` → `Panini.Whole.DeclContact.run`
+- [Panini.Whole.DeclFixed](../Panini/Whole/DeclFixed.lean)  `Panini.Whole.DeclReading.fixed` → `Panini.Whole.DeclFixed.equivalence`
+
+## [DeclSibilant](../Panini/Whole/DeclSibilant.lean)
+
+**`exact`**  A tagged final s reaches u only after short a before the actual adverb onset.
+
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.DeclSibilant.exact` → `Panini.Whole.DeclSibilant.contact_eq` → `Panini.Whole.DeclSibilant.absorbed` → `Panini.Certified.Hiatus.Tone`
+- [Panini.Certified.Pause](../Panini/Certified/Pause.lean)  `Panini.Whole.DeclSibilant.exact` → `Panini.Whole.DeclSibilant.contact` → `Panini.Whole.DeclSibilant.tag` → `Panini.Certified.Pause.RuQuery.mk`
+
+**`exact`**  Priority for u suppresses y after short a, while after ā the y readings yield two spellings.
+
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.DeclSibilant.exact` → `Panini.Whole.DeclSibilant.contact_eq` → `Panini.Whole.DeclSibilant.absorbed` → `Panini.Certified.Hiatus.Tone`
+- [Panini.Certified.Sibilants](../Panini/Certified/Sibilants.lean)  `Panini.Whole.DeclSibilant.exact` → `Panini.Whole.DeclSibilant.contact` → `Panini.Whole.DeclSibilant.choose` → `Panini.Whole.DeclSibilant.yTest` → `Panini.Certified.Sibilants.Contact`
+
+**`exact`**  Guṇa and pūrvarūpa remove the initial a and preserve the separate adverb tails.
+
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.DeclSibilant.exact` → `Panini.Whole.DeclSibilant.contact` → `Panini.Whole.DeclSibilant.afterU` → `Panini.Whole.Ru.vowels` → `Panini.Whole.Ru.defaultO` → `Panini.Certified.Sandhi.endEng`
+- [Panini.Whole.VowelAdverb](../Panini/Whole/VowelAdverb.lean)  `Panini.Whole.DeclSibilant.exact` → `Panini.Whole.DeclSibilant.contact` → `Panini.Whole.DeclSibilant.afterU` → `Panini.Whole.VowelAdverb.next`
+
+## [DeclStops](../Panini/Whole/DeclStops.lean)
+
+**`fromM_a`**  Only a root ending at m creates n eligible for copying before a.
+
+- [Panini.Certified.ConsonantChoice](../Panini/Certified/ConsonantChoice.lean)  `Panini.Whole.DeclStops.fromM_a` → `Panini.Certified.ConsonantChoice.Contact`
+- [Panini.Certified.Sibilants](../Panini/Certified/Sibilants.lean)  `Panini.Whole.DeclStops.fromM_a` → `Panini.Certified.Sibilants.Hal`
+
+## [DeclVowel](../Panini/Whole/DeclVowel.lean)
+
+**`table_iff`**  The suffix table with an arbitrary restored body gives exactly the full-word spellings licensed at contact.
+
+- [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.DeclVowel.table_iff` → `Panini.Whole.VowelEdge.Allows`
+- [Panini.Whole.VowelWritten](../Panini/Whole/VowelWritten.lean)  `Panini.Whole.DeclVowel.table_iff` → `Panini.Whole.VowelWritten.append`
 
 ## [DefaultAn](../Panini/Whole/DefaultAn.lean)
 

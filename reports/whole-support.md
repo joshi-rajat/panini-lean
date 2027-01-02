@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,261 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,276 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -28,7 +28,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 | Quarter | Reached | Entries | Share | Outside | Most in one theorem | Example |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 1.1 | 75 | 75 | 100.00% | 0 | 13 | [`DivEdge.alternatives`](../Panini/Whole/DivEdge.lean) |
+| 1.1 | 75 | 75 | 100.00% | 0 | 13 | [`DeclContact.derive_iff`](../Panini/Whole/DeclContact.lean) |
 | 1.2 | 73 | 73 | 100.00% | 0 | 18 | [`RetentionWindow.grade_iff`](../Panini/Whole/RetentionWindow.lean) |
 | 1.3 | 93 | 93 | 100.00% | 0 | 33 | [`VerbVoiceSelection.simple_iff`](../Panini/Whole/VerbVoiceSelection.lean) |
 | 1.4 | 110 | 110 | 100.00% | 0 | 50 | [`Agenda.exchange`](../Panini/Whole/AgendaSentence.lean) |
@@ -46,9 +46,9 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 4.4 | 144 | 144 | 100.00% | 0 | 41 | [`SpecialWork.complete`](../Panini/Whole/SpecialWork.lean) |
 | 5.1 | 136 | 136 | 100.00% | 0 | 23 | [`DistanceFee.complete`](../Panini/Whole/DistanceFee.lean) |
 | 5.2 | 140 | 140 | 100.00% | 0 | 21 | [`Appetite.complete`](../Panini/Whole/Appetite.lean) |
-| 5.3 | 119 | 119 | 100.00% | 0 | 22 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) |
+| 5.3 | 119 | 119 | 100.00% | 0 | 22 | [`DeclContact.derive_iff`](../Panini/Whole/DeclContact.lean) |
 | 5.4 | 160 | 160 | 100.00% | 0 | 34 | [`Samasanta.derivation`](../Panini/Whole/EndingJoint.lean) |
-| 6.1 | 223 | 223 | 100.00% | 0 | 21 | [`FordAdverb.run_iff`](../Panini/Whole/FordAdverb.lean) |
+| 6.1 | 223 | 223 | 100.00% | 0 | 21 | [`DeclContact.derive_iff`](../Panini/Whole/DeclContact.lean) |
 | 6.2 | 199 | 199 | 100.00% | 0 | 23 | [`FirstToneChoice.exact_run`](../Panini/Whole/FirstToneChoice.lean) |
 | 6.3 | 139 | 139 | 100.00% | 0 | 35 | [`StemJoining.contact_iff`](../Panini/Whole/StemJoining.lean) |
 | 6.4 | 175 | 175 | 100.00% | 0 | 12 | [`StemElisionChoice.medial_iff`](../Panini/Whole/StemElisionChoice.lean) |
@@ -1351,6 +1351,21 @@ The table groups theorems with exactly the same set of local dependencies and li
 | A change of scene with the same printed text preserves both numbers, action, adverb and stem spelling. | [`VowelPrint.shared`](../Panini/Whole/VowelPrint.lean) | 81 |
 | Enumerate all realizable readings of a string without a supplied word break, phone segmentation, stem dictionary or event. | [`VowelReadings.exact`](../Panini/Whole/VowelReadings.lean) | 81 |
 | Each ambiguous digraph doubles the readings of a licensed clause. Two duals supply one additional independent factor of two. | [`VowelReadings.multiplicity`](../Panini/Whole/VowelReadings.lean) | 81 |
+| Derive the base, internal spelling of the tail and dual status from any masculine or neuter short-a request. | [`DeclBefore.run_iff`](../Panini/Whole/DeclBefore.lean) | 3 |
+| Match every pre-pause tail with its counted cell, a full same-word source path and the final n prohibition. | [`DeclBefore.licensed`](../Panini/Whole/DeclBefore.lean) | 5 |
+| Derive all five s endings before atra and adhunā with the two possible spellings after long ā | [`DeclSibilant.exact`](../Panini/Whole/DeclSibilant.lean) | 47 |
+| Distinguish nominal m from a root-final m which feeds nasal insertion after a short vowel. | [`DeclStops.fromM_a`](../Panini/Whole/DeclStops.lean) | 3 |
+| Before atra or adhunā keep inflectional m and long-vowel ān unchanged and require ād for āt, with no pause alternative. | [`DeclStops.exact`](../Panini/Whole/DeclStops.lean) | 6 |
+| The nine written suffixes preserve the exact order of ordinary, protected and optional hiatus outcomes before atra or adhunā. | [`DeclVowel.exact`](../Panini/Whole/DeclVowel.lean) | 21 |
+| Restoring any stem body gives exactly the spellings licensed at the full word boundary, with or without locative force. | [`DeclVowel.table_iff`](../Panini/Whole/DeclVowel.lean) | 25 |
+| Replay the nasal decision, number tag and the licensed contact on the same pre-pause tail. | [`DeclContact.history`](../Panini/Whole/DeclContact.lean) | 80 |
+| Derive the complete list of joined forms in each of 42 cells, under a supported adverb reading. | [`DeclContact.outputs`](../Panini/Whole/DeclContact.lean) | 78 |
+| Characterize all joined spellings, including rejection of malformed stems, impossible counts and unsupported adverb requests. | [`DeclContact.exact`](../Panini/Whole/DeclContact.lean) | 80 |
+| Any checked case plan can feed either adverb at every positive count without losing admitted cells. | [`DeclContact.derive_iff`](../Panini/Whole/DeclContact.lean) | 80 |
+| Recover the complete set of short-a readings of an arbitrary joined spelling in both genders. | [`DeclReading.inverse`](../Panini/Whole/DeclReading.lean) | 80 |
+| Two readings with any output in common agree on the complete ordered list of options in the short-a adverb experiment. | [`DeclReading.indistinguishable`](../Panini/Whole/DeclReading.lean) | 80 |
+| Characterize indistinguishable readings even if both stems, numbers, genders and adverb requests are unknown. | [`DeclReading.criterion`](../Panini/Whole/DeclReading.lean) | 80 |
+| Recover an entire joined paradigm by restricting the corresponding analysis at pause to one number. | [`DeclReading.fixed`](../Panini/Whole/DeclReading.lean) | 80 |
 
 ## What the numbers mean
 

@@ -3919,6 +3919,54 @@ synthetic input with 2¹⁰⁰¹ readings by counting only. A separate
 readings of 288 test strings. Several strings are deliberately
 artificial tests of the encoding.
 
+## What changes across the full short-a paradigm?
+
+Remove the restriction to nouns in *e*. Keep the two adverbs, now
+with **all seven cases and three numbers of both regular masculine
+and neuter short-*a* nouns**. Take *rāma* in the instrumental
+singular. Its suffix *ena* becomes *eṇa* after scanning the stem.
+Meeting *adhunā* then gives *rāmeṇādhunā*. The ablative singular
+ends in *āt*. Its final consonant voices before the vowel of *atra*,
+so the phrase gives *rāmādatra*. The two pause forms of *rāma*
+do not license two different forms here.
+
+The [pre-pause derivation](../Panini/Whole/DeclBefore.lean)
+passes the affix number and internal spelling to three contact
+procedures for [vowels](../Panini/Whole/DeclVowel.lean),
+[final s](../Panini/Whole/DeclSibilant.lean) and
+[other consonants](../Panini/Whole/DeclStops.lean).
+The [combined program](../Panini/Whole/DeclContact.lean)
+agrees with a [separate table](../Panini/Whole/DeclCode.lean)
+for every admitted input. Each cell has one or two spellings at this
+stage. For example, masculine nominative plural *devās* yields
+*devāyatra* and *devāatra*. This comparison stops before any further
+processing of the joined result.
+
+For either adverb, all 21 cells of one known stem yield
+[18 distinct masculine spellings or 16 neuter spellings](../Panini/Whole/DeclFixed.lean).
+Given the stem and gender, every output identifies its grammatical
+number. The possible cases are exactly those remaining after taking
+the analysis at pause and removing readings with a different number.
+This changes the list only for neuter *e*.
+
+### Can a different stem hide the number?
+
+Yes. Without a headword, *devebhyotra* can be split as *dev + ebhyo + tra*
+or *devebhy + o + tra*. The first allows a dative or ablative plural.
+The second allows a masculine nominative singular. The longer proposed
+headword *devebhya* is a **synthetic test** of the permissive spelling
+check. No lexical entry is asserted.
+
+This [shift by *ebhy*](../Panini/Whole/DeclAmbiguity.lean) is the
+only way to move the stem boundary or change number while keeping the
+same observed spelling in this experiment. In fact, two readings that
+share even one output agree on their full lists of alternatives.
+The [inverse proof](../Panini/Whole/DeclReading.lean) supplies actual
+inflection and contact derivations for every [candidate](../Panini/Whole/DeclParse.lean)
+without assuming a dictionary or an upper bound on the number of people
+or objects. The counts here distinguish stem spellings. They do not
+count the ways to divide a spelling into phones.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

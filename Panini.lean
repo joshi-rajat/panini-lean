@@ -1,3 +1,13 @@
+import Panini.Whole.DeclBefore
+import Panini.Whole.DeclCode
+import Panini.Whole.DeclFixed
+import Panini.Whole.DeclAmbiguity
+import Panini.Whole.DeclParse
+import Panini.Whole.DeclSibilant
+import Panini.Whole.DeclStops
+import Panini.Whole.DeclVowel
+import Panini.Whole.DeclContact
+import Panini.Whole.DeclReading
 import Panini.Whole.BodyCount
 import Panini.Whole.VowelWritten
 import Panini.Whole.VerbTail
