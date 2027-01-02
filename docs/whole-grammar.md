@@ -3881,6 +3881,44 @@ active present of seeing, drinking or crossing. It allows other
 participants to be silent. These are tests of form. No dictionary,
 judgment of plausibility, discourse or accent is used.
 
+### What if even the sound boundaries are missing?
+
+Run `lake env lean --run tools/Clause.lean`. The last two columns in
+the table below illustrate two independent sources of ambiguity.
+
+| Input without spaces | Ways to split the stem into phones | Roles per split |
+| --- | ---: | ---: |
+| *mitreatrapaśyati* | 1 | 1 |
+| *mitreatrapaśyataḥ* | 1 | 2 |
+| *phaletrapaśyanti* | 2 | 1 |
+| *phaleatrapaśyataḥ* | 2 | 2 |
+
+In the last row the stem body *phal* can be read as *ph a l* or
+*p h a l*. The alphabet permits both. A lexicon could exclude one.
+The two roles are a separate consequence of dual agreement. We
+count **four formal analyses** here. They need not correspond to four
+plausible meanings.
+
+The [printed reader](../Panini/Whole/VowelPrint.lean) recovers the
+verb boundary from the right. The adverb and number then fix the end
+of the stem body. It uses precomposed IAST, without spaces, accents
+or avagraha. It makes no further edit between the adverb and verb.
+In the [body alphabet](../Panini/Whole/BodyCount.lean), *ai*, *au*
+and the ten aspirated stop spellings can each be one phone or two.
+No two such pairs overlap. If a clause has any reading and its stem
+body has *d* such pairs, the exact count is **2ᵈ**, doubled when the
+noun and verb are both dual.
+
+[VowelReadings](../Panini/Whole/VowelReadings.lean) proves that
+enumeration lists every licensed analysis once and that counting
+without enumeration gives the same result. The command prints only
+the count above 64 readings. The [test](../tools/Clause.lean)
+replays each analysis through the forward grammar and checks a
+synthetic input with 2¹⁰⁰¹ readings by counting only. A separate
+[Python check](../tools/test_clauses.py) reconstructs all 1,134
+readings of 288 test strings. Several strings are deliberately
+artificial tests of the encoding.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

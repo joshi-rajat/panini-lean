@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,254 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,261 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -63,7 +63,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **82** each reach at least one local proof in every chapter. Together their paths reach **271** different entries. The largest single set among them contains **152** entries.
+Among the selected theorems, **86** each reach at least one local proof in every chapter. Together their paths reach **271** different entries. The largest single set among them contains **152** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
@@ -78,7 +78,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`Carrier.exact`](../Panini/Whole/CarrierClause.lean) | 4 | 100 | 59 | 8 | 7 | 7 | 9 | 4 | 4 | 2 |
 | [`FordCounted.exact`](../Panini/Whole/FordCounted.lean) | 4 | 100 | 16 | 7 | 15 | 7 | 9 | 7 | 5 | 34 |
 | [`Quench.exact`](../Panini/Whole/QuenchRun.lean) | 8 | 84 | 13 | 7 | 4 | 1 | 21 | 20 | 6 | 12 |
-| [`VowelScene.run_iff`](../Panini/Whole/VowelScene.lean) | 3 | 81 | 27 | 7 | 4 | 1 | 22 | 12 | 6 | 2 |
+| [`VowelScene.run_iff`](../Panini/Whole/VowelScene.lean) | 7 | 81 | 27 | 7 | 4 | 1 | 22 | 12 | 6 | 2 |
 | [`FordLanguage.closure`](../Panini/Whole/FordLanguage.lean) | 5 | 78 | 15 | 7 | 15 | 7 | 9 | 7 | 5 | 13 |
 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) | 4 | 75 | 29 | 7 | 11 | 1 | 5 | 10 | 1 | 11 |
 | [`FordJoined.exact`](../Panini/Whole/FordJoined.lean) | 3 | 75 | 15 | 7 | 15 | 7 | 9 | 7 | 5 | 10 |
@@ -1344,6 +1344,13 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Verify a shared event through the selected adverb, case, agreement and joined noun. | [`VowelScene.run_iff`](../Panini/Whole/VowelScene.lean) | 81 |
 | Recover all phrase readings without a supplied adverb, stem dictionary, noun boundary or verb analysis. | [`VowelScene.inverse`](../Panini/Whole/VowelScene.lean) | 81 |
 | Without any supplied adverb request, a second scene can change only the role, and requires two duals. | [`VowelScene.unique`](../Panini/Whole/VowelScene.lean) | 81 |
+| A known vowel continuation determines the count and unsegmented IAST body of every licensed neuter e reading | [`VowelWritten.read_iff`](../Panini/Whole/VowelWritten.lean) | 30 |
+| Recover the full preceding text and final event and number from any concatenation with a generated present. | [`VerbTail.run_iff`](../Panini/Whole/VerbTail.lean) | 23 |
+| Replace the actual final s of an unsegmented dual through ru and check exact recovery of the preceding text. | [`VerbTail.dual_at_pause`](../Panini/Whole/VerbTail.lean) | 2 |
+| Decide exact scene compatibility at every word and phone division of a printed clause. | [`VowelPrint.inverse`](../Panini/Whole/VowelPrint.lean) | 81 |
+| A change of scene with the same printed text preserves both numbers, action, adverb and stem spelling. | [`VowelPrint.shared`](../Panini/Whole/VowelPrint.lean) | 81 |
+| Enumerate all realizable readings of a string without a supplied word break, phone segmentation, stem dictionary or event. | [`VowelReadings.exact`](../Panini/Whole/VowelReadings.lean) | 81 |
+| Each ambiguous digraph doubles the readings of a licensed clause. Two duals supply one additional independent factor of two. | [`VowelReadings.multiplicity`](../Panini/Whole/VowelReadings.lean) | 81 |
 
 ## What the numbers mean
 

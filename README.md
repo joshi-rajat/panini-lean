@@ -116,6 +116,18 @@ A [second checker](Panini/Whole/Replay.lean) takes a proposed noun history
 and verifies its intermediate decisions directly.
 [See a worked example, the exact scope and the remaining gaps](docs/whole-grammar.md).
 
+### Who is doing the seeing?
+
+In *mitre atra paśyataḥ*, the two friends could be seeing someone or
+someone could be seeing them. Change the last word to *paśyati*.
+The verb now has a singular subject. In this experiment the two friends
+can only be the ones seen.
+
+Try `lake env lean --run tools/Clause.lean -- mitreatrapaśyataḥ`.
+The [reader](docs/whole-grammar.md#can-we-tell-who-sees-whom) takes
+the whole string without spaces. Lean checks both that every reading
+can be generated and that the reader misses none in this small grammar.
+
 ### Does it matter which two vowels meet first?
 
 Try *i + i + a*. Starting on the left gives *y a* or *i a*.

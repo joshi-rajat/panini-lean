@@ -2527,6 +2527,20 @@ ROOTS = (
      "1.1.11 2.3.2 2.3.36 3.2.123 4.1.2 5.3.5 5.3.10 5.3.17 6.1.109 7.3.78 8.3.15"),
     ("VowelScene.unique", "Without any supplied adverb request, a second scene can change only the role, and requires two duals.",
      "1.1.11 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.3.15"),
+    ("VowelWritten.read_iff", "A known vowel continuation determines the count and unsegmented IAST body of every licensed neuter e reading",
+     "1.1.11 6.1.78 6.1.109 6.1.125"),
+    ("VerbTail.run_iff", "Recover the full preceding text and final event and number from any concatenation with a generated present.",
+     "3.1.68 3.2.123 7.3.78 7.3.84 8.2.66 8.3.15"),
+    ("VerbTail.dual_at_pause", "Replace the actual final s of an unsegmented dual through ru and check exact recovery of the preceding text.",
+     "8.2.66 8.3.15"),
+    ("VowelPrint.inverse", "Decide exact scene compatibility at every word and phone division of a printed clause.",
+     "1.1.11 2.3.2 2.3.36 3.2.123 4.1.2 5.3.5 5.3.10 5.3.17 6.1.109 7.3.78 8.3.15"),
+    ("VowelPrint.shared", "A change of scene with the same printed text preserves both numbers, action, adverb and stem spelling.",
+     "1.1.11 2.3.2 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.3.15"),
+    ("VowelReadings.exact", "Enumerate all realizable readings of a string without a supplied word break, phone segmentation, stem dictionary or event.",
+     "1.1.11 2.3.2 2.3.36 3.2.123 4.1.2 5.3.5 5.3.10 5.3.17 6.1.109 7.3.78 8.3.15"),
+    ("VowelReadings.multiplicity", "Each ambiguous digraph doubles the readings of a licensed clause. Two duals supply one additional independent factor of two.",
+     "1.1.11 2.3.2 2.3.36 3.2.123 4.1.2 5.3.5 5.3.10 5.3.17 6.1.109 7.3.78 8.3.15"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

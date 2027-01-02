@@ -1,3 +1,8 @@
+import Panini.Whole.BodyCount
+import Panini.Whole.VowelWritten
+import Panini.Whole.VerbTail
+import Panini.Whole.VowelPrint
+import Panini.Whole.VowelReadings
 import Panini.Whole.VowelCase
 import Panini.Whole.VowelTail
 import Panini.Whole.VowelVerb

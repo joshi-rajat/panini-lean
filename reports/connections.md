@@ -1,6 +1,6 @@
 # Connections between models
 
-5233 theorems link 1052 modules, including 200 numbered modules. The list has 6267 checked pairs of dependencies, counting each theorem separately.
+5240 theorems link 1056 modules, including 200 numbered modules. The list has 6274 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -19536,6 +19536,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.AttestedLimits](../Panini/Certified/AttestedLimits.lean)  `Panini.Whole.BodyCase.run_iff` → `Panini.Whole.BodyCase.Members.right` → `Panini.Certified.AttestedLimits.Use`
 - [Panini.Whole.RuGrammar](../Panini/Whole/RuGrammar.lean)  `Panini.Whole.BodyCase.run_iff` → `Panini.Whole.BodyCase.finish` → `Panini.Whole.Ru.grammar`
 
+## [BodyCount](../Panini/Whole/BodyCount.lean)
+
+**`mem_bodies`**  All and only the segmented bodies with this unsegmented spelling are recovered.
+
+- [Panini.Grammar.Phonemes](../Panini/Grammar/Phonemes.lean)  `Panini.Whole.BodyCount.mem_bodies` → `Panini.Grammar.Phonemes.mem_readIAST`
+- [Panini.Whole.VowelDual](../Panini/Whole/VowelDual.lean)  `Panini.Whole.BodyCount.mem_bodies` → `Panini.Whole.VowelDual.Body`
+
+**`length`**  The disjoint digraphs each double the number of segmented bodies when all characters are known.
+
+- [Panini.Grammar.Phonemes](../Panini/Grammar/Phonemes.lean)  `Panini.Whole.BodyCount.length` → `Panini.Grammar.Phonemes.readIAST`
+- [Panini.Whole.VowelTail](../Panini/Whole/VowelTail.lean)  `Panini.Whole.BodyCount.length` → `Panini.Whole.BodyCount.toBody` → `Panini.Whole.VowelTail.unphone`
+
 ## [BodyEnd](../Panini/Whole/BodyEnd.lean)
 
 **`replay`**  Use the actual edited member to select the internal a contraction or u to v change, allowing retained dhanus only on the naming branch.
@@ -32503,6 +32515,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.ClusterChanges](../Panini/Certified/ClusterChanges.lean)  `Panini.Whole.VerbN.checked` → `Panini.Whole.VerbN.allowed` → `Panini.Certified.ClusterChanges.hanChoice`
 - [Panini.Certified.Particles](../Panini/Certified/Particles.lean)  `Panini.Whole.VerbN.checked` → `Panini.Whole.VerbN.Domain` → `Panini.Certified.Particles.Reference`
 
+## [VerbTail](../Panini/Whole/VerbTail.lean)
+
+**`run_iff`**  A single unsegmented string yields the same finite event and controller number as the licensed present at pause.
+
+- [Panini.Whole.SightSentence](../Panini/Whole/SightSentence.lean)  `Panini.Whole.VerbTail.run_iff` → `Panini.Whole.VerbTail.run_iff._proof_2` → `Panini.Whole.VerbTail.parsed` → `Panini.Whole.Sight.finite`
+- [Panini.Whole.VowelVerb](../Panini/Whole/VowelVerb.lean)  `Panini.Whole.VerbTail.run_iff` → `Panini.Whole.VowelVerb.parse`
+
+**`dual_at_pause`**  The two certified pause steps on the complete string yield exactly the dual found by the suffix reader.
+
+- [Panini.Certified.Pause](../Panini/Certified/Pause.lean)  `Panini.Whole.VerbTail.dual_at_pause` → `Panini.Certified.Pause.Environment`
+- [Panini.Whole.SightSentence](../Panini/Whole/SightSentence.lean)  `Panini.Whole.VerbTail.dual_at_pause` → `Panini.Whole.Sight.finite`
+
 ## [VerbVoiceSelection](../Panini/Whole/VerbVoiceSelection.lean)
 
 **`simple_iff`**  Joint speech and the anu construction share one event and its objects with the independent middle grounds before the residual active test.
@@ -32898,12 +32922,26 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.VowelChain](../Panini/Whole/VowelChain.lean)  `Panini.Whole.VowelOrders.language` → `Panini.Whole.VowelChain.Finished`
 - [Panini.Whole.VowelReader](../Panini/Whole/VowelReader.lean)  `Panini.Whole.VowelOrders.language` → `Panini.Whole.VowelChain.rules` → `Panini.Whole.VowelChain.Step` → `Panini.Whole.VowelChain.License` → `Panini.Whole.VowelReader.request`
 
+## [VowelPrint](../Panini/Whole/VowelPrint.lean)
+
+**`inverse`**  Recover the event, numbers, adverb and stem text from one unsegmented string and test an arbitrary proposed phone sequence and role.
+
+- [Panini.Whole.VowelScene](../Panini/Whole/VowelScene.lean)  `Panini.Whole.VowelPrint.inverse` → `Panini.Whole.VowelScene.Possible`
+- [Panini.Whole.VowelWritten](../Panini/Whole/VowelWritten.lean)  `Panini.Whole.VowelPrint.inverse` → `Panini.Whole.VowelWritten.read`
+
 ## [VowelReader](../Panini/Whole/VowelReader.lean)
 
 **`inverse`**  Recover the possible original vowels while accounting for all licensed shortening options.
 
 - [Panini.Whole.VowelEdge](../Panini/Whole/VowelEdge.lean)  `Panini.Whole.VowelReader.inverse` → `Panini.Whole.VowelEdge.Allows`
 - [Panini.Whole.VowelShort](../Panini/Whole/VowelShort.lean)  `Panini.Whole.VowelReader.inverse` → `Panini.Whole.VowelEdge.Allows` → `Panini.Whole.VowelShort.Ground`
+
+## [VowelReadings](../Panini/Whole/VowelReadings.lean)
+
+**`exact`**  The segmentations of the stem and role choices are the only remaining unknowns after reading the right edge.
+
+- [Panini.Whole.BodyCount](../Panini/Whole/BodyCount.lean)  `Panini.Whole.VowelReadings.exact` → `Panini.Whole.VowelReadings.listen` → `Panini.Whole.VowelReadings.candidates` → `Panini.Whole.BodyCount.bodies`
+- [Panini.Whole.VowelPrint](../Panini/Whole/VowelPrint.lean)  `Panini.Whole.VowelReadings.exact` → `Panini.Whole.VowelPrint.Key`
 
 ## [VowelSafety](../Panini/Whole/VowelSafety.lean)
 
@@ -32986,6 +33024,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Pause](../Panini/Certified/Pause.lean)  `Panini.Whole.VowelVerb.run_iff` → `Panini.Whole.VowelVerb.spoken_iff` → `Panini.Whole.VowelVerb.at_pause` → `_private.Panini.Whole.VowelVerb.0.Panini.Whole.VowelVerb.dual_end` → `Panini.Certified.Pause.Environment`
 - [Panini.Whole.SightSentence](../Panini/Whole/SightSentence.lean)  `Panini.Whole.VowelVerb.run_iff` → `Panini.Whole.VowelVerb.spoken_iff` → `Panini.Whole.VowelVerb.at_pause` → `Panini.Whole.Sight.ending`
+
+## [VowelWritten](../Panini/Whole/VowelWritten.lean)
+
+**`read_iff`**  Recover the written body and count from rendered oral derivations before checking the ordinary nominal base.
+
+- [Panini.Whole.VowelDual](../Panini/Whole/VowelDual.lean)  `Panini.Whole.VowelWritten.read_iff` → `Panini.Whole.VowelDual.Body`
+- [Panini.Whole.VowelTail](../Panini/Whole/VowelTail.lean)  `Panini.Whole.VowelWritten.read_iff` → `Panini.Whole.VowelWritten.render` → `Panini.Whole.VowelTail.extract`
 
 ## [VrddhiStem](../Panini/Whole/VrddhiStem.lean)
 
