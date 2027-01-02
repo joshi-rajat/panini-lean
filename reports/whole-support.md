@@ -22,6 +22,15 @@ Count each sūtra number once, even if several results use it. These percentages
 
 Every local proof has at least one path. The [gap table](whole-gaps.csv) contains just its header. The next question is how much of that support occurs together in a single result.
 
+## How many selected theorems are needed together?
+
+The minimum is exactly **565** to reach all 3,983 local proofs in the current paths. This number depends on the list of selected theorems.
+
+* The [cover](whole-cover.csv) lists 565 theorems whose paths together reach every one of these proofs.
+* The same file lists 565 witness sūtras. No theorem among **all 1,377 selected theorems** reaches two of those witnesses. Any cover therefore needs at least 565 theorems.
+
+The Python audit checks both lists against the Lean dependency graph. A new theorem connecting previously separate results could change the minimum.
+
 ## How much of a quarter does one theorem reach?
 
 Each chapter has four quarters (*pādas*). Compare the union of all selected paths with the largest count achieved by any one theorem in that quarter. The final column links one such theorem. Even a full row leaves questions about which branches run together and whether their assumptions hold.

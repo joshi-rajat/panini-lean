@@ -2,6 +2,7 @@
 import unittest
 
 from whole_support import quarter_counts, unselected_paths, require_full_support
+from whole_support import cover_bounds, check_bounds
 from whole_support import audit, witnesses, chapter_counts, milestones, spanning_groups, outside_paths
 
 
@@ -52,6 +53,29 @@ class Support(unittest.TestCase):
         self.assertEqual(spanning_groups(refs, inputs), {
             frozenset(refs): ["c", "d"], frozenset(refs[1:]): ["e"]})
         self.assertEqual(spanning_groups([], {"none": ("empty", [])}), {})
+
+    def test_matching_cover_and_witnesses(self):
+        graph = {"b": {"2", "3"}, "a": {"1", "2"}, "c": {"2", "3"}}
+        upper, lower = cover_bounds(graph)
+        self.assertEqual((upper, lower), (["a", "b"], ["1", "3"]))
+        check_bounds(graph, {"1", "2", "3"}, upper, lower)
+
+    def test_a_triangle_has_an_unresolved_gap(self):
+        graph = {"a": {"1", "2"}, "b": {"2", "3"}, "c": {"1", "3"}}
+        upper, lower = cover_bounds(graph)
+        self.assertEqual((len(upper), len(lower)), (2, 1))
+        check_bounds(graph, {"1", "2", "3"}, upper, lower)
+        # Even the unchosen theorem must pass the lower bound check.
+        with self.assertRaisesRegex(ValueError, "c reaches two"):
+            check_bounds(graph, {"1", "2", "3"}, ["a", "b"], ["1", "3"])
+
+    def test_faulty_cover_and_witness_lists(self):
+        graph = {"a": {"1"}, "b": {"2"}}
+        for picks, refs in [(["a"], ["1"]), (["a", "a", "b"], ["1"]),
+                            (["a", "c"], ["1"]), (["a", "b"], ["1", "1"]),
+                            (["a", "b"], ["3"])]:
+            with self.subTest(picks=picks, refs=refs), self.assertRaises(ValueError):
+                check_bounds(graph, {"1", "2"}, picks, refs)
 
     def test_milestones_require_reaching_the_actual_threshold(self):
         rows = list(milestones(3983, 437))

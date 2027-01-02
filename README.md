@@ -86,6 +86,11 @@ compare the [combined and single-theorem counts](reports/whole-support.md)
 or try the [river-crossing example](docs/connected-readings.md).
 There is no measured percentage for the correctness of the entire grammar.
 
+How many separate theorems does that coverage depend on? The
+[minimum cover](reports/whole-support.md#how-many-selected-theorems-are-needed-together)
+gives two checkable lists. One shows which theorems suffice. The
+other shows why choosing fewer from the current list cannot work.
+
 For each of the [32 quarters](reports/whole-support.md#how-much-of-a-quarter-does-one-theorem-reach),
 you can compare the combined count with the largest set of references
 in a single theorem. The [gap table](reports/whole-gaps.csv)
