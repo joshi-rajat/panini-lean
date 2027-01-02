@@ -4403,6 +4403,46 @@ learned from the output. They carry no attribution to grammatical schools.
 The experiment excludes co-designations, special promotions and vetoes,
 and changes to the evidence while resolving conflicts.
 
+## What if only the winning objects can support a location?
+
+The preceding experiment used every proposed object as a possible bearer
+of the action. A stricter reading allows an object to support a location
+only if the object designation wins. Now two choices can depend on one
+another. The actor, other principals, goal ranks and support edges stay
+fixed, including facts about participants who are never mentioned.
+
+[DeclFeedback](../Panini/Whole/DeclFeedback.lean) proves that the catalog
+order gives **exactly the same readings** under both interpretations,
+on every event in this model. Both object rules beat both other rules.
+Every object candidate therefore stays an object, so no location loses
+its evidence.
+
+[DeclCycle](../Panini/Whole/DeclCycle.lean) gives the complete comparison
+for the 24 orders. The counts below are disjoint.
+
+| Orders | Priority condition | Result under the stricter reading |
+| ---: | --- | --- |
+| 4 | D and U both precede I and L | Always agrees with the candidate calculation |
+| 4 | Both precede L, but at least one follows I | Always has a unique solution, which can differ |
+| 16 | At least one of D and U follows L | Some graphs have no consistent assignment |
+
+For the middle four, a participant can lose the object role to the
+instrument. A second participant then loses the only evidence for a
+location. One edge is enough. For the last sixteen, take three controlled
+participants that all qualify for the same type of object. A supports B,
+B supports C, and C supports A. Each becomes an object exactly when
+its predecessor does not. Alternating yes and no around this triangle
+cannot work. These are mathematical tests of the admitted event graphs.
+The triangle makes no claim about attested Sanskrit.
+
+For the eight orders that always have a solution,
+[DeclSettle](../Panini/Whole/DeclSettle.lean) lets us reconsider one
+participant at a time. Start from any guesses. Visit every participant
+once or more, then do that again in any order. The first pass settles
+the objects. The second settles every remaining role. Extra visits
+cannot change the answers. Even in the catalog order a location
+visited before its supporting object can need the second pass.
+
 ## Open obligations
 
 * Give independent conditions on lexical entries, meaning, inherited

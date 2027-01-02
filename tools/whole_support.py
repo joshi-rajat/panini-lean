@@ -2695,6 +2695,10 @@ ROOTS = (
      "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
     ("DeclPrune.generate", "Resolving roles before lexical expansion produces exactly the ranked reader's analyses on every valid schedule.",
      "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclFeedback.exact", "With the catalog priority, allowing only winning objects to mediate location gives the same indexed analyses even for cyclic event graphs.",
+     "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
+    ("DeclSettle.exact", "Two complete passes in arbitrary orders settle the event roles for every reading of the clause under the catalog priority.",
+     "1.4.1 1.4.2 1.4.42 1.4.45 1.4.49 1.4.50 1.4.54 2.3.1 2.3.2 2.3.36 3.2.123 4.1.2 5.3.10 5.3.17 6.1.109 7.3.78 8.2.39 8.2.66 8.4.37"),
 )
 
 SKIP = {"Panini.CertificateIndex", "Panini.LocalCoverage", "Panini.Inventory"}

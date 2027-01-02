@@ -1,3 +1,6 @@
+import Panini.Whole.DeclSettle
+import Panini.Whole.DeclFeedback
+import Panini.Whole.DeclCycle
 import Panini.Whole.DeclPrune
 import Panini.Whole.DeclOne
 import Panini.Whole.DeclQuestions

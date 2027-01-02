@@ -1,6 +1,6 @@
 # Connections between models
 
-5328 theorems link 1118 modules, including 200 numbered modules. The list has 6366 checked pairs of dependencies, counting each theorem separately.
+5331 theorems link 1120 modules, including 200 numbered modules. The list has 6369 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -21307,6 +21307,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.Construction](../Panini/Whole/Construction.lean)  `Panini.Whole.DeclContact.derive_iff` → `Panini.Whole.Construction`
 - [Panini.Whole.DeclBefore](../Panini/Whole/DeclBefore.lean)  `Panini.Whole.DeclContact.derive_iff` → `Panini.Whole.DeclContact.exact` → `Panini.Whole.DeclBefore.Spells`
 
+## [DeclCycle](../Panini/Whole/DeclCycle.lean)
+
+**`agreement`**  Exactly the orders with both object grants first preserve the initial outcomes on every event graph.
+
+- [Panini.Whole.DeclFeedback](../Panini/Whole/DeclFeedback.lean)  `Panini.Whole.DeclCycle.agreement` → `Panini.Whole.DeclFeedback.Fixed`
+- [Panini.Whole.DeclOrders](../Panini/Whole/DeclOrders.lean)  `Panini.Whole.DeclCycle.agreement` → `Panini.Whole.DeclOrders.Rank`
+
 ## [DeclEcho](../Panini/Whole/DeclEcho.lean)
 
 **`ambiguity`**  Repeated e gives exactly twice a power of three distinct recovered argument lists with any recognized adverb and finite word.
@@ -21339,6 +21346,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclChartCount](../Panini/Whole/DeclChartCount.lean)  `Panini.Whole.DeclFast.gets` → `Panini.Whole.DeclFast.at_index` → `Panini.Whole.DeclChartCount.unrank`
 - [Panini.Whole.DeclInverse](../Panini/Whole/DeclInverse.lean)  `Panini.Whole.DeclFast.gets` → `Panini.Whole.DeclInverse.Realizes`
+
+## [DeclFeedback](../Panini/Whole/DeclFeedback.lean)
+
+**`exact`**  The indexed reader implements the simultaneous winning-object interpretation under catalog priority.
+
+- [Panini.Whole.DeclProfile](../Panini/Whole/DeclProfile.lean)  `Panini.Whole.DeclFeedback.exact` → `Panini.Whole.DeclProfile.profile`
+- [Panini.Whole.DeclResolve](../Panini/Whole/DeclResolve.lean)  `Panini.Whole.DeclFeedback.exact` → `Panini.Whole.DeclResolve.Resolved`
 
 ## [DeclFollow](../Panini/Whole/DeclFollow.lean)
 
@@ -21699,6 +21713,13 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Whole.DeclRoster](../Panini/Whole/DeclRoster.lean)  `Panini.Whole.DeclRosterRank.at_index` → `Panini.Whole.DeclRoster.Analysis`
 - [Panini.Whole.DeclStateRank](../Panini/Whole/DeclStateRank.lean)  `Panini.Whole.DeclRosterRank.at_index` → `_private.Panini.Whole.DeclRosterRank.0.Panini.Whole.DeclRosterRank.block_eq` → `Panini.Whole.DeclStateRank.exact`
+
+## [DeclSettle](../Panini/Whole/DeclSettle.lean)
+
+**`exact`**  The sequential updates select exactly the analyses accepted by the ranked reader after two complete passes in either order.
+
+- [Panini.Whole.DeclCycle](../Panini/Whole/DeclCycle.lean)  `Panini.Whole.DeclSettle.exact` → `Panini.Whole.DeclSettle.standard` → `Panini.Whole.DeclCycle.finalRole`
+- [Panini.Whole.DeclResolve](../Panini/Whole/DeclResolve.lean)  `Panini.Whole.DeclSettle.exact` → `Panini.Whole.DeclResolve.Resolved`
 
 ## [DeclShared](../Panini/Whole/DeclShared.lean)
 
