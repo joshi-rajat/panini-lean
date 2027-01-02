@@ -31212,7 +31212,7 @@ Kāśikā general rule before restrictions. Equal initial sounds count as unchan
 
 **Inputs** — Complete flanks, copy, initial before liṭ changes and effective markers.
 
-**Review** — Both complete flanks must be single consonants, short a is required, and comparison to the pre-liṭ initial allows independent changes in nam and sah. The output combines copy loss and e.
+**Review** — The single consonants flanking short a now include ṇ, giving reṇ- with copy loss and e. A liṭ-induced initial change blocks contraction in cakaṇatuḥ. Independent changes in nam and sah still allow it.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/6/04/) · [Lean proof of `exactPerfect`](../Panini/Certified/StemEndings.lean)
 
@@ -31222,7 +31222,7 @@ Kāśikā seṭ thal extension in liṭ.
 
 **Inputs** — Perfect stem and thal and iṭ history.
 
-**Review** — The same contraction is extended to thal with iṭ, independently of the k and ṅ classes.
+**Review** — Seṭ thal inherits both single-consonant tests, now including ṇ, and the unchanged initial. It requires iṭ independently of k and ṅ. The changed initial still blocks contraction in cakaṇitha.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/6/04/) · [Lean proof of `exactAugmented`](../Panini/Certified/StemEndings.lean)
 
@@ -31272,7 +31272,7 @@ Kāśikā inhibition of 120–121 only, including a derived in ar and av, before
 
 **Inputs** — Lexical root and guṇa provenance distinct from current sound, reduplicant and ending.
 
-**Review** — The ordinary route is barred for śas, dad, initial v and a from guṇa. Separate grants for tar and jar are left available.
+**Review** — The ordinary veto reaches single-consonant flanks including ṇ. It retains the copy and vowel for śas, dad, v-initial roots and a from guṇa in either environment. The special grants for tar and jar remain independent.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/6/04/) · [Lean proof of `exactInhibition`](../Panini/Certified/StemEndings.lean)
 
@@ -31512,7 +31512,7 @@ Kāśikā and Bālamanoramā. The following affix need not be taddhita and ī in
 
 **Inputs** — Current bha segmentation with y provenance and encountered affix with its own exposed onset.
 
-**Review** — Enforces both taddhita provenance and a preceding consonant for penultimate y, without requiring a second taddhita. Excludes derivative ī at kya and cvi.
+**Review** — The consonant before penultimate taddhita y may be ṇ. An ī affix suffices without an outer taddhita. Lexical y, a preceding vowel and ī introduced by kya or cvi remain excluded.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/6/04/) · [Lean proof of `exactTadY`](../Panini/Certified/StemEndings.lean)
 
@@ -31522,7 +31522,7 @@ Kāśikā including the ā-initial exclusion illustrated by gārgyāyaṇa.
 
 **Inputs** — Bha, prior consonant candidate, y provenance, outer suffix and onset.
 
-**Review** — Patronymic y after a consonant requires an outer taddhita and checks the exposed onset against long ā.
+**Review** — Patronymic y after any consonant, including ṇ, drops before an outer taddhita unless its exposed onset is ā. A preceding vowel or a nonpatronymic y blocks this grant.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/6/04/) · [Lean proof of `exactDescent`](../Panini/Certified/StemEndings.lean)
 
@@ -31532,7 +31532,7 @@ Kāśikā with Nyāsa identifying both kyac and kyaṅ under kya. No independent
 
 **Inputs** — Bha, current sound locus, derivational history and following affix.
 
-**Review** — Kya covers kyac and kyaṅ per Nyāsa, alongside cvi, keeping the patronymic and preceding consonant restrictions.
+**Review** — The preceding consonant can be ṇ. Patronymic y drops before kya, covering kyac and kyaṅ per Nyāsa, or cvi. The rule requires no separate taddhita test.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/6/04/) · [Lean proof of `exactExtension`](../Panini/Certified/StemEndings.lean)
 
@@ -31672,7 +31672,7 @@ Kāśikā saṃyoga immediately before in, as in śaṅkhin, madrin and vajrin. 
 
 **Inputs** — Current bha stem and following taddhita.
 
-**Review** — Tests a consonant cluster immediately before final in, extending preservation to the śaṅkhin class before aṇ.
+**Review** — Both consonant slots immediately before in admit ṇ. A cluster such as ṇḍ qualifies before aṇ even in descent, while the lone ṇ of paṇin needs the separate lexical grant in that sense.
 
 [Text or commentary](https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/puShpA-pratiH/6/04/) · [Lean proof of `exactCluster`](../Panini/Certified/StemEndings.lean)
 

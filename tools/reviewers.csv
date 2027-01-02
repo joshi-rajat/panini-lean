@@ -130,7 +130,7 @@ SoundRestrictions,AI-11,AI-07,,
 SpecialRelations,AI-09,AI-03,,
 StemChanges,AI-03,AI-06,,
 StemElisions,AI-03,AI-02,,
-StemEndings,AI-03,AI-06,,
+StemEndings,AI-03,AI-06,AI-Root65,AI-ConsonantReview
 StemLength,AI-10,AI-03,AI-10,AI-03
 StemOptions,AI-10,AI-09,,
 Taddhita,AI-01,AI-09,AI-01,AI-09

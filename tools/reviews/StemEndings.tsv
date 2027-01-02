@@ -1,11 +1,11 @@
-# sources a2cf97d29577ec0a4270b588894aefad2f1a4669a49fd0ffd9c21efe6143b3c3
-6.4.120	pass	Both complete flanks must be single consonants, short a is required, and comparison to the pre-liṭ initial allows independent changes in nam and sah. The output combines copy loss and e.
-6.4.121	pass	The same contraction is extended to thal with iṭ, independently of the k and ṅ classes.
+# sources ab088d6f8b2a4538e9d1ff1f46c530720acd64b0da769d7fc89978ea867d9ffc
+6.4.120	pass	The single consonants flanking short a now include ṇ, giving reṇ- with copy loss and e. A liṭ-induced initial change blocks contraction in cakaṇatuḥ. Independent changes in nam and sah still allow it.
+6.4.121	pass	Seṭ thal inherits both single-consonant tests, now including ṇ, and the unchanged initial. It requires iṭ independently of k and ṅ. The changed initial still blocks contraction in cakaṇitha.
 6.4.122	pass	The four roots include the graded a of tar, changed initials of phal and bhaj and cluster of trap in either inherited setting.
 6.4.123	pass	Long ā in rādh contracts only for the injury reading, with both perfect conditions carried forward.
 6.4.124	pass	The three entries include graded jar. Copy loss is correctly coupled to e and full retention is the other alternative.
 6.4.125	pass	The seven names and replacement of either quantity agree with the examples through svan, excluding dhvan.
-6.4.126	pass	The ordinary route is barred for śas, dad, initial v and a from guṇa. Separate grants for tar and jar are left available.
+6.4.126	pass	The ordinary veto reaches single-consonant flanks including ṇ. It retains the copy and vowel for śas, dad, v-initial roots and a from guṇa in either environment. The special grants for tar and jar remain independent.
 6.4.127	pass	Only nominative su and preceding nañ block the final t substitution of arvan. The ṛ marker remains available.
 6.4.128	pass	The two maghavan alternatives correctly include su and carry the ṛ marker only on the t branch per the optional reading.
 6.4.129	pass	The inherited bha condition is attached precisely to 6.4.130 through the chapter end at 175.
@@ -15,9 +15,9 @@
 6.4.147	pass	Takes both u lengths under ḍha-initial taddhitas and bars the kadrū case as required.
 6.4.148	pass	Covers all four a- and i-series vowels. A genuine ī onset suffices besides taddhita, excluding dual śī.
 6.4.149	pass	The penultimate y is lexical with ṅī for matsya, cha or ṅī for sūrya and agastya, and lunar time for tiṣya and puṣya.
-6.4.150	pass	Enforces both taddhita provenance and a preceding consonant for penultimate y, without requiring a second taddhita. Excludes derivative ī at kya and cvi.
-6.4.151	pass	Patronymic y after a consonant requires an outer taddhita and checks the exposed onset against long ā.
-6.4.152	pass	Kya covers kyac and kyaṅ per Nyāsa, alongside cvi, keeping the patronymic and preceding consonant restrictions.
+6.4.150	pass	The consonant before penultimate taddhita y may be ṇ. An ī affix suffices without an outer taddhita. Lexical y, a preceding vowel and ī introduced by kya or cvi remain excluded.
+6.4.151	pass	Patronymic y after any consonant, including ṇ, drops before an outer taddhita unless its exposed onset is ā. A preceding vowel or a nonpatronymic y blocks this grant.
+6.4.152	pass	The preceding consonant can be ṇ. Patronymic y drops before kya, covering kyac and kyaṅ per Nyāsa, or cvi. The rule requires no separate taddhita test.
 6.4.153	pass	The independently supplied bilva section starts after naḍa and plakṣa. The whole cha undergoes luk and kuk remains audible.
 6.4.154	pass	Covers both agent suffixes and removes all of tṛ by ordinary lopa in the two Vedic conditions. Prospective imanic is distinguished.
 6.4.155	pass	Tag and stem tests remove the exact terminal ṭi before the three affixes with the independent ṇi analogy left separate.
@@ -31,7 +31,7 @@
 6.4.163	pass	Retention tests current vowel count rather than underlying length of a stem prior to vin or mat loss.
 6.4.164	pass	Correctly distinguishes final in with nonpatronymic aṇ from descent or a different taddhita.
 6.4.165	pass	All five listed in-stems retain the full stem before aṇ, including descent.
-6.4.166	pass	Tests a consonant cluster immediately before final in, extending preservation to the śaṅkhin class before aṇ.
+6.4.166	pass	Both consonant slots immediately before in admit ṇ. A cluster such as ṇḍ qualifies before aṇ even in descent, while the lone ṇ of paṇin needs the separate lexical grant in that sense.
 6.4.167	pass	Final an and aṇ trigger general preservation independently of meaning, prior to the narrower restrictions.
 6.4.168	pass	Adds actual y-initial taddhitas but excludes both bhāva and karman for an-final stems.
 6.4.169	pass	Preserves exactly ātman and adhvan before the lexical kha suffix prior to its expansion.

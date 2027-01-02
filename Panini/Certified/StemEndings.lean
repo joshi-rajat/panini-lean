@@ -30,7 +30,12 @@ open Batch
 abbrev Text := List Char
 def w (s : String) := s.toList
 def vowels := w "aAiIuUfFxeEoO"
-def cons := w "kKgGNcCjJYwWqQtTdDnpPbBmyrlvSzsh"
+def cons := w "kKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzsh"
+
+/-- All three sections use one consonant alphabet, including retroflex ṇ. -/
+theorem consonant_agreement (c : Char) :
+    cons.contains c = B157.consonant c ∧ cons.contains c = B158.consonant c ∧
+    cons.contains c = B159.consonant c := ⟨rfl,rfl,rfl⟩
 
 /-! ## Perfect contraction
 
@@ -1306,6 +1311,12 @@ theorem goldReadings :
     fixed false mainKeys {gold with vedic := false, result := (w "hiraRmaya",.regular)} ∧
     ¬ fixed true verseKeys {gold with result := (w "hiraRmaya",.regular)} := by
   decide
+
+/-- Structural probes on the consonant slots, without a lexical claim. -/
+theorem retroflex_nasal_slots :
+    cons.length = 33 ∧ cons.Nodup ∧ oneHal ['R'] = true ∧
+    oneHal ['R','w'] = false ∧ cluster (w "Rwin") = true ∧
+    cluster (w "Rain") = false := by decide +kernel
 
 end Panini.Certified.StemEndings
 
