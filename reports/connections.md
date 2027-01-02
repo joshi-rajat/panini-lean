@@ -1,6 +1,6 @@
 # Connections between models
 
-5157 theorems link 1014 modules, including 200 numbered modules. The list has 6189 checked pairs of dependencies, counting each theorem separately.
+5163 theorems link 1017 modules, including 200 numbered modules. The list has 6196 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -23198,6 +23198,39 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Certified.RecurringActs](../Panini/Certified/RecurringActs.lean)  `Panini.Whole.FoodKrt.words_iff` → `Panini.Whole.FoodKrt.grammar` → `Panini.Whole.FoodKrt.first` → `Panini.Whole.FoodKrt.first._proof_11` → `Panini.Whole.FoodKrt.special` → `Panini.Certified.RecurringActs.attachAs`
 - [Panini.Derivation.Feminine](../Panini/Derivation/Feminine.lean)  `Panini.Whole.FoodKrt.words_iff` → `Panini.Whole.FoodKrt.Surface` → `Panini.Derivation.Feminine.tail`
 
+## [FordContact](../Panini/Whole/FordContact.lean)
+
+**`front_iff`**  The outcome at ī plus a determines whether the preceding t can double.
+
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.FordContact.front_iff` → `Panini.Certified.Consonants.CopySite`
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.FordContact.front_iff` → `Panini.Certified.Hiatus.DifferentSpec`
+
+**`join_iff`**  Shortened hiatus or yaṇ determines the t cluster while the object still supplies its m to the p contact.
+
+- [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.FordContact.join_iff` → `Panini.Whole.FordContact.nasals` → `Panini.Certified.Consonants.nasalPaths`
+- [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.FordContact.join_iff` → `Panini.Whole.FordContact.choices` → `Panini.Whole.FordContact.attempt` → `Panini.Certified.Sandhi.Letter`
+
+## [FordJoined](../Panini/Whole/FordJoined.lean)
+
+**`exact`**  The spoken object participates in both junctions after the case and number checks.
+
+- [Panini.Whole.FordContact](../Panini/Whole/FordContact.lean)  `Panini.Whole.FordJoined.exact` → `Panini.Whole.FordContact.Derives`
+- [Panini.Whole.FordSight](../Panini/Whole/FordSight.lean)  `Panini.Whole.FordJoined.exact` → `Panini.Whole.FordSight.Event`
+
+## [FordScene](../Panini/Whole/FordScene.lean)
+
+**`selection`**  All sources of a candidate stem share one lexical frame before case selection.
+
+- [Panini.Whole.FordWord](../Panini/Whole/FordWord.lean)  `Panini.Whole.FordScene.selection` → `Panini.Whole.FordWord.Allowed`
+- [Panini.Whole.ToolRivals](../Panini/Whole/ToolRivals.lean)  `Panini.Whole.FordScene.selection` → `Panini.Whole.ToolRivals.Input`
+
+## [FordSight](../Panini/Whole/FordSight.lean)
+
+**`clause_iff`**  The observed bearer must be the singular agent expressed by the present verb.
+
+- [Panini.Whole.GomatiWord](../Panini/Whole/GomatiWord.lean)  `Panini.Whole.FordSight.clause_iff` → `Panini.Whole.Gomati.Item.expected`
+- [Panini.Whole.PresentGrade](../Panini/Whole/PresentGrade.lean)  `Panini.Whole.FordSight.clause_iff` → `Panini.Whole.PresentGrade.run`
+
 ## [FordWord](../Panini/Whole/FordWord.lean)
 
 **`stems_iff`**  A live ghañ license and the marker in its citation yield the raised stem.
@@ -31722,6 +31755,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.ActionNames](../Panini/Certified/ActionNames.lean)  `Panini.Whole.ToolNames.sound_complete` → `Panini.Whole.ToolNames.Stated` → `Panini.Certified.ActionNames.Six`
 - [Panini.Whole.Nominal](../Panini/Whole/Nominal.lean)  `Panini.Whole.ToolNames.sound_complete` → `Panini.Whole.Nominal.History`
+
+## [ToolRivals](../Panini/Whole/ToolRivals.lean)
+
+**`stems_iff`**  Preserve the actual prefix and role when testing the ordinary names and the net on the same analysis.
+
+- [Panini.Certified.ActionRelations](../Panini/Certified/ActionRelations.lean)  `Panini.Whole.ToolRivals.stems_iff` → `Panini.Whole.ToolNames.Stated` → `Panini.Whole.ToolNames.Mine` → `Panini.Certified.ActionRelations.Left.aa`
+- [Panini.Certified.InstrumentNames](../Panini/Certified/InstrumentNames.lean)  `Panini.Whole.ToolRivals.stems_iff` → `Panini.Whole.ToolNames.Input.f` → `Panini.Certified.InstrumentNames.Frame`
+
+**`stems_iff`**  Include the evidence based locus and the six stipulated names in the same set before inflection.
+
+- [Panini.Certified.ActionNames](../Panini/Certified/ActionNames.lean)  `Panini.Whole.ToolRivals.stems_iff` → `Panini.Whole.ToolNames.Stated` → `Panini.Certified.ActionNames.Six`
+- [Panini.Certified.NominalUsage](../Panini/Certified/NominalUsage.lean)  `Panini.Whole.ToolRivals.stems_iff` → `Panini.Whole.ToolNames.stems` → `Panini.Certified.NominalUsage.Evidence.radical`
 
 ## [TradeDescent](../Panini/Whole/TradeDescent.lean)
 

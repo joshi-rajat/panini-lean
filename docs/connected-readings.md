@@ -42,6 +42,51 @@ word at pause.
 Run `lake env lean --run tools/NamePool.lean` for 220 recovery tests
 and 147 comparisons across the 21 case and number combinations.
 
+### Can we still hear the difference in a sentence?
+
+Take the constructed example *gomatī avatāram paśyati*, “The woman
+who owns cattle sees a river crossing.” The three words are shown
+separately here so the two contacts are visible. The input records a
+possession claim, who sees what, time, counts and candidate readings
+of the object. A wrong bearer, repeated participant ID or incompatible
+number blocks this singular construction.
+
+The [object selection](../Panini/Whole/FordScene.lean) considers rival
+instrument and place names from 3.3.118–125. [FordSight](../Panini/Whole/FordSight.lean)
+derives the possessive feminine subject, the accusative object and
+the agreeing present verb. [FordContact](../Panini/Whole/FordContact.lean)
+then examines the two word boundaries. For the ordinary short-*a*
+onset and unprotected final *ī* considered here, the union of the
+included recitation choices gives these six spellings.
+
+| First contact | Anusvāra before *p* | Labial nasal before *p* |
+| --- | --- | --- |
+| Glide | gomatyavatāraṃpaśyati | gomatyavatārampaśyati |
+| Glide with doubled *t* | gomattyavatāraṃpaśyati | gomattyavatārampaśyati |
+| Shortened vowel in hiatus | gomatiavatāraṃpaśyati | gomatiavatārampaśyati |
+
+[FordJoined.six_or_zero](../Panini/Whole/FordJoined.lean) compares the
+sets of spellings for any finite list of candidate analyses. The broader
+reading adds all six exactly when the event passes the checks, the
+non-name river analysis is present and there is no conventional name
+for *avatāra* in the list. Otherwise it adds none. A rival such as
+*avastāra* cannot hide the distinction. The inverse reader recovers
+the subject type and the object base from the continuous string.
+
+When both the name and the river analysis are available once, the
+broader reading has twelve derivations for the same six spellings.
+Thus even observing every spelling in this experiment cannot settle
+the choice of interpretation without evidence about meaning.
+
+This is a constructed test. The six spellings pool choices across
+readings. Their count does not establish which ones a single school
+would use. The contact model assumes the stated initial vowel and
+verb, and omits further pronunciation and accent changes.
+
+Run `lake env lean --run tools/Ford.lean` to print the spellings.
+Add `-- --check-all` to run 189 comparisons, replay 270 outputs and
+reject 540 altered strings.
+
 ## From an event to a noun
 
 * [EventGrants](../Panini/Whole/EventGrants.lean) follows the interpretation

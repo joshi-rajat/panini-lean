@@ -79,7 +79,7 @@ derivations are possible.
 of the selected results about interacting rules. The two counts now
 agree. A proof used in ten results still counts once.
 
-**The full grammar remains open.** The paths start from many different
+The paths start from many different
 theorems, often with different inputs. A reference can come from a
 branch that a particular example never takes. To see the difference,
 compare the [combined and single-theorem counts](reports/whole-support.md)
@@ -96,6 +96,11 @@ a possession claim into the word *gomatī*. An intermediate spelling
 hides a marker needed by a later rule. If the program forgets that
 marker, the spelling is unchanged but this derivation fails.
 [See the test and its limits](docs/whole-grammar.md#what-a-deleted-sound-can-still-tell-us).
+
+The same word enters a [test of rule 3.3.120](docs/connected-readings.md#can-we-still-hear-the-difference-in-a-sentence).
+Try `lake env lean --run tools/Ford.lean`. In one constructed sentence,
+adding a river-crossing interpretation doubles the number of derivations
+from six to twelve. A reader still sees exactly six spellings.
 
 ### How far can we follow a word?
 

@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,177 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,186 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -63,7 +63,7 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **60** each reach at least one local proof in every chapter. Together their paths reach **216** different entries. The largest single set among them contains **130** entries.
+Among the selected theorems, **64** each reach at least one local proof in every chapter. Together their paths reach **228** different entries. The largest single set among them contains **130** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
@@ -76,6 +76,8 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`Carrier.exact`](../Panini/Whole/CarrierClause.lean) | 4 | 100 | 59 | 8 | 7 | 7 | 9 | 4 | 4 | 2 |
 | [`Quench.exact`](../Panini/Whole/QuenchRun.lean) | 8 | 84 | 13 | 7 | 4 | 1 | 21 | 20 | 6 | 12 |
 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) | 4 | 75 | 29 | 7 | 11 | 1 | 5 | 10 | 1 | 11 |
+| [`FordJoined.exact`](../Panini/Whole/FordJoined.lean) | 3 | 75 | 15 | 7 | 15 | 7 | 9 | 7 | 5 | 10 |
+| [`FordSight.exact`](../Panini/Whole/FordSight.lean) | 1 | 65 | 15 | 7 | 15 | 7 | 9 | 3 | 5 | 4 |
 
 ## Selected theorems
 
@@ -1258,6 +1260,15 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Continuous clauses retain the licensed onset readings at both joins across arbitrary action lists | [`TripContinuous.run_iff`](../Panini/Whole/TripContinuous.lean) | 130 |
 | The direct continuous reader recovers the full trace exactly for every generated spelling | [`TripContinuous.reader`](../Panini/Whole/TripContinuous.lean) | 130 |
 | Compute the exact range of episode counts from continuous text under a given register and school | [`TripContinuous.counts`](../Panini/Whole/TripContinuous.lean) | 130 |
+| Recover the masculine names and net reading from one lexical analysis while retaining the water veto and the six excavation choices | [`ToolRivals.stems_iff`](../Panini/Whole/ToolRivals.lean) | 14 |
+| Recover the naming analysis and agent assignment from the two nouns and their finite verb. | [`FordScene.sound_complete`](../Panini/Whole/FordScene.lean) | 50 |
+| Distinguish the river reading in a whole clause even with a choice of which noun controls the finite verb. | [`FordScene.difference`](../Panini/Whole/FordScene.lean) | 50 |
+| Read both contacts from citation strings and derive exactly the licensed continuous spellings | [`FordContact.join_iff`](../Panini/Whole/FordContact.lean) | 10 |
+| Recover the subject and arbitrary short-a object base from every licensed reading before paśyati | [`FordContact.reader`](../Panini/Whole/FordContact.lean) | 10 |
+| Derive a possessor, the object of seeing and the present finite verb from shared participant records. | [`FordSight.exact`](../Panini/Whole/FordSight.lean) | 65 |
+| Recover a licensed derivation of the continuous clause from its possession evidence, object formation and two junctions. | [`FordJoined.exact`](../Panini/Whole/FordJoined.lean) | 75 |
+| Identify every continuous spelling gained under the non-name river reading, allowing competing lexical analyses. | [`FordJoined.extra_iff`](../Panini/Whole/FordJoined.lean) | 75 |
+| Adding the disputed reading to any finite pool of rivals contributes either six new connected spellings or none. | [`FordJoined.six_or_zero`](../Panini/Whole/FordJoined.lean) | 75 |
 
 ## What the numbers mean
 
