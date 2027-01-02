@@ -1,3 +1,8 @@
+import Panini.Whole.FordEvidence
+import Panini.Whole.FordNumberJoin
+import Panini.Whole.FordCounted
+import Panini.Whole.FordConsistent
+import Panini.Whole.FordExecution
 import Panini.Whole.FordAdverb
 import Panini.Whole.FordSchedule
 import Panini.Whole.FordPlural

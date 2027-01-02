@@ -8,6 +8,9 @@ Add the 6.1.127 and 6.1.128 grants to WordContact. At this one
 junction a regular proposal or a protected form is already available.
 Each grant can supply a shortened vowel followed by an unchanged
 neighbor. Distinguish the two reasons even where the output agrees.
+Following the obligatory reading of 6.1.126 in Certified.Hiatus,
+Vedic āṅ retains its nasal long ā. Its plain designation under
+1.1.14 does not license a second, oral reading before ṛ or ḷ.
 No pluta, Vedic supplements or special 6.1.91 preverb reading.
 -/
 
@@ -33,7 +36,10 @@ def ask (w : Form) (n : Next) (c : Conditions) (o : Outcome) : Hiatus.Sakala :=
      position := w.initial.length, cause := w.initial.length + 1, pragrhya := o != .plain}
   {s := site, rightMarkers := c.markers, fixedCompound := c.fixed}
 
-def grants (w : Form) (n : Next) (c : Conditions) (o : Outcome) : Reason → Bool
+/-- Test the same independent protection as WordContact.step before
+offering the original oral vowel to either shortening rule. -/
+def grants (w : Form) (n : Next) (c : Conditions) (o : Outcome) (r : Reason) :=
+  !Hiatus.angRun (special w n) && match r with
   | .dissimilar => Hiatus.different (ask w n c o)
   | .liquid => Hiatus.beforeR (ask w n c o)
 
@@ -73,9 +79,14 @@ theorem grants_iff (w : Form) (n : Next) (c : Conditions) (o : Outcome)
     unfold Hiatus.Ik
     cases x <;> decide
   have ak : Hiatus.Ak (oral (actual x.vowel)) := .inr ik
+  have clear : Hiatus.angRun (special w n) = false := by
+    rw [← Bool.not_eq_true,special_iff]
+    rintro ⟨rfl,_⟩
+    cases x <;> contradiction
+  simp only [grants,clear,Bool.not_false,Bool.true_and]
   cases r with
   | dissimilar =>
-    rw [grants,Hiatus.exactDifferent.iff_spec,Hiatus.DifferentSpec,route w n c o x h]
+    rw [Hiatus.exactDifferent.iff_spec,Hiatus.DifferentSpec,route w n c o x h]
     apply and_congr_right
     rintro rfl
     rw [and_iff_left ok]
@@ -85,7 +96,7 @@ theorem grants_iff (w : Form) (n : Next) (c : Conditions) (o : Outcome)
     rw [h,and_iff_right ik,agrees]
     rfl
   | liquid =>
-    rw [grants,Hiatus.exactBeforeR.iff_spec,Hiatus.BeforeRSpec,route w n c o x h]
+    rw [Hiatus.exactBeforeR.iff_spec,Hiatus.BeforeRSpec,route w n c o x h]
     apply and_congr_right
     rintro rfl
     simp only [and_iff_left ok]
@@ -156,6 +167,12 @@ theorem surfaces_exact (w : Form) (n : Next) (c : Conditions)
 def answers (w : Form) (n : Next) (c : Conditions) :=
   let xs := surfaces w n
   if reasons w n c = [] ∨ short w n ∈ xs then xs else xs ++ [short w n]
+
+theorem vedic_ang (w : Form) (n : Next) (c : Conditions) (h : VedicAng w n) :
+    reasons w n c = [] ∧ answers w n c = surfaces w n := by
+  have none : reasons w n c = [] := by
+    simp [reasons,grants,(special_iff w n).mpr h]
+  exact ⟨none,by simp [answers,none]⟩
 
 theorem answers_iff (w : Form) (n : Next) (c : Conditions) (ys : Phrase) :
     ys ∈ answers w n c ↔ ys ∈ result w n c := by
@@ -266,5 +283,18 @@ theorem protected_or_optional :
     (result .un (.iti false) {}).length = 4 ∧
     answers .un (.iti false) {} = surfaces .un (.iti false) ∧
     reasons .un (.iti true) {} = [] := by decide +kernel
+
+/-- Compare the same ṛṣi in both registers. Outside Vedic usage
+the ordinary grade remains pending for another pass. -/
+theorem ang_liquids :
+    let rsi (v : Bool) : Next := .other .«ṛ» [.p .«ṣ»,.p .i] v
+    reasons .ang (rsi true) {} = [] ∧
+    answers .ang (rsi true) {} =
+      [[nasal .aa,oral (.p .«ṛ»),oral (.p .«ṣ»),oral (.p .i)]] ∧
+    answers .ang (.other .«ḷ» [] true) {} = [[nasal .aa,oral (.p .«ḷ»)]] ∧
+    run .ang (rsi false) = [(.plain,.pending)] ∧
+    reasons .ang (rsi false) {} = [.liquid] ∧
+    answers .ang (rsi false) {} =
+      [[oral (.p .a),oral (.p .«ṛ»),oral (.p .«ṣ»),oral (.p .i)]] := by decide
 
 end Panini.Whole.ShortGrant

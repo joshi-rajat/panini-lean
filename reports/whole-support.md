@@ -1,6 +1,6 @@
 # Which local proofs do these derivations use?
 
-The 1,205 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
+The 1,214 selected theorems have paths to 3,983 distinct local rule proofs among 3,983 catalog entries.
 
 Each row starts at a theorem. The [path table](whole-support.csv) gives one shortest chain of Lean references from that theorem to each local certificate it reaches. The [derivation guide](../docs/whole-grammar.md) describes the inputs and the open problems.
 
@@ -58,12 +58,12 @@ Each chapter has four quarters (*pādas*). Compare the union of all selected pat
 | 7.4 | 97 | 97 | 100.00% | 0 | 26 | [`DoubledBase.desire_iff`](../Panini/Whole/DoubledBase.lean) |
 | 8.1 | 74 | 74 | 100.00% | 0 | 47 | [`AfterVerb.languages`](../Panini/Whole/GotraCensure.lean) |
 | 8.2 | 108 | 108 | 100.00% | 0 | 21 | [`FinalChoice.sound_complete`](../Panini/Whole/FinalChoice.lean) |
-| 8.3 | 119 | 119 | 100.00% | 0 | 14 | [`SibilantExceptions.readings_iff`](../Panini/Whole/SibilantExceptions.lean) |
+| 8.3 | 119 | 119 | 100.00% | 0 | 16 | [`FordCounted.contrast`](../Panini/Whole/FordCounted.lean) |
 | 8.4 | 68 | 68 | 100.00% | 0 | 24 | [`ClusterWindow.surface_iff`](../Panini/Whole/ClusterWindow.lean) |
 
 ## Which individual results draw on all eight chapters?
 
-Among the selected theorems, **74** each reach at least one local proof in every chapter. Together their paths reach **244** different entries. The largest single set among them contains **152** entries.
+Among the selected theorems, **79** each reach at least one local proof in every chapter. Together their paths reach **263** different entries. The largest single set among them contains **152** entries.
 
 The table groups theorems with exactly the same set of local dependencies and links the first theorem in each group. Different groups can overlap or concern the same construction. A proof can refer to a general lemma whose branches are unused in a given example. These counts do not measure how many rules fire or how much of the whole grammar is proved.
 
@@ -76,8 +76,9 @@ The table groups theorems with exactly the same set of local dependencies and li
 | [`Tied.exact`](../Panini/Whole/TiedRead.lean) | 6 | 106 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 16 |
 | [`Liquid.exact`](../Panini/Whole/LiquidRun.lean) | 27 | 104 | 15 | 7 | 4 | 7 | 30 | 21 | 6 | 14 |
 | [`Carrier.exact`](../Panini/Whole/CarrierClause.lean) | 4 | 100 | 59 | 8 | 7 | 7 | 9 | 4 | 4 | 2 |
+| [`FordCounted.exact`](../Panini/Whole/FordCounted.lean) | 4 | 100 | 16 | 7 | 15 | 7 | 9 | 7 | 5 | 34 |
 | [`Quench.exact`](../Panini/Whole/QuenchRun.lean) | 8 | 84 | 13 | 7 | 4 | 1 | 21 | 20 | 6 | 12 |
-| [`FordLanguage.closure`](../Panini/Whole/FordLanguage.lean) | 4 | 78 | 15 | 7 | 15 | 7 | 9 | 7 | 5 | 13 |
+| [`FordLanguage.closure`](../Panini/Whole/FordLanguage.lean) | 5 | 78 | 15 | 7 | 15 | 7 | 9 | 7 | 5 | 13 |
 | [`Adhya.exact`](../Panini/Whole/AdhyaDerive.lean) | 4 | 75 | 29 | 7 | 11 | 1 | 5 | 10 | 1 | 11 |
 | [`FordJoined.exact`](../Panini/Whole/FordJoined.lean) | 3 | 75 | 15 | 7 | 15 | 7 | 9 | 7 | 5 | 10 |
 | [`FordProtection.front_choices`](../Panini/Whole/FordProtection.lean) | 1 | 72 | 26 | 7 | 4 | 7 | 9 | 7 | 5 | 7 |
@@ -958,7 +959,7 @@ The table groups theorems with exactly the same set of local dependencies and li
 | Existence of an output exactly on the admitted inputs | [`ContinueO.productive`](../Panini/Whole/ContinueO.lean) | 9 |
 | Exactly when two different spellings remain after the pending action | [`ContinueO.distinguish`](../Panini/Whole/ContinueO.lean) | 11 |
 | Agreement on families for the designation and the vowel choice | [`ShortGrant.agrees`](../Panini/Whole/ShortGrant.lean) | 1 |
-| Comparing two optional shortening grounds at the actual source position | [`ShortGrant.grants_iff`](../Panini/Whole/ShortGrant.lean) | 3 |
+| Comparing two optional shortening grounds at the actual source position | [`ShortGrant.grants_iff`](../Panini/Whole/ShortGrant.lean) | 4 |
 | A genuine ordinary alternative precedes optional shortening | [`ShortGrant.enabled`](../Panini/Whole/ShortGrant.lean) | 19 |
 | Which shortening reasons survive prior protection | [`ShortGrant.reasons_iff`](../Panini/Whole/ShortGrant.lean) | 21 |
 | When at least one shortening rule applies | [`ShortGrant.nonempty_iff`](../Panini/Whole/ShortGrant.lean) | 21 |
@@ -1293,6 +1294,15 @@ The table groups theorems with exactly the same set of local dependencies and li
 | No collection of positive or negative spelling judgments with free lexical explanations can separate the two naming readings. | [`FordTests.unannotated`](../Panini/Whole/FordTests.lean) | 78 |
 | Recover the single diphthong of auṭ, excluding dual pragṛhya and expansion before p. | [`FordNumberEdge.dual_history`](../Panini/Whole/FordNumberEdge.lean) | 4 |
 | Classify all three accusatives at pa with teacher-dependent doubling of plural n, retention of dual au and the singular nasal options. | [`FordNumberEdge.bySchool_iff`](../Panini/Whole/FordNumberEdge.lean) | 32 |
+| License both contacts of a short-a-initial object in each number and recover the whole spelling | [`FordNumberJoin.run_iff`](../Panini/Whole/FordNumberJoin.lean) | 38 |
+| Follow both contacts from rival names, case assignment and a positive object count to a continuous spelling. | [`FordCounted.exact`](../Panini/Whole/FordCounted.lean) | 100 |
+| Compute when the naming dispute adds six, three or zero spellings across all object counts. | [`FordCounted.contrast`](../Panini/Whole/FordCounted.lean) | 100 |
+| Classify a whole spelling with the two contact policies given in advance. | [`FordConsistent.combine_iff`](../Panini/Whole/FordConsistent.lean) | 38 |
+| Isolate the sole conflict between the linked hiatus option and doubled plural n before paśyati. | [`FordConsistent.difference`](../Panini/Whole/FordConsistent.lean) | 10 |
+| Removing the lone incompatible plural spelling gives precisely the union over fixed policies in every number. | [`FordConsistent.consistent_readings`](../Panini/Whole/FordConsistent.lean) | 38 |
+| Check every step and the admission evidence for a complete singular history under a fixed recitation policy | [`FordExecution.derivation`](../Panini/Whole/FordExecution.lean) | 78 |
+| Accept continuous evidence exactly when a licensed nominal analysis survives a fixed treatment of both junctions. | [`FordEvidence.check_iff`](../Panini/Whole/FordEvidence.lean) | 100 |
+| Two passes over positive evidence recover at most two incompatible observations whenever no one linked policy works. | [`FordEvidence.counterexample`](../Panini/Whole/FordEvidence.lean) | 100 |
 
 ## What the numbers mean
 

@@ -1,6 +1,6 @@
 # Connections between models
 
-5184 theorems link 1023 modules, including 200 numbered modules. The list has 6218 checked pairs of dependencies, counting each theorem separately.
+5194 theorems link 1029 modules, including 200 numbered modules. The list has 6228 checked pairs of dependencies, counting each theorem separately.
 
 Each entry names a theorem and two modules it uses. The audit follows references in Lean types, definitions and proof terms. Importing a module alone does not qualify. The paths show one way to reach each module. A path can end at a type or constructor. The link establishes a dependency. Read the theorem to see what it says about agreement or disagreement.
 
@@ -23212,6 +23212,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 - [Panini.Whole.FordWord](../Panini/Whole/FordWord.lean)  `Panini.Whole.FordCatalog.image_iff` → `Panini.Whole.FordCatalog.Grant` → `Panini.Whole.FordWord.Allowed`
 - [Panini.Whole.ToolRivals](../Panini/Whole/ToolRivals.lean)  `Panini.Whole.FordCatalog.image_iff` → `Panini.Whole.ToolRivals.Input`
 
+## [FordConsistent](../Panini/Whole/FordConsistent.lean)
+
+**`combine_iff`**  Apply the linked policy to the left contact and the selected doubling view to the right.
+
+- [Panini.Whole.FordNumberEdge](../Panini/Whole/FordNumberEdge.lean)  `Panini.Whole.FordConsistent.combine_iff` → `Panini.Whole.FordNumberEdge.Reading`
+- [Panini.Whole.FordSchools](../Panini/Whole/FordSchools.lean)  `Panini.Whole.FordConsistent.combine_iff` → `Panini.Whole.FordSchools.Allowed`
+
+**`difference`**  Exactly one plural spelling needs different values at its two contacts.
+
+- [Panini.Whole.FordNumberJoin](../Panini/Whole/FordNumberJoin.lean)  `Panini.Whole.FordConsistent.difference` → `Panini.Whole.FordNumberJoin.join`
+- [Panini.Whole.FordSchools](../Panini/Whole/FordSchools.lean)  `Panini.Whole.FordConsistent.difference` → `Panini.Whole.FordConsistent.front_policy` → `Panini.Whole.FordSchools.Allowed`
+
 ## [FordContact](../Panini/Whole/FordContact.lean)
 
 **`front_iff`**  The outcome at ī plus a determines whether the preceding t can double.
@@ -23223,6 +23235,42 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.FordContact.join_iff` → `Panini.Whole.FordContact.nasals` → `Panini.Certified.Consonants.nasalPaths`
 - [Panini.Certified.Sandhi](../Panini/Certified/Sandhi.lean)  `Panini.Whole.FordContact.join_iff` → `Panini.Whole.FordContact.choices` → `Panini.Whole.FordContact.attempt` → `Panini.Certified.Sandhi.Letter`
+
+## [FordCounted](../Panini/Whole/FordCounted.lean)
+
+**`exact`**  The count selected during case assignment constrains the final sounds of the object at its second contact.
+
+- [Panini.Whole.FordNumberJoin](../Panini/Whole/FordNumberJoin.lean)  `Panini.Whole.FordCounted.exact` → `Panini.Whole.FordNumberJoin.Reading`
+- [Panini.Whole.FordPlural](../Panini/Whole/FordPlural.lean)  `Panini.Whole.FordCounted.exact` → `Panini.Whole.FordPlural.Good`
+
+**`contrast`**  Determine exactly how many new continuous spellings a river interpretation adds to the same lexical pool.
+
+- [Panini.Whole.FordNumberJoin](../Panini/Whole/FordNumberJoin.lean)  `Panini.Whole.FordCounted.contrast` → `Panini.Whole.FordNumberJoin.length`
+- [Panini.Whole.FordScene](../Panini/Whole/FordScene.lean)  `Panini.Whole.FordCounted.contrast` → `Panini.Whole.FordScene.Visible`
+
+## [FordEvidence](../Panini/Whole/FordEvidence.lean)
+
+**`check_iff`**  Check the policy against the same object that was licensed by the event before either junction.
+
+- [Panini.Whole.FordConsistent](../Panini/Whole/FordConsistent.lean)  `Panini.Whole.FordEvidence.check_iff` → `Panini.Whole.FordConsistent.Reading`
+- [Panini.Whole.FordCounted](../Panini/Whole/FordCounted.lean)  `Panini.Whole.FordEvidence.check_iff` → `Panini.Whole.FordCounted.Reading`
+
+## [FordExecution](../Panini/Whole/FordExecution.lean)
+
+**`derivation`**  A preferred side may run while the other is open, but each settled cluster must pass the same school test.
+
+- [Panini.Whole.FordSchedule](../Panini/Whole/FordSchedule.lean)  `Panini.Whole.FordExecution.derivation` → `Panini.Whole.FordSchedule.Action`
+- [Panini.Whole.FordSchools](../Panini/Whole/FordSchools.lean)  `Panini.Whole.FordExecution.derivation` → `Panini.Whole.FordExecution.School` → `Panini.Whole.FordSchools.Policy`
+
+**`pooled`**  Scheduling the two contacts with all recitation options leaves precisely the pooled outcomes with their multiplicities.
+
+- [Panini.Whole.FordJoined](../Panini/Whole/FordJoined.lean)  `Panini.Whole.FordExecution.pooled` → `Panini.Whole.FordJoined.Recover`
+- [Panini.Whole.FordSchedule](../Panini/Whole/FordSchedule.lean)  `Panini.Whole.FordExecution.pooled` → `Panini.Whole.FordExecution.Preference` → `Panini.Whole.FordSchedule.Policy`
+
+**`correspondence`**  A scheduled history from the admitted singular event exists exactly for each licensed continuous spelling.
+
+- [Panini.Whole.FordLanguage](../Panini/Whole/FordLanguage.lean)  `Panini.Whole.FordExecution.correspondence` → `Panini.Whole.FordLanguage.license`
+- [Panini.Whole.FordSight](../Panini/Whole/FordSight.lean)  `Panini.Whole.FordExecution.correspondence` → `Panini.Whole.FordSight.Event`
 
 ## [FordJoined](../Panini/Whole/FordJoined.lean)
 
@@ -23249,6 +23297,18 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 - [Panini.Certified.Consonants](../Panini/Certified/Consonants.lean)  `Panini.Whole.FordNumberEdge.bySchool_iff` → `Panini.Certified.Consonants.Ban.triple`
 - [Panini.Certified.Sibilants](../Panini/Certified/Sibilants.lean)  `Panini.Whole.FordNumberEdge.bySchool_iff` → `Panini.Whole.FordContact.Nasal` → `Panini.Certified.Sibilants.FinalMSpec`
+
+## [FordNumberJoin](../Panini/Whole/FordNumberJoin.lean)
+
+**`run_iff`**  All three permitted treatments of the possessor combine with precisely the endings licensed by the accusative number.
+
+- [Panini.Whole.FordContact](../Panini/Whole/FordContact.lean)  `Panini.Whole.FordNumberJoin.run_iff` → `Panini.Whole.FordContact.Front`
+- [Panini.Whole.FordNumberEdge](../Panini/Whole/FordNumberEdge.lean)  `Panini.Whole.FordNumberJoin.run_iff` → `Panini.Whole.FordNumberEdge.Reading`
+
+**`reader`**  Validate the observed route and the right-hand analysis without an input lexicon, subject or number.
+
+- [Panini.Whole.FordNumberEdge](../Panini/Whole/FordNumberEdge.lean)  `Panini.Whole.FordNumberJoin.reader` → `Panini.Whole.FordNumberEdge.read`
+- [Panini.Whole.FordSchools](../Panini/Whole/FordSchools.lean)  `Panini.Whole.FordNumberJoin.reader` → `Panini.Whole.FordSchools.observe`
 
 ## [FordPlural](../Panini/Whole/FordPlural.lean)
 
@@ -30018,7 +30078,7 @@ For sūtra numbers and assumptions see the [proof index](README.md).
 
 **`reasons_iff`**  A shortening reason survives just when the nine designation clauses admit an ordinary branch and its independent sound and morphological conditions hold.
 
-- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.ShortGrant.reasons_iff` → `Panini.Whole.ShortGrant.grants` → `Panini.Certified.Hiatus.beforeR`
+- [Panini.Certified.Hiatus](../Panini/Certified/Hiatus.lean)  `Panini.Whole.ShortGrant.reasons_iff` → `Panini.Whole.ShortGrant.grants` → `Panini.Certified.Hiatus.angRun`
 - [Panini.Whole.WordContact](../Panini/Whole/WordContact.lean)  `Panini.Whole.ShortGrant.reasons_iff` → `Panini.Whole.WordContact.Action`
 
 ## [ShortName](../Panini/Whole/ShortName.lean)

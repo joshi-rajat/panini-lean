@@ -130,6 +130,48 @@ The [order of work](../Panini/Whole/FordSchedule.lean) poses a different
 question. Once we have the three citation words, we can interleave the
 steps at the two contacts. The proof checks all permitted orders and
 rules out infinite runs in this contact system.
+[FordExecution](../Panini/Whole/FordExecution.lean) also checks each
+allowed partial history. With a policy fixed, every such history of
+an admitted singular example can finish in at most four contact steps
+in total. Changing which available side to work on first preserves
+the spellings and how often each one occurs.
+
+### Can two good choices make an impossible combination?
+
+For the same singular subject, vary the number of objects seen. The
+[citation words](../Panini/Whole/FordPlural.lean) have accusatives
+*avatāram*, *avatārau* and *avatārān*. After the two joins the
+[reader](../Panini/Whole/FordCounted.lean) recovers the subject type,
+object base and grammatical number from the connected text alone.
+For every plural output, changing the count to any other integer of
+at least three leaves that spelling possible.
+
+| Count of objects | Pooling each contact separately | Choosing one linked policy for both, then pooling |
+| --- | ---: | ---: |
+| One | 6 | 6 |
+| Two | 3 | 3 |
+| Three or more | 6 | 5 |
+
+The table counts distinct spellings for one admitted subject and base
+in this construction. The [second contact](../Panini/Whole/FordNumberEdge.lean)
+uses the cross-word doubling reading documented there. The spelling
+*gomatiavatārānnpaśyati* requires hiatus at the first contact and a
+doubled *n* at the second. In the linked comparison, only the Śākalya
+setting offers that hiatus and that setting requires a single *n*.
+[FordConsistent](../Panini/Whole/FordConsistent.lean) shows that this is
+the only extra combination for the plural and that changing the parse
+cannot rescue it. The restriction comes from linking the settings.
+
+For a collection of positive observations, we can also require **one
+policy for the entire collection**. Each observation gives an event,
+candidate meanings and a spelling. The dual *gomatiavatāraupaśyati*
+and the plural *gomatyavatārānnpaśyati* each work separately. They
+cannot share a policy. [FordEvidence](../Panini/Whole/FordEvidence.lean)
+proves that whenever a collection fails this test, one or two of its
+observations suffice to explain the failure. Its checker finds them in
+two passes. The proof uses the inclusion of positive predictions of the
+other non-hiatus settings in the unrestricted non-hiatus setting. It
+does not cover negative judgments or unrestricted Sanskrit.
 
 ## From an event to a noun
 
@@ -226,6 +268,11 @@ with a separate representation.
   now preserves the supplied key while taking the next sound from the
   actual form. Its tests cover *aṅge* in the specified Yajus context
   and *avratās* in the same verse quarter, with and without lexical keys.
+* Vedic *āṅ* initially receives an ordinary designation. An independent
+  exception then requires nasal long *ā* in the project's reading of
+  6.1.126. Looking only at the initial designation had left an extra oral
+  spelling before *ṛ* and *ḷ*. [ShortGrant](../Panini/Whole/ShortGrant.lean)
+  now proves that neither shortening option can undo this protection.
 
 ## What happens at a new contact?
 

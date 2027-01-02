@@ -113,17 +113,23 @@ private theorem once (xs : List String) (h : xs.Nodup) (s : String) :
       simp [List.count_cons,ih t,n]
     · simp [List.count_cons,ih t,u,Ne.symm u]
 
+/-- Compare independently produced duplicate-free lists of spellings. -/
+theorem same_spellings {xs ys : List String} (a : xs.Nodup) (b : ys.Nodup)
+    (h : ∀ z, z ∈ xs ↔ z ∈ ys) : xs.Perm ys := by
+  apply List.perm_iff_count.mpr
+  intro z
+  rw [once _ a,once _ b]
+  simp only [h]
+
 theorem six_or_zero (xs : List Input) (e : Event) :
     ((Good e ∧ FordScene.Visible xs) ∧ (extras xs e).length = 6) ∨
     (¬ (Good e ∧ FordScene.Visible xs) ∧ extras xs e = []) := by
   by_cases h : Good e ∧ FordScene.Visible xs
   · have p : (extras xs e).Perm
         (FordContact.join (e.evidence.item.expected,"avatāram","paśyati")) := by
-      apply List.perm_iff_count.mpr
+      refine same_spellings (xs := extras xs e) (Unknown.nodup _) (FordContact.six _).1 ?_
       intro z
-      have nd : (extras xs e).Nodup := Unknown.nodup _
-      rw [once _ nd z,once _ (FordContact.six _).1 z]
-      simp [visible_iff,h]
+      rw [visible_iff,and_iff_right h]
     exact .inl ⟨h,p.length_eq.trans (FordContact.six _).2⟩
   · exact .inr ⟨h,List.eq_nil_iff_forall_not_mem.mpr
       (fun z t => h ((visible_iff ..).mp t).1)⟩
